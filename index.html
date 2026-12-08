@@ -19,32 +19,35 @@
   a { color:inherit; }
 
   header { position:sticky; top:0; z-index:20; background:rgba(8,9,10,.92); -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); padding-top:env(safe-area-inset-top); }
-  .top { display:flex; align-items:center; justify-content:space-between; gap:10px; padding:12px 16px 8px; max-width:1100px; margin:0 auto; }
+  .wrap { max-width:1100px; margin:0 auto; }
+  .top { display:flex; align-items:center; justify-content:space-between; gap:10px; padding:12px 16px 8px; }
   .brand { font-weight:700; font-size:16px; letter-spacing:-.01em; }
-  .brand small { display:block; font-weight:400; font-size:11px; color:var(--mut); }
+  .brand small { display:block; font-weight:400; font-size:11px; color:var(--mut); text-transform:capitalize; }
   .actions { display:flex; align-items:center; gap:8px; }
   .cd { font:12px ui-monospace,Menlo,monospace; color:var(--mut); }
   .btn { border:1px solid var(--line); background:var(--panel); border-radius:8px; padding:6px 10px; font-size:12px; white-space:nowrap; }
   .btn:hover { border-color:rgba(255,255,255,.25); }
   .btn:disabled { opacity:.5; }
   .btn.primary { background:var(--acc); border-color:var(--acc); color:#fff; }
-  .search { max-width:1100px; margin:0 auto; padding:0 16px 8px; }
+  .search { padding:0 16px 8px; }
   .search input { width:100%; background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:9px 12px; font-size:16px; outline:none; }
   .search input:focus { border-color:var(--acc); }
-  .tabs { display:flex; gap:6px; overflow-x:auto; padding:0 16px 10px; max-width:1100px; margin:0 auto; scrollbar-width:none; }
+  .tabs { display:flex; gap:6px; overflow-x:auto; padding:0 16px 10px; scrollbar-width:none; }
   .tabs::-webkit-scrollbar { display:none; }
   .tab { white-space:nowrap; border:1px solid var(--line); border-radius:999px; padding:5px 12px; font-size:12px; color:var(--mut); }
   .tab.on { background:var(--txt); color:#000; border-color:var(--txt); }
   .tab .sw { display:inline-block; width:7px; height:7px; border-radius:50%; margin-right:6px; vertical-align:1px; }
 
-  main { max-width:1100px; margin:0 auto; padding:12px 12px calc(24px + env(safe-area-inset-bottom)); }
+  main { padding:12px 12px calc(24px + env(safe-area-inset-bottom)); }
+  .hint { display:flex; gap:10px; align-items:center; justify-content:space-between; flex-wrap:wrap; background:rgba(94,106,210,.1); border:1px solid rgba(94,106,210,.35); border-radius:12px; padding:10px 12px; font-size:12px; margin-bottom:12px; }
+  .hint div { display:flex; gap:6px; }
   .status { font-size:12px; color:var(--mut); margin:2px 4px 10px; }
   .list { background:var(--panel); border:1px solid var(--line); border-radius:14px; overflow:hidden; }
   .item { display:block; padding:12px 14px; border-top:1px solid var(--line); text-decoration:none; }
   .item:first-child { border-top:0; }
   .item:hover { background:rgba(255,255,255,.03); }
   .meta { display:flex; flex-wrap:wrap; align-items:center; gap:4px 8px; font-size:11px; color:var(--mut); margin-bottom:4px; }
-  .cat { font-weight:600; padding:1px 7px; border-radius:6px; font-size:10px; letter-spacing:.02em; }
+  .cat { font-weight:600; padding:1px 7px; border-radius:6px; font-size:10px; }
   .src { color:var(--txt); font-weight:600; }
   .nuovo { background:var(--new); color:#04210f; font-weight:700; font-size:10px; padding:1px 6px; border-radius:5px; }
   .title { font-size:15px; font-weight:500; line-height:1.35; }
@@ -52,19 +55,17 @@
   .empty { padding:18px 14px; color:var(--mut); font-size:13px; }
   .err { padding:12px 14px; font-size:12px; color:#fca5a5; border-top:1px solid var(--line); }
 
-  .quick { margin:10px 2px 18px; display:flex; flex-wrap:wrap; gap:6px; align-items:center; }
-  .quick span { font-size:11px; color:var(--mut); margin-right:2px; }
-  .quick a { text-decoration:none; font-size:11px; border:1px solid var(--line); border-radius:999px; padding:4px 10px; color:var(--txt); background:var(--panel); }
-  .quick a:hover { border-color:var(--acc); }
-  h2.sec { font-size:13px; text-transform:uppercase; letter-spacing:.08em; margin:18px 4px 8px; }
+  h2.sec { font-size:12px; text-transform:uppercase; letter-spacing:.08em; margin:18px 4px 6px; }
+  .quick { margin:0 2px 8px; display:flex; flex-wrap:wrap; gap:6px 12px; }
+  .quick a { text-decoration:none; font-size:12px; color:var(--mut); }
+  .quick a:hover { color:var(--txt); }
 
   .tk { display:grid; gap:12px; }
   @media (min-width:800px) { .tk { grid-template-columns:1fr 1fr; } }
   .tkc { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:16px; }
   .tkc h3 { margin:0 0 6px; font-size:15px; }
   .tkc p { margin:0 0 10px; color:var(--mut); font-size:13px; }
-  .tkc ul { margin:0 0 12px; padding-left:18px; color:var(--mut); font-size:13px; }
-  pre { white-space:pre-wrap; word-break:break-word; background:#0a0b0c; border:1px solid var(--line); border-radius:8px; padding:10px; font:12px/1.5 ui-monospace,Menlo,monospace; color:#c7d2fe; margin:0 0 8px; }
+  pre { white-space:pre-wrap; word-break:break-word; background:#0a0b0c; border:1px solid var(--line); border-radius:8px; padding:10px; font:12px/1.5 ui-monospace,Menlo,monospace; color:#c7d2fe; margin:0 0 8px; max-height:240px; overflow:auto; }
 
   dialog { background:var(--panel); color:var(--txt); border:1px solid var(--line); border-radius:14px; padding:18px; width:min(420px,92vw); }
   dialog::backdrop { background:rgba(0,0,0,.6); }
@@ -76,23 +77,25 @@
 </head>
 <body>
 <header>
-  <div class="top">
-    <div class="brand">Dashboard Brigo<small id="clock">—</small></div>
-    <div class="actions">
-      <span class="cd" id="cd">60s</span>
-      <button class="btn primary" id="refresh">Aggiorna ora</button>
-      <button class="btn" id="gear" aria-label="Impostazioni API">⚙︎</button>
+  <div class="wrap">
+    <div class="top">
+      <div class="brand">Dashboard Brigo<small id="clock">—</small></div>
+      <div class="actions">
+        <span class="cd" id="cd">2:00</span>
+        <button class="btn primary" id="refresh">Aggiorna ora</button>
+        <button class="btn" id="gear" aria-label="Impostazioni API">⚙︎</button>
+      </div>
     </div>
+    <div class="search"><input id="q" type="search" placeholder="Cerca nei titoli…" autocomplete="off"></div>
+    <nav class="tabs" id="tabs"></nav>
   </div>
-  <div class="search"><input id="q" type="search" placeholder="Cerca nei titoli caricati…" autocomplete="off"></div>
-  <nav class="tabs" id="tabs"></nav>
 </header>
 
-<main id="main"></main>
+<main class="wrap" id="main"></main>
 
 <dialog id="dlg">
   <h3>Impostazioni API</h3>
-  <p>Facoltativo: incolla una chiave gratuita di GNews.io. Se presente, la dashboard usa l'API ufficiale GNews al posto dei proxy. La chiave resta salvata solo su questo dispositivo.</p>
+  <p>Incolla la tua chiave gratuita di GNews.io per avere notizie mirate su ogni categoria. Resta salvata solo su questo dispositivo. Senza chiave la dashboard usa feed diretti delle testate e Reddit.</p>
   <input id="key" type="text" placeholder="Chiave API GNews" autocomplete="off" autocapitalize="off" spellcheck="false">
   <div class="row">
     <button class="btn" id="kdel">Rimuovi</button>
@@ -103,150 +106,158 @@
 
 <script>
 /* ===== Configurazione ===== */
-const CATS = [
-  { id:'parma', name:'Parma Calcio', color:'#facc15', q:'Parma Calcio 1913',
-    gq:'"Parma Calcio"',
-    sites:[['Gazzetta di Parma','gazzettadiparma.it'],['ParmaToday','parmatoday.it'],['Gazzetta dello Sport','gazzetta.it'],['TuttoMercatoWeb','tuttomercatoweb.com']] },
-  { id:'rap', name:'Rap Italiano', color:'#f472b6', q:'Rap Italiano OR Hip Hop Italia OR Trap Italia',
-    gq:'"rap italiano" OR "hip hop italia" OR "trap italia"',
-    sites:[['Rockit','rockit.it'],['Rolling Stone Italia','rollingstone.it'],['Hano','hano.it'],['FIMI','fimi.it']] },
-  { id:'bank', name:'Crédit Agricole & Banche', color:'#38bdf8', q:'"Crédit Agricole Italia" OR "Credit Agricole" OR banche Italia',
-    gq:'"Crédit Agricole Italia" OR "Credit Agricole" OR "banche italiane"',
-    sites:[['Il Sole 24 Ore','ilsole24ore.com'],['Milano Finanza','milanofinanza.it'],['ANSA','ansa.it'],['Reuters','reuters.com']] },
-  { id:'local', name:'Parma & Industria', color:'#34d399', q:'Parma economia OR industria Parma OR cronaca Parma',
-    gq:'Parma AND (economia OR industria OR cronaca)',
-    sites:[['Gazzetta di Parma','gazzettadiparma.it'],['ParmaToday','parmatoday.it'],['Il Resto del Carlino','ilrestodelcarlino.it'],['ANSA Emilia-Romagna','ansa.it']] },
-  { id:'ai', name:'AI & Anthropic', color:'#a78bfa', q:'Anthropic Claude OR "Intelligenza Artificiale"',
-    gq:'Anthropic OR Claude OR "intelligenza artificiale"',
-    sites:[['Wired Italia','wired.it'],['AI4Business','ai4business.it'],['Il Sole 24 Ore','ilsole24ore.com'],['The Verge','theverge.com']] },
-];
+const REFRESH = 120; // secondi
 const TWO_H = 2 * 3600 * 1000;
-const rssUrl = q => `https://news.google.com/rss/search?q=${encodeURIComponent(q)}&hl=it&gl=IT&ceid=IT:it`;
-const gnSearch = (q, site) => `https://news.google.com/search?q=${encodeURIComponent(q + (site ? ' site:' + site : ''))}&hl=it&gl=IT&ceid=IT:it`;
+const rx = s => new RegExp(s, 'i');
 
-/* ===== Toolkit Claude ===== */
+// Ogni categoria: query GNews + sorgenti senza chiave (rss = feed diretto, reddit = subreddit), con filtro opzionale
+const CATS = [
+  { id:'calcio', name:'Parma Calcio', color:'#facc15',
+    gq:'"Parma Calcio" OR "Parma" serie A',
+    src:[ { rss:'https://www.parmatoday.it/sport/rss', name:'ParmaToday Sport', f:rx('parma|crociat|cuesta|tardini') },
+          { reddit:'seriea', f:rx('parma') } ],
+    links:[['Google News','https://news.google.com/search?q=Parma%20Calcio&hl=it&gl=IT&ceid=IT%3Ait'],
+           ['Gazzetta di Parma','https://www.gazzettadiparma.it/sport/parma-calcio.html'],
+           ['Sito ufficiale','https://www.parmacalcio1913.com/']] },
+  { id:'rap', name:'Rap Italia', color:'#f472b6',
+    gq:'"rap italiano" OR "hip hop italiano" OR "trap italiana"',
+    src:[ { reddit:'italianhiphop' } ],
+    links:[['Google News','https://news.google.com/search?q=rap%20italiano&hl=it&gl=IT&ceid=IT%3Ait'],
+           ['Rockit','https://www.rockit.it/'],
+           ['Classifiche FIMI','https://www.fimi.it/top-of-the-music/classifiche.kl']] },
+  { id:'banche', name:'Banche & CA', color:'#38bdf8',
+    gq:'"Crédit Agricole" OR "Credit Agricole" OR "banche italiane" OR "BCE tassi"',
+    src:[ { rss:'https://www.ilsole24ore.com/rss/finanza.xml', name:'Il Sole 24 Ore' },
+          { rss:'https://www.ansa.it/sito/notizie/economia/economia_rss.xml', name:'ANSA Economia' },
+          { reddit:'ItaliaPersonalFinance', f:rx('banc|bce|tass|mutu|credit|agricole|conto') } ],
+    links:[['Google News','https://news.google.com/search?q=%22Cr%C3%A9dit%20Agricole%20Italia%22&hl=it&gl=IT&ceid=IT%3Ait'],
+           ['Il Sole 24 Ore','https://www.ilsole24ore.com/sez/finanza'],
+           ['Crédit Agricole Italia','https://www.credit-agricole.it/']] },
+  { id:'citta', name:'Parma Città', color:'#34d399',
+    gq:'"Parma" economia OR industria OR cronaca',
+    src:[ { rss:'https://www.parmatoday.it/rss', name:'ParmaToday' } ],
+    links:[['Google News','https://news.google.com/search?q=Parma%20economia&hl=it&gl=IT&ceid=IT%3Ait'],
+           ['Gazzetta di Parma','https://www.gazzettadiparma.it/'],
+           ['ParmaToday','https://www.parmatoday.it/']] },
+  { id:'ai', name:'AI & Claude', color:'#a78bfa',
+    gq:'"Anthropic" OR "Claude AI" OR "Intelligenza Artificiale"',
+    src:[ { rss:'https://www.punto-informatico.it/feed/', name:'Punto Informatico', f:rx('\\bai\\b|intelligenz|anthropic|claude|openai|chatgpt|gemini|llm|modell') },
+          { rss:'https://www.hdblog.it/feed/', name:'HDblog', f:rx('\\bai\\b|intelligenz|anthropic|claude|openai|chatgpt|gemini|llm') },
+          { reddit:'ClaudeAI' } ],
+    links:[['Google News','https://news.google.com/search?q=Anthropic%20Claude&hl=it&gl=IT&ceid=IT%3Ait'],
+           ['Anthropic News','https://www.anthropic.com/news'],
+           ['Punto Informatico','https://www.punto-informatico.it/']] },
+];
+
+/* ===== Claude Toolkit ===== */
 const TOOLKIT = [
-  { t:'Artifacts & Web App', d:'Fai costruire a Claude strumenti interattivi (calcolatori, dashboard, mini-app) e pubblicali con un link condivisibile.',
-    tips:['Descrivi chi lo usa, su quale dispositivo e cosa deve fare','Chiedi un unico file HTML senza dipendenze pesanti','Itera: "cambia solo X, lascia il resto invariato"'],
-    p:'Crea una web app in un unico file HTML (vanilla JS, nessuna libreria esterna), responsive per iPhone, che faccia: [descrizione]. Pubblicala come artifact e dimmi cosa testare.' },
-  { t:'Projects & Knowledge Base', d:'Carica documenti aziendali, bilanci o regolamenti in un Project: Claude li usa come riferimento in ogni chat del progetto.',
-    tips:['Carica documenti puliti e aggiornati, con nomi chiari','Scrivi istruzioni del progetto brevi e vincolanti','Chiedi sempre la citazione del documento e della sezione'],
-    p:'Rispondi solo sulla base dei documenti di questo progetto. Per ogni affermazione indica documento e sezione. Se l\'informazione non c\'è, scrivi "Non presente nei documenti" e non dedurla.' },
-  { t:'Claude Code & MCP', d:'Con il Model Context Protocol Claude si collega a file locali, Google Drive, Slack, GitHub e terminale per lavorare sui tuoi dati reali.',
-    tips:['Collega solo i connettori che servono al compito','Chiedi prima un piano, poi l\'esecuzione','Per modifiche a codice: lavora su un branch e rivedi il diff'],
-    p:'Leggi la cartella del progetto e proponi un piano in 5 passi per [obiettivo]. Non modificare nessun file finché non approvo il piano.' },
-  { t:'Prompting avanzato', d:'Struttura il prompt con tag XML, dai esempi concreti (few-shot) e chiedi la verifica delle fonti.',
-    tips:['Separa contesto, regole e formato di output con tag','2-3 esempi di input/output valgono più di lunghe spiegazioni','Chiedi di segnalare ciò che non è verificabile'],
-    p:'<contesto>\n[chi sei, a chi serve, dati disponibili]\n</contesto>\n<regole>\n- Usa solo le fonti fornite\n- Se un dato non è verificabile, segnalalo\n</regole>\n<esempi>\n[input] → [output atteso]\n</esempi>\n<output>\nTabella sintetica + 3 punti chiave\n</output>' },
+  { t:'Artifacts & Web App', d:'Fai costruire a Claude tool, grafici e interfacce live, pubblicati con un link privato che puoi condividere. Descrivi chi lo usa, su quale dispositivo e cosa deve fare; poi itera una modifica alla volta.',
+    p:'Crea una web app in un unico file HTML (vanilla JS, nessuna libreria esterna), responsive per iPhone.\nScopo: [cosa deve fare]\nUtente: [chi la usa]\nDati: [da dove arrivano]\nPubblicala come artifact e dimmi cosa testare.' },
+  { t:'Projects & Knowledge Base', d:'In un Project carichi bilanci, normative bancarie o documenti di lavoro e scrivi istruzioni permanenti: valgono per ogni chat del progetto.',
+    p:'Istruzioni del progetto:\n- Rispondi solo sulla base dei documenti caricati.\n- Per ogni affermazione cita documento e sezione/pagina.\n- Se un dato manca, scrivi "Non presente nei documenti".\n- Tono: professionale, sintetico, in italiano.' },
+  { t:'Claude Code & MCP', d:'Con il Model Context Protocol Claude si collega a file locali, Google Drive, Slack, GitHub e terminale. Collega solo ciò che serve e chiedi sempre un piano prima delle modifiche.',
+    p:'Obiettivo: [cosa vuoi ottenere]\n1. Leggi i file/connettori rilevanti e riassumi cosa hai trovato.\n2. Proponi un piano in massimo 5 passi.\n3. Non modificare nulla finché non approvo.\n4. Dopo l\'esecuzione, mostrami il riepilogo delle modifiche.' },
+  { t:'Strutturazione con Tag XML', d:'Separare contesto, dati, regole e formato con tag rende il prompt più preciso e riduce le ambiguità.',
+    p:'<contesto>\n[chi sei, obiettivo, destinatario]\n</contesto>\n<dati>\n[incolla qui dati o documenti]\n</dati>\n<regole>\n- Usa solo i dati forniti\n- Segnala ciò che non è verificabile\n</regole>\n<formato_output>\n[es. tabella + 3 punti chiave, max 200 parole]\n</formato_output>' },
+  { t:'Analisi Critica & Verifica Fonti', d:'Chiedi a Claude di distinguere fatti, deduzioni e lacune, e di valutare l\'affidabilità di ogni fonte.',
+    p:'Analizza il testo seguente in modo critico.\n1. Elenca le affermazioni principali.\n2. Per ciascuna indica: fonte citata, se è verificabile, livello di affidabilità (alto/medio/basso).\n3. Separa i fatti dalle tue deduzioni.\n4. Indica cosa manca per una conclusione solida.\nSe non sai qualcosa, dillo invece di supporre.\n\n<testo>\n[incolla qui]\n</testo>' },
+  { t:'Creazione di Skill & Workflow', d:'Trasforma un compito ripetitivo in istruzioni riutilizzabili: Claude le salva come Skill e le applica ogni volta che serve.',
+    p:'Crea una skill riutilizzabile per questo compito ricorrente: [descrizione].\nIncludi:\n- quando usarla\n- input necessari\n- passi da seguire in ordine\n- formato dell\'output finale\n- controlli di qualità prima della consegna\nPoi proponimela per salvarla.' },
 ];
 
 /* ===== Utilità ===== */
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const safeUrl = u => /^https?:\/\//i.test(u || '') ? u : null;
+const safeUrl = u => /^https?:\/\//i.test(String(u || '').trim()) ? String(u).trim() : null;
+const decode = s => { const t = document.createElement('textarea'); t.innerHTML = s || ''; return t.value; };
 const store = { get(k){ try { return localStorage.getItem(k) || ''; } catch(e){ return ''; } },
                 set(k,v){ try { v ? localStorage.setItem(k,v) : localStorage.removeItem(k); } catch(e){} } };
 
-async function getText(url, ms = 9000) {
+async function getJSON(url, ms = 10000) {
   const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), ms);
-  try { const r = await fetch(url, { signal: ctl.signal, cache:'no-store' }); if (!r.ok) throw new Error('HTTP ' + r.status); return await r.text(); }
+  try { const r = await fetch(url, { signal: ctl.signal }); if (!r.ok) throw new Error('HTTP ' + r.status); return await r.json(); }
   finally { clearTimeout(t); }
 }
-
-function splitTitle(raw) {
-  const m = String(raw || '').match(/^(.*\S)\s+-\s+([^-]+)$/);
-  return m ? [m[1].trim(), m[2].trim()] : [String(raw || '').trim(), ''];
-}
-
-function parseRSS(xml) {
-  const doc = new DOMParser().parseFromString(xml, 'text/xml');
-  if (doc.querySelector('parsererror')) throw new Error('XML non valido');
-  const items = [...doc.querySelectorAll('item')].map(it => {
-    const [title, s] = splitTitle(it.querySelector('title')?.textContent);
-    return { title, source: it.querySelector('source')?.textContent?.trim() || s,
-             url: safeUrl(it.querySelector('link')?.textContent?.trim()),
-             date: Date.parse(it.querySelector('pubDate')?.textContent || '') };
-  });
-  return items;
-}
-
 const clean = arr => arr.filter(a => a.title && a.url && Number.isFinite(a.date));
 
-/* ===== Motore anti-blocco ===== */
-async function fetchNewsWithFailover(cat) {
+/* ===== Canali dati ===== */
+async function fromGNews(cat, key) {
+  const j = await getJSON(`https://gnews.io/api/v4/search?q=${encodeURIComponent(cat.gq)}&lang=it&country=it&sortby=publishedAt&max=8&apikey=${encodeURIComponent(key)}`);
+  if (j.errors) throw new Error([].concat(j.errors).join(' '));
+  return clean((j.articles || []).map(a => ({ title:a.title, source:a.source?.name || 'GNews', url:safeUrl(a.url), date:Date.parse(a.publishedAt) })));
+}
+
+async function fromRSS(s) {
+  const j = await getJSON(`https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(s.rss)}`);
+  if (j.status !== 'ok') throw new Error(j.message || 'rss2json');
+  return clean((j.items || []).map(i => ({ title:decode(i.title).trim(), source:s.name, url:safeUrl(i.link),
+    date:Date.parse(String(i.pubDate).replace(' ', 'T') + 'Z') })));
+}
+
+async function fromReddit(s) {
+  const j = await getJSON(`https://www.reddit.com/r/${s.reddit}/new.json?limit=25&raw_json=1`);
+  return clean((j.data?.children || []).map(c => c.data).filter(p => !p.stickied).map(p => ({
+    title:p.title, source:'Reddit r/' + s.reddit, url:safeUrl('https://www.reddit.com' + p.permalink), date:p.created_utc * 1000 })));
+}
+
+async function loadCategory(cat) {
   const key = store.get('gnewsKey');
-  if (key) {
-    try {
-      const j = JSON.parse(await getText(`https://gnews.io/api/v4/search?q=${encodeURIComponent(cat.gq)}&lang=it&country=it&max=10&sortby=publishedAt&apikey=${encodeURIComponent(key)}`));
-      const a = clean((j.articles || []).map(x => ({ title:x.title, source:x.source?.name || '', url:safeUrl(x.url), date:Date.parse(x.publishedAt) })));
-      if (a.length) return { via:'GNews', items:a };
-    } catch(e) {}
-  }
-  const rss = rssUrl(cat.q);
-  // Livello 1: rss2json
-  try {
-    const j = JSON.parse(await getText(`https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(rss)}`));
-    if (j.status === 'ok') {
-      const a = clean((j.items || []).map(x => { const [title, s] = splitTitle(x.title);
-        return { title, source: s || x.author || '', url: safeUrl(x.link), date: Date.parse(String(x.pubDate).replace(' ', 'T') + 'Z') }; }));
-      if (a.length) return { via:'rss2json', items:a };
-    }
-  } catch(e) {}
-  // Livello 2: AllOrigins
-  try {
-    const j = JSON.parse(await getText(`https://api.allorigins.win/get?url=${encodeURIComponent(rss)}`));
-    const a = clean(parseRSS(j.contents || ''));
-    if (a.length) return { via:'AllOrigins', items:a };
-  } catch(e) {}
-  // Livello 3: corsproxy.io
-  try {
-    const a = clean(parseRSS(await getText(`https://corsproxy.io/?${encodeURIComponent(rss)}`)));
-    if (a.length) return { via:'CorsProxy', items:a };
-  } catch(e) {}
-  return { via:null, items:[], error:true };
+  const jobs = [];
+  if (key) jobs.push(fromGNews(cat, key).then(items => ({ ok:true, items, label:'GNews' }), e => ({ ok:false, label:'GNews', err:e.message })));
+  cat.src.forEach(s => {
+    const label = s.rss ? s.name : 'r/' + s.reddit;
+    const p = s.rss ? fromRSS(s) : fromReddit(s);
+    jobs.push(p.then(items => ({ ok:true, label, items: s.f ? items.filter(a => s.f.test(a.title)) : items }),
+                     e => ({ ok:false, label, err:e.message })));
+  });
+  const res = await Promise.all(jobs);
+  const seen = new Set(), items = [];
+  res.filter(r => r.ok).forEach(r => r.items.forEach(a => {
+    const k = a.url.split('?')[0]; if (seen.has(k)) return; seen.add(k); items.push(a);
+  }));
+  items.sort((a, b) => b.date - a.date);
+  return { items, okLabels: res.filter(r => r.ok).map(r => r.label), failed: res.filter(r => !r.ok).map(r => r.label) };
 }
 
 /* ===== Stato ===== */
-let data = {};           // id -> {via, items, error}
-let tab = 'all';
-let query = '';
-let countdown = 60, loading = false, lastSync = null;
+let data = {}, tab = 'all', query = '', countdown = REFRESH, loading = false, lastSync = null;
 
-/* ===== Render ===== */
-const fmt = ts => new Date(ts).toLocaleString('it-IT', { weekday:'short', day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
+/* ===== Formattazione ===== */
+function when(ts) {
+  const d = new Date(ts), now = new Date();
+  const hm = d.toLocaleTimeString('it-IT', { hour:'2-digit', minute:'2-digit' });
+  const day0 = new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime();
+  if (ts >= day0) return 'Oggi, ' + hm;
+  if (ts >= day0 - 86400000) return 'Ieri, ' + hm;
+  return d.toLocaleDateString('it-IT', { day:'numeric', month:'short' }) + ', ' + hm;
+}
 function ago(ts) {
   const m = Math.floor((Date.now() - ts) / 60000);
-  if (m < 1) return 'ora'; if (m < 60) return m + ' min fa';
-  const h = Math.floor(m / 60); if (h < 24) return h + ' h fa';
-  return Math.floor(h / 24) + ' g fa';
+  if (m < 1) return 'adesso'; if (m < 60) return m + ' min fa';
+  const h = Math.floor(m / 60); return h < 24 ? h + ' h fa' : Math.floor(h / 24) + ' g fa';
 }
 
+/* ===== Render ===== */
 function renderTabs() {
-  const t = [['all','Tutte le notizie',null], ...CATS.map(c => [c.id, c.name, c.color]), ['toolkit','Claude Toolkit',null]];
+  const t = [['all','Tutte',null], ...CATS.map(c => [c.id, c.name, c.color]), ['toolkit','Claude Toolkit',null]];
   $('#tabs').innerHTML = t.map(([id, n, col]) =>
     `<button class="tab ${tab === id ? 'on' : ''}" data-t="${id}">${col ? `<span class="sw" style="background:${col}"></span>` : ''}${esc(n)}</button>`).join('');
   $('.search').style.display = tab === 'toolkit' ? 'none' : '';
 }
 
 function itemHTML(a, c, showCat) {
-  const isNew = Date.now() - a.date < TWO_H;
   return `<a class="item" href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">
     <div class="meta">
       ${showCat ? `<span class="cat" style="background:${c.color}22;color:${c.color}">${esc(c.name)}</span>` : ''}
-      ${isNew ? '<span class="nuovo">NUOVO</span>' : ''}
-      <span class="src">${esc(a.source || 'Fonte')}</span>
-      <span>${esc(fmt(a.date))}</span><span>· ${ago(a.date)}</span>
+      ${Date.now() - a.date < TWO_H ? '<span class="nuovo">NUOVO</span>' : ''}
+      <span class="src">${esc(a.source)}</span>
+      <span>${esc(when(a.date))}</span><span>· ${ago(a.date)}</span>
     </div>
     <div class="title">${esc(a.title)}</div>
   </a>`;
 }
 
-function quickHTML(c) {
-  return `<div class="quick"><span>Fonti dirette:</span>
-    <a href="${gnSearch(c.q)}" target="_blank" rel="noopener noreferrer">Google News</a>
-    ${c.sites.map(([n, d]) => `<a href="${gnSearch(c.q.split(' OR ')[0].replace(/"/g,''), d)}" target="_blank" rel="noopener noreferrer">${esc(n)}</a>`).join('')}
-  </div>`;
-}
+const linksHTML = c => `<div class="quick">${c.links.map(([n, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(n)} ↗</a>`).join('')}</div>`;
 
 function renderNews() {
   const cats = tab === 'all' ? CATS : CATS.filter(c => c.id === tab);
@@ -255,32 +266,35 @@ function renderNews() {
   let rows = [];
   cats.forEach(c => (data[c.id]?.items || []).forEach(a => {
     if (seen.has(a.url)) return; seen.add(a.url);
-    if (ql && !(a.title.toLowerCase().includes(ql) || a.source.toLowerCase().includes(ql))) return;
+    if (ql && !(a.title + ' ' + a.source).toLowerCase().includes(ql)) return;
     rows.push({ a, c });
   }));
   rows.sort((x, y) => y.a.date - x.a.date);
-  if (tab === 'all') rows = rows.slice(0, 80);
+  rows = rows.slice(0, tab === 'all' ? 100 : 60);
 
-  const failed = cats.filter(c => data[c.id]?.error).map(c => c.name);
-  const vias = [...new Set(cats.map(c => data[c.id]?.via).filter(Boolean))];
+  let html = '';
+  if (!store.get('gnewsKey') && !store.get('hintClosed'))
+    html += `<div class="hint"><span>Aggiungi una chiave gratuita GNews per notizie più mirate su ogni categoria.</span>
+      <div><button class="btn primary" data-act="key">Imposta</button><button class="btn" data-act="hide">Più tardi</button></div></div>`;
+
+  const failed = [...new Set(cats.flatMap(c => data[c.id]?.failed || []))];
+  const ok = [...new Set(cats.flatMap(c => data[c.id]?.okLabels || []))];
   const status = loading && !lastSync ? 'Caricamento notizie…'
-    : `${rows.length} notizie · aggiornato alle ${lastSync ? lastSync.toLocaleTimeString('it-IT',{hour:'2-digit',minute:'2-digit',second:'2-digit'}) : '—'}${vias.length ? ' · via ' + vias.join(', ') : ''}`;
+    : `${rows.length} notizie · aggiornato ${lastSync ? lastSync.toLocaleTimeString('it-IT',{hour:'2-digit',minute:'2-digit'}) : '—'}${ok.length ? ' · fonti: ' + ok.join(', ') : ''}`;
 
-  let html = `<div class="status">${esc(status)}</div><div class="list">`;
+  html += `<div class="status">${esc(status)}</div><div class="list">`;
   html += rows.length ? rows.map(r => itemHTML(r.a, r.c, tab === 'all')).join('')
-    : `<div class="empty">${loading ? 'Caricamento…' : ql ? 'Nessun titolo corrisponde alla ricerca.' : 'Nessuna notizia caricata.'}</div>`;
-  if (failed.length && !loading) html += `<div class="err">Fonti non raggiungibili ora per: ${esc(failed.join(', '))}. Riprovo al prossimo aggiornamento; intanto usa i link diretti qui sotto o imposta una chiave GNews (⚙︎).</div>`;
+    : `<div class="empty">${loading ? 'Caricamento…' : ql ? 'Nessun titolo corrisponde alla ricerca.' : 'Nessuna notizia disponibile ora per questa sezione. Usa i link qui sotto.'}</div>`;
+  if (failed.length && !loading) html += `<div class="err">Non raggiungibili ora: ${esc(failed.join(', '))}. Riprovo al prossimo aggiornamento.</div>`;
   html += `</div>`;
-  if (tab === 'all') html += CATS.map(c => `<h2 class="sec" style="color:${c.color}">${esc(c.name)}</h2>${quickHTML(c)}`).join('');
-  else html += quickHTML(cats[0]);
+  html += cats.map(c => `<h2 class="sec" style="color:${c.color}">${esc(c.name)}</h2>${linksHTML(c)}`).join('');
   $('#main').innerHTML = html;
 }
 
 function renderToolkit() {
   $('#main').innerHTML = `<h2 class="sec">Claude Power-User Toolkit</h2><div class="tk">` +
-    TOOLKIT.map((k, i) => `<div class="tkc"><h3>${esc(k.t)}</h3><p>${esc(k.d)}</p>
-      <ul>${k.tips.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
-      <pre>${esc(k.p)}</pre><button class="btn" data-copy="${i}">Copia prompt</button></div>`).join('') + `</div>`;
+    TOOLKIT.map((k, i) => `<div class="tkc"><h3>${i + 1}. ${esc(k.t)}</h3><p>${esc(k.d)}</p>
+      <pre>${esc(k.p)}</pre><button class="btn" data-copy="${i}">Copia template</button></div>`).join('') + `</div>`;
 }
 
 const render = () => { renderTabs(); tab === 'toolkit' ? renderToolkit() : renderNews(); };
@@ -291,40 +305,47 @@ async function syncAll() {
   loading = true; $('#refresh').disabled = true; $('#refresh').textContent = 'Aggiorno…';
   if (tab !== 'toolkit') renderNews();
   await Promise.all(CATS.map(async c => {
-    const r = await fetchNewsWithFailover(c);
-    // se fallisce, conserva le ultime notizie reali già caricate
-    data[c.id] = r.error && data[c.id]?.items?.length ? { ...data[c.id], error:true } : r;
+    const r = await loadCategory(c);
+    // se tutto fallisce, conserva le ultime notizie reali già caricate
+    data[c.id] = (!r.items.length && data[c.id]?.items?.length) ? { ...data[c.id], failed:r.failed } : r;
   }));
-  loading = false; lastSync = new Date(); countdown = 60;
+  loading = false; lastSync = new Date(); countdown = REFRESH;
   $('#refresh').disabled = false; $('#refresh').textContent = 'Aggiorna ora';
   if (tab !== 'toolkit') renderNews();
 }
 
 setInterval(() => {
   $('#clock').textContent = new Date().toLocaleString('it-IT', { weekday:'long', day:'numeric', month:'long', hour:'2-digit', minute:'2-digit', second:'2-digit' });
-  if (!loading) { countdown--; if (countdown <= 0) syncAll(); }
-  $('#cd').textContent = loading ? '…' : countdown + 's';
+  if (!loading && --countdown <= 0) syncAll();
+  $('#cd').textContent = loading ? '…' : Math.floor(countdown / 60) + ':' + String(countdown % 60).padStart(2, '0');
 }, 1000);
 
 /* ===== Eventi ===== */
-$('#tabs').addEventListener('click', e => { const b = e.target.closest('[data-t]'); if (b) { tab = b.dataset.t; render(); window.scrollTo(0,0); } });
+const dlg = $('#dlg');
+const openKey = () => { $('#key').value = store.get('gnewsKey'); dlg.showModal ? dlg.showModal() : dlg.setAttribute('open',''); };
+const closeKey = () => dlg.close ? dlg.close() : dlg.removeAttribute('open');
+
+$('#tabs').addEventListener('click', e => { const b = e.target.closest('[data-t]'); if (b) { tab = b.dataset.t; render(); window.scrollTo(0, 0); } });
 $('#q').addEventListener('input', e => { query = e.target.value; renderNews(); });
 $('#refresh').addEventListener('click', syncAll);
+$('#gear').addEventListener('click', openKey);
+$('#kclose').addEventListener('click', closeKey);
+$('#ksave').addEventListener('click', () => { store.set('gnewsKey', $('#key').value.trim()); closeKey(); syncAll(); });
+$('#kdel').addEventListener('click', () => { store.set('gnewsKey', ''); closeKey(); syncAll(); });
+
 $('#main').addEventListener('click', async e => {
+  const act = e.target.closest('[data-act]');
+  if (act) { if (act.dataset.act === 'key') openKey(); else { store.set('hintClosed', '1'); renderNews(); } return; }
   const b = e.target.closest('[data-copy]'); if (!b) return;
   const txt = TOOLKIT[+b.dataset.copy].p;
   let ok = false;
-  try { await navigator.clipboard.writeText(txt); ok = true; } catch(err) {
-    const ta = document.createElement('textarea'); ta.value = txt; document.body.appendChild(ta); ta.select();
-    try { ok = document.execCommand('copy'); } catch(e2) {} ta.remove();
+  try { await navigator.clipboard.writeText(txt); ok = true; } catch (err) {
+    const ta = document.createElement('textarea'); ta.value = txt; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, txt.length);
+    try { ok = document.execCommand('copy'); } catch (e2) {} ta.remove();
   }
-  b.textContent = ok ? '✓ Copiato' : 'Copia non riuscita'; setTimeout(() => b.textContent = 'Copia prompt', 1500);
+  b.textContent = ok ? '✓ Copiato' : 'Copia non riuscita'; setTimeout(() => b.textContent = 'Copia template', 1500);
 });
-const dlg = $('#dlg');
-$('#gear').addEventListener('click', () => { $('#key').value = store.get('gnewsKey'); dlg.showModal ? dlg.showModal() : dlg.setAttribute('open',''); });
-$('#kclose').addEventListener('click', () => dlg.close());
-$('#ksave').addEventListener('click', () => { store.set('gnewsKey', $('#key').value.trim()); dlg.close(); syncAll(); });
-$('#kdel').addEventListener('click', () => { store.set('gnewsKey', ''); $('#key').value = ''; dlg.close(); syncAll(); });
 
 /* ===== Avvio ===== */
 render();
