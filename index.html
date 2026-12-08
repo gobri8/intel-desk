@@ -188,7 +188,9 @@ function renderNews() {
 
   let html = '';
   if (!DATA) {
-    html = `<div class="notice">${LOAD_ERR ? 'Impossibile leggere le notizie. Riprova tra poco con Aggiorna.' : 'Prima raccolta in corso: le notizie compariranno entro pochi minuti dal primo aggiornamento del server.'}</div>`;
+    html = `<div class="notice">${LOAD_ERR ? 'Notizie non ancora disponibili: il primo aggiornamento del server non è ancora andato a buon fine. Intanto puoi aprire le fonti qui sotto.' : 'Prima raccolta in corso. Intanto puoi aprire le fonti qui sotto.'}</div>`;
+    html += ids.map(id => `<h2 class="sec" style="color:${UI[id].color}">${esc(UI[id].name)}</h2>
+      <div class="quick">${UI[id].links.map(([n, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(n)} ↗</a>`).join('')}</div>`).join('');
     $('#main').innerHTML = html; return;
   }
 
