@@ -3,141 +3,136 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Dashboard Brigo</title>
-<meta name="theme-color" content="#08090a">
+<title>Brigo · Notizie</title>
+<meta name="theme-color" content="#f6f4ef">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="Brigo">
-<link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22Dashboard%20Brigo%22%2C%22short_name%22%3A%22Brigo%22%2C%22display%22%3A%22standalone%22%2C%22start_url%22%3A%22.%22%2C%22background_color%22%3A%22%2308090a%22%2C%22theme_color%22%3A%22%2308090a%22%7D">
+<link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22Brigo%20Notizie%22%2C%22short_name%22%3A%22Brigo%22%2C%22display%22%3A%22standalone%22%2C%22start_url%22%3A%22.%22%2C%22background_color%22%3A%22%23f6f4ef%22%2C%22theme_color%22%3A%22%23f6f4ef%22%7D">
 <style>
-  :root { color-scheme: dark; --bg:#08090a; --panel:#111214; --line:rgba(255,255,255,.08); --txt:#ededef; --mut:#8a8f98; --acc:#5e6ad2; --new:#22c55e; }
+  :root { --paper:#f6f4ef; --card:#ffffff; --ink:#1c1b19; --mut:#6f6b63; --line:#e6e2d8; }
   * { box-sizing:border-box; }
-  body { margin:0; background:var(--bg); color:var(--txt); font:14px/1.45 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Inter,system-ui,sans-serif; -webkit-font-smoothing:antialiased; }
-  button { font:inherit; color:inherit; background:none; border:0; cursor:pointer; }
-  a { color:inherit; }
+  html { -webkit-text-size-adjust:100%; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:15px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif; -webkit-font-smoothing:antialiased; padding-bottom:calc(84px + env(safe-area-inset-bottom)); }
+  button,input { font:inherit; color:inherit; }
+  button { background:none; border:0; cursor:pointer; padding:0; }
+  a { color:inherit; text-decoration:none; }
 
-  header { position:sticky; top:0; z-index:20; background:rgba(8,9,10,.92); -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); padding-top:env(safe-area-inset-top); }
-  .wrap { max-width:1100px; margin:0 auto; }
-  .top { display:flex; align-items:center; justify-content:space-between; gap:10px; padding:12px 16px 8px; }
-  .brand { font-weight:700; font-size:16px; letter-spacing:-.01em; }
-  .brand small { display:block; font-weight:400; font-size:11px; color:var(--mut); text-transform:capitalize; }
-  .actions { display:flex; align-items:center; gap:8px; }
-  .cd { font:12px ui-monospace,Menlo,monospace; color:var(--mut); }
-  .btn { border:1px solid var(--line); background:var(--panel); border-radius:8px; padding:6px 10px; font-size:12px; white-space:nowrap; }
-  .btn:hover { border-color:rgba(255,255,255,.25); }
-  .btn:disabled { opacity:.5; }
-  .btn.primary { background:var(--acc); border-color:var(--acc); color:#fff; }
-  .search { padding:0 16px 8px; }
-  .search input { width:100%; background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:9px 12px; font-size:16px; outline:none; color:var(--txt); }
-  .search input:focus { border-color:var(--acc); }
-  .tabs { display:flex; gap:6px; overflow-x:auto; padding:0 16px 10px; scrollbar-width:none; }
-  .tabs::-webkit-scrollbar { display:none; }
-  .tab { white-space:nowrap; border:1px solid var(--line); border-radius:999px; padding:5px 12px; font-size:12px; color:var(--mut); background:none; }
-  .tab.on { background:var(--txt); color:#000; border-color:var(--txt); }
-  .tab .sw { display:inline-block; width:7px; height:7px; border-radius:50%; margin-right:6px; vertical-align:1px; }
+  .masthead { max-width:760px; margin:0 auto; padding:calc(18px + env(safe-area-inset-top)) 20px 6px; display:flex; align-items:flex-end; justify-content:space-between; gap:12px; }
+  .logo { font-family:"Iowan Old Style",Palatino,Georgia,serif; font-size:34px; line-height:1; letter-spacing:-.02em; margin:0; font-weight:600; }
+  .dateline { font-size:12px; color:var(--mut); text-transform:capitalize; margin-top:6px; }
+  .refresh { width:42px; height:42px; border-radius:50%; background:var(--ink); color:var(--paper); display:grid; place-items:center; font-size:18px; flex-shrink:0; }
+  .refresh:disabled { opacity:.4; }
+  .refresh.spin { animation:spin 1s linear infinite; }
+  @keyframes spin { to { transform:rotate(360deg); } }
 
-  main { padding:12px 12px calc(24px + env(safe-area-inset-bottom)); }
-  .banner { border:1px solid rgba(52,211,153,.35); background:linear-gradient(90deg, rgba(52,211,153,.10), var(--panel) 70%); border-radius:16px; padding:14px 16px; margin-bottom:12px; }
-  .banner .meta { display:flex; flex-wrap:wrap; gap:4px 10px; align-items:center; font-size:11px; color:var(--mut); }
-  .banner .tag { color:#6ee7b7; font-weight:700; letter-spacing:.08em; }
-  .banner .src { color:var(--txt); font-weight:600; }
-  .banner a.head { display:block; font-size:17px; font-weight:600; line-height:1.3; margin-top:8px; text-decoration:none; }
-  .banner a.head:hover { color:#6ee7b7; }
-  .notice { background:rgba(94,106,210,.12); border:1px solid rgba(94,106,210,.35); border-radius:12px; padding:10px 12px; font-size:12px; margin-bottom:12px; }
-  .stale { border-color:rgba(251,191,36,.45); background:rgba(251,191,36,.08); }
+  .search { max-width:760px; margin:10px auto 0; padding:0 20px; }
+  .search input { width:100%; border:1px solid var(--line); background:var(--card); border-radius:12px; padding:11px 14px; font-size:16px; outline:none; }
+  .search input:focus { border-color:var(--ink); }
 
-  .status { font-size:12px; color:var(--mut); margin:2px 4px 10px; }
-  .list { background:var(--panel); border:1px solid var(--line); border-radius:14px; overflow:hidden; }
-  .item { display:block; padding:12px 14px 12px 12px; border-top:1px solid var(--line); border-left:3px solid var(--c, transparent); text-decoration:none; }
-  .item:first-child { border-top:0; }
-  .item:hover { background:rgba(255,255,255,.03); }
-  .item:hover .title { color:#aab2ff; }
-  .meta2 { display:flex; flex-wrap:wrap; align-items:center; gap:4px 8px; font-size:11px; color:var(--mut); margin-bottom:4px; }
-  .cat { font-weight:600; padding:1px 7px; border-radius:6px; font-size:10px; }
-  .src { color:var(--txt); font-weight:600; }
-  .nuovo { background:var(--new); color:#04210f; font-weight:700; font-size:10px; padding:1px 6px; border-radius:5px; }
-  .title { font-size:15px; font-weight:500; line-height:1.35; }
-  .empty { padding:18px 14px; color:var(--mut); font-size:13px; }
-  .err { padding:12px 14px; font-size:12px; color:#fca5a5; border-top:1px solid var(--line); }
+  main { max-width:760px; margin:0 auto; padding:14px 20px 0; }
 
-  .time { font-weight:700; color:var(--txt); font-size:12px; }
-  .sources { margin:18px 4px 0; background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:12px 14px; }
-  .sources summary { cursor:pointer; font-weight:600; font-size:13px; color:var(--mut); }
-  .sources .quick { margin:12px 0 0; }
-  .sources .quick b { display:block; width:100%; font-size:12px; }
-  h2.sec { font-size:12px; text-transform:uppercase; letter-spacing:.08em; margin:18px 4px 6px; }
-  .quick { margin:0 2px 8px; display:flex; flex-wrap:wrap; gap:6px 12px; }
-  .quick a { text-decoration:none; font-size:12px; color:var(--mut); }
-  .quick a:hover { color:var(--txt); }
+  .hero { background:var(--card); border-radius:20px; padding:22px; box-shadow:0 1px 0 var(--line), 0 10px 30px rgba(0,0,0,.04); margin-bottom:22px; }
+  .eyebrow { display:flex; align-items:center; gap:8px; font-size:12px; color:var(--mut); flex-wrap:wrap; }
+  .pill { font-size:12px; font-weight:600; padding:3px 10px; border-radius:999px; color:#fff; }
+  .hero h1 { font-family:"Iowan Old Style",Palatino,Georgia,serif; font-weight:600; font-size:25px; line-height:1.22; letter-spacing:-.01em; margin:12px 0 10px; }
+  .hero h1 a:hover { text-decoration:underline; }
+  .by { font-size:13px; color:var(--mut); }
+  .by b { color:var(--ink); font-weight:600; }
 
-  .tk { display:grid; gap:12px; }
-  @media (min-width:800px) { .tk { grid-template-columns:1fr 1fr; } }
-  .tkc { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:16px; }
-  .tkc h3 { margin:0 0 6px; font-size:15px; }
-  .tkc p { margin:0 0 10px; color:var(--mut); font-size:13px; }
-  pre { white-space:pre-wrap; word-break:break-word; background:#0a0b0c; border:1px solid var(--line); border-radius:8px; padding:10px; font:12px/1.5 ui-monospace,Menlo,monospace; color:#c7d2fe; margin:0 0 8px; max-height:240px; overflow:auto; }
+  .section-title { font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--mut); margin:26px 4px 10px; display:flex; align-items:center; gap:8px; }
+  .section-title i { width:8px; height:8px; border-radius:50%; display:inline-block; }
+
+  .feed { display:grid; gap:12px; }
+  @media (min-width:700px) { .feed { grid-template-columns:1fr 1fr; } }
+  .card { background:var(--card); border-radius:16px; padding:16px 18px; display:block; border:1px solid var(--line); transition:transform .15s ease, box-shadow .15s ease; }
+  .card:hover { transform:translateY(-1px); box-shadow:0 8px 20px rgba(0,0,0,.06); }
+  .card .top { display:flex; align-items:center; gap:8px; font-size:12px; color:var(--mut); margin-bottom:8px; flex-wrap:wrap; }
+  .card .time { font-weight:700; color:var(--ink); }
+  .card h3 { font-family:"Iowan Old Style",Palatino,Georgia,serif; font-weight:600; font-size:18px; line-height:1.3; margin:0 0 8px; }
+  .card .src { font-weight:600; color:var(--ink); }
+  .new { background:#dff6e7; color:#136b35; font-weight:700; font-size:10px; padding:2px 7px; border-radius:6px; letter-spacing:.04em; }
+
+  .empty, .notice { background:var(--card); border:1px dashed #cfc9bb; border-radius:16px; padding:18px; color:var(--mut); font-size:14px; }
+  .notice.warn { border-style:solid; border-color:#e8c46b; background:#fff9e8; color:#6b4f05; }
+  .fail { font-size:12px; color:var(--mut); margin:14px 4px 0; }
+
+  .sources { margin:24px 0 0; }
+  .sources summary { cursor:pointer; font-size:13px; color:var(--mut); padding:10px 4px; list-style:none; }
+  .sources summary::-webkit-details-marker { display:none; }
+  .sources summary::after { content:" +"; }
+  .sources[open] summary::after { content:" −"; }
+  .srow { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:12px 14px; margin-top:8px; }
+  .srow b { display:block; font-size:13px; margin-bottom:6px; }
+  .srow a { display:inline-block; font-size:13px; color:var(--ink); border-bottom:1px solid var(--line); margin:0 12px 6px 0; }
+  .srow a:hover { border-color:var(--ink); }
+
+  .tkc { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px; margin-bottom:12px; }
+  .tkc h3 { font-family:"Iowan Old Style",Palatino,Georgia,serif; font-size:18px; margin:0 0 6px; }
+  .tkc p { margin:0 0 12px; color:var(--mut); font-size:14px; }
+  pre { white-space:pre-wrap; word-break:break-word; background:#f1efe8; border-radius:10px; padding:12px; font:12.5px/1.5 ui-monospace,Menlo,monospace; margin:0 0 10px; }
+  .copy { background:var(--ink); color:var(--paper); border-radius:999px; padding:8px 14px; font-size:13px; font-weight:600; }
+
+  nav.bottom { position:fixed; left:0; right:0; bottom:0; z-index:30; background:rgba(246,244,239,.94); -webkit-backdrop-filter:blur(14px); backdrop-filter:blur(14px); border-top:1px solid var(--line); padding:8px 8px calc(8px + env(safe-area-inset-bottom)); }
+  .navin { max-width:760px; margin:0 auto; display:flex; gap:4px; overflow-x:auto; scrollbar-width:none; }
+  .navin::-webkit-scrollbar { display:none; }
+  .navbtn { flex:1 0 auto; min-width:64px; border-radius:12px; padding:8px 6px; text-align:center; font-size:12px; color:var(--mut); }
+  .navbtn .dot { display:block; width:22px; height:22px; margin:0 auto 4px; border-radius:50%; background:var(--line); font-size:0; }
+  .navbtn.on { color:var(--ink); font-weight:700; }
+  .navbtn.on .dot { box-shadow:0 0 0 2px var(--paper), 0 0 0 4px var(--ink); }
 </style>
 </head>
 <body>
+
 <header>
-  <div class="wrap">
-    <div class="top">
-      <div class="brand">Dashboard Brigo<small id="clock">—</small></div>
-      <div class="actions">
-        <span class="cd" id="cd">2:00</span>
-        <button class="btn primary" id="refresh">Aggiorna</button>
-      </div>
+  <div class="masthead">
+    <div>
+      <h1 class="logo">Brigo</h1>
+      <div class="dateline" id="dateline">—</div>
     </div>
-    <div class="search"><input id="q" type="search" placeholder="Cerca nei titoli…" autocomplete="off"></div>
-    <nav class="tabs" id="tabs"></nav>
+    <button class="refresh" id="refresh" aria-label="Aggiorna">↻</button>
   </div>
+  <div class="search"><input id="q" type="search" placeholder="Cerca un titolo o una fonte" autocomplete="off"></div>
 </header>
 
-<main class="wrap" id="main"><p class="empty">Caricamento…</p></main>
+<main id="main"><div class="empty">Caricamento…</div></main>
+
+<nav class="bottom"><div class="navin" id="nav"></div></nav>
 
 <script>
-/* ===== Configurazione ===== */
 const ORDER = ['calcio', 'rap', 'banche', 'citta', 'ai'];
 const UI = {
-  calcio:  { name:'Parma Calcio',   color:'#facc15', links:[['Google News','https://news.google.com/search?q=Parma%20Calcio&hl=it&gl=IT&ceid=IT%3Ait'],['Gazzetta di Parma','https://www.gazzettadiparma.it/sezioni/144/il-parma'],['Sito ufficiale','https://www.parmacalcio1913.com/']] },
-  rap:     { name:'Rap Italia',     color:'#f472b6', links:[['Google News','https://news.google.com/search?q=rap%20italiano&hl=it&gl=IT&ceid=IT%3Ait'],['Rockit','https://www.rockit.it/'],['Classifiche FIMI','https://www.fimi.it/']] },
-  banche:  { name:'Banche & CA',    color:'#38bdf8', links:[['Google News','https://news.google.com/search?q=%22Cr%C3%A9dit%20Agricole%20Italia%22&hl=it&gl=IT&ceid=IT%3Ait'],['Il Sole 24 Ore','https://www.ilsole24ore.com/sez/finanza'],['Crédit Agricole Italia','https://www.credit-agricole.it/gruppo/comunicati-stampa']] },
-  citta:   { name:'Parma & Industria', color:'#34d399', links:[['Google News','https://news.google.com/search?q=Parma%20economia&hl=it&gl=IT&ceid=IT%3Ait'],['Gazzetta di Parma','https://www.gazzettadiparma.it/'],['ParmaToday','https://www.parmatoday.it/']] },
-  ai:      { name:'AI & Anthropic', color:'#a78bfa', links:[['Google News','https://news.google.com/search?q=Anthropic%20Claude&hl=it&gl=IT&ceid=IT%3Ait'],['Anthropic News','https://www.anthropic.com/news'],['OpenAI','https://openai.com/news/']] },
+  calcio:  { name:'Parma Calcio',      short:'Calcio', color:'#d4a300', links:[['Google News','https://news.google.com/search?q=Parma%20Calcio&hl=it&gl=IT&ceid=IT%3Ait'],['Gazzetta di Parma','https://www.gazzettadiparma.it/sezioni/144/il-parma'],['Sito ufficiale','https://www.parmacalcio1913.com/']] },
+  rap:     { name:'Rap Italia',        short:'Rap',    color:'#d6588f', links:[['Google News','https://news.google.com/search?q=rap%20italiano&hl=it&gl=IT&ceid=IT%3Ait'],['Rockit','https://www.rockit.it/'],['Classifiche FIMI','https://www.fimi.it/']] },
+  banche:  { name:'Banche & CA',       short:'Banche', color:'#2b8fc9', links:[['Google News','https://news.google.com/search?q=%22Cr%C3%A9dit%20Agricole%20Italia%22&hl=it&gl=IT&ceid=IT%3Ait'],['Il Sole 24 Ore','https://www.ilsole24ore.com/sez/finanza'],['Crédit Agricole Italia','https://www.credit-agricole.it/gruppo/comunicati-stampa']] },
+  citta:   { name:'Parma & Industria', short:'Parma',  color:'#1f9d6b', links:[['Google News','https://news.google.com/search?q=Parma%20economia&hl=it&gl=IT&ceid=IT%3Ait'],['Gazzetta di Parma','https://www.gazzettadiparma.it/'],['ParmaToday','https://www.parmatoday.it/']] },
+  ai:      { name:'AI & Anthropic',    short:'AI',     color:'#7c5cd6', links:[['Google News','https://news.google.com/search?q=Anthropic%20Claude&hl=it&gl=IT&ceid=IT%3Ait'],['Anthropic News','https://www.anthropic.com/news'],['OpenAI','https://openai.com/news/']] },
 };
 const TWO_H = 2 * 3600 * 1000;
 const REFRESH = 120;
 
-/* ===== Claude Toolkit ===== */
 const TOOLKIT = [
-  { t:'Artifacts & Web App', d:'Fai costruire a Claude tool, grafici e interfacce live, pubblicati con un link privato che puoi condividere. Descrivi chi lo usa, su quale dispositivo e cosa deve fare; poi itera una modifica alla volta.',
+  { t:'Artifacts & Web App', d:'Fai costruire a Claude tool, grafici e interfacce live, pubblicati con un link privato. Descrivi chi lo usa, su quale dispositivo e cosa deve fare.',
     p:'Crea una web app in un unico file HTML (vanilla JS, nessuna libreria esterna), responsive per iPhone.\nScopo: [cosa deve fare]\nUtente: [chi la usa]\nDati: [da dove arrivano]\nPubblicala come artifact e dimmi cosa testare.' },
-  { t:'Projects & Knowledge Base', d:'In un Project carichi bilanci, normative bancarie o documenti di lavoro e scrivi istruzioni permanenti: valgono per ogni chat del progetto.',
-    p:'Istruzioni del progetto:\n- Rispondi solo sulla base dei documenti caricati.\n- Per ogni affermazione cita documento e sezione/pagina.\n- Se un dato manca, scrivi "Non presente nei documenti".\n- Tono: professionale, sintetico, in italiano.' },
-  { t:'Claude Code & MCP', d:'Con il Model Context Protocol Claude si collega a file locali, Google Drive, Slack, GitHub e terminale. Collega solo ciò che serve e chiedi sempre un piano prima delle modifiche.',
-    p:'Obiettivo: [cosa vuoi ottenere]\n1. Leggi i file/connettori rilevanti e riassumi cosa hai trovato.\n2. Proponi un piano in massimo 5 passi.\n3. Non modificare nulla finché non approvo.\n4. Dopo l\'esecuzione, mostrami il riepilogo delle modifiche.' },
-  { t:'Strutturazione con Tag XML', d:'Separare contesto, dati, regole e formato con tag rende il prompt più preciso e riduce le ambiguità.',
-    p:'<contesto>\n[chi sei, obiettivo, destinatario]\n</contesto>\n<dati>\n[incolla qui dati o documenti]\n</dati>\n<regole>\n- Usa solo i dati forniti\n- Segnala ciò che non è verificabile\n</regole>\n<formato_output>\n[es. tabella + 3 punti chiave, max 200 parole]\n</formato_output>' },
-  { t:'Analisi Critica & Verifica Fonti', d:'Chiedi a Claude di distinguere fatti, deduzioni e lacune, e di valutare l\'affidabilità di ogni fonte.',
-    p:'Analizza il testo seguente in modo critico.\n1. Elenca le affermazioni principali.\n2. Per ciascuna indica: fonte citata, se è verificabile, livello di affidabilità (alto/medio/basso).\n3. Separa i fatti dalle tue deduzioni.\n4. Indica cosa manca per una conclusione solida.\nSe non sai qualcosa, dillo invece di supporre.\n\n<testo>\n[incolla qui]\n</testo>' },
-  { t:'Creazione di Skill & Workflow', d:'Trasforma un compito ripetitivo in istruzioni riutilizzabili: Claude le salva come Skill e le applica ogni volta che serve.',
-    p:'Crea una skill riutilizzabile per questo compito ricorrente: [descrizione].\nIncludi:\n- quando usarla\n- input necessari\n- passi da seguire in ordine\n- formato dell\'output finale\n- controlli di qualità prima della consegna\nPoi proponimela per salvarla.' },
+  { t:'Projects & Knowledge Base', d:'In un Project carichi bilanci, normative o documenti di lavoro con istruzioni permanenti, valide in ogni chat del progetto.',
+    p:'Istruzioni del progetto:\n- Rispondi solo sulla base dei documenti caricati.\n- Per ogni affermazione cita documento e pagina.\n- Se un dato manca, scrivi "Non presente nei documenti".' },
+  { t:'Claude Code & MCP', d:'Con il Model Context Protocol Claude lavora su file locali, Google Drive, Slack e GitHub. Chiedi sempre un piano prima delle modifiche.',
+    p:'Obiettivo: [cosa vuoi ottenere]\n1. Leggi i file rilevanti e riassumi cosa hai trovato.\n2. Proponi un piano in massimo 5 passi.\n3. Non modificare nulla finché non approvo.' },
+  { t:'Prompt con tag XML', d:'Separare contesto, dati, regole e formato rende il prompt più preciso.',
+    p:'<contesto>\n[chi sei, obiettivo]\n</contesto>\n<dati>\n[incolla qui]\n</dati>\n<regole>\n- Usa solo i dati forniti\n- Segnala ciò che non è verificabile\n</regole>\n<formato_output>\n[es. tabella + 3 punti chiave]\n</formato_output>' },
 ];
 
-/* ===== Utilità ===== */
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let DATA = null, LOAD_ERR = false, tab = 'all', query = '', countdown = REFRESH, loading = false;
 
-/* ===== Formattazione ===== */
 function when(ts) {
   const d = new Date(ts), now = new Date();
   const hm = d.toLocaleTimeString('it-IT', { hour:'2-digit', minute:'2-digit' });
   const day0 = new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime();
-  if (ts >= day0) return 'Oggi, ' + hm;
-  if (ts >= day0 - 86400000) return 'Ieri, ' + hm;
-  return d.toLocaleDateString('it-IT', { day:'numeric', month:'short' }) + ', ' + hm;
+  if (ts >= day0) return 'Oggi ' + hm;
+  if (ts >= day0 - 86400000) return 'Ieri ' + hm;
+  return d.toLocaleDateString('it-IT', { day:'numeric', month:'short' }) + ' ' + hm;
 }
 function ago(ts) {
   const m = Math.max(0, Math.floor((Date.now() - ts) / 60000));
@@ -145,38 +140,36 @@ function ago(ts) {
   const h = Math.floor(m / 60); return h < 24 ? h + ' h fa' : Math.floor(h / 24) + ' g fa';
 }
 
-/* ===== Dati ===== */
 async function loadData() {
   if (loading) return;
-  loading = true; $('#refresh').disabled = true; $('#refresh').textContent = 'Aggiorno…';
+  loading = true; $('#refresh').disabled = true; $('#refresh').classList.add('spin');
   try {
     const r = await fetch('news.json?t=' + Date.now(), { cache:'no-store' });
     if (!r.ok) throw new Error(r.status);
     DATA = await r.json(); LOAD_ERR = false;
   } catch (e) { LOAD_ERR = true; }
   loading = false; countdown = REFRESH;
-  $('#refresh').disabled = false; $('#refresh').textContent = 'Aggiorna';
+  $('#refresh').disabled = false; $('#refresh').classList.remove('spin');
   render();
 }
 
-/* ===== Render ===== */
-function renderTabs() {
-  const t = [['all','Tutte',null], ...ORDER.map(id => [id, UI[id].name, UI[id].color]), ['toolkit','Claude Toolkit',null]];
-  $('#tabs').innerHTML = t.map(([id, n, col]) =>
-    `<button class="tab ${tab === id ? 'on' : ''}" data-t="${id}">${col ? `<span class="sw" style="background:${col}"></span>` : ''}${esc(n)}</button>`).join('');
-  $('.search').style.display = tab === 'toolkit' ? 'none' : '';
+function renderNav() {
+  const items = [['all','Tutte',null], ...ORDER.map(id => [id, UI[id].short, UI[id].color]), ['toolkit','Claude',null]];
+  $('#nav').innerHTML = items.map(([id, label, col]) =>
+    `<button class="navbtn ${tab === id ? 'on' : ''}" data-t="${id}"><span class="dot" style="background:${col || 'var(--ink)'}"></span>${esc(label)}</button>`).join('');
 }
 
-function itemHTML(a, u, showCat) {
+function cardHTML(a, u, showCat) {
   const fresh = Date.now() - a.date < TWO_H;
-  return `<a class="item" style="--c:${u.color}" href="${esc(a.link)}" target="_blank" rel="noopener noreferrer">
-    <div class="meta2">
+  return `<a class="card" href="${esc(a.link)}" target="_blank" rel="noopener noreferrer">
+    <div class="top">
       <span class="time">${esc(when(a.date))}</span>
-      ${fresh ? '<span class="nuovo">NUOVO</span>' : ''}
-      ${showCat ? `<span class="cat" style="background:${u.color}22;color:${u.color}">${esc(u.name)}</span>` : ''}
+      ${fresh ? '<span class="new">NUOVO</span>' : ''}
+      ${showCat ? `<span class="pill" style="background:${u.color}">${esc(u.short)}</span>` : ''}
       <span class="src">${esc(a.source)}</span>
     </div>
-    <div class="title">${esc(a.title)}</div>
+    <h3>${esc(a.title)}</h3>
+    <div class="by">${ago(a.date)}</div>
   </a>`;
 }
 
@@ -190,55 +183,67 @@ function renderNews() {
     rows.push({ a, u: UI[id] });
   }));
   rows.sort((x, y) => y.a.date - x.a.date);
-  rows = rows.slice(0, tab === 'all' ? 100 : 60);
+
+  if (!DATA) {
+    $('#main').innerHTML = `<div class="notice warn">${LOAD_ERR ? 'Le notizie non sono ancora disponibili. Il primo aggiornamento del server deve ancora andare a buon fine.' : 'Prima raccolta in corso…'}</div>` + sourcesHTML();
+    return;
+  }
 
   let html = '';
-  if (!DATA) {
-    html = `<div class="notice">${LOAD_ERR ? 'Notizie non ancora disponibili: il primo aggiornamento del server non è ancora andato a buon fine. Intanto puoi aprire le fonti qui sotto.' : 'Prima raccolta in corso. Intanto puoi aprire le fonti qui sotto.'}</div>`;
-    html += ids.map(id => `<h2 class="sec" style="color:${UI[id].color}">${esc(UI[id].name)}</h2>
-      <div class="quick">${UI[id].links.map(([n, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(n)} ↗</a>`).join('')}</div>`).join('');
-    $('#main').innerHTML = html; return;
+  if (tab === 'all' && rows[0] && !ql) {
+    const top = rows[0];
+    html += `<section class="hero">
+      <div class="eyebrow"><span class="pill" style="background:${top.u.color}">${esc(top.u.short)}</span> <span>${esc(when(top.a.date))}</span> · <span>${ago(top.a.date)}</span></div>
+      <h1><a href="${esc(top.a.link)}" target="_blank" rel="noopener noreferrer">${esc(top.a.title)}</a></h1>
+      <div class="by">Fonte: <b>${esc(top.a.source)}</b></div>
+    </section>`;
+    rows = rows.slice(1);
   }
 
   const age = Date.now() - new Date(DATA.updated).getTime();
-  if (tab === 'all' && rows[0]) {
-    const top = rows[0];
-    html += `<section class="banner"><div class="meta">
-      <span class="tag">● ULTIMA NOTIZIA</span>
-      <time>${esc(when(top.a.date))}</time><span>${ago(top.a.date)}</span>
-      <span class="src">${esc(top.a.source)}</span><span style="color:${top.u.color}">${esc(top.u.name)}</span>
-    </div><a class="head" href="${esc(top.a.link)}" target="_blank" rel="noopener noreferrer">${esc(top.a.title)}</a></section>`;
-  }
-  if (age > 90 * 60 * 1000) html += `<div class="notice stale">Dati fermi da più di 90 minuti: il servizio di aggiornamento potrebbe essere in pausa.</div>`;
+  if (age > 90 * 60 * 1000) html += `<div class="notice warn" style="margin-bottom:14px">Notizie ferme da più di 90 minuti: l'aggiornamento automatico potrebbe essere in pausa.</div>`;
+
+  if (tab !== 'all') html += `<div class="section-title"><i style="background:${UI[tab].color}"></i>${esc(UI[tab].name)}</div>`;
+  else html += `<div class="section-title">Ultime notizie</div>`;
+
+  html += rows.length
+    ? `<div class="feed">${rows.slice(0, tab === 'all' ? 60 : 80).map(r => cardHTML(r.a, r.u, tab === 'all')).join('')}</div>`
+    : `<div class="empty">${ql ? 'Nessun titolo corrisponde alla ricerca.' : 'Nessuna notizia per ora in questa sezione. Usa le fonti qui sotto.'}</div>`;
 
   const failed = [...new Set(ids.flatMap(id => DATA.categories?.[id]?.failed || []))];
-  const sourcesOk = ids.reduce((n, id) => n + (DATA.categories?.[id]?.ok?.length || 0), 0);
-  html += `<div class="status">${rows.length} notizie · aggiornate alle ${new Date(DATA.updated).toLocaleTimeString('it-IT',{hour:'2-digit',minute:'2-digit'})} · ${sourcesOk} fonti attive</div>`;
-  html += `<div class="list">` + (rows.length ? rows.map(r => itemHTML(r.a, r.u, tab === 'all')).join('')
-    : `<div class="empty">${ql ? 'Nessun titolo corrisponde alla ricerca.' : 'Nessuna notizia disponibile per questa sezione al momento. Usa i link qui sotto.'}</div>`);
-  if (failed.length) html += `<div class="err">Fonti non raggiungibili nell'ultimo aggiornamento: ${esc(failed.join(', '))}.</div>`;
-  html += `</div>`;
-  html += `<details class="sources"><summary>Fonti dirette</summary>${ids.map(id => `<div class="quick"><b style="color:${UI[id].color}">${esc(UI[id].name)}</b>${UI[id].links.map(([n, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(n)} ↗</a>`).join('')}</div>`).join('')}</details>`;
+  if (failed.length) html += `<p class="fail">Non raggiungibili nell'ultimo aggiornamento: ${esc(failed.join(', '))}.</p>`;
+  html += `<p class="fail">Aggiornate alle ${new Date(DATA.updated).toLocaleTimeString('it-IT',{hour:'2-digit',minute:'2-digit'})}</p>`;
+  html += sourcesHTML(ids);
   $('#main').innerHTML = html;
 }
 
-function renderToolkit() {
-  $('#main').innerHTML = `<h2 class="sec">Claude Power-User Toolkit</h2><div class="tk">` +
-    TOOLKIT.map((k, i) => `<div class="tkc"><h3>${i + 1}. ${esc(k.t)}</h3><p>${esc(k.d)}</p>
-      <pre>${esc(k.p)}</pre><button class="btn" data-copy="${i}">Copia template</button></div>`).join('') + `</div>`;
+function sourcesHTML(ids = ORDER) {
+  return `<details class="sources"><summary>Fonti dirette</summary>${ids.map(id =>
+    `<div class="srow"><b style="color:${UI[id].color}">${esc(UI[id].name)}</b>${UI[id].links.map(([n, u]) =>
+      `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(n)} ↗</a>`).join('')}</div>`).join('')}</details>`;
 }
 
-function render() { renderTabs(); tab === 'toolkit' ? renderToolkit() : renderNews(); }
+function renderToolkit() {
+  $('#main').innerHTML = `<div class="section-title">Claude · guida rapida</div>` + TOOLKIT.map((k, i) =>
+    `<div class="tkc"><h3>${esc(k.t)}</h3><p>${esc(k.d)}</p><pre>${esc(k.p)}</pre>
+     <button class="copy" data-copy="${i}">Copia template</button></div>`).join('');
+}
 
-/* ===== Motore ===== */
+function render() {
+  renderNav();
+  if (tab === 'toolkit') { $('.search').style.display = 'none'; renderToolkit(); }
+  else { $('.search').style.display = ''; renderNews(); }
+}
+
 setInterval(() => {
-  $('#clock').textContent = new Date().toLocaleString('it-IT', { weekday:'long', day:'numeric', month:'long', hour:'2-digit', minute:'2-digit', second:'2-digit' });
+  const d = new Date();
+  $('#dateline').textContent = d.toLocaleDateString('it-IT', { weekday:'long', day:'numeric', month:'long' }) + ' · ' +
+    d.toLocaleTimeString('it-IT', { hour:'2-digit', minute:'2-digit' });
   if (!loading && --countdown <= 0) loadData();
-  $('#cd').textContent = loading ? '…' : Math.floor(countdown / 60) + ':' + String(countdown % 60).padStart(2, '0');
-}, 1000);
+  if (tab !== 'toolkit' && DATA && document.activeElement?.tagName !== 'INPUT') renderNews();
+}, 30000);
 
-/* ===== Eventi ===== */
-$('#tabs').addEventListener('click', e => { const b = e.target.closest('[data-t]'); if (b) { tab = b.dataset.t; render(); window.scrollTo(0, 0); } });
+$('#nav').addEventListener('click', e => { const b = e.target.closest('[data-t]'); if (b) { tab = b.dataset.t; render(); window.scrollTo(0, 0); } });
 $('#q').addEventListener('input', e => { query = e.target.value; if (tab !== 'toolkit') renderNews(); });
 $('#refresh').addEventListener('click', loadData);
 $('#main').addEventListener('click', async e => {
@@ -250,10 +255,9 @@ $('#main').addEventListener('click', async e => {
     document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, txt.length);
     try { ok = document.execCommand('copy'); } catch (e2) {} ta.remove();
   }
-  b.textContent = ok ? '✓ Copiato' : 'Copia non riuscita'; setTimeout(() => b.textContent = 'Copia template', 1500);
+  b.textContent = ok ? 'Copiato ✓' : 'Copia non riuscita'; setTimeout(() => b.textContent = 'Copia template', 1500);
 });
 
-/* ===== Avvio ===== */
 render();
 loadData();
 </script>
