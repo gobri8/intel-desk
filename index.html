@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Intel Desk · Live News</title>
+<title>Dashboard Brigo</title>
 <meta name="theme-color" content="#05070a">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Intel">
-<link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22Intel%20Desk%22%2C%22short_name%22%3A%22Intel%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%2305070a%22%2C%22theme_color%22%3A%22%2305070a%22%7D">
+<meta name="apple-mobile-web-app-title" content="Brigo">
+<link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22Dashboard%20Brigo%22%2C%22short_name%22%3A%22Brigo%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%2305070a%22%2C%22theme_color%22%3A%22%2305070a%22%7D">
 <style>
   :root { color-scheme: dark; }
   * { box-sizing: border-box; }
@@ -46,6 +46,14 @@
   .chip.on { background:#fff; color:#000; border-color:#fff; }
 
   main { padding:12px 12px calc(20px + env(safe-area-inset-bottom)); }
+
+  .banner { border:1px solid rgba(52,211,153,.35); background:linear-gradient(90deg, rgba(52,211,153,.10), #0b0f14 70%); border-radius:16px; padding:14px 16px; margin-bottom:12px; }
+  .banner .meta { display:flex; flex-wrap:wrap; gap:6px 10px; align-items:center; font-size:11px; color:rgba(255,255,255,.55); }
+  .banner .meta .tag { color:#6ee7b7; font-weight:700; letter-spacing:.1em; }
+  .banner .meta .src { color:#fff; font-weight:600; }
+  .banner a.head { display:block; font-size:17px; font-weight:600; line-height:1.3; margin-top:8px; }
+  .banner a.head:hover { color:#6ee7b7; }
+
   .grid { display:grid; gap:12px; }
   .grid.all { grid-template-columns:1fr; }
   .grid.one { max-width:760px; }
@@ -62,19 +70,14 @@
   .badge.demo { border-color:rgba(251,191,36,.5); color:#fcd34d; }
   .q { font-size:11px; color:rgba(255,255,255,.4); margin:0 0 12px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
   ul { list-style:none; margin:0; padding:0; }
-  li { display:flex; gap:8px; align-items:flex-start; margin-bottom:10px; }
+  li { display:flex; gap:8px; align-items:flex-start; margin-bottom:12px; }
+  .wrap { flex:1; min-width:0; }
   .d { width:6px; height:6px; border-radius:50%; background:rgba(255,255,255,.2); margin-top:6px; flex-shrink:0; }
   .d.new { background:#34d399; animation:pulse 1.5s infinite; }
-  .col { flex:1; min-width:0; }
-  li a { display:block; font-size:13px; line-height:1.35; color:rgba(255,255,255,.9); }
+  li a { font-size:13px; line-height:1.35; color:rgba(255,255,255,.9); }
   li a:hover { color:var(--c); }
-  .meta { display:flex; justify-content:space-between; gap:8px; margin-top:3px; font-size:10px; color:rgba(255,255,255,.45); }
-  .src { color:rgba(255,255,255,.6); font-weight:600; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
-  time { font-family: ui-monospace, Menlo, monospace; white-space:nowrap; }
-  .banner { display:flex; align-items:center; gap:10px; padding:8px 16px; background:#111827; border-top:1px solid rgba(255,255,255,.06); font-size:12px; }
-  .banner .tag { background:#ef4444; color:#fff; font-weight:700; font-size:10px; padding:2px 6px; border-radius:4px; letter-spacing:.1em; white-space:nowrap; }
-  .banner a { flex:1; min-width:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; color:rgba(255,255,255,.95); }
-  .bmeta { font-family: ui-monospace, Menlo, monospace; font-size:10px; color:rgba(255,255,255,.5); white-space:nowrap; }
+  .src { font-size:10px; color:rgba(255,255,255,.45); margin-top:2px; }
+  time { font-size:10px; color:rgba(255,255,255,.4); white-space:nowrap; font-family: ui-monospace, Menlo, monospace; margin-top:2px; }
 
   .tk { margin-top:24px; }
   .tk > h2 { font-size:12px; letter-spacing:.25em; color:rgba(255,255,255,.5); text-transform:uppercase; margin:0 0 12px; font-weight:600; }
@@ -89,7 +92,7 @@
 <body>
 <header>
   <div class="row">
-    <div class="brand">INTEL<span>//DESK</span></div>
+    <div class="brand">DASHBOARD <span>BRIGO</span></div>
     <div>
       <div class="clock" id="clock">--:--:--</div>
       <div class="date" id="date"></div>
@@ -101,12 +104,12 @@
     <button class="pill" id="refresh">↻ Force refresh</button>
   </div>
   <div class="bar"><div id="prog" style="width:0%"></div></div>
-  <div class="banner" id="banner"><span class="bmeta">Caricamento…</span></div>
   <div class="tickerwrap"><div class="ticker" id="ticker"><a class="muted">Caricamento notizie…</a></div></div>
   <nav id="nav"></nav>
 </header>
 
 <main>
+  <section class="banner" id="banner"><div class="muted" style="font-size:13px">Caricamento ultima notizia…</div></section>
   <div class="grid all" id="grid"></div>
   <section class="tk" id="tk"></section>
 </main>
@@ -157,7 +160,7 @@ const TOOLKIT = [
 /* ---------- Stato e utilità ---------- */
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
-let feeds = {}, filter = 'all', countdown = 60, syncing = false, now = Date.now();
+let feeds = {}, filter = 'all', countdown = 60, syncing = false;
 
 async function fetchJSON(url, ms = 8000) {
   const ctl = new AbortController();
@@ -169,14 +172,10 @@ async function fetchJSON(url, ms = 8000) {
   } finally { clearTimeout(timer); }
 }
 
-// Google News inserisce la fonte in coda al titolo: "Titolo - Fonte"
-function splitTitle(raw, fallbackSource = '') {
+// Google News mette la fonte alla fine del titolo: "Titolo - Fonte"
+function splitTitle(raw) {
   const m = String(raw || '').match(/^(.*)\s-\s([^-]+)$/);
-  return m ? { title: m[1].trim(), source: m[2].trim() } : { title: String(raw || '').trim(), source: fallbackSource };
-}
-
-function fmtTime(ts) {
-  return new Date(ts).toLocaleTimeString('it-IT', { hour:'2-digit', minute:'2-digit' });
+  return m ? { title: m[1].trim(), source: m[2].trim() } : { title: String(raw || '').trim(), source: '' };
 }
 
 function parseRSS(xml) {
@@ -184,8 +183,7 @@ function parseRSS(xml) {
   return [...doc.querySelectorAll('item')].slice(0, 12).map(it => {
     const { title, source } = splitTitle(it.querySelector('title')?.textContent);
     return {
-      title,
-      source: it.querySelector('source')?.textContent || source,
+      title, source: it.querySelector('source')?.textContent || source,
       link: it.querySelector('link')?.textContent || '#',
       date: Date.parse(it.querySelector('pubDate')?.textContent || '') || Date.now(),
     };
@@ -199,11 +197,9 @@ async function fetchFeed(cat) {
     const j = await fetchJSON(`https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(rss)}`);
     if (j.status === 'ok' && j.items?.length) {
       return { via:'rss2json', items: j.items.slice(0, 12).map(i => {
-        const { title, source } = splitTitle(i.title, i.author);
-        return {
-          title, source, link: i.link,
-          date: Date.parse(String(i.pubDate).replace(' ', 'T') + 'Z') || Date.now(),
-        };
+        const { title, source } = splitTitle(i.title);
+        return { title, source: source || i.author || '', link: i.link,
+          date: Date.parse(String(i.pubDate).replace(' ', 'T') + 'Z') || Date.now() };
       }) };
     }
   } catch (e) {}
@@ -212,7 +208,7 @@ async function fetchFeed(cat) {
     const items = parseRSS(j.contents || '');
     if (items.length) return { via:'allorigins', items };
   } catch (e) {}
-  return { via:'demo', items: cat.demo.map((t, i) => ({ title: t, source:'Dati di esempio', link:'#', date: Date.now() - i * 420000 })) };
+  return { via:'demo', items: cat.demo.map((t, i) => ({ title: t, source:'Demo', link:'#', date: Date.now() - i * 420000 })) };
 }
 
 function ago(ts) {
@@ -225,11 +221,28 @@ function ago(ts) {
   return `${Math.floor(h / 24)}g fa`;
 }
 
+const stamp = ts => new Date(ts).toLocaleString('it-IT', { day:'2-digit', month:'2-digit', hour:'2-digit', minute:'2-digit' });
+
 /* ---------- Render ---------- */
 function renderNav() {
   const opts = [['all', 'Tutte'], ...CATS.map(c => [c.id, c.title])];
   $('#nav').innerHTML = opts.map(([id, label]) =>
     `<button class="chip ${filter === id ? 'on' : ''}" data-f="${id}">${esc(label)}</button>`).join('');
+}
+
+function renderBanner() {
+  const all = CATS.flatMap(c => (feeds[c.id]?.items || []).map(i => ({ ...i, cat: c.title, color: c.color })));
+  if (!all.length) return;
+  const top = all.sort((a, b) => b.date - a.date)[0];
+  $('#banner').innerHTML = `
+    <div class="meta">
+      <span class="tag">● ULTIMA NOTIZIA</span>
+      <time data-ts="${top.date}">${ago(top.date)}</time>
+      <span>${esc(stamp(top.date))}</span>
+      <span class="src">${esc(top.source || 'Fonte non indicata')}</span>
+      <span style="color:${top.color}">${esc(top.cat)}</span>
+    </div>
+    <a class="head" href="${esc(top.link)}" target="_blank" rel="noopener">${esc(top.title)}</a>`;
 }
 
 function renderCards() {
@@ -248,10 +261,11 @@ function renderCards() {
       const fresh = Date.now() - it.date < 15 * 60 * 1000;
       return `<li>
         <span class="d ${fresh ? 'new' : ''}" data-ts="${it.date}"></span>
-        <div class="col">
+        <div class="wrap">
           <a href="${esc(it.link)}" target="_blank" rel="noopener" style="--c:${c.color}">${esc(it.title)}</a>
-          <div class="meta"><span class="src">${esc(it.source || 'Fonte n.d.')}</span><time data-ts="${it.date}">${fmtTime(it.date)} · ${ago(it.date)}</time></div>
+          <div class="src">${esc(it.source || '')}${it.source ? ' · ' : ''}${esc(stamp(it.date))}</div>
         </div>
+        <time data-ts="${it.date}">${ago(it.date)}</time>
       </li>`;
     }).join('');
     return `<section class="card ${span}" style="--c:${c.color}">
@@ -267,20 +281,9 @@ function renderTicker() {
     .map(i => ({ ...i, cat: c.title, color: c.color })))
     .sort((a, b) => b.date - a.date);
   const html = heads.length
-    ? heads.map(h => `<a href="${esc(h.link)}" target="_blank" rel="noopener"><b style="color:${h.color}">● ${esc(h.cat.toUpperCase())}</b>&nbsp;·&nbsp;${fmtTime(h.date)}&nbsp;·&nbsp;${esc(h.source || 'Fonte n.d.')}&nbsp;&nbsp;${esc(h.title)}</a>`).join('')
+    ? heads.map(h => `<a href="${esc(h.link)}" target="_blank" rel="noopener"><b style="color:${h.color}">● ${esc(h.cat.toUpperCase())}</b>&nbsp;&nbsp;${esc(h.title)}${h.source ? ' — ' + esc(h.source) : ''}</a>`).join('')
     : '<a class="muted">Caricamento notizie…</a>';
   $('#ticker').innerHTML = html + html; // due copie per lo scorrimento continuo
-}
-
-// Banner "ultima ora": la notizia più recente con orario e fonte
-function renderBanner() {
-  const latest = CATS.flatMap(c => (feeds[c.id]?.items || []).map(i => ({ ...i, cat: c.title })))
-    .sort((a, b) => b.date - a.date)[0];
-  $('#banner').innerHTML = latest
-    ? `<span class="tag">ULTIMA ORA</span>
-       <a href="${esc(latest.link)}" target="_blank" rel="noopener">${esc(latest.title)}</a>
-       <span class="bmeta">${fmtTime(latest.date)} · ${esc(latest.source || 'Fonte n.d.')}</span>`
-    : '<span class="bmeta">In attesa delle prime notizie…</span>';
 }
 
 function renderToolkit() {
@@ -295,15 +298,14 @@ function renderToolkit() {
 
 /* ---------- Motore: orologio, sync, countdown ---------- */
 function tick() {
-  now = Date.now();
-  const d = new Date(now);
+  const d = new Date();
   $('#clock').textContent = d.toLocaleTimeString('it-IT', { hour:'2-digit', minute:'2-digit', second:'2-digit' });
   $('#date').textContent = d.toLocaleDateString('it-IT', { weekday:'long', day:'numeric', month:'long', year:'numeric' });
   $('#cd').textContent = countdown;
   $('#prog').style.width = ((60 - countdown) / 60 * 100) + '%';
   document.querySelectorAll('[data-ts]').forEach(el => {
     const ts = Number(el.dataset.ts);
-    if (el.tagName === 'TIME') el.textContent = `${fmtTime(ts)} · ${ago(ts)}`;
+    if (el.tagName === 'TIME') el.textContent = ago(ts);
     else el.classList.toggle('new', Date.now() - ts < 15 * 60 * 1000);
   });
   if (countdown > 0) countdown--;
