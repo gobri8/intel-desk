@@ -6,33 +6,41 @@ const TIMEOUT_MS = 15000;
 const MAX_AGE_MS = 7 * 24 * 3600 * 1000;
 const GN = q => `https://news.google.com/rss/search?q=${encodeURIComponent(q)}&hl=it&gl=IT&ceid=IT:it`;
 
+const F = {
+  calcio: /parma.*(calcio|serie|gilardino|tardini|crociat|gol|partita|mercato|allenat|squadra|rosa)|(calcio|serie a|gilardino|tardini|crociat|mercato).*parma/i,
+  rap: /rap|trap|hip[ -]?hop|dissing|fimi|album|freestyle/i,
+  banche: /cr[ée]dit agricole|banc[ahe]|bce|tass[oi]|spread|btp|mutu|covered bond|bankitalia|banca d'italia/i,
+  citta: /parma/i,
+  ai: /anthropic|claude|intelligenza artificiale/i,
+};
+
 const CATS = [
   { id: 'calcio', name: 'Parma Calcio', gq: '"Parma Calcio" OR "Parma" serie A', feeds: [
-    { name: 'Google News', url: GN('"Parma Calcio" OR "Parma" serie A') },
+    { name: 'Google News', url: GN('"Parma Calcio" OR "Parma" serie A'), f: F.calcio },
     { name: 'ParmaLive', url: 'https://www.parmalive.com/rss' },
     { name: 'TuttoMercatoWeb', url: 'https://www.tuttomercatoweb.com/rss/', f: /parma/i },
     { name: 'ANSA Sport', url: 'https://www.ansa.it/sito/notizie/sport/sport_rss.xml', f: /parma/i },
   ]},
   { id: 'rap', name: 'Rap Italia', gq: '"rap italiano" OR "hip hop italiano" OR "trap italiana"', feeds: [
-    { name: 'Google News', url: GN('"rap italiano" OR "hip hop italiano" OR "trap italiana"') },
+    { name: 'Google News', url: GN('"rap italiano" OR "hip hop italiano" OR "trap italiana"'), f: F.rap },
     { name: 'Hano', url: 'https://www.hano.it/feed/' },
     { name: 'Rolling Stone Italia', url: 'https://www.rollingstone.it/feed/', f: /rap|trap|hip hop|album|dissing|fimi|classifica/i },
   ]},
   { id: 'banche', name: 'Banche & CA', gq: '"Crédit Agricole Italia" OR "Credit Agricole" OR "banche italiane" OR "BCE tassi"', feeds: [
-    { name: 'Google News', url: GN('"Crédit Agricole Italia" OR "Credit Agricole" OR "banche italiane" OR "BCE tassi"') },
+    { name: 'Google News', url: GN('"Crédit Agricole Italia" OR "Credit Agricole" OR "banche italiane" OR "BCE tassi"'), f: F.banche },
     { name: 'BCE', url: 'https://www.ecb.europa.eu/rss/press.html' },
     { name: 'Banca d\'Italia', url: 'https://www.bancaditalia.it/util/index.rss.html?sezione=/media/notizia&lingua=it' },
     { name: 'ANSA Economia', url: 'https://www.ansa.it/sito/notizie/economia/economia_rss.xml', f: /banc|bce|tass|credit|agricole|mutu|spread|btp/i },
     { name: 'Il Sole 24 Ore Finanza', url: 'https://www.ilsole24ore.com/rss/finanza.xml', f: /banc|bce|tass|credit|agricole|mutu|spread|btp/i },
   ]},
   { id: 'citta', name: 'Parma & Industria', gq: 'Parma (economia OR industria OR imprese OR cronaca)', feeds: [
-    { name: 'Google News', url: GN('Parma (economia OR industria OR imprese OR cronaca)') },
+    { name: 'Google News', url: GN('Parma (economia OR industria OR imprese OR cronaca)'), f: F.citta },
     { name: 'ParmaToday', url: 'https://www.parmatoday.it/rss' },
     { name: 'ParmaLive', url: 'https://www.parmalive.com/rss' },
     { name: 'ANSA Emilia-Romagna', url: 'https://www.ansa.it/emiliaromagna/notizie/emiliaromagna_rss.xml', f: /parma/i },
   ]},
   { id: 'ai', name: 'AI & Anthropic', gq: 'Anthropic OR "Claude AI" OR "intelligenza artificiale"', feeds: [
-    { name: 'Google News', url: GN('Anthropic OR "Claude AI" OR "intelligenza artificiale"') },
+    { name: 'Google News', url: GN('Anthropic OR "Claude AI" OR "intelligenza artificiale"'), f: F.ai },
     { name: 'Anthropic (mirror)', url: 'https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml' },
     { name: 'Claude News (mirror)', url: 'https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/main/feeds/claude-news.xml' },
     { name: 'OpenAI', url: 'https://openai.com/news/rss.xml' },
@@ -104,7 +112,7 @@ for (const cat of CATS) {
       ok.push(name);
       for (const a of r.value) {
         const key = a.link.split('?')[0];
-        if (seen.has(key) || now - a.date > MAX_AGE_MS) continue;
+        if (seen.has(key) || now - a.date > MAX_AGE_MS || a.date > now + 600000) continue;
         seen.add(key);
         items.push({ ...a, source: a.source || name });
       }

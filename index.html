@@ -49,7 +49,7 @@
 
   .status { font-size:12px; color:var(--mut); margin:2px 4px 10px; }
   .list { background:var(--panel); border:1px solid var(--line); border-radius:14px; overflow:hidden; }
-  .item { display:block; padding:12px 14px; border-top:1px solid var(--line); text-decoration:none; }
+  .item { display:block; padding:12px 14px 12px 12px; border-top:1px solid var(--line); border-left:3px solid var(--c, transparent); text-decoration:none; }
   .item:first-child { border-top:0; }
   .item:hover { background:rgba(255,255,255,.03); }
   .item:hover .title { color:#aab2ff; }
@@ -61,6 +61,11 @@
   .empty { padding:18px 14px; color:var(--mut); font-size:13px; }
   .err { padding:12px 14px; font-size:12px; color:#fca5a5; border-top:1px solid var(--line); }
 
+  .time { font-weight:700; color:var(--txt); font-size:12px; }
+  .sources { margin:18px 4px 0; background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:12px 14px; }
+  .sources summary { cursor:pointer; font-weight:600; font-size:13px; color:var(--mut); }
+  .sources .quick { margin:12px 0 0; }
+  .sources .quick b { display:block; width:100%; font-size:12px; }
   h2.sec { font-size:12px; text-transform:uppercase; letter-spacing:.08em; margin:18px 4px 6px; }
   .quick { margin:0 2px 8px; display:flex; flex-wrap:wrap; gap:6px 12px; }
   .quick a { text-decoration:none; font-size:12px; color:var(--mut); }
@@ -135,7 +140,7 @@ function when(ts) {
   return d.toLocaleDateString('it-IT', { day:'numeric', month:'short' }) + ', ' + hm;
 }
 function ago(ts) {
-  const m = Math.floor((Date.now() - ts) / 60000);
+  const m = Math.max(0, Math.floor((Date.now() - ts) / 60000));
   if (m < 1) return 'adesso'; if (m < 60) return m + ' min fa';
   const h = Math.floor(m / 60); return h < 24 ? h + ' h fa' : Math.floor(h / 24) + ' g fa';
 }
@@ -163,12 +168,13 @@ function renderTabs() {
 }
 
 function itemHTML(a, u, showCat) {
-  return `<a class="item" href="${esc(a.link)}" target="_blank" rel="noopener noreferrer">
+  const fresh = Date.now() - a.date < TWO_H;
+  return `<a class="item" style="--c:${u.color}" href="${esc(a.link)}" target="_blank" rel="noopener noreferrer">
     <div class="meta2">
+      <span class="time">${esc(when(a.date))}</span>
+      ${fresh ? '<span class="nuovo">NUOVO</span>' : ''}
       ${showCat ? `<span class="cat" style="background:${u.color}22;color:${u.color}">${esc(u.name)}</span>` : ''}
-      ${Date.now() - a.date < TWO_H ? '<span class="nuovo">NUOVO</span>' : ''}
       <span class="src">${esc(a.source)}</span>
-      <span>${esc(when(a.date))}</span><span>· ${ago(a.date)}</span>
     </div>
     <div class="title">${esc(a.title)}</div>
   </a>`;
@@ -212,8 +218,7 @@ function renderNews() {
     : `<div class="empty">${ql ? 'Nessun titolo corrisponde alla ricerca.' : 'Nessuna notizia disponibile per questa sezione al momento. Usa i link qui sotto.'}</div>`);
   if (failed.length) html += `<div class="err">Fonti non raggiungibili nell'ultimo aggiornamento: ${esc(failed.join(', '))}.</div>`;
   html += `</div>`;
-  html += ids.map(id => `<h2 class="sec" style="color:${UI[id].color}">${esc(UI[id].name)}</h2>
-    <div class="quick">${UI[id].links.map(([n, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(n)} ↗</a>`).join('')}</div>`).join('');
+  html += `<details class="sources"><summary>Fonti dirette</summary>${ids.map(id => `<div class="quick"><b style="color:${UI[id].color}">${esc(UI[id].name)}</b>${UI[id].links.map(([n, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(n)} ↗</a>`).join('')}</div>`).join('')}</details>`;
   $('#main').innerHTML = html;
 }
 
