@@ -65,9 +65,16 @@
   li { display:flex; gap:8px; align-items:flex-start; margin-bottom:10px; }
   .d { width:6px; height:6px; border-radius:50%; background:rgba(255,255,255,.2); margin-top:6px; flex-shrink:0; }
   .d.new { background:#34d399; animation:pulse 1.5s infinite; }
-  li a { flex:1; font-size:13px; line-height:1.35; color:rgba(255,255,255,.9); }
+  .col { flex:1; min-width:0; }
+  li a { display:block; font-size:13px; line-height:1.35; color:rgba(255,255,255,.9); }
   li a:hover { color:var(--c); }
-  time { font-size:10px; color:rgba(255,255,255,.4); white-space:nowrap; font-family: ui-monospace, Menlo, monospace; margin-top:2px; }
+  .meta { display:flex; justify-content:space-between; gap:8px; margin-top:3px; font-size:10px; color:rgba(255,255,255,.45); }
+  .src { color:rgba(255,255,255,.6); font-weight:600; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  time { font-family: ui-monospace, Menlo, monospace; white-space:nowrap; }
+  .banner { display:flex; align-items:center; gap:10px; padding:8px 16px; background:#111827; border-top:1px solid rgba(255,255,255,.06); font-size:12px; }
+  .banner .tag { background:#ef4444; color:#fff; font-weight:700; font-size:10px; padding:2px 6px; border-radius:4px; letter-spacing:.1em; white-space:nowrap; }
+  .banner a { flex:1; min-width:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; color:rgba(255,255,255,.95); }
+  .bmeta { font-family: ui-monospace, Menlo, monospace; font-size:10px; color:rgba(255,255,255,.5); white-space:nowrap; }
 
   .tk { margin-top:24px; }
   .tk > h2 { font-size:12px; letter-spacing:.25em; color:rgba(255,255,255,.5); text-transform:uppercase; margin:0 0 12px; font-weight:600; }
@@ -94,6 +101,7 @@
     <button class="pill" id="refresh">↻ Force refresh</button>
   </div>
   <div class="bar"><div id="prog" style="width:0%"></div></div>
+  <div class="banner" id="banner"><span class="bmeta">Caricamento…</span></div>
   <div class="tickerwrap"><div class="ticker" id="ticker"><a class="muted">Caricamento notizie…</a></div></div>
   <nav id="nav"></nav>
 </header>
@@ -161,13 +169,27 @@ async function fetchJSON(url, ms = 8000) {
   } finally { clearTimeout(timer); }
 }
 
+// Google News inserisce la fonte in coda al titolo: "Titolo - Fonte"
+function splitTitle(raw, fallbackSource = '') {
+  const m = String(raw || '').match(/^(.*)\s-\s([^-]+)$/);
+  return m ? { title: m[1].trim(), source: m[2].trim() } : { title: String(raw || '').trim(), source: fallbackSource };
+}
+
+function fmtTime(ts) {
+  return new Date(ts).toLocaleTimeString('it-IT', { hour:'2-digit', minute:'2-digit' });
+}
+
 function parseRSS(xml) {
   const doc = new DOMParser().parseFromString(xml, 'text/xml');
-  return [...doc.querySelectorAll('item')].slice(0, 12).map(it => ({
-    title: (it.querySelector('title')?.textContent || '').replace(/\s-\s[^-]+$/, ''),
-    link: it.querySelector('link')?.textContent || '#',
-    date: Date.parse(it.querySelector('pubDate')?.textContent || '') || Date.now(),
-  })).filter(x => x.title);
+  return [...doc.querySelectorAll('item')].slice(0, 12).map(it => {
+    const { title, source } = splitTitle(it.querySelector('title')?.textContent);
+    return {
+      title,
+      source: it.querySelector('source')?.textContent || source,
+      link: it.querySelector('link')?.textContent || '#',
+      date: Date.parse(it.querySelector('pubDate')?.textContent || '') || Date.now(),
+    };
+  }).filter(x => x.title);
 }
 
 // Proxy 1: rss2json · Proxy 2: allorigins · Fallback: dati demo, marcati DEMO
@@ -176,10 +198,13 @@ async function fetchFeed(cat) {
   try {
     const j = await fetchJSON(`https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(rss)}`);
     if (j.status === 'ok' && j.items?.length) {
-      return { via:'rss2json', items: j.items.slice(0, 12).map(i => ({
-        title: i.title, link: i.link,
-        date: Date.parse(String(i.pubDate).replace(' ', 'T') + 'Z') || Date.now(),
-      })) };
+      return { via:'rss2json', items: j.items.slice(0, 12).map(i => {
+        const { title, source } = splitTitle(i.title, i.author);
+        return {
+          title, source, link: i.link,
+          date: Date.parse(String(i.pubDate).replace(' ', 'T') + 'Z') || Date.now(),
+        };
+      }) };
     }
   } catch (e) {}
   try {
@@ -187,7 +212,7 @@ async function fetchFeed(cat) {
     const items = parseRSS(j.contents || '');
     if (items.length) return { via:'allorigins', items };
   } catch (e) {}
-  return { via:'demo', items: cat.demo.map((t, i) => ({ title: t, link:'#', date: Date.now() - i * 420000 })) };
+  return { via:'demo', items: cat.demo.map((t, i) => ({ title: t, source:'Dati di esempio', link:'#', date: Date.now() - i * 420000 })) };
 }
 
 function ago(ts) {
@@ -223,8 +248,10 @@ function renderCards() {
       const fresh = Date.now() - it.date < 15 * 60 * 1000;
       return `<li>
         <span class="d ${fresh ? 'new' : ''}" data-ts="${it.date}"></span>
-        <a href="${esc(it.link)}" target="_blank" rel="noopener" style="--c:${c.color}">${esc(it.title)}</a>
-        <time data-ts="${it.date}">${ago(it.date)}</time>
+        <div class="col">
+          <a href="${esc(it.link)}" target="_blank" rel="noopener" style="--c:${c.color}">${esc(it.title)}</a>
+          <div class="meta"><span class="src">${esc(it.source || 'Fonte n.d.')}</span><time data-ts="${it.date}">${fmtTime(it.date)} · ${ago(it.date)}</time></div>
+        </div>
       </li>`;
     }).join('');
     return `<section class="card ${span}" style="--c:${c.color}">
@@ -240,9 +267,20 @@ function renderTicker() {
     .map(i => ({ ...i, cat: c.title, color: c.color })))
     .sort((a, b) => b.date - a.date);
   const html = heads.length
-    ? heads.map(h => `<a href="${esc(h.link)}" target="_blank" rel="noopener"><b style="color:${h.color}">● ${esc(h.cat.toUpperCase())}</b>&nbsp;&nbsp;${esc(h.title)}</a>`).join('')
+    ? heads.map(h => `<a href="${esc(h.link)}" target="_blank" rel="noopener"><b style="color:${h.color}">● ${esc(h.cat.toUpperCase())}</b>&nbsp;·&nbsp;${fmtTime(h.date)}&nbsp;·&nbsp;${esc(h.source || 'Fonte n.d.')}&nbsp;&nbsp;${esc(h.title)}</a>`).join('')
     : '<a class="muted">Caricamento notizie…</a>';
   $('#ticker').innerHTML = html + html; // due copie per lo scorrimento continuo
+}
+
+// Banner "ultima ora": la notizia più recente con orario e fonte
+function renderBanner() {
+  const latest = CATS.flatMap(c => (feeds[c.id]?.items || []).map(i => ({ ...i, cat: c.title })))
+    .sort((a, b) => b.date - a.date)[0];
+  $('#banner').innerHTML = latest
+    ? `<span class="tag">ULTIMA ORA</span>
+       <a href="${esc(latest.link)}" target="_blank" rel="noopener">${esc(latest.title)}</a>
+       <span class="bmeta">${fmtTime(latest.date)} · ${esc(latest.source || 'Fonte n.d.')}</span>`
+    : '<span class="bmeta">In attesa delle prime notizie…</span>';
 }
 
 function renderToolkit() {
@@ -265,7 +303,7 @@ function tick() {
   $('#prog').style.width = ((60 - countdown) / 60 * 100) + '%';
   document.querySelectorAll('[data-ts]').forEach(el => {
     const ts = Number(el.dataset.ts);
-    if (el.tagName === 'TIME') el.textContent = ago(ts);
+    if (el.tagName === 'TIME') el.textContent = `${fmtTime(ts)} · ${ago(ts)}`;
     else el.classList.toggle('new', Date.now() - ts < 15 * 60 * 1000);
   });
   if (countdown > 0) countdown--;
@@ -281,6 +319,7 @@ async function syncAll() {
   syncing = false;
   $('#refresh').disabled = false;
   countdown = 60;
+  renderBanner();
   renderCards();
   renderTicker();
 }
