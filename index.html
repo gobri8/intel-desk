@@ -4,354 +4,330 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Dashboard Brigo</title>
-<meta name="theme-color" content="#05070a">
+<meta name="theme-color" content="#08090a">
 <meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Brigo">
-<link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22Dashboard%20Brigo%22%2C%22short_name%22%3A%22Brigo%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%2305070a%22%2C%22theme_color%22%3A%22%2305070a%22%7D">
+<link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22Dashboard%20Brigo%22%2C%22short_name%22%3A%22Brigo%22%2C%22display%22%3A%22standalone%22%2C%22start_url%22%3A%22.%22%2C%22background_color%22%3A%22%2308090a%22%2C%22theme_color%22%3A%22%2308090a%22%7D">
 <style>
-  :root { color-scheme: dark; }
-  * { box-sizing: border-box; }
-  body { margin:0; background:#05070a; color:#e5e7eb; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,system-ui,sans-serif; -webkit-font-smoothing:antialiased; }
-  button { font:inherit; color:inherit; background:none; cursor:pointer; }
-  a { color:inherit; text-decoration:none; }
-  .mono { font-family: ui-monospace, Menlo, Consolas, monospace; }
-  .muted { color: rgba(255,255,255,.4); }
+  :root { color-scheme: dark; --bg:#08090a; --panel:#111214; --line:rgba(255,255,255,.08); --txt:#ededef; --mut:#8a8f98; --acc:#5e6ad2; --new:#22c55e; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--txt); font:14px/1.45 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Inter,system-ui,sans-serif; -webkit-font-smoothing:antialiased; }
+  button,input { font:inherit; color:inherit; }
+  button { background:none; border:0; cursor:pointer; }
+  a { color:inherit; }
 
-  header { position:sticky; top:0; z-index:30; background:rgba(5,7,10,.96); border-bottom:1px solid rgba(255,255,255,.1); }
-  .row { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:0 16px; }
-  .brand { font-weight:700; letter-spacing:.2em; font-size:14px; padding-top:12px; }
-  .brand span { color:rgba(255,255,255,.4); }
-  .clock { font-family: ui-monospace, Menlo, monospace; font-size:18px; font-variant-numeric:tabular-nums; text-align:right; padding-top:10px; }
-  .date { font-size:10px; color:rgba(255,255,255,.4); text-transform:capitalize; text-align:right; }
-  .status { padding:8px 16px; font-size:11px; }
-  .live { color:#f87171; font-weight:600; display:flex; align-items:center; gap:6px; }
-  .dot { width:6px; height:6px; border-radius:50%; background:#ef4444; display:inline-block; animation:pulse 1.5s infinite; }
-  @keyframes pulse { 50% { opacity:.3; } }
-  .pill { border:1px solid rgba(255,255,255,.15); border-radius:999px; padding:4px 12px; font-size:11px; white-space:nowrap; }
-  .pill:hover { border-color:#34d399; }
-  .pill:disabled { opacity:.4; }
-  .bar { height:2px; background:rgba(255,255,255,.06); }
-  .bar div { height:100%; background:#34d399; transition:width 1s linear; }
-  .tickerwrap { overflow:hidden; border-top:1px solid rgba(255,255,255,.05); background:#0b0f14; padding:6px 0; }
-  .ticker { display:flex; width:max-content; animation:tick 120s linear infinite; font-size:12px; }
-  .ticker:hover { animation-play-state:paused; }
-  .ticker a { padding:0 24px; white-space:nowrap; color:rgba(255,255,255,.85); }
-  .ticker b { font-weight:600; }
-  @keyframes tick { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+  header { position:sticky; top:0; z-index:20; background:rgba(8,9,10,.92); -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); padding-top:env(safe-area-inset-top); }
+  .top { display:flex; align-items:center; justify-content:space-between; gap:10px; padding:12px 16px 8px; max-width:1100px; margin:0 auto; }
+  .brand { font-weight:700; font-size:16px; letter-spacing:-.01em; }
+  .brand small { display:block; font-weight:400; font-size:11px; color:var(--mut); }
+  .actions { display:flex; align-items:center; gap:8px; }
+  .cd { font:12px ui-monospace,Menlo,monospace; color:var(--mut); }
+  .btn { border:1px solid var(--line); background:var(--panel); border-radius:8px; padding:6px 10px; font-size:12px; white-space:nowrap; }
+  .btn:hover { border-color:rgba(255,255,255,.25); }
+  .btn:disabled { opacity:.5; }
+  .btn.primary { background:var(--acc); border-color:var(--acc); color:#fff; }
+  .search { max-width:1100px; margin:0 auto; padding:0 16px 8px; }
+  .search input { width:100%; background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:9px 12px; font-size:16px; outline:none; }
+  .search input:focus { border-color:var(--acc); }
+  .tabs { display:flex; gap:6px; overflow-x:auto; padding:0 16px 10px; max-width:1100px; margin:0 auto; scrollbar-width:none; }
+  .tabs::-webkit-scrollbar { display:none; }
+  .tab { white-space:nowrap; border:1px solid var(--line); border-radius:999px; padding:5px 12px; font-size:12px; color:var(--mut); }
+  .tab.on { background:var(--txt); color:#000; border-color:var(--txt); }
+  .tab .sw { display:inline-block; width:7px; height:7px; border-radius:50%; margin-right:6px; vertical-align:1px; }
 
-  nav { display:flex; gap:8px; overflow-x:auto; padding:8px 16px 10px; scrollbar-width:none; }
-  nav::-webkit-scrollbar { display:none; }
-  .chip { white-space:nowrap; border:1px solid rgba(255,255,255,.15); border-radius:999px; padding:4px 12px; font-size:11px; font-weight:500; color:rgba(255,255,255,.7); }
-  .chip.on { background:#fff; color:#000; border-color:#fff; }
+  main { max-width:1100px; margin:0 auto; padding:12px 12px calc(24px + env(safe-area-inset-bottom)); }
+  .status { font-size:12px; color:var(--mut); margin:2px 4px 10px; }
+  .list { background:var(--panel); border:1px solid var(--line); border-radius:14px; overflow:hidden; }
+  .item { display:block; padding:12px 14px; border-top:1px solid var(--line); text-decoration:none; }
+  .item:first-child { border-top:0; }
+  .item:hover { background:rgba(255,255,255,.03); }
+  .meta { display:flex; flex-wrap:wrap; align-items:center; gap:4px 8px; font-size:11px; color:var(--mut); margin-bottom:4px; }
+  .cat { font-weight:600; padding:1px 7px; border-radius:6px; font-size:10px; letter-spacing:.02em; }
+  .src { color:var(--txt); font-weight:600; }
+  .nuovo { background:var(--new); color:#04210f; font-weight:700; font-size:10px; padding:1px 6px; border-radius:5px; }
+  .title { font-size:15px; font-weight:500; line-height:1.35; }
+  .item:hover .title { color:#aab2ff; }
+  .empty { padding:18px 14px; color:var(--mut); font-size:13px; }
+  .err { padding:12px 14px; font-size:12px; color:#fca5a5; border-top:1px solid var(--line); }
 
-  main { padding:12px 12px calc(20px + env(safe-area-inset-bottom)); }
+  .quick { margin:10px 2px 18px; display:flex; flex-wrap:wrap; gap:6px; align-items:center; }
+  .quick span { font-size:11px; color:var(--mut); margin-right:2px; }
+  .quick a { text-decoration:none; font-size:11px; border:1px solid var(--line); border-radius:999px; padding:4px 10px; color:var(--txt); background:var(--panel); }
+  .quick a:hover { border-color:var(--acc); }
+  h2.sec { font-size:13px; text-transform:uppercase; letter-spacing:.08em; margin:18px 4px 8px; }
 
-  .banner { border:1px solid rgba(52,211,153,.35); background:linear-gradient(90deg, rgba(52,211,153,.10), #0b0f14 70%); border-radius:16px; padding:14px 16px; margin-bottom:12px; }
-  .banner .meta { display:flex; flex-wrap:wrap; gap:6px 10px; align-items:center; font-size:11px; color:rgba(255,255,255,.55); }
-  .banner .meta .tag { color:#6ee7b7; font-weight:700; letter-spacing:.1em; }
-  .banner .meta .src { color:#fff; font-weight:600; }
-  .banner a.head { display:block; font-size:17px; font-weight:600; line-height:1.3; margin-top:8px; }
-  .banner a.head:hover { color:#6ee7b7; }
+  .tk { display:grid; gap:12px; }
+  @media (min-width:800px) { .tk { grid-template-columns:1fr 1fr; } }
+  .tkc { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:16px; }
+  .tkc h3 { margin:0 0 6px; font-size:15px; }
+  .tkc p { margin:0 0 10px; color:var(--mut); font-size:13px; }
+  .tkc ul { margin:0 0 12px; padding-left:18px; color:var(--mut); font-size:13px; }
+  pre { white-space:pre-wrap; word-break:break-word; background:#0a0b0c; border:1px solid var(--line); border-radius:8px; padding:10px; font:12px/1.5 ui-monospace,Menlo,monospace; color:#c7d2fe; margin:0 0 8px; }
 
-  .grid { display:grid; gap:12px; }
-  .grid.all { grid-template-columns:1fr; }
-  .grid.one { max-width:760px; }
-  @media (min-width:768px) {
-    .grid.all { grid-template-columns:repeat(6,1fr); }
-    .s3 { grid-column:span 3; }
-    .s2 { grid-column:span 2; }
-  }
-  .card { background:#0b0f14; border:1px solid rgba(255,255,255,.08); border-radius:16px; padding:16px; min-width:0; }
-  .chead { display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:4px; }
-  .chead h2 { margin:0; font-size:13px; letter-spacing:.05em; text-transform:uppercase; font-weight:600; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-  .badge { font-size:10px; padding:2px 8px; border-radius:999px; border:1px solid rgba(255,255,255,.2); white-space:nowrap; color:rgba(255,255,255,.6); }
-  .badge.live { border-color:rgba(52,211,153,.4); color:#6ee7b7; }
-  .badge.demo { border-color:rgba(251,191,36,.5); color:#fcd34d; }
-  .q { font-size:11px; color:rgba(255,255,255,.4); margin:0 0 12px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
-  ul { list-style:none; margin:0; padding:0; }
-  li { display:flex; gap:8px; align-items:flex-start; margin-bottom:12px; }
-  .wrap { flex:1; min-width:0; }
-  .d { width:6px; height:6px; border-radius:50%; background:rgba(255,255,255,.2); margin-top:6px; flex-shrink:0; }
-  .d.new { background:#34d399; animation:pulse 1.5s infinite; }
-  li a { font-size:13px; line-height:1.35; color:rgba(255,255,255,.9); }
-  li a:hover { color:var(--c); }
-  .src { font-size:10px; color:rgba(255,255,255,.45); margin-top:2px; }
-  time { font-size:10px; color:rgba(255,255,255,.4); white-space:nowrap; font-family: ui-monospace, Menlo, monospace; margin-top:2px; }
-
-  .tk { margin-top:24px; }
-  .tk > h2 { font-size:12px; letter-spacing:.25em; color:rgba(255,255,255,.5); text-transform:uppercase; margin:0 0 12px; font-weight:600; }
-  .tgrid { display:grid; gap:12px; }
-  @media (min-width:768px) { .tgrid { grid-template-columns:1fr 1fr; } }
-  .tk h3 { margin:0 0 4px; font-size:14px; }
-  .tk p { margin:0 0 12px; font-size:12px; color:rgba(255,255,255,.6); }
-  pre { white-space:pre-wrap; background:rgba(0,0,0,.4); border:1px solid rgba(255,255,255,.1); border-radius:8px; padding:10px; font:11px ui-monospace, Menlo, monospace; color:rgba(167,243,208,.9); margin:0; }
-  .copy { margin-top:10px; }
+  dialog { background:var(--panel); color:var(--txt); border:1px solid var(--line); border-radius:14px; padding:18px; width:min(420px,92vw); }
+  dialog::backdrop { background:rgba(0,0,0,.6); }
+  dialog h3 { margin:0 0 8px; }
+  dialog p { color:var(--mut); font-size:13px; margin:0 0 12px; }
+  dialog input { width:100%; background:#0a0b0c; border:1px solid var(--line); border-radius:8px; padding:9px 10px; font-size:16px; margin-bottom:12px; }
+  .row { display:flex; gap:8px; justify-content:flex-end; flex-wrap:wrap; }
 </style>
 </head>
 <body>
 <header>
-  <div class="row">
-    <div class="brand">DASHBOARD <span>BRIGO</span></div>
-    <div>
-      <div class="clock" id="clock">--:--:--</div>
-      <div class="date" id="date"></div>
+  <div class="top">
+    <div class="brand">Dashboard Brigo<small id="clock">—</small></div>
+    <div class="actions">
+      <span class="cd" id="cd">60s</span>
+      <button class="btn primary" id="refresh">Aggiorna ora</button>
+      <button class="btn" id="gear" aria-label="Impostazioni API">⚙︎</button>
     </div>
   </div>
-  <div class="row status">
-    <span class="live"><span class="dot"></span>LIVE STREAM</span>
-    <span class="mono muted">prossimo sync <span id="cd">60</span>s</span>
-    <button class="pill" id="refresh">↻ Force refresh</button>
-  </div>
-  <div class="bar"><div id="prog" style="width:0%"></div></div>
-  <div class="tickerwrap"><div class="ticker" id="ticker"><a class="muted">Caricamento notizie…</a></div></div>
-  <nav id="nav"></nav>
+  <div class="search"><input id="q" type="search" placeholder="Cerca nei titoli caricati…" autocomplete="off"></div>
+  <nav class="tabs" id="tabs"></nav>
 </header>
 
-<main>
-  <section class="banner" id="banner"><div class="muted" style="font-size:13px">Caricamento ultima notizia…</div></section>
-  <div class="grid all" id="grid"></div>
-  <section class="tk" id="tk"></section>
-</main>
+<main id="main"></main>
+
+<dialog id="dlg">
+  <h3>Impostazioni API</h3>
+  <p>Facoltativo: incolla una chiave gratuita di GNews.io. Se presente, la dashboard usa l'API ufficiale GNews al posto dei proxy. La chiave resta salvata solo su questo dispositivo.</p>
+  <input id="key" type="text" placeholder="Chiave API GNews" autocomplete="off" autocapitalize="off" spellcheck="false">
+  <div class="row">
+    <button class="btn" id="kdel">Rimuovi</button>
+    <button class="btn" id="kclose">Annulla</button>
+    <button class="btn primary" id="ksave">Salva</button>
+  </div>
+</dialog>
 
 <script>
-/* ---------- Configurazione: 5 aree tematiche ---------- */
-const GN = q => `https://news.google.com/rss/search?q=${encodeURIComponent(q)}&hl=it&gl=IT&ceid=IT:it`;
-
+/* ===== Configurazione ===== */
 const CATS = [
-  { id:'parma', title:'Parma Calcio 1913', q:'Parma Calcio', color:'#facc15',
-    demo:['Parma, focus su formazione e recuperi in vista del prossimo turno',
-          'Calciomercato: le trattative in corso per rinforzare la rosa',
-          'Conferenza stampa: le parole dell’allenatore alla vigilia'] },
-  { id:'rap', title:'Rap & Urban Italia', q:'Rap Italiano OR Hip Hop Italia', color:'#f472b6',
-    demo:['Nuove uscite della settimana nel rap italiano',
-          'Classifica FIMI: i primi posti della settimana',
-          'Dissing tra artisti: il punto della situazione'] },
-  { id:'bank', title:'Banking & Crédit Agricole IT', q:'"Crédit Agricole Italia" OR banche Italia', color:'#38bdf8',
-    demo:['BCE: attese sui prossimi movimenti dei tassi',
-          'Settore bancario italiano: operazioni di M&A in corso',
-          'Crédit Agricole Italia: aggiornamenti per clientela e servizi'] },
-  { id:'local', title:'Parma & Territorio', q:'Parma economia OR industria Parma', color:'#34d399',
-    demo:['Food Valley: export e nuovi investimenti nel parmense',
-          'Industria locale: occupazione e prospettive del distretto',
-          'Cronaca economica: i temi del giorno in città'] },
-  { id:'ai', title:'AI Frontier', q:'Anthropic Claude OR Intelligenza Artificiale', color:'#a78bfa',
-    demo:['Nuove funzioni per agenti AI e strumenti per sviluppatori',
-          'Modelli linguistici: confronto tra le ultime release',
-          'Anthropic: aggiornamenti su Claude e sicurezza AI'] },
+  { id:'parma', name:'Parma Calcio', color:'#facc15', q:'Parma Calcio 1913',
+    gq:'"Parma Calcio"',
+    sites:[['Gazzetta di Parma','gazzettadiparma.it'],['ParmaToday','parmatoday.it'],['Gazzetta dello Sport','gazzetta.it'],['TuttoMercatoWeb','tuttomercatoweb.com']] },
+  { id:'rap', name:'Rap Italiano', color:'#f472b6', q:'Rap Italiano OR Hip Hop Italia OR Trap Italia',
+    gq:'"rap italiano" OR "hip hop italia" OR "trap italia"',
+    sites:[['Rockit','rockit.it'],['Rolling Stone Italia','rollingstone.it'],['Hano','hano.it'],['FIMI','fimi.it']] },
+  { id:'bank', name:'Crédit Agricole & Banche', color:'#38bdf8', q:'"Crédit Agricole Italia" OR "Credit Agricole" OR banche Italia',
+    gq:'"Crédit Agricole Italia" OR "Credit Agricole" OR "banche italiane"',
+    sites:[['Il Sole 24 Ore','ilsole24ore.com'],['Milano Finanza','milanofinanza.it'],['ANSA','ansa.it'],['Reuters','reuters.com']] },
+  { id:'local', name:'Parma & Industria', color:'#34d399', q:'Parma economia OR industria Parma OR cronaca Parma',
+    gq:'Parma AND (economia OR industria OR cronaca)',
+    sites:[['Gazzetta di Parma','gazzettadiparma.it'],['ParmaToday','parmatoday.it'],['Il Resto del Carlino','ilrestodelcarlino.it'],['ANSA Emilia-Romagna','ansa.it']] },
+  { id:'ai', name:'AI & Anthropic', color:'#a78bfa', q:'Anthropic Claude OR "Intelligenza Artificiale"',
+    gq:'Anthropic OR Claude OR "intelligenza artificiale"',
+    sites:[['Wired Italia','wired.it'],['AI4Business','ai4business.it'],['Il Sole 24 Ore','ilsole24ore.com'],['The Verge','theverge.com']] },
 ];
+const TWO_H = 2 * 3600 * 1000;
+const rssUrl = q => `https://news.google.com/rss/search?q=${encodeURIComponent(q)}&hl=it&gl=IT&ceid=IT:it`;
+const gnSearch = (q, site) => `https://news.google.com/search?q=${encodeURIComponent(q + (site ? ' site:' + site : ''))}&hl=it&gl=IT&ceid=IT:it`;
 
-/* ---------- Claude Power-User Toolkit ---------- */
+/* ===== Toolkit Claude ===== */
 const TOOLKIT = [
-  { title:'Artifacts & Publishing',
-    desc:'Genera app e dashboard interattive e pubblicale con un link condivisibile.',
-    prompt:'Crea una dashboard interattiva in un singolo file HTML e pubblicala come artifact.' },
-  { title:'Projects & Knowledge Base',
-    desc:'Carica documenti di riferimento e imposta istruzioni personalizzate efficaci.',
-    prompt:'Rispondi solo sulla base dei documenti del progetto. Se un’informazione manca, dillo esplicitamente e cita la fonte.' },
-  { title:'Claude Code & MCP',
-    desc:'Collega Claude a file locali, database, GitHub o Google Drive tramite Model Context Protocol.',
-    prompt:'Analizza la cartella del progetto e proponi un piano di refactoring in cinque passaggi, senza modificare nulla.' },
-  { title:'Prompting avanzato',
-    desc:'Separa contesto, regole ed esempi con tag XML, chiedi un ragionamento passo passo e crea Skill riutilizzabili.',
-    prompt:'<context>…</context>\n<rules>…</rules>\n<examples>…</examples>\n<task>Ragiona passo passo, poi dai la risposta finale in forma sintetica.</task>' },
+  { t:'Artifacts & Web App', d:'Fai costruire a Claude strumenti interattivi (calcolatori, dashboard, mini-app) e pubblicali con un link condivisibile.',
+    tips:['Descrivi chi lo usa, su quale dispositivo e cosa deve fare','Chiedi un unico file HTML senza dipendenze pesanti','Itera: "cambia solo X, lascia il resto invariato"'],
+    p:'Crea una web app in un unico file HTML (vanilla JS, nessuna libreria esterna), responsive per iPhone, che faccia: [descrizione]. Pubblicala come artifact e dimmi cosa testare.' },
+  { t:'Projects & Knowledge Base', d:'Carica documenti aziendali, bilanci o regolamenti in un Project: Claude li usa come riferimento in ogni chat del progetto.',
+    tips:['Carica documenti puliti e aggiornati, con nomi chiari','Scrivi istruzioni del progetto brevi e vincolanti','Chiedi sempre la citazione del documento e della sezione'],
+    p:'Rispondi solo sulla base dei documenti di questo progetto. Per ogni affermazione indica documento e sezione. Se l\'informazione non c\'è, scrivi "Non presente nei documenti" e non dedurla.' },
+  { t:'Claude Code & MCP', d:'Con il Model Context Protocol Claude si collega a file locali, Google Drive, Slack, GitHub e terminale per lavorare sui tuoi dati reali.',
+    tips:['Collega solo i connettori che servono al compito','Chiedi prima un piano, poi l\'esecuzione','Per modifiche a codice: lavora su un branch e rivedi il diff'],
+    p:'Leggi la cartella del progetto e proponi un piano in 5 passi per [obiettivo]. Non modificare nessun file finché non approvo il piano.' },
+  { t:'Prompting avanzato', d:'Struttura il prompt con tag XML, dai esempi concreti (few-shot) e chiedi la verifica delle fonti.',
+    tips:['Separa contesto, regole e formato di output con tag','2-3 esempi di input/output valgono più di lunghe spiegazioni','Chiedi di segnalare ciò che non è verificabile'],
+    p:'<contesto>\n[chi sei, a chi serve, dati disponibili]\n</contesto>\n<regole>\n- Usa solo le fonti fornite\n- Se un dato non è verificabile, segnalalo\n</regole>\n<esempi>\n[input] → [output atteso]\n</esempi>\n<output>\nTabella sintetica + 3 punti chiave\n</output>' },
 ];
 
-/* ---------- Stato e utilità ---------- */
+/* ===== Utilità ===== */
 const $ = s => document.querySelector(s);
-const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
-let feeds = {}, filter = 'all', countdown = 60, syncing = false;
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl = u => /^https?:\/\//i.test(u || '') ? u : null;
+const store = { get(k){ try { return localStorage.getItem(k) || ''; } catch(e){ return ''; } },
+                set(k,v){ try { v ? localStorage.setItem(k,v) : localStorage.removeItem(k); } catch(e){} } };
 
-async function fetchJSON(url, ms = 8000) {
-  const ctl = new AbortController();
-  const timer = setTimeout(() => ctl.abort(), ms);
-  try {
-    const r = await fetch(url, { signal: ctl.signal });
-    if (!r.ok) throw new Error('HTTP ' + r.status);
-    return await r.json();
-  } finally { clearTimeout(timer); }
+async function getText(url, ms = 9000) {
+  const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), ms);
+  try { const r = await fetch(url, { signal: ctl.signal, cache:'no-store' }); if (!r.ok) throw new Error('HTTP ' + r.status); return await r.text(); }
+  finally { clearTimeout(t); }
 }
 
-// Google News mette la fonte alla fine del titolo: "Titolo - Fonte"
 function splitTitle(raw) {
-  const m = String(raw || '').match(/^(.*)\s-\s([^-]+)$/);
-  return m ? { title: m[1].trim(), source: m[2].trim() } : { title: String(raw || '').trim(), source: '' };
+  const m = String(raw || '').match(/^(.*\S)\s+-\s+([^-]+)$/);
+  return m ? [m[1].trim(), m[2].trim()] : [String(raw || '').trim(), ''];
 }
 
 function parseRSS(xml) {
   const doc = new DOMParser().parseFromString(xml, 'text/xml');
-  return [...doc.querySelectorAll('item')].slice(0, 12).map(it => {
-    const { title, source } = splitTitle(it.querySelector('title')?.textContent);
-    return {
-      title, source: it.querySelector('source')?.textContent || source,
-      link: it.querySelector('link')?.textContent || '#',
-      date: Date.parse(it.querySelector('pubDate')?.textContent || '') || Date.now(),
-    };
-  }).filter(x => x.title);
+  if (doc.querySelector('parsererror')) throw new Error('XML non valido');
+  const items = [...doc.querySelectorAll('item')].map(it => {
+    const [title, s] = splitTitle(it.querySelector('title')?.textContent);
+    return { title, source: it.querySelector('source')?.textContent?.trim() || s,
+             url: safeUrl(it.querySelector('link')?.textContent?.trim()),
+             date: Date.parse(it.querySelector('pubDate')?.textContent || '') };
+  });
+  return items;
 }
 
-// Proxy 1: rss2json · Proxy 2: allorigins · Fallback: dati demo, marcati DEMO
-async function fetchFeed(cat) {
-  const rss = GN(cat.q);
+const clean = arr => arr.filter(a => a.title && a.url && Number.isFinite(a.date));
+
+/* ===== Motore anti-blocco ===== */
+async function fetchNewsWithFailover(cat) {
+  const key = store.get('gnewsKey');
+  if (key) {
+    try {
+      const j = JSON.parse(await getText(`https://gnews.io/api/v4/search?q=${encodeURIComponent(cat.gq)}&lang=it&country=it&max=10&sortby=publishedAt&apikey=${encodeURIComponent(key)}`));
+      const a = clean((j.articles || []).map(x => ({ title:x.title, source:x.source?.name || '', url:safeUrl(x.url), date:Date.parse(x.publishedAt) })));
+      if (a.length) return { via:'GNews', items:a };
+    } catch(e) {}
+  }
+  const rss = rssUrl(cat.q);
+  // Livello 1: rss2json
   try {
-    const j = await fetchJSON(`https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(rss)}`);
-    if (j.status === 'ok' && j.items?.length) {
-      return { via:'rss2json', items: j.items.slice(0, 12).map(i => {
-        const { title, source } = splitTitle(i.title);
-        return { title, source: source || i.author || '', link: i.link,
-          date: Date.parse(String(i.pubDate).replace(' ', 'T') + 'Z') || Date.now() };
-      }) };
+    const j = JSON.parse(await getText(`https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(rss)}`));
+    if (j.status === 'ok') {
+      const a = clean((j.items || []).map(x => { const [title, s] = splitTitle(x.title);
+        return { title, source: s || x.author || '', url: safeUrl(x.link), date: Date.parse(String(x.pubDate).replace(' ', 'T') + 'Z') }; }));
+      if (a.length) return { via:'rss2json', items:a };
     }
-  } catch (e) {}
+  } catch(e) {}
+  // Livello 2: AllOrigins
   try {
-    const j = await fetchJSON(`https://api.allorigins.win/get?url=${encodeURIComponent(rss)}`);
-    const items = parseRSS(j.contents || '');
-    if (items.length) return { via:'allorigins', items };
-  } catch (e) {}
-  return { via:'demo', items: cat.demo.map((t, i) => ({ title: t, source:'Demo', link:'#', date: Date.now() - i * 420000 })) };
+    const j = JSON.parse(await getText(`https://api.allorigins.win/get?url=${encodeURIComponent(rss)}`));
+    const a = clean(parseRSS(j.contents || ''));
+    if (a.length) return { via:'AllOrigins', items:a };
+  } catch(e) {}
+  // Livello 3: corsproxy.io
+  try {
+    const a = clean(parseRSS(await getText(`https://corsproxy.io/?${encodeURIComponent(rss)}`)));
+    if (a.length) return { via:'CorsProxy', items:a };
+  } catch(e) {}
+  return { via:null, items:[], error:true };
 }
 
+/* ===== Stato ===== */
+let data = {};           // id -> {via, items, error}
+let tab = 'all';
+let query = '';
+let countdown = 60, loading = false, lastSync = null;
+
+/* ===== Render ===== */
+const fmt = ts => new Date(ts).toLocaleString('it-IT', { weekday:'short', day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' });
 function ago(ts) {
-  const s = Math.max(0, Math.floor((Date.now() - ts) / 1000));
-  if (s < 60) return `${s}s fa`;
-  const m = Math.floor(s / 60);
-  if (m < 60) return `${m}m fa`;
-  const h = Math.floor(m / 60);
-  if (h < 24) return `${h}h fa`;
-  return `${Math.floor(h / 24)}g fa`;
+  const m = Math.floor((Date.now() - ts) / 60000);
+  if (m < 1) return 'ora'; if (m < 60) return m + ' min fa';
+  const h = Math.floor(m / 60); if (h < 24) return h + ' h fa';
+  return Math.floor(h / 24) + ' g fa';
 }
 
-const stamp = ts => new Date(ts).toLocaleString('it-IT', { day:'2-digit', month:'2-digit', hour:'2-digit', minute:'2-digit' });
-
-/* ---------- Render ---------- */
-function renderNav() {
-  const opts = [['all', 'Tutte'], ...CATS.map(c => [c.id, c.title])];
-  $('#nav').innerHTML = opts.map(([id, label]) =>
-    `<button class="chip ${filter === id ? 'on' : ''}" data-f="${id}">${esc(label)}</button>`).join('');
+function renderTabs() {
+  const t = [['all','Tutte le notizie',null], ...CATS.map(c => [c.id, c.name, c.color]), ['toolkit','Claude Toolkit',null]];
+  $('#tabs').innerHTML = t.map(([id, n, col]) =>
+    `<button class="tab ${tab === id ? 'on' : ''}" data-t="${id}">${col ? `<span class="sw" style="background:${col}"></span>` : ''}${esc(n)}</button>`).join('');
+  $('.search').style.display = tab === 'toolkit' ? 'none' : '';
 }
 
-function renderBanner() {
-  const all = CATS.flatMap(c => (feeds[c.id]?.items || []).map(i => ({ ...i, cat: c.title, color: c.color })));
-  if (!all.length) return;
-  const top = all.sort((a, b) => b.date - a.date)[0];
-  $('#banner').innerHTML = `
+function itemHTML(a, c, showCat) {
+  const isNew = Date.now() - a.date < TWO_H;
+  return `<a class="item" href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">
     <div class="meta">
-      <span class="tag">● ULTIMA NOTIZIA</span>
-      <time data-ts="${top.date}">${ago(top.date)}</time>
-      <span>${esc(stamp(top.date))}</span>
-      <span class="src">${esc(top.source || 'Fonte non indicata')}</span>
-      <span style="color:${top.color}">${esc(top.cat)}</span>
+      ${showCat ? `<span class="cat" style="background:${c.color}22;color:${c.color}">${esc(c.name)}</span>` : ''}
+      ${isNew ? '<span class="nuovo">NUOVO</span>' : ''}
+      <span class="src">${esc(a.source || 'Fonte')}</span>
+      <span>${esc(fmt(a.date))}</span><span>· ${ago(a.date)}</span>
     </div>
-    <a class="head" href="${esc(top.link)}" target="_blank" rel="noopener">${esc(top.title)}</a>`;
+    <div class="title">${esc(a.title)}</div>
+  </a>`;
 }
 
-function renderCards() {
-  const full = filter !== 'all';
-  const vis = full ? CATS.filter(c => c.id === filter) : CATS;
-  const grid = $('#grid');
-  grid.className = full ? 'grid one' : 'grid all';
-  grid.innerHTML = vis.map((c, i) => {
-    const f = feeds[c.id];
-    const items = (f?.items || []).slice(0, full ? 12 : 5);
-    const badge = !f ? '<span class="badge">…</span>'
-      : f.via === 'demo' ? '<span class="badge demo">DEMO</span>'
-      : '<span class="badge live">LIVE</span>';
-    const span = full ? '' : (i < 2 ? 's3' : 's2');
-    const rows = items.map(it => {
-      const fresh = Date.now() - it.date < 15 * 60 * 1000;
-      return `<li>
-        <span class="d ${fresh ? 'new' : ''}" data-ts="${it.date}"></span>
-        <div class="wrap">
-          <a href="${esc(it.link)}" target="_blank" rel="noopener" style="--c:${c.color}">${esc(it.title)}</a>
-          <div class="src">${esc(it.source || '')}${it.source ? ' · ' : ''}${esc(stamp(it.date))}</div>
-        </div>
-        <time data-ts="${it.date}">${ago(it.date)}</time>
-      </li>`;
-    }).join('');
-    return `<section class="card ${span}" style="--c:${c.color}">
-      <div class="chead"><h2 style="color:${c.color}">${esc(c.title)}</h2>${badge}</div>
-      <p class="q">Query: ${esc(c.q)}</p>
-      <ul>${rows || '<li class="muted" style="font-size:12px">Caricamento…</li>'}</ul>
-    </section>`;
-  }).join('');
+function quickHTML(c) {
+  return `<div class="quick"><span>Fonti dirette:</span>
+    <a href="${gnSearch(c.q)}" target="_blank" rel="noopener noreferrer">Google News</a>
+    ${c.sites.map(([n, d]) => `<a href="${gnSearch(c.q.split(' OR ')[0].replace(/"/g,''), d)}" target="_blank" rel="noopener noreferrer">${esc(n)}</a>`).join('')}
+  </div>`;
 }
 
-function renderTicker() {
-  const heads = CATS.flatMap(c => (feeds[c.id]?.items || []).slice(0, 4)
-    .map(i => ({ ...i, cat: c.title, color: c.color })))
-    .sort((a, b) => b.date - a.date);
-  const html = heads.length
-    ? heads.map(h => `<a href="${esc(h.link)}" target="_blank" rel="noopener"><b style="color:${h.color}">● ${esc(h.cat.toUpperCase())}</b>&nbsp;&nbsp;${esc(h.title)}${h.source ? ' — ' + esc(h.source) : ''}</a>`).join('')
-    : '<a class="muted">Caricamento notizie…</a>';
-  $('#ticker').innerHTML = html + html; // due copie per lo scorrimento continuo
+function renderNews() {
+  const cats = tab === 'all' ? CATS : CATS.filter(c => c.id === tab);
+  const ql = query.trim().toLowerCase();
+  const seen = new Set();
+  let rows = [];
+  cats.forEach(c => (data[c.id]?.items || []).forEach(a => {
+    if (seen.has(a.url)) return; seen.add(a.url);
+    if (ql && !(a.title.toLowerCase().includes(ql) || a.source.toLowerCase().includes(ql))) return;
+    rows.push({ a, c });
+  }));
+  rows.sort((x, y) => y.a.date - x.a.date);
+  if (tab === 'all') rows = rows.slice(0, 80);
+
+  const failed = cats.filter(c => data[c.id]?.error).map(c => c.name);
+  const vias = [...new Set(cats.map(c => data[c.id]?.via).filter(Boolean))];
+  const status = loading && !lastSync ? 'Caricamento notizie…'
+    : `${rows.length} notizie · aggiornato alle ${lastSync ? lastSync.toLocaleTimeString('it-IT',{hour:'2-digit',minute:'2-digit',second:'2-digit'}) : '—'}${vias.length ? ' · via ' + vias.join(', ') : ''}`;
+
+  let html = `<div class="status">${esc(status)}</div><div class="list">`;
+  html += rows.length ? rows.map(r => itemHTML(r.a, r.c, tab === 'all')).join('')
+    : `<div class="empty">${loading ? 'Caricamento…' : ql ? 'Nessun titolo corrisponde alla ricerca.' : 'Nessuna notizia caricata.'}</div>`;
+  if (failed.length && !loading) html += `<div class="err">Fonti non raggiungibili ora per: ${esc(failed.join(', '))}. Riprovo al prossimo aggiornamento; intanto usa i link diretti qui sotto o imposta una chiave GNews (⚙︎).</div>`;
+  html += `</div>`;
+  if (tab === 'all') html += CATS.map(c => `<h2 class="sec" style="color:${c.color}">${esc(c.name)}</h2>${quickHTML(c)}`).join('');
+  else html += quickHTML(cats[0]);
+  $('#main').innerHTML = html;
 }
 
 function renderToolkit() {
-  $('#tk').innerHTML = `<h2>Claude Power-User Toolkit</h2><div class="tgrid">` +
-    TOOLKIT.map((t, i) => `<div class="card">
-      <h3>${esc(t.title)}</h3>
-      <p>${esc(t.desc)}</p>
-      <pre>${esc(t.prompt)}</pre>
-      <button class="pill copy" data-copy="${i}">Copia prompt</button>
-    </div>`).join('') + '</div>';
+  $('#main').innerHTML = `<h2 class="sec">Claude Power-User Toolkit</h2><div class="tk">` +
+    TOOLKIT.map((k, i) => `<div class="tkc"><h3>${esc(k.t)}</h3><p>${esc(k.d)}</p>
+      <ul>${k.tips.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+      <pre>${esc(k.p)}</pre><button class="btn" data-copy="${i}">Copia prompt</button></div>`).join('') + `</div>`;
 }
 
-/* ---------- Motore: orologio, sync, countdown ---------- */
-function tick() {
-  const d = new Date();
-  $('#clock').textContent = d.toLocaleTimeString('it-IT', { hour:'2-digit', minute:'2-digit', second:'2-digit' });
-  $('#date').textContent = d.toLocaleDateString('it-IT', { weekday:'long', day:'numeric', month:'long', year:'numeric' });
-  $('#cd').textContent = countdown;
-  $('#prog').style.width = ((60 - countdown) / 60 * 100) + '%';
-  document.querySelectorAll('[data-ts]').forEach(el => {
-    const ts = Number(el.dataset.ts);
-    if (el.tagName === 'TIME') el.textContent = ago(ts);
-    else el.classList.toggle('new', Date.now() - ts < 15 * 60 * 1000);
-  });
-  if (countdown > 0) countdown--;
-  else if (!syncing) syncAll();
-}
+const render = () => { renderTabs(); tab === 'toolkit' ? renderToolkit() : renderNews(); };
 
+/* ===== Sync ===== */
 async function syncAll() {
-  if (syncing) return;
-  syncing = true;
-  $('#refresh').disabled = true;
-  const res = await Promise.all(CATS.map(c => fetchFeed(c).then(r => [c.id, r])));
-  feeds = Object.fromEntries(res);
-  syncing = false;
-  $('#refresh').disabled = false;
-  countdown = 60;
-  renderBanner();
-  renderCards();
-  renderTicker();
+  if (loading) return;
+  loading = true; $('#refresh').disabled = true; $('#refresh').textContent = 'Aggiorno…';
+  if (tab !== 'toolkit') renderNews();
+  await Promise.all(CATS.map(async c => {
+    const r = await fetchNewsWithFailover(c);
+    // se fallisce, conserva le ultime notizie reali già caricate
+    data[c.id] = r.error && data[c.id]?.items?.length ? { ...data[c.id], error:true } : r;
+  }));
+  loading = false; lastSync = new Date(); countdown = 60;
+  $('#refresh').disabled = false; $('#refresh').textContent = 'Aggiorna ora';
+  if (tab !== 'toolkit') renderNews();
 }
 
-/* ---------- Eventi ---------- */
-$('#nav').addEventListener('click', e => {
-  const b = e.target.closest('[data-f]');
-  if (!b) return;
-  filter = b.dataset.f;
-  renderNav();
-  renderCards();
-  $('#tk').style.display = filter === 'all' ? 'block' : 'none';
-});
+setInterval(() => {
+  $('#clock').textContent = new Date().toLocaleString('it-IT', { weekday:'long', day:'numeric', month:'long', hour:'2-digit', minute:'2-digit', second:'2-digit' });
+  if (!loading) { countdown--; if (countdown <= 0) syncAll(); }
+  $('#cd').textContent = loading ? '…' : countdown + 's';
+}, 1000);
 
-$('#tk').addEventListener('click', async e => {
-  const b = e.target.closest('[data-copy]');
-  if (!b) return;
-  const t = TOOLKIT[Number(b.dataset.copy)];
-  try { await navigator.clipboard.writeText(t.prompt); b.textContent = '✓ Copiato'; }
-  catch (err) { b.textContent = 'Copia non disponibile'; }
-  setTimeout(() => { b.textContent = 'Copia prompt'; }, 1500);
-});
-
+/* ===== Eventi ===== */
+$('#tabs').addEventListener('click', e => { const b = e.target.closest('[data-t]'); if (b) { tab = b.dataset.t; render(); window.scrollTo(0,0); } });
+$('#q').addEventListener('input', e => { query = e.target.value; renderNews(); });
 $('#refresh').addEventListener('click', syncAll);
+$('#main').addEventListener('click', async e => {
+  const b = e.target.closest('[data-copy]'); if (!b) return;
+  const txt = TOOLKIT[+b.dataset.copy].p;
+  let ok = false;
+  try { await navigator.clipboard.writeText(txt); ok = true; } catch(err) {
+    const ta = document.createElement('textarea'); ta.value = txt; document.body.appendChild(ta); ta.select();
+    try { ok = document.execCommand('copy'); } catch(e2) {} ta.remove();
+  }
+  b.textContent = ok ? '✓ Copiato' : 'Copia non riuscita'; setTimeout(() => b.textContent = 'Copia prompt', 1500);
+});
+const dlg = $('#dlg');
+$('#gear').addEventListener('click', () => { $('#key').value = store.get('gnewsKey'); dlg.showModal ? dlg.showModal() : dlg.setAttribute('open',''); });
+$('#kclose').addEventListener('click', () => dlg.close());
+$('#ksave').addEventListener('click', () => { store.set('gnewsKey', $('#key').value.trim()); dlg.close(); syncAll(); });
+$('#kdel').addEventListener('click', () => { store.set('gnewsKey', ''); $('#key').value = ''; dlg.close(); syncAll(); });
 
-/* ---------- Avvio ---------- */
-renderNav();
-renderToolkit();
-tick();
-setInterval(tick, 1000);
+/* ===== Avvio ===== */
+render();
 syncAll();
 </script>
 </body>
