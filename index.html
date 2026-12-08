@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Intel Desk · Live News</title>
+<meta name="description" content="Personal Live News & Intelligence Dashboard">
+<meta name="theme-color" content="#05070a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Intel">
+<link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22Intel%20Desk%22%2C%22short_name%22%3A%22Intel%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%2305070a%22%2C%22theme_color%22%3A%22%2305070a%22%7D">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+<script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+<style>
+  :root { color-scheme: dark; }
+  body { background:#05070a; color:#e5e7eb; font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif; margin:0; -webkit-font-smoothing: antialiased; }
+  .bento-card { background:#0b0f14; border:1px solid rgba(255,255,255,.08); border-radius:16px; padding:16px; min-width:0; transition: border-color .2s, transform .2s; }
+  .bento-card:hover { border-color: var(--accent, #334155); }
+  .ticker-track { display:flex; width:max-content; animation: tick 120s linear infinite; font-size:12px; }
+  .ticker-track:hover { animation-play-state: paused; }
+  @keyframes tick { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  .no-scrollbar::-webkit-scrollbar { display:none; }
+  .no-scrollbar { scrollbar-width: none; }
+</style>
+</head>
+<body>
+<div id="root"><p style="padding:24px;font-family:monospace;color:#94a3b8">Caricamento…</p></div>
+<noscript>Questa dashboard richiede JavaScript.</noscript>
+
+<script type="text/babel" data-presets="react">
+const { useState, useEffect, useMemo, useCallback } = React;
+
+/* ---------- Icone (stile Lucide, inline: nessuna dipendenza extra) ---------- */
+const P = {
+  refresh: 'M21 12a9 9 0 1 1-2.64-6.36L21 8M21 3v5h-5',
+  copy:    'M8 8h11v11H8zM5 16V5h11',
+  check:   'M20 6L9 17l-5-5',
+  radio:   'M4.9 19.1a10 10 0 0 1 0-14.2M19.1 4.9a10 10 0 0 1 0 14.2M8.5 16a5 5 0 0 1 0-8M15.5 8a5 5 0 0 1 0 8M12 12h.01',
+  activity:'M22 12h-4l-3 9L9 3l-3 9H2',
+  zap:     'M13 2L3 14h9l-1 8 10-12h-9z',
+  globe:   'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM2 12h20M12 2c3 3.5 3 16.5 0 20M12 2c-3 3.5-3 16.5 0 20',
+  newspaper:'M4 4h16v16H4zM8 8h8M8 12h8M8 16h5',
+  cpu:     'M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3M6 6h12v12H6z',
+};
+const Ic = ({ n, s = 16, c }) => (
+  <svg width={s} height={s} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"
+       strokeLinecap="round" strokeLinejoin="round" className={c}><path d={P[n]} /></svg>
+);
+
+/* ---------- Configurazione: 5 aree tematiche ---------- */
+const GN = q => `https://news.google.com/rss/search?q=${encodeURIComponent(q)}&hl=it&gl=IT&ceid=IT:it`;
+
+const CATS = [
+  { id:'parma', title:'Parma Calcio 1913', q:'Parma Calcio', color:'#facc15', icon:'activity',
+    demo:['Parma, focus su formazione e recuperi in vista del prossimo turno',
+          'Calciomercato: le trattative in corso per rinforzare la rosa',
+          'Conferenza stampa: le parole dell’allenatore alla vigilia'] },
+  { id:'rap', title:'Rap & Urban Italia', q:'Rap Italiano OR Hip Hop Italia', color:'#f472b6', icon:'zap',
+    demo:['Nuove uscite della settimana nel rap italiano',
+          'Classifica FIMI: i primi posti della settimana',
+          'Dissing tra artisti: il punto della situazione'] },
+  { id:'bank', title:'Banking & Crédit Agricole IT', q:'"Crédit Agricole Italia" OR banche Italia', color:'#38bdf8', icon:'globe',
+    demo:['BCE: attese sui prossimi movimenti dei tassi',
+          'Settore bancario italiano: operazioni di M&A in corso',
+          'Crédit Agricole Italia: aggiornamenti per clientela e servizi'] },
+  { id:'local', title:'Parma & Territorio', q:'Parma economia OR industria Parma', color:'#34d399', icon:'newspaper',
+    demo:['Food Valley: export e nuovi investimenti nel parmense',
+          'Industria locale: occupazione e prospettive del distretto',
+          'Cronaca economica: i temi del giorno in città'] },
+  { id:'ai', title:'AI Frontier', q:'Anthropic Claude OR Intelligenza Artificiale', color:'#a78bfa', icon:'cpu',
+    demo:['Nuove funzioni per agenti AI e strumenti per sviluppatori',
+          'Modelli linguistici: confronto tra le ultime release',
+          'Anthropic: aggiornamenti su Claude e sicurezza AI'] },
+];
+
+/* ---------- Claude Power-User Toolkit ---------- */
+const TOOLKIT = [
+  { id:'art', title:'Artifacts & Publishing',
+    desc:'Genera app e dashboard interattive e pubblicale con un link condivisibile.',
+    prompt:'Crea una dashboard interattiva in un singolo file HTML e pubblicala come artifact.' },
+  { id:'proj', title:'Projects & Knowledge Base',
+    desc:'Carica documenti di riferimento e imposta istruzioni personalizzate efficaci.',
+    prompt:'Rispondi solo sulla base dei documenti del progetto. Se un’informazione manca, dillo esplicitamente e cita la fonte.' },
+  { id:'mcp', title:'Claude Code & MCP',
+    desc:'Collega Claude a file locali, database, GitHub o Google Drive tramite Model Context Protocol.',
+    prompt:'Analizza la cartella del progetto e proponi un piano di refactoring in cinque passaggi, senza modificare nulla.' },
+  { id:'prompt', title:'Prompting avanzato',
+    desc:'Separa contesto, regole ed esempi con tag XML, chiedi un ragionamento passo passo e crea Skill riutilizzabili.',
+    prompt:'<context>…</context>\n<rules>…</rules>\n<examples>…</examples>\n<task>Ragiona passo passo, poi dai la risposta finale in forma sintetica.</task>' },
+];
+
+/* ---------- Utility ---------- */
+async function fetchJSON(url, ms = 8000) {
+  const ctl = new AbortController();
+  const timer = setTimeout(() => ctl.abort(), ms);
+  try {
+    const r = await fetch(url, { signal: ctl.signal });
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    return await r.json();
+  } finally { clearTimeout(timer); }
+}
+
+function parseRSS(xml) {
+  const doc = new DOMParser().parseFromString(xml, 'text/xml');
+  return [...doc.querySelectorAll('item')].slice(0, 12).map(it => ({
+    title: (it.querySelector('title')?.textContent || '').replace(/\s-\s[^-]+$/, ''),
+    link: it.querySelector('link')?.textContent || '#',
+    source: it.querySelector('source')?.textContent || '',
+    date: Date.parse(it.querySelector('pubDate')?.textContent || '') || Date.now(),
+  })).filter(x => x.title);
+}
+
+// Proxy 1: rss2json · Proxy 2: allorigins · Fallback: dati demo dichiarati come DEMO
+async function fetchFeed(cat) {
+  const rss = GN(cat.q);
+  try {
+    const j = await fetchJSON(`https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(rss)}`);
+    if (j.status === 'ok' && j.items?.length) {
+      return { via: 'rss2json', items: j.items.slice(0, 12).map(i => ({
+        title: i.title, link: i.link, source: i.author || '',
+        date: Date.parse(i.pubDate.replace(' ', 'T') + 'Z') || Date.now(),
+      })) };
+    }
+  } catch (e) { /* passa al proxy successivo */ }
+  try {
+    const j = await fetchJSON(`https://api.allorigins.win/get?url=${encodeURIComponent(rss)}`);
+    const items = parseRSS(j.contents || '');
+    if (items.length) return { via: 'allorigins', items };
+  } catch (e) { /* fallback */ }
+  return { via: 'demo', items: cat.demo.map((t, i) => ({ title: t, link: '#', source: 'demo', date: Date.now() - i * 420000 })) };
+}
+
+function ago(ts, now) {
+  const s = Math.max(0, Math.floor((now - ts) / 1000));
+  if (s < 60) return `${s}s fa`;
+  const m = Math.floor(s / 60);
+  if (m < 60) return `${m}m fa`;
+  const h = Math.floor(m / 60);
+  if (h < 24) return `${h}h fa`;
+  return `${Math.floor(h / 24)}g fa`;
+}
+
+async function copyText(t) {
+  try { await navigator.clipboard.writeText(t); return true; } catch (e) { return false; }
+}
+
+/* ---------- Componenti ---------- */
+function Card({ cat, feed, now, span, full }) {
+  const items = feed?.items || [];
+  const badge = !feed ? '…' : feed.via === 'demo' ? 'DEMO' : 'LIVE';
+  return (
+    <section className={`bento-card ${span}`} style={{ '--accent': cat.color }}>
+      <header className="flex items-center justify-between gap-2 mb-1">
+        <div className="flex items-center gap-2 min-w-0">
+          <span style={{ color: cat.color }}><Ic n={cat.icon} s={16} /></span>
+          <h2 className="font-semibold text-sm tracking-wide uppercase truncate">{cat.title}</h2>
+        </div>
+        <span className={`text-[10px] px-2 py-0.5 rounded-full border whitespace-nowrap ${
+          badge === 'DEMO' ? 'border-amber-400/50 text-amber-300' : 'border-emerald-400/40 text-emerald-300'}`}>{badge}</span>
+      </header>
+      <p className="text-[11px] text-white/40 mb-3 truncate">Query: {cat.q}</p>
+      <ul className="space-y-2.5">
+        {items.slice(0, full ? 12 : 5).map((it, i) => {
+          const fresh = now - it.date < 15 * 60 * 1000;
+          return (
+            <li key={i} className="flex gap-2 items-start">
+              <span className={`mt-1.5 h-1.5 w-1.5 rounded-full shrink-0 ${fresh ? 'bg-emerald-400 animate-pulse' : 'bg-white/20'}`} />
+              <a href={it.link} target="_blank" rel="noreferrer"
+                 className="flex-1 text-[13px] leading-snug text-white/90 hover:text-[var(--accent)]"
+                 style={{ '--accent': cat.color }}>{it.title}</a>
+              <span className="text-[10px] text-white/40 whitespace-nowrap font-mono mt-0.5">{ago(it.date, now)}</span>
+            </li>
+          );
+        })}
+      </ul>
+      {!items.length && <p className="text-xs text-white/40">Caricamento…</p>}
+    </section>
+  );
+}
+
+function Toolkit({ copiedId, onCopy }) {
+  return (
+    <section className="mt-5">
+      <h2 className="text-xs tracking-[0.25em] text-white/50 uppercase mb-3">Claude Power-User Toolkit</h2>
+      <div className="grid gap-3 md:grid-cols-2">
+        {TOOLKIT.map(t => (
+          <div key={t.id} className="bento-card">
+            <h3 className="font-semibold text-sm mb-1">{t.title}</h3>
+            <p className="text-xs text-white/60 mb-3">{t.desc}</p>
+            <pre className="text-[11px] whitespace-pre-wrap bg-black/40 border border-white/10 rounded-lg p-2.5 font-mono text-emerald-200/90">{t.prompt}</pre>
+            <button onClick={() => onCopy(t)}
+              className="mt-2 flex items-center gap-1.5 rounded-full border border-white/15 px-3 py-1 text-[11px] hover:border-emerald-400">
+              <Ic n={copiedId === t.id ? 'check' : 'copy'} s={12} />
+              {copiedId === t.id ? 'Copiato' : 'Copia prompt'}
+            </button>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+/* ---------- App ---------- */
+function App() {
+  const [now, setNow] = useState(Date.now());
+  const [feeds, setFeeds] = useState({});
+  const [syncing, setSyncing] = useState(false);
+  const [countdown, setCountdown] = useState(60);
+  const [filter, setFilter] = useState('all');
+  const [copiedId, setCopiedId] = useState(null);
+
+  const syncAll = useCallback(async () => {
+    setSyncing(true);
+    const results = await Promise.all(CATS.map(c => fetchFeed(c).then(r => [c.id, { ...r, at: Date.now() }])));
+    setFeeds(Object.fromEntries(results));
+    setSyncing(false);
+    setCountdown(60);
+  }, []);
+
+  // Primo sync all'avvio
+  useEffect(() => { syncAll(); }, [syncAll]);
+
+  // Motore al secondo
+  useEffect(() => {
+    const t = setInterval(() => {
+      setNow(Date.now());
+      setCountdown(c => (c > 0 ? c - 1 : 0));
+    }, 1000);
+    return () => clearInterval(t);
+  }, []);
+
+  // Sync automatico ogni 60s
+  useEffect(() => { if (countdown === 0 && !syncing) syncAll(); }, [countdown, syncing, syncAll]);
+
+  const headlines = useMemo(() =>
+    CATS.flatMap(c => (feeds[c.id]?.items || []).slice(0, 4).map(i => ({ ...i, cat: c.title, color: c.color })))
+        .sort((a, b) => b.date - a.date),
+  [feeds]);
+
+  const d = new Date(now);
+  const hhmmss = d.toLocaleTimeString('it-IT', { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+  const dateStr = d.toLocaleDateString('it-IT', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+  const visible = filter === 'all' ? CATS : CATS.filter(c => c.id === filter);
+
+  const handleCopy = async t => {
+    const ok = await copyText(t.prompt);
+    setCopiedId(ok ? t.id : null);
+    setTimeout(() => setCopiedId(null), 1500);
+  };
+
+  const chip = (active) => `whitespace-nowrap rounded-full border px-3 py-1 text-[11px] font-medium transition ${
+    active ? 'border-white bg-white text-black' : 'border-white/15 text-white/70 hover:border-white/40'}`;
+
+  return (
+    <div className="min-h-screen">
+      <header className="sticky top-0 z-30 bg-[#05070a]/95 backdrop-blur border-b border-white/10">
+        <div className="flex items-center justify-between px-4 pt-3 pb-1 gap-3">
+          <div className="flex items-center gap-2">
+            <span className="text-emerald-400"><Ic n="radio" s={18} /></span>
+            <span className="font-bold tracking-[0.2em] text-sm">INTEL<span className="text-white/40">//DESK</span></span>
+          </div>
+          <div className="text-right">
+            <div className="font-mono text-lg tabular-nums leading-none">{hhmmss}</div>
+            <div className="hidden sm:block text-[10px] text-white/40 capitalize mt-1">{dateStr}</div>
+          </div>
+        </div>
+
+        <div className="flex items-center justify-between px-4 py-1.5 text-[11px] gap-2">
+          <span className="flex items-center gap-1.5 text-red-400 font-semibold">
+            <span className="h-1.5 w-1.5 rounded-full bg-red-500 animate-pulse" />LIVE STREAM
+          </span>
+          <span className="text-white/40 font-mono">prossimo sync {countdown}s</span>
+          <button onClick={syncAll} disabled={syncing}
+            className="flex items-center gap-1.5 rounded-full border border-white/15 px-3 py-1 hover:border-emerald-400 disabled:opacity-40">
+            <span className={syncing ? 'animate-spin' : ''}><Ic n="refresh" s={12} /></span>
+            Force refresh
+          </button>
+        </div>
+
+        <div className="h-0.5 bg-white/5">
+          <div className="h-full bg-emerald-400 transition-all duration-1000 ease-linear"
+               style={{ width: `${((60 - countdown) / 60) * 100}%` }} />
+        </div>
+
+        <div className="overflow-hidden border-t border-white/5 bg-[#0b0f14] py-1.5">
+          <div className="ticker-track">
+            {headlines.length === 0 && <span className="px-6 text-white/40">Caricamento notizie…</span>}
+            {[...headlines, ...headlines].map((h, i) => (
+              <a key={i} href={h.link} target="_blank" rel="noreferrer" className="px-6 whitespace-nowrap text-white/85">
+                <span className="font-semibold" style={{ color: h.color }}>● {h.cat.toUpperCase()}</span>{'  '}{h.title}
+              </a>
+            ))}
+          </div>
+        </div>
+
+        <nav className="flex gap-2 overflow-x-auto no-scrollbar px-4 py-2">
+          <button className={chip(filter === 'all')} onClick={() => setFilter('all')}>Tutte</button>
+          {CATS.map(c => (
+            <button key={c.id} className={chip(filter === c.id)} onClick={() => setFilter(c.id)}>{c.title}</button>
+          ))}
+        </nav>
+      </header>
+
+      <main className="p-3 md:p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))]">
+        <div className={`grid gap-3 ${filter === 'all' ? 'md:grid-cols-6' : 'grid-cols-1 max-w-3xl'}`}>
+          {visible.map((c, i) => (
+            <Card key={c.id} cat={c} feed={feeds[c.id]} now={now}
+                  full={filter !== 'all'}
+                  span={filter === 'all' ? (i < 2 ? 'md:col-span-3' : 'md:col-span-2') : ''} />
+          ))}
+        </div>
+
+        {filter === 'all' && <Toolkit copiedId={copiedId} onCopy={handleCopy} />}
+      </main>
+    </div>
+  );
+}
+
+ReactDOM.createRoot(document.getElementById('root')).render(<App />);
+</script>
+</body>
+</html>
