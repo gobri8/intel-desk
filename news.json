@@ -1,22 +1,129 @@
 {
- "updated": "2026-12-09T21:01:07.983Z",
+ "updated": "2026-12-09T21:30:57.472Z",
  "categories": {
   "calcio": {
    "name": "Calcio generale",
    "ok": [
+    "Google News",
     "TuttoMercatoWeb",
     "ANSA Sport",
     "Gazzetta dello Sport"
    ],
-   "failed": [
-    "Google News"
-   ],
+   "failed": [],
    "items": [
     {
-     "title": "Champions League: Dortmund-Inter 0-1 DIRETTA e FOTO",
+     "title": "Champions League: Dortmund-Inter 1-1 DIRETTA e FOTO",
      "source": "ANSA Sport",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/09/champions-league-dortmund-inter-in-campo-diretta-e-foto_7acb1e56-bcae-41a1-ac72-707bf151bc29.html",
-     "date": 1796849792000
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/09/champions-league-dortmund-inter-1-1-diretta-e-foto_7acb1e56-bcae-41a1-ac72-707bf151bc29.html",
+     "date": 1796851764000
+    },
+    {
+     "title": "Fabregas: \"Bene in Europa vuol dire male in Serie A? Piedi per terra”",
+     "source": "Corriere dello Sport",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSVZTMzhHYldBb291aVliUjZMeVR3bFlOOFlNeUg2R3RGY0Fyb2ZFZnNuS0NEMDRrRTBZTHhFOXlHd05NWEJCdVJ4NjJ4T2pNSGtocjhTbi1mNHNla3VCLXQxTmZVVDBlV2ZVUnUyeVhqRG9GUGFGUGdralVQajlJZm0zSmdJcklmODJoUXhsZDQ4aUl0UGdrUUdnZElSZ0J0RFVYVEEzbkxUeDlxdkI5S1N3MnhqTzctNFd0NzM1eVJGaWcwblJqYzA2Tzd3ZDdZcXROaVdlZERDQTZYQndVTm9nNTM?oc=5",
+     "date": 1796851632000
+    },
+    {
+     "title": "Sunderland, Le Bris: \"Il Milan è una società enorme. A San Siro possiamo essere competitivi\"",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/sunderland-bris-il-milan-societa-enorme-san-siro-possiamo-competitivi-2302117",
+     "date": 1796851320000
+    },
+    {
+     "title": "Empoli, contestazione dopo il ko con il Südtirol: Tonelli invita a sostenere il gruppo",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-b/empoli-contestazione-ko-sudtirol-tonelli-invita-sostenere-2302186",
+     "date": 1796851154000
+    },
+    {
+     "title": "Betis Como, Fabregas: 'Sono orgoglioso, abbiamo gestito bene un livello molto alto'. Video",
+     "source": "Sky Sport",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOFkzaGg0UEJiZ3VHSFh4dVRhYXY2Zzg3SG5idENvcGtqajI3d1d4bV9hVERlX2RBcTllZUFjMHlmMGRqdGtWek9HYjdBZUFuRWJsUGRHb1BPcUZTZ3Y5Q2JraV9qa0VVREotdWdUcXVqbHVEMTJhanJHV29OS1UxS3JhM3d2WXVHY05fcmtBWWJnM1JEYzY4?oc=5",
+     "date": 1796850977000
+    },
+    {
+     "title": "1ª Giornata And. (09/12/2026) – Main Phase Champions League – Pool B, Stagione 2026 – TABELLINO",
+     "source": "Lega Pallavolo Serie A",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTFNGMkpmQ1ZhUGQ3WWlTZFZyRmdpQVc0LW1ia01DSlA0Y1h4YjZNYjNNakhnMVZYWmlVektyWmhVNnMxRjZIVFpTYmctQUdBOWFHcVR1MWUwVVBTTGtSU25rbWJKQ00xUW9WMHdSU2ZLR2psNHZFVzFnNS1nWHN1aUU1RE9IUks1Zm1xbE1EMEFSajJrLWRJanM3aktFUW91TmdKT2NVYWRReS1YWjFBM2ZFUkxXbG9B?oc=5",
+     "date": 1796850905000
+    },
+    {
+     "title": "Atalanta, Sarri: \"La squadra ormai è un mese che sta facendo meglio. Ma possiamo crescere\"",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/atalanta-sarri-la-squadra-ormai-mese-meglio-possiamo-crescere-2302185",
+     "date": 1796850900000
+    },
+    {
+     "title": "Fabregas: \"Abbiamo dimostrato di potercela giocare con chiunque in Europa. Nico Paz leader\"",
+     "source": "Eurosport.it",
+     "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPNnlTMU9XVk5rNW1HRkh5Q0o4a1ZUa0FNS0RnbkcwZGFEVkQxNV8weWw0UFBHTmtPMjhwR3k3cmJ4TVJJTVdUbU03RV9kSUVFVzRhOFN1dEVRX0FoN3paaXlndVJVNS00aHJMSEdGV2xHUF9pbHY0Xzh3NFBRSVhwbVB4QldBNGFUeUVObGgxRTd5TzJLNVVSTE9FeUI0Y05GdklKNEIzaHdEZG5GOGM5aGJlT3FYRHRZUFdlTDRNWTB3dzRJZVYxZjFOYkpZNmZtbHA2aXVja2t1d1ZldmlSVS1ITExIeWJqeDlyM0dJVEVaYmczNVQ0TWRaZ3dCOTZXNm56SkhSVjJ3aVNXa0Y2WEpUekZGT1pINnU0YVZiNkgxa1E?oc=5",
+     "date": 1796850819000
+    },
+    {
+     "title": "Sinayoko sfida il PSG: \"Non siamo i fratelli minori, vogliamo dimostrarlo nel derby\"",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/calcio-estero/sinayoko-sfida-psg-non-fratelli-minori-vogliamo-dimostrarlo-derby-2302171",
+     "date": 1796850723000
+    },
+    {
+     "title": "Empoli-Sudtirol 0-2, le pagelle: super Mixtur stende i toscani, Shpendi e Seghetti in difficoltà",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-b/empoli-sudtirol-pagelle-2302145",
+     "date": 1796850600000
+    },
+    {
+     "title": "False fatturazioni, indagato anche l'Ad del Monza Baldissoni",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/false-fatturazioni-indagato-monza-baldisson-2302163",
+     "date": 1796850480000
+    },
+    {
+     "title": "Catanzaro-Virtus Entella 3-1, le pagelle: è tornato Iemmello! Bene Dorval",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-b/catanzaro-virtus-entella-3-1-pagelle-tornato-iemmello-dorval-2302180",
+     "date": 1796850360000
+    },
+    {
+     "title": "Arezzo-Cesena 2-1, le pagelle: Cerri mai pericoloso, prima gioia per Guidi",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-b/arezzo-cesena-2-1-pagelle-cerri-pericoloso-gioia-guidi-2302168",
+     "date": 1796850331000
+    },
+    {
+     "title": "Avellino, Nesta: “Partita che non andava persa. Martinelli fortissimo, ha tutta la mia fiducia”",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-b/avellino-nesta-partita-andava-persa-martinelli-fortissimo-fiducia-2302172",
+     "date": 1796850276000
+    },
+    {
+     "title": "Palermo-Cremonese 2-2, le pagelle: \"Johnsen magico, Licina imprendibile. Follia di Luperto",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-b/palermo-cremonese-2-2-pagelle-2302182",
+     "date": 1796850129000
+    },
+    {
+     "title": "Angelo Gregucci si racconta: \"Il calcio ti succhia e ti consuma. Ma ho ancora un sogno\"",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/parola-di-mister/gregucci-italia-campione-europa-zampino-adulti-voglio-formare-campioni-domani-2301772",
+     "date": 1796850120000
+    },
+    {
+     "title": "Perugia parte a razzo in Champions League: comoda vittoria contro Bucarest, Giannelli e Reggers sugli scudi",
+     "source": "OA Sport",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQU3lSejMyVzhzZ1ZnRlU1dmgtRExNdC1mSXZ1MVMxYTBVWG51ck5CZGVha0k3YnpBWEdMU1dWaUYwM0RSRmlhQVhXTVI5cmVSVmdwZmNQQTJ2WlFlRTd4N3EtaGIzbTVUQmZmLTBTSl9oNjZjQjQ4UGFzMndUenhtcy1rRFVzTV9TMWYzVXBFOWR2N19YZl9qTTBjaERPa0FUcnJpOTU0U2xBRHViWnlWb3FDd0dDUFFRbGdYdlJpSHVkanJnVXFkOVdLYkJCZkp3MkU00gHYAUFVX3lxTE5uUTB6bWpqS2Y4ZGNzdFRKVmJ5QVUwTkpyX3k3Y3l3Qk1zdXIzcmpkbURQYVlpX2xRM1FuSEp2UXVhSElmRUhhMzltaGlYTHVxSlFkcUUwMEZjWnh6aS1UZU9NUFh3aUFad3J2QURVdDVuNmJqYkU0aDY4TVJ0SDFkQkh5QXo1ZEhOZEE3R05fR3VLZUloSFZqbEVibzJHM0tOak1TWUJoeV9iQVZQR2x6NHRoZUM1b1FZZVRQcl9TcG9aZmVTVFY3NnRoWkJlX1ItRFY2aDlQLQ?oc=5",
+     "date": 1796850027000
+    },
+    {
+     "title": "Como, altro passo in Champions. Marotta parla di mercato: le top news delle 22",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/como-passo-champions-marotta-parla-mercato-top-news-22-2302164",
+     "date": 1796850027000
+    },
+    {
+     "title": "Serie B, niente fuga per il Palermo: 2-2 con la Cremonese. Vince ancora il Catanzaro",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-b/serie-b-fuga-palermo-2-2-cremonese-vince-catanzaro-2302181",
+     "date": 1796849873000
     },
     {
      "title": "Schmid spiega la scelta del Frosinone in estate: \"All'inizio in tanti non capivano...\"",
@@ -31,6 +138,12 @@
      "date": 1796849452000
     },
     {
+     "title": "Champions, i risultati al 45': Real avanti 4-2 contro l'Arsenal, il Porto regge ad Anfield",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/champions-risultati-45-real-4-2-arsenal-porto-regge-anfiedl-2302177",
+     "date": 1796849354000
+    },
+    {
      "title": "Inter in vantaggio a Dortmund: assist di tacco di Lautaro e gol di Dimarco. 0-1 al 44'",
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/serie-a/inter-vantaggio-dortmund-assist-tacco-lautaro-gol-dimarco-0-1-44-2302175",
@@ -41,6 +154,12 @@
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/serie-a/galliani-diffida-report-successo-spiega-programma-nota-2302173",
      "date": 1796849128000
+    },
+    {
+     "title": "Zielinski, infortunio oggi in Borussia Dortmund-Inter: news e condizioni",
+     "source": "Sky Sport",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSk1KVmtHbklIWU5ZNjVLU1JfRmlzYnpDUDZ3SUZQYTIzald0MkEydm1NenV1Nlc3V1pvb01tUWxTMW9MWU9OZ3VRQUJwRGh6aHRqbUU0OVltcU0wd0ZtRWR4T3NtX3dsdTdtNjFZd3ltU2RkWmNCTEV4ODVqZVZ0WEk1R19yMWFNQzFNa2oxV0tKbWplSlBWcnE4NXZWOGVxVmhBWnRiWDU?oc=5",
+     "date": 1796849107000
     },
     {
      "title": "Barcellona, il tridente è da record: Raphinha, Yamal e Fermin sono già a oltre 50 gol",
@@ -61,76 +180,76 @@
      "date": 1796848678000
     },
     {
-     "title": "Hellas Verona, Baroni: “Vittoria voluta, Mulattieri importante. Con il 4-2-3-1 più fluidità”",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-b/hellas-verona-baroni-vittoria-voluta-mulattieri-importante-4-2-3-1-fluidita-2302170",
-     "date": 1796848492000
+     "title": "Calciomercato Napoli, Lobotka torna a lavorare col gruppo: perché conta per la regia",
+     "source": "DiariodelWeb.it",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTkVnb2pjekowelloaFFlaUw0ajJYUWFFMVduWFlqa3gzbFp2S2VpUnMyZ3k0RWdfSjF0S2thWnh0aWJ1SklvMm9yZmdoTy05VDBzZzJfWXhSR3V3QWhWdTM5VXR3ckpSenhrc25lTHF0LWR1Z3VDX0EwWlVna2hCdHZLblA2WFlWTk9VTzZocl9OZkMxM3hJYWtnTEs1cEV2YlhjWQ?oc=5",
+     "date": 1796848170000
     },
     {
-     "title": "Real Betis, Pellegrini: \"Como grande squadra, non è così in alto per caso\"",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/real-betis-pellegrini-como-grande-squadra-alto-caso-2302165",
-     "date": 1796848264000
+     "title": "Infortunio Zielinski: cosa è successo contro il Borussia Dortmund",
+     "source": "DAZN",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb1ZUUWJRTDVjS3VYV1RGYVRTd3ZQNXdPQ1ZpdXR0bVZtQ2tBX1pGV1JWTkZ1QndCVGZUNnJOOEFVSXQxanZnVTNoeUM1U2Z0ZWw4VHJXdEpqVUZoZU54dXptZmE2Wi1WYmFQYnlHdnJqb3ZUVmNYTmVlbkFoOXpxVEZySnkwbGtNRUt4T0xVMS04c192aDlWOHRoN18tSzh0dXN0ckYxWlJ1ZDZQa2hFSzln?oc=5",
+     "date": 1796848132000
     },
     {
-     "title": "Como, Diao: \"Bellissimo tornare a Siviglia, non era facile ma potevamo vincere\"",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/como-diao-bellissimo-tornare-siviglia-vincere-2302148",
-     "date": 1796848210000
+     "title": "Calciomercato Atalanta, Sportiello a Riga misura le alternative in porta",
+     "source": "DiariodelWeb.it",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUm1RbDREam5Cd21neTF2NDFVZkwyME9YdThzY1NLclowX3pBWS1SNjlPTXdEdjQzVFJkQ2lxV2h2T004VGRYLUVhMzVPQkRrTnROb1NXY3dDRm9fRXB4ZWVfVkk3WVRobDhBNkVhSkZZNHZTbTI5VXAzb1d4V01IbERaS1RsOWVUamIzRHNIbjM2M0lZRVNlQkRhSmZKbXhk?oc=5",
+     "date": 1796847298000
     },
     {
-     "title": "Inter, primo cambio forzato per Chivu al 24': fuori Zielinski per un problema al piede",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/inter-cambio-forzato-chivu-24-zielinski-problema-piede-2302167",
-     "date": 1796848080000
+     "title": "Calciomercato Frosinone, Monterisi indica il test per la difesa: tenere il vantaggio",
+     "source": "DiariodelWeb.it",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMlVObU5qeEQtX09ad2xnSWxfdnBLSm1sNGo3TXJpanc1cDZlV1daV0t1NjZxcWZoc29neXIteVJxVEk3eUJYZ0ozb1FPVU1fakpReGlwNm14aE5EaDhBTk16N3R4aHFrczVzZ0hfWFplMHR3bVJtenhfSEF1VnFhT2UyTXU2UGM1VHlZWWswQkRQamx5ekJfTmxtemJ4ZTk3OUE?oc=5",
+     "date": 1796847058000
     },
     {
-     "title": "Betis, allarme Antony: problema muscolare contro il Como per l'attaccante brasiliano",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/calcio-estero/betis-allarme-antony-problema-muscolare-como-attaccante-brasiliano-2302150",
-     "date": 1796848060000
+     "title": "Calciomercato Como, Kempf a Siviglia cambia il test per la difesa",
+     "source": "DiariodelWeb.it",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdnN0VTRIcHd0V05iNTZVSE9sVXJ5czZtekF5VDFVaWcyeDgyVjdYcWNjcmpwV0Y2WlhPUU9ybF9oWi12WW9Ra2w3MERVY2thX2dnUld2bm9ORk9HYTZzWnIxc0hfYkpqc2pyX2dsYzVzVEdJTThtQ3ZfbWs0Uy00clJidDJnUEE3bFA0dlNRdkg1Q1k1WllZNi0tdw?oc=5",
+     "date": 1796847007000
     },
     {
-     "title": "Juventus, Spalletti: \"Da Elkann parole potenti. Sempre carino nel parlare di futuro\"",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/juventus-spalletti-da-elkann-parole-potenti-carino-parlare-futuro-2302161",
-     "date": 1796847830000
+     "title": "Calciomercato Bologna, Ferguson rinnova fino al 2029: che cosa cambia a gennaio",
+     "source": "DiariodelWeb.it",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb3h3WmctRjNLMHZsS0c1dVVOa0pPc1B5YVNlYkxQSDdxMUFhSko4WWozM0tlY1N3bEstRVlfX1c4dF9uUFJrSUlyM1JnSzVoNzZCWW44dFBGRnc0bk1SM3NIeVRTd2RJdl9za29GVGI2bFk3VzdGM3ZFSDRCZTdrc0tuam5GMXktSUVIYWtNMVhuV3dfVjJpbDNDNA?oc=5",
+     "date": 1796847007000
     },
     {
-     "title": "Como, Fabregas si mette a tre e la squadra risponde: il traguardo ora è davvero ad un passo",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/como-fabregas-mette-squadra-risponde-traguardo-davvero-passo-2302162",
-     "date": 1796847575000
+     "title": "Champions League, Real Betis-Como 0-0: highlights",
+     "source": "Sky TG24",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdkFGUVJaNS1KZkpOME1DUllvTUZDTjBPc2hYcnlHVU9rWkM1bmZtVzFoLVV2UlhxZmptZWNiT2Z2bnFDRWszRU50TnBsZmZaNVctUG9aVkRQZ2sxbVdoWWJkU1g0M2Y5RGFTUTZRLVBET3hkamlqLTdBRHR0N3BvcU0wVkNlSXl4R3F1WVMyek03UDVhMTJ6QnhZd2taMXM?oc=5",
+     "date": 1796846791000
     },
     {
-     "title": "Como, Fabregas: \"Orgoglioso della nostra prestazione, personalità incredibile\"",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/como-fabregas-2302147",
-     "date": 1796847302000
+     "title": "Champions League, Dortmund-Inter: segno \"2\" in pole a 2,45 su BetFlag",
+     "source": "Agipronews",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbHhsWWUwRGszTGZmQ0hxV1NkR1kyVDJkaXQtQ1BJVG5pU3BjcVpHWmZIdXFsU0ZFWHFjZmNUaGwxTVhKWXpqTmUtTGNTZDUtZEJvUFdfSGpqUGhUOFZpaW1UZzY1V1NweURtZEY4SXlWODNxQ3djelBCY0VfTjl6WXl6ZUpZd1JwcnhLaW5Da1Y4b092bnRtUUhHZVppLW95ZXc?oc=5",
+     "date": 1796846675000
     },
     {
-     "title": "Ludi ha ragione, gennaio ha rischi elevati. Ma il Como e Fabregas meritano un aiuto da parte del club",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/ludi-ragione-gennaio-rischi-elevati-como-fabregas-meritano-aiuto-club-2302135",
-     "date": 1796846903000
+     "title": "Real Betis-Como 0-0, le pagelle della partita di Champions League",
+     "source": "Sky Sport",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWTV3VmhiOGF5UHNkNmprNmNqdlY2bnBRUDhTT0NqU2prMmRHS1RodGhSNFlRdkJmNnplZklYZFF4UWltbGV2R2Nvdk1ueUdEM3hmSVdUNDNDaHhiUlcwaDRBaVR4UnJRZWlZZ3MzTkMwbExBb29PWVlwNXF1NW5tcFRJelhVUQ?oc=5",
+     "date": 1796846585000
     },
     {
-     "title": "Verona-Avellino 1-0, le pagelle: Mulattieri a segno, Perilli para, Martinelli regala la rete",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-b/verona-avellino-1-0-pagelle-mulattieri-segno-perilli-para-martinelli-regala-rete-2302156",
-     "date": 1796846633000
-    },
-    {
-     "title": "Inter, Marotta: \"A gennaio abbiamo poco da riparare. Rosa competitiva, siamo contenti\"",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/inter-marotta-a-gennaio-riparare-rosa-competitiva-contenti-2302099",
+     "title": "Diretta PSV - A. Madrid (0-1) Champions League 2026",
+     "source": "la Repubblica",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRXVvNmRSQXZKSEpGSzNGODNmZk8zOTJjVWxwX3B5Wng5QkdQUmQtbjkzTjFPQUxTb1pMaVp4TXRKb1RTQWFUOS1aaG5NbzVVR2xKRXdWNVN3ZVBYOFVwempPNkc0dG92Nm9LbHRleEItaDEwNnlxU2ZRa0ZoYUF2UGtZNGNUdVkzQ3JpLUhHVjQwVFpTQWlTclpJeDJ5WGs0?oc=5",
      "date": 1796846400000
     },
     {
-     "title": "Hellas Verona-Avellino termina 1-0: decide Mulattieri nel recupero del primo tempo",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-b/serie-b-verona-piega-avellino-decide-mulattieri-recupero-2302155",
-     "date": 1796846325000
+     "title": "Champions league: Como, pari senza reti contro il Betis - La classifica",
+     "source": "Gazzetta di Parma",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZVV4ZjhNNmlnNmx6RUw0OXM3cXUweWFaRzgxN3FrN3BsbFp6NWM4czQ5SFpXQmUwM3ZmRUxXSVowMjBESWc1Rm5NRkN6cTk5eW9YdlZ3Mm80alY3dURLVFRWejBRajJjNWp1MTFPTVJlX2JvUkg1Y092eWk2bnJmUy1zMXdHaUdWZ0N0Q0ZDN1V4bmJrRWI4czVPM1dyVEdRaXlaRUdlcXFRZ1pHdDYxcVNzZUU?oc=5",
+     "date": 1796846400000
+    },
+    {
+     "title": "VIDEO. Betis Siviglia Como 0-0: highlights",
+     "source": "Sky Sport",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPXzdpQjZzZTVNUl9obUloTU9FZnhNZkFjRThmWWd4bS1ocE41b2dyNkYxVXVXcFl5RjZ0ME1pZXJRdlRyZ2hpMnFhZTg0bzVsQ20xd3ZweWk3a2lnQlZPOTZ4cjhMRXg5S0laU1NDUEFkZm5nMHNpeFRsQVNCbC1FdGgzN2tnRnduQXpPVnJoVFJ6NWVzRzd3VFdveTlBbzg3VzJtSkdkT1VrcTlJ?oc=5",
+     "date": 1796846380000
     },
     {
      "title": "Champions: Marotta, 'a Dortmund gara difficile e classifica equilibrata'",
@@ -139,16 +258,52 @@
      "date": 1796846301000
     },
     {
-     "title": "Kvaratskhelia jr. nel mirino dei top club europei: il Bayern e le inglesi sul talento classe 2010",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/calcio-estero/kvaratskhelia-jr-mirino-top-club-europei-bayern-inglesi-talento-classe-2010-2302142",
-     "date": 1796846174000
+     "title": "Champions League, Betis-Como 0-0: Fabregas consolida il posto nella top-8",
+     "source": "Sportmediaset",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMWZ6bURpYTk2OHp4TTV1SzdGcnp1YVdDaU1STUtweURfd3RqakRFMXFQeWwzSHpVMk84Wkt0N1Vpa3FxNEhzVWQ5UkZiUlJNdkMzSll6NFlyRnd5VkoxTzdVRWo3cS1EdEwyOXB2dkdnWlBqZXlxY19zOGgyazVqRXotZ2FWY1BndVM1cGw1cVp1RVRYMnRlVDc0N1MxakVPVHE3NHpsUHYwWG9XYzZObmZVR2pKOFR5dlJ4RWhVTHFNYUtvQlRFTHZNYUFocWxjMkctVm1YUWRYMGkzMU4tREFLLV9jeHlqSGVZ0gF4QVVfeXFMTUtEQUU3SWZfSkxOMHFpb19Sejd5SEJTNmp2eF9xNTUxMmE2MVZGbHRnQXRENmhRTzhtN2FKdllIZ0xCdkl5QVpoLVZoenczTUtVelJvd1Z4TzVOZ0tJM1p4a1o4Z1ZkejFrOWk3eUtRR2NtbG11OVlh?oc=5",
+     "date": 1796846025000
     },
     {
-     "title": "Champions League, la classifica aggiornata: il Como resta quarto, ma il Liverpool può superarlo",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/champions-league-classifica-aggiornata-como-resta-quarto-liverpool-superarlo-2302153",
+     "title": "Betis-Como 0-0, un punto in Champions League: i biancoblù resistono a Siviglia e restano in corsa per gli ottavi",
+     "source": "QuiComo",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdUp6aDFXZkpMRkplRGZjV05BVnY0M210eE1JNTBOWC0xQWN4Rk1YMmZLUTNNcWFRWS1WQWxNekI2Ny1sb2ZxVTNUVVRIUjNSM0Q3UENlRkRXeUFSNG1FSWd2NzY2dVVHX0NvRVVoLU1zdkdpaC1WR0FOb2lLbndpX0w5MDZPSGVlVUdVLWhVSzdsX2ZBV0FfV3BB?oc=5",
      "date": 1796845980000
+    },
+    {
+     "title": "Il sogno europeo del Como continua: 13 punti in Champions League dopo il pareggio a Siviglia",
+     "source": "comocity.it",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ2VpTTRseUo5akRMbzB0X3gwSkwzV0tldEpDQ04zUUVvMHR6NkIxb2N0RS01MzVJaEY2cmpEUXBQTmdvckV5a3pFc3FXUGhjTFBNWkNvTE5keUFWaVMzZnBIZnBpSTF2WHp3dTQ1c05DbUY1d2lnZnAwN0VvYVd2OEMtZDU0X3FSb29wbk1B?oc=5",
+     "date": 1796845790000
+    },
+    {
+     "title": "VIDEO. Betis-Como, la 'Peluchada' dei tifosi: cos'è e il motivo benefico",
+     "source": "Sky Sport",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQUJlQm5hX3JxM01ELWVnUXJ4NkhTdV8zX01RdVg5M2RlaWlSRXc5UVRjMHJMN3FCbjczY0RjYzl0bzBEM0ctSmpRMWtJZ3hVbVJZdVl4eUNyZ01xWUxIcUVIR25tbXlidk5zV09ET2JWQ2ZJNGtNc1hqdjJ2ZlRtZU1RempobEtyLXJOM1YyNm4?oc=5",
+     "date": 1796845692000
+    },
+    {
+     "title": "Champions League, Real Betis-Como 0-0",
+     "source": "RaiNews",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeU52TEdoUjhwekRuMVRiYjJLZ1VaTzJZSkVoZ1FHYkRlSktMazFWSGhFOG84b2tibjNVc0JJaVdMcWtBUmxZZzFLMWtTcE5NLTFkN1dKSTliQWdvMmF3T3JtQ3hCSWdjbXducVNERWo4UGNLNlRkRHRocXBaWGhCemwwLXRrcWp1d1BUVER6d1hOWlVWYzlfMk5Iem9DVzZxZjdkRjlhbWh4SzBTeEhRSlJNanZkLXItY1QwZ9IBwgFBVV95cUxQb3M5MTdBWkh1LUE0eTktTXNkNTE5QmJxOFF4OS10aElZN1pqaEE5Uk9zTW04REtNaFpaamJHVE9QSHJiaW5KUzNDd2FZeUNzWG5kWWNjMS1KZEEyNlpuV2FtU2ZndEo2dVZfdkRBU3NWNU5RT3FIWnhtYzBwSEJyUU9fOHVPcFpnWnZzbGRvUGJUTVgxTGF5MXM4bWMyRFVYSkNva0dnQmdzUjUwdFJLSmhRVHVaS2RxMVB2VkRmbVJBZw?oc=5",
+     "date": 1796845689000
+    },
+    {
+     "title": "Betis, il classico \"lancio dei peluche\" contro il Como",
+     "source": "Sky Sport",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeW1TbDlfTDVhbUtsdWZRRFZFbXRxZER4STZMUGpOR1Zzd3FtQS1nbEJqM2JYSVh3TmlaSkl2WGc1NmMtYmRxVU8tSVZlckJjQ0JqVTVTdE5RZUx2a2o2eHJpbnJyTWpTV3Z0RFFUbFpMbkE1MlFUbW5iUm5RWmhmX0xha01iaXJQWUxSMmozanhncEJidlEzbmJjV25HNTBNS1VwVlFwZ0NuUjhFUDQ3dVJsV1YxWmJhX2c?oc=5",
+     "date": 1796845596000
+    },
+    {
+     "title": "Como salvato dai pali: 0-0 col Betis, è il primo pareggio",
+     "source": "Eurosport.it",
+     "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOem53bWJGS0JCZ2ZUNlFNMk4wUnhXNW4zbTl4YUhfMzR2VVF4OGpEaGxoN1MtMkpCWWVNdHVod1o1NTB0MjM2X2NKR1pYbmJrNVFXbmRMYWx5Z09ySXZxYU1HN3NBRnI3alV0T1o4Ym9CaEpVaVA5OGNvRTRzV2o5SElpUnNqNk9PcU44c0dDRW1DNF9JNmFlU1lQMm9neENEaWVnQV9qSldPaGdhN19mX052WHYySzJIRGpXRmtoRHZ0bVY1X0Q2MXZWVmNlMHhqa0pxeEZjU0dyTGF5b25LRVhheG5IbVphNkkzUV82YWs4OUVJcnE5anE5bW1idXFERnI5X29DdmdRRGlUdGY5dlE2d1V4d0J1NUtPVkF3?oc=5",
+     "date": 1796845499000
+    },
+    {
+     "title": "Slovan Bratislava-Shakhtar Donetsk 0-3: gol e highlights",
+     "source": "Sky Sport",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQ2hIbXBZQmgwSUdmUFBOWWVSbkREcGUtUm05MEVsUTEweGNRc2NFbktBTUpoZG5ZX2lkRjdLUGVtLWZjZzR5WmNQV2ZCVzhrWkpBcFQwWnlXanJaeWc1M0RFSEhIMjZ4N210MVJyQTlFeDRrcjNGZkpnX2VyZ1V2YkxtRExPMVhWZ0VkaUFwUmROam53Snc0UVJXOHhfS0x2SVlCeHZlbTkwUmwySmUwV2dOWUZrMXBibXpRSFl4Q2U0Ulo2TmEzbA?oc=5",
+     "date": 1796845474000
     },
     {
      "title": "Champions: tre pali salvano il Como, è 0-0 in casa del Betis",
@@ -157,82 +312,64 @@
      "date": 1796845318000
     },
     {
-     "title": "Serie A: Genoa, Ostigard in miglioramento ma tornerà nel 2027",
-     "source": "ANSA Sport",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/09/serie-a-genoa-ostigard-in-miglioramento-ma-tornera-nel-2027_1237b91e-00d6-40bd-96d1-54bdd9586665.html",
-     "date": 1796842857000
+     "title": "Betis-Como 0-0 in Champions League: gli spagnoli colpiscono tre legni, Fabregas ancora senza reti",
+     "source": "Corriere della Sera",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQ0RfNlgxX2hsUWE2U2J2WGRLeGFOdDROY3pRWE8xSDAzaDNCbjJfNFRMZ29iVjdmMXVxY0ZfclpYOGl2T1BjUXpkWENEVlU2YzZxWkMyVV9FMXVHWHY1WmdQMmNkeXFUQjFuS0RmN0ZhbmpDNnNmWGsyQlI4WE9jcVp0bmdDUmZMekVQUnBjS1NDUWNqUlJyc1AxOWtYSE1BNHVFLTg4RldnQkV4cU5ER1ZUeDV2WWVCY1AzRGpBbTBGSVl0N29ISTR6QWfSAdIBQVVfeXFMTzNmd0J1aDh5UVZ3SVhLMDk3WHlVS2FwT3U2SnpBTFhDeEJFRkdkdXJGb0d0My0zbzhKMU1ha01YMXlHdWpDcndnQTZDUkNIV2hKV1lpellFaXhhYXVkNFJZRVE0TDNlOWhFcFo2RDdjRmVNWEFCZFZ3UmlUcUNGXzdqMFBIRWhKM2ZIWTlNcWxaQlJjNUxSemtVQm1hSmhYVnJDTUVJaEJhTGY3VW5EQ202dm1qNTVCdFdQOENNTUFramswNW0zb0RrTl8tT3FPOEJB?oc=5",
+     "date": 1796845266000
     },
     {
-     "title": "Calcio: Palmer e Rogers cacciati da un hotel dopo aver tentato di entrare con 12 donne",
-     "source": "ANSA Sport",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/09/calcio-palmer-e-rogers-cacciati-da-un-hotel-dopo-aver-tentato-di-entrare-con_10b0fb91-b8ed-41b1-b374-fe7f61bd37e4.html",
-     "date": 1796836607000
+     "title": "Calciomercato Lazio, il derby senza Dele-Bashiru misura le alternative in mediana",
+     "source": "DiariodelWeb.it",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbk9ENVJleGRxMDNJb2hRMERQVFRLY2dHSUVWQ3dqcjFwWEVTZi1maGZDbndJQmwtQk9kLTFoN1kweXFpNFo0VXEwYXhJSkVnSVZRRE1Sc2VmLXRIN3c4Z3JJYndNRHVScVNTSXMxNjF4WXN5VTU0Wi10VndWdG5wckM5b1dNeUh4WUhrNW5IeHRCMC1kbkNJYmxzLV9nYUk?oc=5",
+     "date": 1796844761000
     },
     {
-     "title": "Eriksen spegne il defibrillatore: 'Basta, smetto con il calcio'",
-     "source": "ANSA Sport",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/09/il-danese-ex-inter-christian-eriksen-annuncia-il-ritiro_dadda303-3a59-4442-b8b3-749fc620adb3.html",
-     "date": 1796836387000
+     "title": "Guarda l'arrivo del Dortmund",
+     "source": "UEFA.com",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZUVfMFZqOHhhSkNfNjhyb0k3SXp0TmZrR19jWmlKZ1Iwb0RZN3FWTF9BX01XWHk4LUNBU09XcG82Q3h5UGI0YTNMZ216WHBiaDhNN2o2SGhiWHB4OGp6aEdGTTFjS1gxR0l0WGtmVnhTN1BDMl9SQUZ0MWpDMW9wNUgzcUVkWWRkTC1wTF9zV19PU0paajBrV2V4Ylp3VFM2cklGSG5pQkZIdnNjZTZ1bWlB?oc=5",
+     "date": 1796844426000
     },
     {
-     "title": "Calcio: Cagliari in ritiro in vista della gara di sabato col Venezia",
-     "source": "ANSA Sport",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/09/calcio-cagliari-in-ritiro-in-vista-della-gara-di-sabato-col-venezia_405c8f65-5393-40ca-ba99-56eaacd70cb3.html",
-     "date": 1796825665000
+     "title": "Calciomercato Roma, Hermoso premiato dalla UEFA: cosa sappiamo del rinnovo",
+     "source": "DiariodelWeb.it",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUW12dlhNb0ZXb000NGpQdnVLU09mWjZtemw5UGlxbUxzMEdPZDZJd3dVVWhsVlozZTNOdkJwanJSM0NleUFGem1fZ1lPcnBfX05ldnVTbV9ab1dSLUxJb2h5d1Mwc0Y5UlRCdW1pS1kzM0lhNkRIWEFLX1BvSE5CRzI0ZDlhWXVrX3RYM1BtTFVLOGRYaG4tcVJPcw?oc=5",
+     "date": 1796843925000
     },
     {
-     "title": "Champions League: clamoroso a Monaco, il Bayern sconfitto 5-3 dallo Slavia Praga",
-     "source": "ANSA Sport",
-     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/09/champions-clamoroso-a-monaco-il-bayern-sconfitto-5-3-dallo-slavia-praga_1cc43901-9066-44c3-9759-a7343e9b63e5.html",
-     "date": 1796823997000
+     "title": "Calciomercato Inter, Bisseck a sinistra: cosa dice la scelta di Dortmund",
+     "source": "DiariodelWeb.it",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTmg0N0NVN2c1VDNibWlyY3hUcmktRnVmRDBVSjhCeEtCbU5FUlRKcnMyWnh4WTM0MWNZV3VrRzc0aU1hbWVVWDJiSHUwTGNZRk1Ob3VtcWdHUkItREg4NW00Qk5yLW9ON2psSkxXRmZsQjRCTFExNHNoSUpqQlhPdVVCZ25kUktmV3I5MXl3NEozM0F2S0loWTVkV0l1QQ?oc=5",
+     "date": 1796843925000
     },
     {
-     "title": "Champions League: il Napoli vince e si rilancia in Europa",
-     "source": "ANSA Sport",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/09/champions-il-napoli-vince-e-si-rilancia-in-europa-la-roma-non-va-oltre-lo-0-0-e-play-off_135dcf38-ce4b-4dc3-86bc-500d77aa04a5.html",
-     "date": 1796823967000
+     "title": "Champions League, Betis Siviglia-Como 0-0 – Diretta",
+     "source": "Touchpoint News",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWjN2LWFFY1lvS1BVZ2ZZVFNuVV9uRzBoV055aDVxZl93UmNzQUwzYm41QlNYeHhvVEI3LXpDYndqMkVTcWE3LUJYd1BWc0E2ZXctNlhzcG9EOEx3eGhGSzg2NHNPdUQ2TmthMDUxVVNJS0FISTA3WlgxUkJSZ1dvN3gxaWpHNXlhVTViTnhuZFRCdw?oc=5",
+     "date": 1796843859000
     },
     {
-     "title": "Champions League: Roma fermata dallo Sporting, 0-0 e fuori dalla zona playoff",
-     "source": "ANSA Sport",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/08/roma-fermata-dallo-sporting-0-0-e-fuori-dalla-zona-playoff_4d310009-b4c1-4ba3-9f3b-a5b6100c8d35.html",
-     "date": 1796823942000
+     "title": "VIDEO. Ettore Messina inizia la sua avventura a Sky Sport",
+     "source": "Sky Sport",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTU9XWjFnM3prbzlrUnBrcGZTT09OWmRkanZYUE5ZV2p3d0lTd1VxRjFrNGRYTDNKSDVtRm03M1hVc3ljeGtTbUw0bXRRdFNLazR5bl8wUVB2UWlncjdfNVluOGtBcnFVbmJ1TzdsMGlNdVlwYW1NaFBpT0I2TlduSGZMY29HTjhFUUFjYk9QVW5UZHFZVm93aEtR?oc=5",
+     "date": 1796843746000
     },
     {
-     "title": "Serie A: giudice, due turni a Fabbian e Mendy, Dele-Bashiru salta il derby di Roma",
-     "source": "ANSA Sport",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/09/serie-a-giudice-due-turni-a-fabbian-e-mendy-dele-bashiru-salta-il-derby_dc2c9fb9-9241-4421-b108-12980f913b76.html",
-     "date": 1796823205000
+     "title": "Calciomercato Juventus, senza Cabal a sinistra non basta contare gli esterni",
+     "source": "DiariodelWeb.it",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS1ByUWZDOF9wOGRrZHYtcHVnbkNfWDBWTmNBLU8wQ0RQcGZMRXpWaWU5eEFqTTFsVmJPWnBtUjNjS0RURWNKTVR1SmxFaW5hdThxYmZabnFmYjY0aGUyczhWU0pFN2swYU5nUXhYeDl5NUdQZ3psQzFmNVltM3dQcVJ0U3BreHA0X1kzbEpFV1Z1TGZiLUpxanFCTEc?oc=5",
+     "date": 1796843219000
     },
     {
-     "title": "Calcio:Frosinone; Monterisi 'partita con Inter va sfruttata come uno step di crescita'",
-     "source": "ANSA Sport",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/09/calciofrosinone-monterisi-partita-con-inter-va-sfruttata-come-uno-step-di-crescita_2205ed6d-c819-44a0-bc9e-6c3ddf12cf83.html",
-     "date": 1796819752000
+     "title": "Calciomercato Milan, De Winter e Diawara: il test in difesa prima di gennaio",
+     "source": "DiariodelWeb.it",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNERTcG5pMENQaXBhcVNLbzlOZmIzOWlRRnY1QlNDMnRDcm5QU2RaWnBsSFNfcEJXTkxfeW1tRGtxQjJGVHFqd0o5bWRXS2xaZkVKQUxZR2xXV1hWdVprTjVYZVVRTG9VRllLTVR1aXJjSnFsRDdKM3pRVkVWX0ZiWUNfQ2Fsc3BjZGJkdTFYZmZpYTlwcHRlbjFyc1I?oc=5",
+     "date": 1796843219000
     },
     {
-     "title": "Champions: Allegri, 'Futuro? Stamattina c'era il sole, spero domani non sia nuvoloso'",
-     "source": "ANSA Sport",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/08/champions-allegri-futuro-stamattina-cera-il-sole-spero-domani-non-sia_08a85b38-5173-4b1d-a617-8453d9b96625.html",
-     "date": 1796769833000
-    },
-    {
-     "title": "Champions: Allegri, 'Hojlund? Ogni tanto un po' di casino ci vuole'",
-     "source": "ANSA Sport",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/08/champions-allegri-hojlund-ogni-tanto-un-po-di-casino-ci-vuole_661e9d1a-4d2a-4e93-8ae5-d4f42af49d8e.html",
-     "date": 1796769532000
-    },
-    {
-     "title": "Champions: Gasperini, 'meglio nella ripresa, fare di più non era facile'",
-     "source": "ANSA Sport",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/08/champions-gasperini-meglio-nella-ripresa-fare-di-piu-non-era-facile_0c9fe776-58dc-4ee4-ae98-efac6c50d013.html",
-     "date": 1796768942000
-    },
-    {
-     "title": "Champions: il Napoli batte 2-1 il Bruges, Roma e Sporting fanno 0-0",
-     "source": "ANSA Sport",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/08/champions-il-napoli-batte-2-1-il-bruges-roma-e-sporting-fanno-0-0_0f051b04-9f17-4645-a56d-38c52722f201.html",
-     "date": 1796767031000
+     "title": "Arsenal - R. Madrid (0-0) Champions League 2026",
+     "source": "la Repubblica",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObTMtd1M3OTBJUWpha3gzQURHVGhraUNrZndnSFhicVgwcHJLa0U1N1dNblp0OWR5Ung0ZENoY0IzV25tSFYxSXRtM1phdkpkcnZibkt5NktEaTdNcEF0VUJZMWg2UlBheE5Eczc3NUVDZHhXQ3N4NFF5TXpqREVES1BoUVF4amdNVkJBOV9UR2V0VHJEa3U2a3IxazJoemlQMm5KUjVR?oc=5",
+     "date": 1796843202000
     }
    ]
   },
@@ -248,6 +385,12 @@
     "ANSA Sport"
    ],
    "items": [
+    {
+     "title": "Oliveira esalta Pellegrino: “Ha l’atteggiamento giusto”. Ora la sfida da ex col Parma",
+     "source": "ParmaLive",
+     "link": "https://www.parmalive.com/news/oliveira-esalta-pellegrino-ha-l-atteggiamento-giusto-sfida-parma-257564",
+     "date": 1796850300000
+    },
     {
      "title": "Storie di ex",
      "source": "Gilardino cerca di risollevarsi contro la sua Fiorentina: 157 presenze e 63 gol in viola",
@@ -361,12 +504,6 @@
      "source": "ParmaLive",
      "link": "https://www.parmalive.com/news/flachi-la-fiorentina-mostrato-carattere-cagliari-gioca-vince-parma-calcio-serie-a-257550",
      "date": 1796819400000
-    },
-    {
-     "title": "Giudice sportivo, stangata a Fabbian: due giornate e 10mila euro di multa, tornerà nel 2027",
-     "source": "ParmaLive",
-     "link": "https://www.parmalive.com/primo-piano/giudice-sportivo-stangata-fabbian-giornate-10mila-euro-multa-tornera-2027-257576",
-     "date": 1796817720000
     },
     {
      "title": "Scartati dal Parma, eroi a Venezia: Adorante e Hainaut affondano i crociati",
@@ -979,13 +1116,20 @@
   "citta": {
    "name": "Parma & Industria",
    "ok": [
-    "Google News",
     "ParmaToday",
     "ParmaLive",
     "ANSA Emilia-Romagna"
    ],
-   "failed": [],
+   "failed": [
+    "Google News"
+   ],
    "items": [
+    {
+     "title": "Oliveira esalta Pellegrino: “Ha l’atteggiamento giusto”. Ora la sfida da ex col Parma",
+     "source": "ParmaLive",
+     "link": "https://www.parmalive.com/news/oliveira-esalta-pellegrino-ha-l-atteggiamento-giusto-sfida-parma-257564",
+     "date": 1796850300000
+    },
     {
      "title": "Storie di ex",
      "source": "Gilardino cerca di risollevarsi contro la sua Fiorentina: 157 presenze e 63 gol in viola",
@@ -1143,12 +1287,6 @@
      "date": 1796827202000
     },
     {
-     "title": "Garlasco, Il tenente colonnello Alberto Marino trasferito dal Ris di Parma",
-     "source": "Ore12",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMUZVeGZfeFd1RmZhYTVuY2VUbUdzalREbWhFNDFUa0FKaXpNUDlIdE5yQ0M5S0ZiSEQxWC1mVHVISHVoMzJaNG9ybGwzdndPbG5wVHRkaDlPUThhZTlHOHZNSjVpck41Mk1KV2xEZVdCXzVrTE44Z3o5VFUzVDk1WktXUWdnVHdPb0Q3MHFQUHU2YXd4d1FtYVFUSGE?oc=5",
-     "date": 1796827193000
-    },
-    {
      "title": "Crisi filiera del vetro. Incontro alla Bormioli con Bonaccini: \"Vale 9 miliardi di euro, caro energia e concorrenza extraeuropea la mettono a rischio\"",
      "source": "ParmaToday",
      "link": "https://www.parmatoday.it/attualita/Bormioli-Incontro-Bonaccini.html",
@@ -1165,18 +1303,6 @@
      "source": "ParmaToday",
      "link": "https://www.parmatoday.it/attualita/Lino-Guanciale-Teatro-Due-Belve.html",
      "date": 1796825425000
-    },
-    {
-     "title": "Top Imprese: l'economia di Parma raccontata dai protagonisti. Al Regio tavole rotonde e ospiti di prestigio - Video",
-     "source": "Gazzetta di Parma",
-     "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOVk8xSS1VbWs4Y09CQ0hiSzEtUld4MHowRDNBZFpkdHV5WGR2SVA4YUZ0Ui0wT1h3YkQ3STdNdmRvVjd3S2xlZmpLUDdoc3ltU3N3RDgtaDFBcUw4cEJYRnNqRDg2OXF5OWxXRHR2Sk5RVDVKQlFJZDdYaXpoUXVNa1Z1ZXZTdS13NDlqaXN4MDllcVdFRGh0OFdrNUxNZ3RBUlhTWDB2cXMzc2swbFJ5eXRBRTZEeTRCUzh1cFV5VUt6RHF2WWxjdzN5MUVKWDFJNXg2TFJqUllXandJTGc3RWxBVGZya2N5cGdpMkJUTTltck9QbU9Cb2ZGVVhFMVp5eFBZX1Z0VlRwOHRrRDhQNDJB?oc=5",
-     "date": 1796825415000
-    },
-    {
-     "title": "Top Imprese: l'economia di Parma raccontata dai protagoniti. Al Regio tavole rotonde e ospiti di prestigio",
-     "source": "Gazzetta di Parma",
-     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQcl9uRUotczcwOWtKb1VQeXROUmJFZFZxSUpDSVBOVFZaYWF1M1lLU0NVdjNwNlc5MWVYVXE5RDNPbG9zaDh4RzRjRHgzbFJ1MVIzczF4QndrZE1PNHV4Q0I5c0drZlhjSk1xZkdoTjAtUm1zRjZiZ0VKMGtPeExXV1ZadGJwTWxZNzE2cHFqMm5weXA4QXlIbXpRSUNFNTlhLTNzeldsT3k5Zm5JWmVvbmhHOGR2VDZmWFNZdEoxaEVGSUZiaW82amhvMGVLUkpWNlZVVXdhbkxwWjk3c25vWWNXVjczOUxhcDhjamZQVVlBRU5WMjJ5Rm81SWs?oc=5",
-     "date": 1796825400000
     },
     {
      "title": "Strada Garibaldi, tra tante saracinesche abbassate una si alza: sabato inaugura una nuova fioreria",
@@ -1251,12 +1377,6 @@
      "date": 1796819115000
     },
     {
-     "title": "Giudice sportivo, stangata a Fabbian: due giornate e 10mila euro di multa, tornerà nel 2027",
-     "source": "ParmaLive",
-     "link": "https://www.parmalive.com/primo-piano/giudice-sportivo-stangata-fabbian-giornate-10mila-euro-multa-tornera-2027-257576",
-     "date": 1796817720000
-    },
-    {
      "title": "La prevenzione come responsabilità comune, all’Università di Parma il dialogo tra le Scuole di specializzazione di area sanitaria",
      "source": "ParmaToday",
      "link": "https://www.parmatoday.it/attualita/la-prevenzione-come-responsabilita-comune-all-universita-di-parma-il-dialogo-tra-le-scuole-di-specializzazione-di-area-sanitaria.html",
@@ -1275,40 +1395,16 @@
      "date": 1796813538000
     },
     {
-     "title": "A Parma contributi fino a 10.000 euro per le imprese di giovani e donne",
-     "source": "24Emilia",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNjJ3QzhWR3k0RUhWMEZ4eWFTYWRXeTZmYjNQV09sdVNNNzVCUk9CbHBzOTNaVUYtR2pZb25SNHNrVWVLMlgySFBGTVUzU2ZTdDNJU1lxZnlNeG5HT2NuczdoR3p6ek1RZ3U1dVdvVk5RemlISHE0ZkJrOHo0amJtWnVqbmFwY1k?oc=5",
-     "date": 1796802190000
-    },
-    {
      "title": "Figlio accoltella il padre, 66enne grave in ospedale a Parma",
      "source": "ANSA Emilia-Romagna",
      "link": "https://www.ansa.it/emiliaromagna/notizie/2026/12/08/figlio-accoltella-il-padre-66enne-grave-in-ospedale-a-parma_8cf38c45-5fd1-4281-a46d-72c37ebe4870.html",
      "date": 1796753597000
     },
     {
-     "title": "Garlasco, bufera sul Ris di Parma: Alberto Marino trasferito a Bologna",
-     "source": "BolognaToday",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZS14NmF0RnNFWmpza0dvTjBoQ3lfa0ZhX19MaW1HalVMWnFYRE5TTGdXTXlvbWdRWHBVdXJnRjNKdHNCd2NiYjRtaWY5VF9DZncwdVlRZno5UjBYc20wWW9udWdEMFYzTWF6NDFZMHRwWmdrSGxoWWdDZWhaVTgwNWlISWNvZ25aS3FEdUJtOHlXaXBQSVJLTnM2c0o?oc=5",
-     "date": 1796742592000
-    },
-    {
      "title": "A Parma somministrata terapia genica per l'emofilia B, prima volta in E-R",
      "source": "ANSA Emilia-Romagna",
      "link": "https://www.ansa.it/emiliaromagna/notizie/2026/12/08/a-parma-somministrata-terapia-genica-per-lemofilia-b-prima-volta-in-e-r_2fe5fbcc-32e6-4ae7-8155-ca6754c4d38e.html",
      "date": 1796730441000
-    },
-    {
-     "title": "Serie A. Milan-Parma 1-0, la sintesi della partita",
-     "source": "RaiNews",
-     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPT2t2TGs1LWYwcXlSOWN4MkU5a0pEeVNFRmhLX2tFVmd0SUdmV2VnYnBMeENEQzU0LWFKOFNoemVmWTBMNUE0c0tXTTZqaDE1YWdwcDhiQXU2QzJXd0Uyb1FXczNuRXFDcUozYmlkVWxLV2tpVXNtNzhwWEw0WFpfWWVSX1h5UG5uUThWelJlUFIydlZwNnRXYkxmQ2FURjFORnlYbDZhMDh3VFJzNG5sU3hjQTFUZjQ2WDY5LXRkZVlBRFJpQ1d5SzVGdk4xUnZhc3R5cDR4a0tCWjhEeGlqQk9xMlMzMTVFVTh5N014b1d1Q3V1M0M3ajNR0gH_AUFVX3lxTFA1UzliZzl2b0tSdlQtX1JURGotLUkyb0FZOWdWQXZpWmw2dVlpdDdsWktoenRNVkNoR1hId3R4aVlWRm0tYjR3VmFzWXJoNjB6NzBCcXRCQzJmaHJQcndqdWdqQjB5cmdGYmdZUXhZbV9HM0FFZUgyejgwX2otNUZpaEh6TW92b0ZtUm1penA0YTFTSnZUUTlMTjFObmdfNHloQzBsMnA2WnAwUElTSlFVNktYX1RFV2Z6OUlvTHNrUEJuZ1lFb1dySGw2SWtCdWJFTHpZbFRDOG9LMy12UkEyZUZuTnNoNTlGTmItRlUxVFFCMzU1VnRuRVBkNTd5Yw?oc=5",
-     "date": 1796596380000
-    },
-    {
-     "title": "Possibile trasferimento per il tenente colonnello del Ris di Parma Marino",
-     "source": "Gazzetta di Parma",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSGhTZnNjdFhGdkVUemtqSkphSlozdkdyQW0wdGJsbXE4Z2lBcFoxZ0Q3Zk9EdkJaZkF2QjhIZmx3N2ZIZi1OMTJRMTcteGk2aV9WWkxsZ1YwUWpMSm9HTE5uanAtTWFmMmhjYy1tMkh3OWlDYk9ieDdYeXpnSjcyLVQ1ZWw3RC1NVWw1aTlpdldMQlY0TXpHSnhsNEE0aEhnTkszMFhuRmhkU0NJb1NSRU9Bd2FqN2UzaVhwLVZNUHlsSWFEbWdhLV9PNG5GOTZ6OFE?oc=5",
-     "date": 1796559600000
     }
    ]
   },
@@ -1342,6 +1438,12 @@
      "source": "OpenAI",
      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
      "date": 1796832000000
+    },
+    {
+     "title": "How much water and electricity does AI use?",
+     "source": "OpenAI",
+     "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+     "date": 1796806800000
     },
     {
      "title": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
