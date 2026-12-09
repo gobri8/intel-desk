@@ -1,6 +1,10 @@
 name: Aggiorna notizie
 
 on:
+  push:
+    paths:
+      - '.github/workflows/news.yml'
+      - 'scripts/build-news.mjs'
   schedule:
     - cron: '*/30 * * * *'
   workflow_dispatch:
