@@ -7,7 +7,7 @@ const MAX_AGE_MS = 7 * 24 * 3600 * 1000;
 const GN = q => `https://news.google.com/rss/search?q=${encodeURIComponent(q)}&hl=it&gl=IT&ceid=IT:it`;
 
 const F = {
-  calcio: /parma.*(calcio|serie|gilardino|tardini|crociat|gol|partita|mercato|allenat|squadra|rosa)|(calcio|serie a|gilardino|tardini|crociat|mercato).*parma/i,
+  parma: /parma.*(calcio|serie|gilardino|tardini|crociat|gol|partita|mercato|allenat|squadra|rosa)|(calcio|serie a|gilardino|tardini|crociat|mercato).*parma/i,
   rap: /rap|trap|hip[ -]?hop|dissing|fimi|album|freestyle/i,
   banche: /cr[ée]dit agricole|banc[ahe]|bce|tass[oi]|spread|btp|mutu|covered bond|bankitalia|banca d'italia/i,
   citta: /parma/i,
@@ -15,9 +15,16 @@ const F = {
 };
 
 const CATS = [
-  { id: 'calcio', name: 'Parma Calcio', gq: '"Parma Calcio" OR "Parma" serie A', feeds: [
-    { name: 'Google News', url: GN('"Parma Calcio" OR "Parma" serie A'), f: F.calcio },
+  { id: 'calcio', name: 'Calcio generale', gq: '"Serie A" OR calciomercato OR "Champions League"', feeds: [
+    { name: 'Google News', url: GN('"Serie A" OR calciomercato OR "Champions League"') },
+    { name: 'TuttoMercatoWeb', url: 'https://www.tuttomercatoweb.com/rss/' },
+    { name: 'ANSA Sport', url: 'https://www.ansa.it/sito/notizie/sport/sport_rss.xml', f: /calcio|serie a|champions|mercato|scudetto|allenatore/i },
+    { name: 'Gazzetta dello Sport', url: 'https://www.gazzetta.it/rss/home.xml', f: /calcio|serie a|champions|mercato|scudetto|allenatore/i },
+  ]},
+  { id: 'parma', name: 'Parma Calcio', gq: '"Parma Calcio" OR "Parma" serie A', feeds: [
+    { name: 'Google News', url: GN('"Parma Calcio" OR "Parma" serie A'), f: F.parma },
     { name: 'ParmaLive', url: 'https://www.parmalive.com/rss' },
+    { name: 'ParmaLive Mercato', url: 'https://www.parmalive.com/rss/?section=33' },
     { name: 'TuttoMercatoWeb', url: 'https://www.tuttomercatoweb.com/rss/', f: /parma/i },
     { name: 'ANSA Sport', url: 'https://www.ansa.it/sito/notizie/sport/sport_rss.xml', f: /parma/i },
   ]},

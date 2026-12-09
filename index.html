@@ -100,12 +100,13 @@
 <nav class="bottom"><div class="navin" id="nav"></div></nav>
 
 <script>
-const ORDER = ['calcio', 'rap', 'banche', 'citta', 'ai'];
+const ORDER = ['calcio', 'parma', 'rap', 'banche', 'citta', 'ai'];
 const UI = {
-  calcio:  { name:'Parma Calcio',      short:'Calcio', color:'#d4a300', links:[['Google News','https://news.google.com/search?q=Parma%20Calcio&hl=it&gl=IT&ceid=IT%3Ait'],['Gazzetta di Parma','https://www.gazzettadiparma.it/sezioni/144/il-parma'],['Sito ufficiale','https://www.parmacalcio1913.com/']] },
+  calcio:  { name:'Calcio generale', short:'Calcio', color:'#f97316', links:[['Google News','https://news.google.com/search?q=Serie%20A%20calciomercato&hl=it&gl=IT&ceid=IT%3Ait'],['TuttoMercatoWeb','https://www.tuttomercatoweb.com/'],['Gazzetta dello Sport','https://www.gazzetta.it/']] },
+  parma:   { name:'Parma Calcio', short:'Parma', color:'#d4a300', links:[['Google News','https://news.google.com/search?q=Parma%20Calcio&hl=it&gl=IT&ceid=IT%3Ait'],['ParmaLive','https://www.parmalive.com/'],['Gazzetta di Parma','https://www.gazzettadiparma.it/sezioni/144/il-parma']] },
   rap:     { name:'Rap Italia',        short:'Rap',    color:'#d6588f', links:[['Google News','https://news.google.com/search?q=rap%20italiano&hl=it&gl=IT&ceid=IT%3Ait'],['Rockit','https://www.rockit.it/'],['Classifiche FIMI','https://www.fimi.it/']] },
   banche:  { name:'Banche & CA',       short:'Banche', color:'#2b8fc9', links:[['Google News','https://news.google.com/search?q=%22Cr%C3%A9dit%20Agricole%20Italia%22&hl=it&gl=IT&ceid=IT%3Ait'],['Il Sole 24 Ore','https://www.ilsole24ore.com/sez/finanza'],['Crédit Agricole Italia','https://www.credit-agricole.it/gruppo/comunicati-stampa']] },
-  citta:   { name:'Parma & Industria', short:'Parma',  color:'#1f9d6b', links:[['Google News','https://news.google.com/search?q=Parma%20economia&hl=it&gl=IT&ceid=IT%3Ait'],['Gazzetta di Parma','https://www.gazzettadiparma.it/'],['ParmaToday','https://www.parmatoday.it/']] },
+  citta:   { name:'Parma & Industria', short:'Territorio', color:'#1f9d6b', links:[['Google News','https://news.google.com/search?q=Parma%20economia&hl=it&gl=IT&ceid=IT%3Ait'],['Gazzetta di Parma','https://www.gazzettadiparma.it/'],['ParmaToday','https://www.parmatoday.it/']] },
   ai:      { name:'AI & Anthropic',    short:'AI',     color:'#7c5cd6', links:[['Google News','https://news.google.com/search?q=Anthropic%20Claude&hl=it&gl=IT&ceid=IT%3Ait'],['Anthropic News','https://www.anthropic.com/news'],['OpenAI','https://openai.com/news/']] },
 };
 const TWO_H = 2 * 3600 * 1000;
