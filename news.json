@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T02:01:04.739Z",
+ "updated": "2026-12-11T02:30:56.141Z",
  "categories": {
   "calcio": {
    "name": "Calcio generale",
@@ -255,13 +255,7 @@
      "title": "Calciomercato Frosinone, Masini e Calò: che cosa serve a centrocampo",
      "source": "DiariodelWeb.it",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd3FzcnRtX1JIZnhEd3lTNFZGSzVScktLTmFFeXh5STNrRjh3YWFmR21LamtDcTRyVGhBcEJWVzRYMU9PSFFGc3JRRmZIYm1UMVZQdUl6Slp5aTBlV0ZlZmZncHg4YWJ5ZFlVVms5bGkwX1pRejYxclFZX1YzcGIwblRGOXl6bGRmVHBLcFd2U250UkxQX0hLOGVtcXB2WGdPalZnRXRjcnRpZlQyRlBsRFdDdDB1RXp3a3c?oc=5",
-     "date": 1796934092000
-    },
-    {
-     "title": "Calciomercato Bologna, il poco spazio di Heggem e il test di Como",
-     "source": "DiariodelWeb.it",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSU9ScmItU2ZUTXZVQXVXMVZPX0E0Y3k1OWlSVmI0QzJpeUFiS2MyNE5IemNFUHROQmJGTVc3cjVKOGJYRmxOTjVxS0tFMjk1SHVEV19DbmNjTjhKdGpmNW4xS1lXSER1aVJEMU1FY2xNSzlsT1RQOWNwYWxfeHd6Y2dvZlRWUi1WanhxV1dCT2pmVTJJTV96TG9WUllLODhPZERLQ1JRZWptRFgwUVlTVi1CRndsRUk?oc=5",
-     "date": 1796933728000
+     "date": 1796934122000
     },
     {
      "title": "Marotta: \"Rigore Dortmund non c'era. Rinnovo Calhanoglu? Senza ansia\"",
@@ -370,6 +364,12 @@
      "source": "ANSA Sport",
      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/10/calcio-comuzzo-il-vero-torino-e-quello-del-primo-tempo-col-como_6b01524f-fe0e-40df-a0a1-c8830c153d8e.html",
      "date": 1796919241000
+    },
+    {
+     "title": "Inter vs Torino: dove vedere la partita di Serie A in TV e streaming",
+     "source": "Tom's Hardware",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTGdJYnd4WWMzbC0ycUdxNE16QWRZTU9KRG54NDVZQ1N3SGltX0xBVWRrTU1HbUhFOGhnbmdGX2lWVTZrdWQ3RTB4RjJ4ZDJnNTNYTjFDSjhhakNCdjdzOTNkcTVwVUF6YlV3WTRIYkQzTzU5M3BkWEx4Q21CekdPcWVXY2FvZFlPV1FvaTZqamN1Nml0LUp4YzhmaXhtUQ?oc=5",
+     "date": 1796918400000
     }
    ]
   },
@@ -522,6 +522,12 @@
      "source": "Eurosport.it",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZTVBQkVFX3ZRUmRGX094aTFEd0tHZ25EZy1KOE5NMVdGZFBCeTNsN2xMT04wNk5pcmdjOG9pdDlkS0htc1hjT0lIVzQtUU1Pc1dLdHVMU1BrWFJnLXRWdmxHYTczZ2RqSURCR0ZsUnpkME9GbGh6WVhYX1lGVnA0c0VYMXJSYjU5VkFfUEp6bnVUZjA?oc=5",
      "date": 1796850619000
+    },
+    {
+     "title": "Scartati dal Parma, eroi a Venezia: Adorante e Hainaut affondano i crociati",
+     "source": "SportParma",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWnQ4ZDE5Ylp0ZFE5aC1IcVpkT2xFTEZNYk1oQjJfTlpVVlpvLVNPdkt4dmF5Qm1UR09mZnd5VThHellJVlE3UXhqUk5zUWx3YUhBdGo3R3BSdzZtRzJjeTdmY1ZzM204V2l0ZTNjd21ZQk1uWWhPNk1HeFBoQl9vWlUyc054a2t0d21vLWg5NVFKZEJqR0J1SGI0UzI1a0RPanpQZmZHZVkyNnRiZGZjTlBXQTE?oc=5",
+     "date": 1796814974000
     },
     {
      "title": "Parma - Como: 0-0 | Serie A - Risultati | Corriere della Sera",
@@ -857,25 +863,20 @@
   "banche": {
    "name": "Banche & CA",
    "ok": [
-    "Google News",
     "BCE",
     "Banca d'Italia",
     "ANSA Economia",
     "Il Sole 24 Ore Finanza"
    ],
-   "failed": [],
+   "failed": [
+    "Google News"
+   ],
    "items": [
     {
      "title": "Aumenta il peso delle tasse, Italia quarta nell'Ocse per pressione fiscale",
      "source": "ANSA Economia",
      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/10/in-italia-la-pressione-fiscale-e-al-431-quarta-tra-i-paesi-ocse_3b7244db-9343-4545-bedc-c9f27643c066.html",
      "date": 1796926991000
-    },
-    {
-     "title": "Crédit Agricole Italia lancia CA Welfare+: un nuovo modello di servizi per aziende e dipendenti",
-     "source": "Bluerating.com",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSGVMczNCcDRacVBJU01iSGdjbTN1MzZKVGtOa01qZlJuVllaQkFPekZCekxRdm1GMDZ4XzJkRzZlb1c0aWpOWW5YcEZ1Zy0tWFkxc2lmSmJfTU83dVVsNHA2MWQ2Y21tdWlTMVBYVzVFclF5ZE55VHBlMElaSTRVN3JCeHZsRC13YTR5bGlGNnNvN1FPMF8zLXBDNm9zWnBxT0ZNZUYzWFVhRTBFYUNFNFY5eDM5QnRUcjA0MVQxTHlfWVF2MDdXTjZDWXc5UVJsWVNpVE1PRzU?oc=5",
-     "date": 1796924951000
     },
     {
      "title": "A Genova \"Sotto il grande blu\": le infrastrutture della fiducia",
@@ -890,22 +891,10 @@
      "date": 1796922198000
     },
     {
-     "title": "Crédit Agricole Italia annuncia la chiusura di 16 sportelli nel 2027",
-     "source": "First Cisl",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWnlpel80cmJNb0V5NVFBMnpQX25CT0tBa3FLaVhkYTB0QXBDS1ZqOExtRDRwcnRFbDJCNlFRenZpVG1tVjc5MzNwOFV3VkdCWjd2XzNoRE5ENXZQY1o3VG85aVdrdC1TUnVHc3F6SjV2a0hpNDdQeGU5d1J1LWg1cWt2VjlQRHdVRFJ3ZU9KZTVuSUdLd1hYVWtON1JPOTFFZXJpa1h0T0xaUUZBazFoQjlLNXZtOWdFQnZBUkNiLVZHM2xP?oc=5",
-     "date": 1796920872000
-    },
-    {
      "title": "Chiara Scotti all'inaugurazione dell'anno accademico della Libera Università di Bolzano",
      "source": "Banca d'Italia",
      "link": "https://www.bancaditalia.it/media/notizia/chiara-scotti-all-inaugurazione-dell-anno-accademico-della-libera-universit-di-bolzano?com.dotmarketing.htmlpage.language=102",
      "date": 1796920200000
-    },
-    {
-     "title": "Iren: Sustainability-Linked Loan per 400 milioni complessivi con tre banche italiane",
-     "source": "Energia & Mercato",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU244RE5HTzl0d0VSbTlYXzRCcm1rUGh5eTMyMnJJd1p2Ym1ib3ZYMndkRUJiaHFOd0V6RFJxN0p5TnNlSEltN0g0MHFTZjRXajBtNmp6T0lGQy15V3NaMFZ5amtFNmVvam9yUmgwY2wtSTRna1poeGpzVjRGVFNPVDRYSjVQcTFfalhIU2U0ZlBwa1hWTW1KbTNXUXl5VDkyRkVibHI3bHdKSDFTOEE?oc=5",
-     "date": 1796916504000
     },
     {
      "title": "Intervento di Sergio Nicoletti Altimari alla conferenza \"Innovation and Finance\" a Roma",
@@ -914,28 +903,10 @@
      "date": 1796911200000
     },
     {
-     "title": "Crédit Agricole Italia rilancia ITACA, per servire 180 gruppi industriali entro il 2028",
-     "source": "AziendaBanca",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92eHhpbTV2eTR1dVNHeW9wUTQtbEFFSmphZGpjZWhQejA2QTUzY0lmSDJ3eTNpdVFyMWZkamJhSVQ4d2tEZTFLSHZ0TkhLeEl1OE4tVUxGdGM4TnBjVDNIZVg1eXlhT001VkhRRVB5ZF9qVHQ5bEg3dC1ZUE8?oc=5",
-     "date": 1796910287000
-    },
-    {
      "title": "Bankitalia, accelera crescita prestiti, lieve rialzo per i tassi sui mutui",
      "source": "ANSA Economia",
      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/10/bankitalia-accelera-crescita-prestiti-lieve-rialzo-per-i-tassi-sui-mutui_cebf96d4-6807-4332-9977-d0164fd74fea.html",
      "date": 1796905805000
-    },
-    {
-     "title": "Banco Bpm, Crédit Agricole punta al 50%. La fusione con CAI può cambiare il risiko bancario",
-     "source": "Advisor Online",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNUdhQVYxVWdGMTVfUmVrcWpqU09RSHJialRCS3FXaFNFUkd4Y0VOZG9aUkU5WjIwaG92UVE0ZTNuRW1vbmMxVTE4aklzMkpKbGJwYlBmYlJ4MzUydFVsVW96VTZaaV90V0g1cWk0N1RLQkR6NU9mWVNuNTEyQmRKSmxnWS16T1l4WHZGSnJCN1BCZ0NrNUkzOG1DbWxFVUI1cWdiT1ZKSEcyUDFWTEZPVGxHdE81bFlobkhVSVd3dFA3NE96OEhqUS04UTVGVFppT3lqZXlLemhEUzg?oc=5",
-     "date": 1796904176000
-    },
-    {
-     "title": "Dopo il risiko M&A, S&P scommette sulle banche italiane e sul nuovo corso di Intesa Sanpaolo",
-     "source": "FinanzaOnline",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZVhuM2dobDNxSnlKZk92SUloaGRDbWFzb2h6UXVOWWYtT2ZjTUVVTWcxNWc1WWR5NW5qR0gzNVpuWWNKSG1OSndHUUJBTzNpZ3o2b1hhRDVUVGxjY2FOYnZ4a2dIWFdrYy1RNlVEcVFvZGZ1ZWNoWG1GeUJYbHVfNEx6YzZ1cmNvMWlOb2ZkSFlxanJmR2ctV1YzaWJmZmJCazBtaG9nVnpLTXdGN0g4X2dWVEtwdDFLVVB6ZDloWUJoby1RVGc?oc=5",
-     "date": 1796904000000
     },
     {
      "title": "Tredicesime in arrivo ma tra bollette e tasse solo il 9% resterà per regali e cene",
@@ -948,12 +919,6 @@
      "source": "ANSA Economia",
      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/10/unicredit-con-la-luiss-per-formare-i-professionisti-del-terzo-settore_0deb5f4a-147a-45f6-b14d-3eb084066f16.html",
      "date": 1796897678000
-    },
-    {
-     "title": "Euro digitale: ok Ue, ma le banche italiane non sono contente, ecco perché",
-     "source": "Borsa&Finanza",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2R3hDeW1qejFIV3FVeTh2U2hGWWpTM0diV0IyaERnZFRNb3p0VXdub3lUNktITktxWVFlRzhQNy1HU0xqSDgxaWRxWXFQX0FPa05vem9FcjhydjdrclpBUXNrSkVwbDc0S0ZOTWQxVQ?oc=5",
-     "date": 1796896800000
     },
     {
      "title": "Banche e moneta: serie nazionali",
@@ -998,28 +963,10 @@
      "date": 1796837400000
     },
     {
-     "title": "S&P promuove le banche italiane per il 2027: solide contro le incognite geopolitiche e l’effetto IA",
-     "source": "Quotidiano Nazionale",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWmJtVWdMTWFNWGlhd3IwRkpubWZNR3dfQ2xXT0NPMnF5RTJUQURpR01YQjRna0VrVUhPejFpSEc3Nl9DTGdnSHNremJXX2VsREpWS3F2c25OWlZwbXRQSi1ya2o3U05yc19Bbm5VeE54Z2M5UFRWWk83YVZIN2RfSlZib0o0cnB1N3RTQ05TdVpWWFJ4Snl0c0d0WEJZUVZDbHlNaC1HMHliTUMzQVdmaHB4NFg3N2RJcFctSndYZlVCTjJFaFhuN3BJcnJPcE15cl9reG5XaS1Ga0N5U2ZZ?oc=5",
-     "date": 1796831840000
-    },
-    {
-     "title": "Crédit Agricole Italia: welfare a misura di impresa con Ca Welfare+",
-     "source": "AziendaBanca",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5dzh3VmhsVjJ0NUQ2MGtaT2RUSlZYMlVuN05iN2VZS2NaMHd3Wk92cHQ2OHVvNG9iRmppdWE3SFhwX3FjRmxRLWpLd0xSaGdsRm9JY0dqY1ZCRDB6dlczVWpqUjg4bDRFbklfRkxKUWJtOS1X?oc=5",
-     "date": 1796827706000
-    },
-    {
      "title": "Educazione finanziaria e servizi bancari online: nuove iniziative delle Autorità europee",
      "source": "Banca d'Italia",
      "link": "https://www.bancaditalia.it/media/notizia/educazione-finanziaria-e-servizi-bancari-online-nuove-iniziative-delle-autorit-europee?com.dotmarketing.htmlpage.language=102",
      "date": 1796826600000
-    },
-    {
-     "title": "Crédit Agricole Italia porta la banca nelle imprese e apre una nuova frontiera del welfare aziendale",
-     "source": "Euroborsa",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nTHM4T2FSWUhhOXh4WExYM2g3eVJGV0xSWjhNQmRFMXRDLW9iX2JiNFJubko3V2RNR1Z2UzdNRVpMWk52RmduTjJVOW43cUotby1jXzJQOVI0cmNlZ21Sc2lMNUp2NXJxZHk4emlmZHphUQ?oc=5",
-     "date": 1796810400000
     },
     {
      "title": "Trasferimenti interbancari riservati con prove a conoscenza zero (Zero-Knowledge Proofs) e divulgazione selettiva",
@@ -1028,22 +975,10 @@
      "date": 1796810400000
     },
     {
-     "title": "BCE, Pablo Hernández de Cos verso la presidenza: cosa cambia per tassi e mercati",
-     "source": "Traderlink",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT09NMWdxVFdOQi1jcWp2WGdXS1lLYkxraW5zclJpeGMwVmlDYklnYi1lanZHWDNPQjNiWC0wcFZKMElhVTVrWEd3R3dCMk9BQ2wxZjJoYzZ2RU8xYVNBRjNJRnVlRTdOeXU3eDNSZnhmYTV5OWxnZHViczBJUHZYcG13c2hkOEkycUg5UUVwZGZ2NnRtQmhQNUhKZXBZQ3Q2WWZuWFJEVkRDSVU2WnlLYlJ3?oc=5",
-     "date": 1796741760000
-    },
-    {
      "title": "Philip R. Lane: Interview with Le Monde",
      "source": "BCE",
      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
      "date": 1796715000000
-    },
-    {
-     "title": "Golden power, il doppio standard: le banche italiane sì, i finlandesi no",
-     "source": "ADUC",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdE1reU5HNXJZT0NOZTRRcFRHc2EwNldXS2EwRTE4dnhVcVVfSllXY0NrazZaOWZzcVBuTmRjWXZiemZxMFpXLXpMRG5Qd09Qd1dBTzl0RWV4MkRvOXk5Rkdyd2haWjhaVVdiZFhpS2ViS25hTmxXWHRWR2g4LVRtek9laUpkQ2JBQTJiYnVKUQ?oc=5",
-     "date": 1796541399000
     },
     {
      "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
@@ -1058,36 +993,6 @@
      "date": 1796383800000
     },
     {
-     "title": "Servizi per studenti e personale, accordo Normale e Credit Agricole Italia",
-     "source": "ANSA",
-     "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQZjNLQjZzbkFSWDNNeldtUXlUS2pXMkhHMk9ZeFZhQVpDSDdySjRickFwRElVQ0pQTDRrc3NCMndXbG9zcE8zTWZOYkZrNFcxZjZSX1E4UVRUS0pYSDBVT2xMdFdBdklkSlV2QlYtLXJHZUhTalJ5R180VkR6eGtlWHFzb1ZIWllSNVJiaDRWUFdfLXVWRGljV1NvaFhIZ0taNjFGMFJUSHM0WnFMdDJvbXhkeFRZS1UzUERubHdfQ1AyeXlYZGJ3VVBCVnZEdmx6b3o2aEw2bDlHY2ctQlRSZkVtYm10MmRqZlN3d2ZVclB6QXhpTnFuSzF1aDVkTEd0Y2s2ZVVpd3MyQnVoZWFtd0dWRmViS3luUEhuMlg0bDhsbTVMX19nMmtB?oc=5",
-     "date": 1796382840000
-    },
-    {
-     "title": "Crédit Agricole e Scuola Normale di Pisa: intesa per studenti e personale",
-     "source": "News Istruzione",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR3pwMVE5Rzc2R0IxcFFLUnNnUnlQeU5RRWRITjZ3bFVITkdmekxQZVBpVVR3VDVVcU16MUVWOXdWSEZQdG5ycy10Vnh5REFpd0VOUS1lX1FueHcyVW90T1NrUzUyZnZHYnJKSmpna3Q3dG44dlB5a0hoTmZmS05VT0FJRnFlOGNKTGdpRS1ONFQ1NV91TFVST1RxYWtCZnhrUS1iYVFBSW9id9IBrwFBVV95cUxQdmRTWElMMjkxekpBaHEtOEJZWVZXRnBJVXJ6enVzdjRxbmdZUm5teGQ1X0RpMUpkNFFwR0dkOWhQOXlWVU9nTkhmc3BEU1gySzIzclRLc3U4UkJ6ZkdxYTVUSXllNmNQYUI5Rnp2UmczNGVGNW1RVlRnOW4zTDRDeDgwVmtyeGlHQUdiZU5MSVNjSWg3cmZjN2tYNE9pQUpXTW8tUUkta3dJSi1uRmVv?oc=5",
-     "date": 1796379300000
-    },
-    {
-     "title": "Accordo con Crédit Agricole Italia per servizi dedicati a studenti e personale",
-     "source": "Scuola Normale Superiore",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZGQ1R1RmOFNyS3MzZkliVUJScHZhb3ZVVVd3WlVUSDBGYWluMTloM0F4NGxPdjVSU3FybXVXNjFpdnlVWkROMXMyVlZlWUhSUklzd2xjRHdZRzBUMG9MS1E3cmp3WTBHOHhaa2FBdGFldW9JYlZ4NEVZTUpkLWRQeEx3djAyWnF2ZkRrTVZSbjFtU0FDODFySDZ5SXdIYUFGYUZtS1JHdG0?oc=5",
-     "date": 1796378532000
-    },
-    {
-     "title": "Mobilità sostenibile: UAU incassa 11 milioni di euro da Crédit Agricole Italia per installare 1.000 nuovi punti di ricarica",
-     "source": "Clickmobility",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMkhMUG1GeTdlc05KZUctQ3pUUE1PODNMS0tLQU1QUWZ3SUNSN0M3cnp0RGl5N1VkN3JZRVhwMkVqamVoNzYzdF9KYXRUTnpwY2pmc3p0YlFfU0lGY2wyamJSRkFMaXhVZ1FJT0ZmNU44VnkxN2VVMnhJM0d5MzlSN1BNYnI0YVZBMXI3eEJfN011aDczRFFibktnNzdQT1NwT1JVTGhYaTg1SkVrUGpubGRhQmh5ckZZR1dnM1N2V3drN25QSWstT1hfRENMSV9QMV9QQzhja2lFMVFnWjBRUllzc2VpNGRnUXNnQWplWEFYN2Ezb2c?oc=5",
-     "date": 1796376471000
-    },
-    {
-     "title": "Addio ad Arianna Maggiani, quadro di Credit Agricole e sindacalista Fisca Cgil di livello nazionale",
-     "source": "Città della Spezia",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTFpkTWthZU13LWc1bFJFYXg0MmNwZzJ4VEZtQ1VCbDQxWDdpNURjNUFPc3hVSHAxLWx1ZFk2VGNWN2RzaVN3cE9hUzZzQ180MTNhMFBZVW9nTkk0V3U5Rm5JdTVPbXRXNmNBZmNkdEQyLUNBeFpBWWhHRjNuR1BQSDR0WGlzT1MxUGtKNkp2S1k5eU5aYXliTnQ5MENVOUtBVjNENWJVeDl4OFpHMGdqMTlSRi1wblo1R21Cd3J5aU5EZGhXVUJfU3REU1psUENRUzd6b0FQUkdNOHdJejdsVmc0aGk?oc=5",
-     "date": 1796375040000
-    },
-    {
      "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
      "source": "BCE",
      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
@@ -1098,12 +1003,13 @@
   "citta": {
    "name": "Parma & Industria",
    "ok": [
-    "Google News",
     "ParmaToday",
     "ParmaLive",
     "ANSA Emilia-Romagna"
    ],
-   "failed": [],
+   "failed": [
+    "Google News"
+   ],
    "items": [
     {
      "title": "Gli highlights di oggi",
@@ -1122,12 +1028,6 @@
      "source": "ParmaLive",
      "link": "https://www.parmalive.com/ultim-ora/italia-u17-domenica-finale-varali-diallo-affronteranno-spagna-257619",
      "date": 1796936828000
-    },
-    {
-     "title": "I giocatori del Parma portano regali ai piccoli pazienti dell'Ospedale dei Bambini - Video Foto",
-     "source": "Gazzetta di Parma",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbVJiaEFDdURqOWVodE43cWMxWTQtUU1aa084bE9LbVRPekNnd01KTjdSVmpIYWVVcFN5UlNqMDBveVphZVNhblctS2RtdDY5VFRkaGlSVDY5REpONmkwbUtxRkJ4RmdzX1drampHRnVpRlV5ZUNUNFdwNHVJUTdfU3dLTVJ3bFU1NllyamxXRXM2dnVYWXRlN2NsWjNfT2kyNFJIZVd0R2pxcHRqSkNuREVTaVc2VnVFc1NfdGdaNENFcWpIVG0wNkVBc1NDekZSWktqTWkwVmNqeGdsMmlLdGNxZU5FaTd3ckc0V3ln?oc=5",
-     "date": 1796936359000
     },
     {
      "title": "Prandelli: \"A Gilardino auguro il meglio. Pellegrino bomber vero\"",
@@ -1334,211 +1234,26 @@
      "date": 1796905568000
     },
     {
-     "title": "Garlasco, Il tenente colonnello Alberto Marino trasferito dal Ris di Parma",
-     "source": "Ore12",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMUZVeGZfeFd1RmZhYTVuY2VUbUdzalREbWhFNDFUa0FKaXpNUDlIdE5yQ0M5S0ZiSEQxWC1mVHVISHVoMzJaNG9ybGwzdndPbG5wVHRkaDlPUThhZTlHOHZNSjVpck41Mk1KV2xEZVdCXzVrTE44Z3o5VFUzVDk1WktXUWdnVHdPb0Q3MHFQUHU2YXd4d1FtYVFUSGE?oc=5",
-     "date": 1796827193000
-    },
-    {
-     "title": "Top Imprese: l'economia di Parma raccontata dai protagonisti. Il nostro territorio cresce nonostante il periodo difficile",
-     "source": "Gazzetta di Parma",
-     "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOVk8xSS1VbWs4Y09CQ0hiSzEtUld4MHowRDNBZFpkdHV5WGR2SVA4YUZ0Ui0wT1h3YkQ3STdNdmRvVjd3S2xlZmpLUDdoc3ltU3N3RDgtaDFBcUw4cEJYRnNqRDg2OXF5OWxXRHR2Sk5RVDVKQlFJZDdYaXpoUXVNa1Z1ZXZTdS13NDlqaXN4MDllcVdFRGh0OFdrNUxNZ3RBUlhTWDB2cXMzc2swbFJ5eXRBRTZEeTRCUzh1cFV5VUt6RHF2WWxjdzN5MUVKWDFJNXg2TFJqUllXandJTGc3RWxBVGZya2N5cGdpMkJUTTltck9QbU9Cb2ZGVVhFMVp5eFBZX1Z0VlRwOHRrRDhQNDJB?oc=5",
-     "date": 1796825415000
-    },
-    {
-     "title": "Top Imprese: l'economia di Parma raccontata dai protagoniti. Al Regio tavole rotonde e ospiti di prestigio",
-     "source": "Gazzetta di Parma",
-     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQcl9uRUotczcwOWtKb1VQeXROUmJFZFZxSUpDSVBOVFZaYWF1M1lLU0NVdjNwNlc5MWVYVXE5RDNPbG9zaDh4RzRjRHgzbFJ1MVIzczF4QndrZE1PNHV4Q0I5c0drZlhjSk1xZkdoTjAtUm1zRjZiZ0VKMGtPeExXV1ZadGJwTWxZNzE2cHFqMm5weXA4QXlIbXpRSUNFNTlhLTNzeldsT3k5Zm5JWmVvbmhHOGR2VDZmWFNZdEoxaEVGSUZiaW82amhvMGVLUkpWNlZVVXdhbkxwWjk3c25vWWNXVjczOUxhcDhjamZQVVlBRU5WMjJ5Rm81SWs?oc=5",
-     "date": 1796825400000
-    },
-    {
-     "title": "A Parma contributi fino a 10.000 euro per le imprese di giovani e donne",
-     "source": "24Emilia",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNjJ3QzhWR3k0RUhWMEZ4eWFTYWRXeTZmYjNQV09sdVNNNzVCUk9CbHBzOTNaVUYtR2pZb25SNHNrVWVLMlgySFBGTVUzU2ZTdDNJU1lxZnlNeG5HT2NuczdoR3p6ek1RZ3U1dVdvVk5RemlISHE0ZkJrOHo0amJtWnVqbmFwY1k?oc=5",
-     "date": 1796802190000
-    },
-    {
      "title": "Figlio accoltella il padre, 66enne grave in ospedale a Parma",
      "source": "ANSA Emilia-Romagna",
      "link": "https://www.ansa.it/emiliaromagna/notizie/2026/12/08/figlio-accoltella-il-padre-66enne-grave-in-ospedale-a-parma_8cf38c45-5fd1-4281-a46d-72c37ebe4870.html",
      "date": 1796753597000
-    },
-    {
-     "title": "Garlasco, bufera sul Ris di Parma: Alberto Marino trasferito a Bologna",
-     "source": "BolognaToday",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZS14NmF0RnNFWmpza0dvTjBoQ3lfa0ZhX19MaW1HalVMWnFYRE5TTGdXTXlvbWdRWHBVdXJnRjNKdHNCd2NiYjRtaWY5VF9DZncwdVlRZno5UjBYc20wWW9udWdEMFYzTWF6NDFZMHRwWmdrSGxoWWdDZWhaVTgwNWlISWNvZ25aS3FEdUJtOHlXaXBQSVJLTnM2c0o?oc=5",
-     "date": 1796742592000
-    },
-    {
-     "title": "Serie A. Milan-Parma 1-0, la sintesi della partita",
-     "source": "RaiNews",
-     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPT2t2TGs1LWYwcXlSOWN4MkU5a0pEeVNFRmhLX2tFVmd0SUdmV2VnYnBMeENEQzU0LWFKOFNoemVmWTBMNUE0c0tXTTZqaDE1YWdwcDhiQXU2QzJXd0Uyb1FXczNuRXFDcUozYmlkVWxLV2tpVXNtNzhwWEw0WFpfWWVSX1h5UG5uUThWelJlUFIydlZwNnRXYkxmQ2FURjFORnlYbDZhMDh3VFJzNG5sU3hjQTFUZjQ2WDY5LXRkZVlBRFJpQ1d5SzVGdk4xUnZhc3R5cDR4a0tCWjhEeGlqQk9xMlMzMTVFVTh5N014b1d1Q3V1M0M3ajNR0gH_AUFVX3lxTFA1UzliZzl2b0tSdlQtX1JURGotLUkyb0FZOWdWQXZpWmw2dVlpdDdsWktoenRNVkNoR1hId3R4aVlWRm0tYjR3VmFzWXJoNjB6NzBCcXRCQzJmaHJQcndqdWdqQjB5cmdGYmdZUXhZbV9HM0FFZUgyejgwX2otNUZpaEh6TW92b0ZtUm1penA0YTFTSnZUUTlMTjFObmdfNHloQzBsMnA2WnAwUElTSlFVNktYX1RFV2Z6OUlvTHNrUEJuZ1lFb1dySGw2SWtCdWJFTHpZbFRDOG9LMy12UkEyZUZuTnNoNTlGTmItRlUxVFFCMzU1VnRuRVBkNTd5Yw?oc=5",
-     "date": 1796596380000
-    },
-    {
-     "title": "Risultato Milan vs Parma (1-0): tabellino, gol, highlights e classifica (Serie A) | All Football",
-     "source": "懂球帝",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5aaEdBOW1DRHFvRWVzekFTY09WMVRaeUQydkQ2MUdCZU1CWXhwUHB2YlllMXBhTmZsMmxsLWdEVDUyeVY0aVhwV1J6Sk5GY05T?oc=5",
-     "date": 1796586300000
     }
    ]
   },
   "ai": {
    "name": "AI & Anthropic",
    "ok": [
-    "Google News",
     "Anthropic (mirror)",
     "Claude News (mirror)",
     "OpenAI",
     "Google DeepMind",
     "Hacker News"
    ],
-   "failed": [],
+   "failed": [
+    "Google News"
+   ],
    "items": [
-    {
-     "title": "Il regno del dollaro mentre il trade sull'intelligenza artificiale si deteriora",
-     "source": "MarketScreener Italia",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQUFCeE1vaDhkQ2lESExueXZfRE1HeXRocXZfLWtXWTh0ZVBxUmEzR0ZfNDM0MmR3WUJlT3Z2RXB1cFB0V25ZX3NjaHVZV08yVUdmSkRfOTZEamNGbS1FWXptTmVkbkRMM19vajdEcmlpUURtdGtTdmxJc3BFcGFIS2RScEpscERVUTR4ZGxaZ2phczZtd25JU3psUXZ4ZFU4cnBzSEJ6YU9hc3Q5WFQwTTZ1ZVowdGxNVWp0U2lTZV9EZUpOa2JDNUR3Y0ZnN2M?oc=5",
-     "date": 1796951907000
-    },
-    {
-     "title": "Il CEO di Anthropic Amodei afferma che i leader tecnologici fraintendono i rischi dell'IA",
-     "source": "MarketScreener Italia",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYjdNTzZqRnVydjRTaFh3b0liUHZTRjMteFhzekhYdm03TVhlYmtiOUl0UG93LWRKbGtjSlE0dWZVX0JRVXVIX0ZIaG4wV0dKaEJBMXhvWXJTQ0tjNUQ5WDZvcFJJUE5Obzl5NEc1ZHJUNVBjbTc1N3pMMTUtejQtaHdWLTNUNlZWQWZhZjJjdlNhUmRSWlFIT1dxcXFHNG9SblFxUV95YjBhWXNhaU5ScW41N2RQX21UOS1ROU5ERHg2aXlmY0JlRG10VnFlcjJXZU40MndLWEYyWVo0?oc=5",
-     "date": 1796951292000
-    },
-    {
-     "title": "Anthropic riclassifica come incerto il rischio legato alla R&S automatizzata di Model 7",
-     "source": "Unite.AI",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbWtCOUhqMmhOZVlJdVJQODd5bXRKdHRuRmVKWHAzM3JxNThhWGJHZjFUaF92R1QyeUVsSkIzZmswRUppX1lHS1h4WFNtbW43ZHIxcjl3dUtyZTI3V19meVlXVlBZa0hrc0pPMTNmZHcyY2ZHRkx2S2gtT3JwQ1M5X2UyT19PUkdhVFZnWVVuc0stZDN2RVIw?oc=5",
-     "date": 1796950201000
-    },
-    {
-     "title": "Samsung lancia negli Stati Uniti occhiali intelligenti basati sull'intelligenza artificiale",
-     "source": "MarketScreener Italia",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZkxiTWdfdi03SEY2Q3dfb1UwWkdMZElNZVltb2dtYlV4M1JFUV9mbVA5LVVXalhmeFY0TzBKcGQzb2lrck14R19KaVlWMGozY25GbUo0c3BwdF9zWVMwOGdGTkJiOEhFdXlYNmp5Z0NGc1hoeDdTZGV1d1E1Q2RZaVQ2UWdRcHBjZVM0Z2tTRkhmaEQ0Z2tEYnJBcTQ0cmxVLTZWVVVlMVZRbnRSSkxCd2czekk3MU1KVFM2LUFueGhsekhXVHpjOTlmVWdYQ2JHZEFsWEc3OWhCc3Npb29B?oc=5",
-     "date": 1796947213000
-    },
-    {
-     "title": "PHOTOANSA 2026 al Maxxi, tra crisi globali e sfide dell'intelligenza artificiale",
-     "source": "ANSA",
-     "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNM1RhWmFOZFZBN3hHODU2V0twR2dxRC02ek1YSVNVTkpSZ3ZIc3BpNUppM3NOSC0ydWViWkFYZVZaU2tYNlkzdXMxQ0FaRHhkTlZybThRMzl2ajZXamhERHo4RFRZZzRVZThZUEZZUzk5c3R2VjZQZVF2TDdaS3FQcHpkcl9sbVZ5SkNRYUhQbW14aUxTLXE4RFl1aEdCeGZJTTItODlkTk5vcDZtb09NVzhPRGFQOWJsODVsWUNEcl8yMDRMODVqVXZDZjJ2X2VlTjFJRk5mVkhsQWZNN2EyWUo3VmNVc1k3d0h2NWFRdVhvdVVXNkRNcm5PSlRuNkF1Q25ldERYVUxvd1pJMGNUVHF6eUEzZTQ?oc=5",
-     "date": 1796944140000
-    },
-    {
-     "title": "Anthropic Is 9% Below Its High. Evercore Sees Another 38%",
-     "source": "TIKR.com",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMHRzZVRUTUJKdVVWVlREUDhocmxtcUY0Wm84TjdhMDAwTGRSSjJOYlMxZnVXcHljcGZDaGRsbVZLY0w2LW9rSG9pZFRRYWJXWWtBMThiQ0M1TGdIV2NYaFo0MUVKeWJuYjlMN19KdjRnOFk4LUpNekJtWElhdWtmSl9nUF93MHBjM3VJ?oc=5",
-     "date": 1796943982000
-    },
-    {
-     "title": "Le Borse cedono sotto il peso dei titoli legati all'intelligenza artificiale, mentre i bond beneficiano della domanda di beni rifugio",
-     "source": "MarketScreener Italia",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQOW9PWkJpVFF6R3BWSElqcnl3ci10WTUyMFA4Q0k0MjNXdEtrM05JdDBQOXhkaEQ5aEN6WjcwZzdyRDFJMElPQlNrTlF5UzZtMUhIcmlJanNvMTdzUWl1UUEyMGw5bU1vemo4M21CdnhEYjMtd0FJdHRVQzk5bGFvZVcyYzRrVS05bzlYOVV2X1YwTk1GMVVFQktpa3phektWQTFBeXdYZ3QtZkNhUi1EQU5xWWg1MlNmVnEwTkliSEsyRlBCQUJVZDNxYzVHWDZrcjBXYWtlRm1BY0RxT3BkcG5LM0R6M0xUWWc?oc=5",
-     "date": 1796942774000
-    },
-    {
-     "title": "L’intelligenza artificiale alla prova del debito – LMF",
-     "source": "LaMiaFinanza",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWDBpWkdqZnZiVWZQaVhMSnRNVUVBUG85Z2Fla3B3Z3lBYTN4NS1rTXNYTlFrUlE2Q0Jwa0xtcGhBeWtwRGFQa0FWbmZjdnlIelhRTVJFSG42TXdLaWY2eFViR0JIYndSWGQtUVM0SXpTWm93S1BqUW5kV1FNVW93OEtjUzB0Tm52ZTVscg?oc=5",
-     "date": 1796941539000
-    },
-    {
-     "title": "Klimahouse 2027 - Costruire bene per vivere bene: legno, intelligenza artificiale e benessere indoor al centro della 22ª edizione",
-     "source": "Cose di Casa",
-     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPTVhYbUlwdUJvSXNTdkptMGRmdjFSMURrbHdtUG1JWVoxOHVMVFkzSTFDOVNEWk9YdGlNM1lvRkNtcHpTZlhRcXRmZ1Y5ZGhDSnJ4YWEtczZldXZ1ZlUwUkFXWUVmSTVIWGkyWkc3TmV5WWEyNlQ1YnRUNnNvd1pYeXEwSUhUVnlOT0g4V3FXelNUOXllel8zeVB5aFRpcTJiM05ucmk4cUdjNU53ZDZPdjh1Y2F0ekFyRUlRXzctcVZDX2JfM185YXAxZDBBSGV3VTBuX001Y21tNm5GenBveFV0elpSS1FEcm5LUXlZYjhfODFINlRQSGs4LTQ0Zw?oc=5",
-     "date": 1796936209000
-    },
-    {
-     "title": "Il Time incorona Dario Amodei: il CEO di Anthropic è la “Persona dell'Anno 2026”",
-     "source": "L'Unione Sarda",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOM0hZanJMWTFqSXVoMEpURUNRam5GMDBCZW1hblg3V1g2enZmV1oxVDFHQ2VQWnB2a1EyemZwRDhUZkZ2dXR1Vmo0WkZJQ0x4RE5tdjBtRzZXd0dnaHc1UGFLYWZ6RjRIdGtCMXRCTXVpdGRWUkJONUJ5UHNKeGNuTG9adERkNXJHVjRuSDJvcVAxeTVYcHhRM2hPUGowNDRwYXlTekFmbThwcGR6V1gtVUowNDZIekpZTThMRkpyS2jSAcgBQVVfeXFMUFF4VlNsOWs2cHJOdnVQRXc3ZFMtaEMybWJmWFBUTGNMcFNZR1libk9NTDN1Zmp0UzNjT1FQYURsQ19VWDBlLXc0bWxVSlJwU1NzX090NmE4aWdYbWZ5eGk2Ri1DWFVZdXBPWlYzaGVlVVdZRktxclVHMGhnTDVzbHNZelA0RlRzSkxwZnIyeWE2MGgwc29rUlJhb0tMdlBrY2l1TDBUSFFBcWt0aVo3ZjFFdU80enU5eXRuTmdHV2ZfakZudGJYalI?oc=5",
-     "date": 1796934535000
-    },
-    {
-     "title": "Anthropic chiude l’anteprima di ricerca di Claude Duet e rimuove la lista d’attesa",
-     "source": "Unite.AI",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd1ZTUTZFY3ZMdzNjbDNJdmZta2NBU24xcUlfc1hxVTRaUFNaMFQ0bFptcGdzbTZQaVpNanRudU1VWHJBblE3ckdmcllha25USVVfem1yaUlPVjRXR2l0QkJZaGt4c2VySWJfY01iUldlYlRzX3VNV3VZWVV2YWpPeUJOTHlRNmQ3WFRqSVlkU2RLLWc?oc=5",
-     "date": 1796933704000
-    },
-    {
-     "title": "La scelta del settimanale premia chi sta plasmando il futuro dell'intelligenza artificiale con il modello Claude, richiamando al contempo alla prudenza etica. Alessandra Bortoloni/TG3",
-     "source": "Facebook",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRFl5TkJ3cVhYczY1cHR6Qll1WWwxTVRicGVLNHdGU190SkJPQnhEMmVBYnc2U0V5VUoxNF9hT2dJLU9iSGNPOXJ6aWdBazhXeHhDUjR1TzJlUnROWHNKYWpnREFfeHdxSVJ3YUc0bUZlLWxqWk9ybXRXLW9JVkdHQXY3djc3ZUhjVzE4V2NfM2xDU3ZDNmUzZTZJVDVMc3VPajlWNVBmaE1sajdmVUU1SFQ0VWRXaEhRdmV6S3JtdHFiSnpQR1VDamtBbU1tcUx1WkNV?oc=5",
-     "date": 1796932958000
-    },
-    {
-     "title": "Il boom dei centri dati per l'intelligenza artificiale deve affrontare ostacoli sempre maggiori",
-     "source": "MarketScreener Italia",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObHR0NnlWcmJkSk9fdDJaVmpTLVVudmxwZmJwQkVfUVdNLW43WkdDQXdjb3pvdVFnME1EeGtxUGJXeVNEcV9zMVNsZTZLMktLeEpMalNTRWtGNlRndTNKaHNMdHNjNFJTbV9zcXdvMGRTTFVJdndhVmtXN3NiNDlkcDZoc2JvakRJNWNJVFNhNnVwRkVlZG5vMm9RM2plZy1uVVEzOXBFZHhRcGx4Zy1COGlsS2tleDl4V3dJNWdocjU4Sk14T21aelFMek9nVTRMTXhPa05JRHV4cUxzWDlUc2lMcmg?oc=5",
-     "date": 1796932452000
-    },
-    {
-     "title": "Intelligenza artificiale e supercalcolo | Unife nel dottorato europeo ELEVATE. Aperte le candidature per 12 borse",
-     "source": "Università degli studi di Ferrara",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON0dmY3c4d0ZDb3lJV3EtOWdGX2M3UmVfMW8wbmFKZ1BDT1ZxaFZKaHBGMU9QY19qQzdCVi01T0xmRWJ6QVp1OEo4dFdON1JlRENIcXhwNjd5b1pZdXFTbm5sNFJ3Q25CT3ZTbGttd2dTOHczN05hLXpKcUt2ak85U0ptOWhuRWZo?oc=5",
-     "date": 1796932136000
-    },
-    {
-     "title": "Rivoluzione AI: Dario Amodei di Anthropic è la persona dell’anno di Time 2026",
-     "source": "Tv2000",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc19TS2JsdGQxbmdOZ2JkNGdKV2JMeTJGV1EwZEtnYzM0cVR6aFVYaWpUZTVlZmtRQ1hhZzNEbndhQmFRTGlQYmhUeXVKbV9KTS1LZUtxN1Rhem5MM3ZIN2UwVGVJSlNCVHBlTWhISTFMdV90RXZ1eHRLMDZ0ZjJWWHl5Wm5fVV9RU0txNnIxQzFFZFhMa1cya1JxZmxZVHE1bWFEVWc3MTM2eTJQMWtBZw?oc=5",
-     "date": 1796931578000
-    },
-    {
-     "title": "Dario Amodei di Anthropic è la Persona dell'anno 2026 per Time · Video",
-     "source": "Quotidiano Nazionale",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUVRoSmVQTE1SbHNwdFdfVHdyVDRzdGVady1hTFVKUkE4NG5UN0t3SGs5bW1lMWxyQVhnbjNoak1HcV9HYW93SUR6WkVxRnBXU3ptRmZNTnlHQi1ITHBabVpDRXdSWWlRc0p4ZHlfcmcyS3FZcmw2WDB3eEtFMDN5VDkwb0ZFSllTM1ZCSGpUUThPb3FTYWZTYWk4d0tGOHNxNjZXZFNNbmtKVC1B?oc=5",
-     "date": 1796931262000
-    },
-    {
-     "title": "Anthropic, il cantiere Nscale rallenta: che cosa rischia l’accordo da 44,6 miliardi",
-     "source": "DiariodelWeb.it",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRGthNGJfTzNVRnNGMXhwUkEtOGRHcnhhb21nWFhyRzNhNnY5M2trM2dNX1VEeTJ6YzdIel9lTWI3X09od0V4ZWRockZ5MmFVVlNKdVdSamxEQjlaeTByTnN1dlI3bk9Ia3ptRHR1Y2FaSGxxb085bnhzU3d3X1AzcW1VdUlsMWp3eUN1MkFMMWZYbDA5WXBiUDdJVTJid0RjU1RXM1Y3b0JIUQ?oc=5",
-     "date": 1796930770000
-    },
-    {
-     "title": "Dario Amodei, ceo di Anthropic, 'persona dell'anno' 2026 per Time",
-     "source": "RaiNews",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNY0pzXzFkZVNTUElscExVSGpwVXliTmdlTWkyTF85Z3VVWS1RMEtHTk5jcTJNV2N5WFVBR0xldkhQNUNoWnVGVnB5YVZJamdXWmd4NjdINGJRUUM3WTBOQTZMWV9aNGNiaE9MeDA4dk9aMlJNSnFWX0pBWVFCaFhkUHkzTzBXNFZ4MXp3eVBkZFJSMENMZnF0ZE5YU2hPWkdhNHhuQldpY3dLTTZLX1o5TU41TXprLTJQbk1OMlRYMks4TWNzZ0QxSGJLSC1qNGlN0gHWAUFVX3lxTE1OMTI5R3pEQ3FoZHlxaFllTzRVV0tfQy1hZkRYZmpCMjY0eFNBSlIwbnU2ZVNJc2ZhOXpqNzY1TU9hMGxHNkZtSWdIWnJZdXMxWE5talhTcU9QeEkycGM2QjJpQmxNTFpfbmNSSThmNS1SSVNpVFM5MmJaQ1FROEM1NVpzdTFPdU1ZUHFGNkdnZThQTXNGM1I1cEtVTUFDV3Ftb2lLQjAyRUQ2Q002S1VOeHVPWDdtUmVYVmNVTkVQa3R2NWZ3REppZU5WbE1tZTE3bFhlelE?oc=5",
-     "date": 1796929920000
-    },
-    {
-     "title": "Confindustria e AI4I siglano BRIDGE TO AI: un piano nazionale per portare l’intelligenza artificiale nelle imprese",
-     "source": "Confindustria",
-     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOV0J0ek1UX2JMQ0d2bF9VSzczUUdqYjFLYzA2NUZsSXJRNklrZEMyZlVfTkdCRzJaT3Fwb09lQmtqay01YXpCQUY5SFZNbnhUVU5STFlSWUJCR05RNkx3ZUplTzF4eTNWdW9aLVRIdkVoVHlsUWM5dW1aaFduU3BQd2g4Ynh6Tk4zN2hxR00yLVBENXRYVHB6Ym9rVzFyVHFlemhtVDVNbE1NMm5kT3pNNVNWcFdET3JKcUc5Rlk1YWN3T0EtN1JOM21DcUEtc1BtZmEyY3NqUkRMcGtIeGcxY3NQUFY4c1VhWlAzMkQ2amk?oc=5",
-     "date": 1796927631000
-    },
-    {
-     "title": "Intelligenza artificiale e futuro del lavoro: quali professioni cambieranno e quali competenze serviranno?",
-     "source": "CorriereNerd.it",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14TWthMGg0cnBzLURpdnpLalZ4MzJLQWliS3FHbWJ4b0YtejhyRUdHQlVnZUNKdEVYZFJUc1FmLV8yb1Jsbk9MSDhYUUdEaG9NSXp0TDBScTV4cVUzd2FnVGhCMm5aRTlQQURUZw?oc=5",
-     "date": 1796926738000
-    },
-    {
-     "title": "Dario Amodei di Anthropic è la persona dell'anno di Time",
-     "source": "Il Sole 24 ORE",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVFR6bWkxVk5ETlJ6WUwwZXVJVnNhaWN0bjNNMkRMT0pDZHluWHJfWkptbWpNandoanpZdnUtcUJUeTZyaUVIazdVSmVJOUw3eDBDLVpvLW1NbEE4eUFFVkN2cm1ZMkM3YVgyR0J3Vkxqd0oyNmY5cmhEeFhkcmlXbFFiM0ZtWmVybm42NVByT28zZmRBRDg5TWlDeU4?oc=5",
-     "date": 1796926037000
-    },
-    {
-     "title": "Un techno thriller sull’intelligenza artificiale. “Fare attenzione, ma non va criminalizzata”",
-     "source": "La Nazione",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOWFfbHlKNkxwa0ZXNW1uenJlTzRZaWFUZ2I3cWJaQlhGWGJITzliV0tKdkotVWFnbnVHeEhNNEZ4TDJGSjBBOGxMbkV0Umt1RTVNV3BFblcxaXY3WUFFOHlLd0hTaFlKd2tRSnJpd3NxU2lRZ0VtSHpyY0RuVDRKVC1BM195anVPei1Qc0lhclE0WGw0Mkc1VmhidFVaRWdQMlYzWEtMMkQzY0hUVFN5clZBN084cmg2X3pjYTBmYW9lZ3BQTElFNjRsODdRZXg2LTRfWWpIS0F5RjA?oc=5",
-     "date": 1796923087000
-    },
-    {
-     "title": "Manovra, Capobianco (Conflavoro): «Bene 60 milioni per l'intelligenza artificiale nelle micro PMI, nostra richiesta storica»",
-     "source": "Conflavoro PMI",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5vbTNsUHkySktIbnVuLW9xQzlJNXFRZHdXNC1kVWZWSENqOUlfdEZSeUlWR1BSTmRHT3NGd3Bmeno3SVg1VExqbTB3U1A3dnFwQXZKSllBZ2RBNmFnUWQxbUhHZmhwRUkyVnFOT1ZyMUp5czJEZGItR0kwdw?oc=5",
-     "date": 1796922868000
-    },
-    {
-     "title": "È l'uomo dell'anno per il Time: chi è Dario Amodei, colui che sta cambiando il futuro dell'intelligenza artificiale",
-     "source": "Libero",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNGM4dDhWWXR4RU52THh2TVdzb3psakRGYkNmTXBBR05MMWJqcFFBaW51UTdVaVZHYmloSUVyam9Ib2dtaC00eWNaWm9TQ2R6VGlnU1NQRkhvS0dxSW9VbXJhV0lMbGkzOUx6R1JOWTFYZ0RaYno0MTZZNUVzV1otc2hB0gGHAUFVX3lxTE1VenpsbVFCa2ZSSHFCZjdOTF9qZVN2a2hpellLNHpDTWFUdHZtLXdqV2tmeE4xS0xWZkVtZk04YmpHN1pnem1zOEJ1MF8zbFk4bE1rSkJPRFRuS0wwWU53akxSdzV0X3dXRVhFTVhoVWRRM2w3STlkR3djSFJ1MWVCT1RVLU42cw?oc=5",
-     "date": 1796922600000
-    },
     {
      "title": "Accurate, robust transcription for real-world audio",
      "source": "Google DeepMind",
@@ -1546,190 +1261,10 @@
      "date": 1796922400000
     },
     {
-     "title": "Dario Amodei persona dell'anno per «Time»: chi è il fondatore di Anthropic",
-     "source": "Corriere della Sera",
-     "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOeUkzVXFjdFJ5bmEzZHgwUWN5d1BJZkR0Q3l4eDJ5WmxiaU5fb0NVQS1sZ0ZvS2lYN1NYWG44VFBkYWcxNkNfMk5sU2RlYzA4UUh2WEhPZFcwaDdOZlZYMjZ3cTFnbGhxY0RPc0hGTHBBeXRScmxQbGNhckJ0N055akdXOGJGS3ZrNEtBZi1NbWVJWGE3c3dRQzRMQkgxRnBKR2NOT0Eya0ZVSjRnWkwzT0J2VVZEUTJmVGw1Zy1jT1RUSWd1VnRJcU9CTXFjelREeUNpOGE1NWZmT09wa3dZRElkTE4wR0FESVpVamItS0R1cWtOYlI2ak4xYWxzMHZXX01JeldqTVpKMW1nVDY2UlRlQ0JFejRMOF93YUpRanNJVjFiRWhFetIBrgJBVV95cUxQbXA3aDJ1cXpWSFJDMVZXcFQwM3F4V3l5LXlROEc2NzhIU2R1ZDVoYzl6aEpuWlZUSmE5Vnh4Q2pReTNCZXJKNjZvU2ZSQUliSl9wVUx1NlZiWnQxSVI0QWs2SV8xVWdYRVZLSF82Y0w2YlhBLUxjMHJ0aS1rSm10ZXRTNjhUbUZYbmlzbFJWc29BbFJQX2N4S1ZQNk5fRmhXR3pHTUZlNTNiMDBrcHF6VFc4dDBLeERoNFpzTVJKaTM2Mll0REZBT1pjQWNwZ09NS1JNdEV4NFY5RHQyejNDQW5HTnIyYWVHTWFwVTZnYWN4d21HLW83UTA4dlMwZ2JtUGMzNkw3ZW1NaUZLLVlDWi1fc2dpRGpUb3hETDZ3b3pEakpLSlFBZk1vSktSdw?oc=5",
-     "date": 1796921772000
-    },
-    {
-     "title": "Aivda-Lab 2026: sei laboratori gratuiti di intelligenza artificiale ad Aosta",
-     "source": "bobine.tv",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX25pWGZ4c2RINkEzUlJDNk5iV25oRzM1YlJMNHRMRmZxdEZDQXVwVmRibUNDZ1dMRU1qWERqalV1Q1VtOExCekxTT3BORlRyeEhscHFzRzRVQTFSdkZyanZDUmJYQUQwWEhlTHk1eEx5Ty1ENHhZN0tBU09lSXFkdGlab3V6ZkRLOGt3OUFFM0lEMGIycmwyWmtJNTJDcVV0X1oxMjdGTUlHcllDTW5r?oc=5",
-     "date": 1796920219000
-    },
-    {
-     "title": "Dario Amodei è la persona dell’anno 2026 di Time: l’uomo che guida la rivoluzione dell’intelligenza artificiale",
-     "source": "Fortune Italia",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVWk9fMVVZaWtQWWVoLUVXRExadGdRSEVnM3lXYzhtamRWVHFSankxX3VKeWJWUWtmOWVtRlpWVjY4Yno0WkU1TTdGNWdBSThMUUl0Ql9oWHNEandIVER3eFlQUzNOSU9zZGxIMkdIRHBRTDhzb2ZCR2w0djlwZU0?oc=5",
-     "date": 1796920088000
-    },
-    {
-     "title": "Sviluppo sostenibile, trionfa l'intelligenza artificiale applicata ai rifiuti",
-     "source": "Alternativa Sostenibile",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWHY2N1lNaVYwWUxpUnlFdmtmemJDLWlkZ21hS0IwTmszQnZlcnBJQjR1UUxyb1V1eF9XY3BxMUdZWnoxY1NaRG1Ya3lXYU1QeTlVSkhLeENVb2dEdDdPQzlpMEd5Zl85TmdyN3hYdVNnWkdEQjdBYmlodGZwcUZnZ28weFQ?oc=5",
-     "date": 1796919447000
-    },
-    {
-     "title": "Intelligenza artificiale nelle Pmi, Confindustria e AI4I lanciano il programma Bridge to AI",
-     "source": "ItaliaOggi",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPV3JidHpmNFd3SmEwVnFWeC1QQU9hU2VRSTFDTG9Rb0xVNG1hZWtLdE02THVDV2Y0NmdKRDdSRENhQ1c0S3pDZFlRZ0Ywc2V0cXlmUnpxYjdSN3UwZ2JZemZmSlNJY1Y0RFFlMzEtTVBySm83YTE1MV9xNmNwZUFoZklpNjJCanBSb0ZKUmZFN0JRUGI3M1hReE1DeEJULVQ5SVlXalRZUG05UEFRMXNYUXdQT3Njay1ORW5IWmZZWGllZ2g3M1dCS2RlaGhKTkdpcDl1UzJBb01VQjg4OHc?oc=5",
-     "date": 1796919336000
-    },
-    {
-     "title": "L'intelligenza artificiale al centro della conferenza delle polizie arabe",
-     "source": "ANSA",
-     "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNUVVkYnFPVER6ZTF6SXN4TGhiN29QZUVwYjQtM1R1aURwdDF6VGJwUXlBeU9EZzZHZzdwZVAzUVlaWS1DRlVqcjNQaHlZZE9POWZoS1BnSGJxTGhvZmdOQTBaUng4TTY2S1JVWlpTRFA0Uk1UWVZxRzRtdjBYOTdDRVF5eUhkamxjcG51VlBrWWdYME9EQVBsUnBOV2NWV2x4bk9vR2l5blZSNjJxaVBvU0gzYWxWTnNRZUJDTFNJUTE4WEpBdEhCSzRZTEIzWExXUG4zcVdROV9xWmM0ekdjM0dFQjNSUnIwcFg5emFwaHYxVnlDcXZaMTlkV2NNZU43Z3FKbGVLVUZKX2JWMVZj0gGUAkFVX3lxTFBWZ0VsbllZR25sYnNkM3lFMG04MzNuc1Vld1VIR2R2V1RaNGprZllNMDFzV3pONmhCTjBnNkU3WlBqNTY1dUVCVlJFMFpkZmZmZGl0Zk05aTdFTDI5a0t1aUFkdm5oMTJ1VWhjejFtdXoxMWpMV0VDMkt0dVlrTVhhY3NfMkhpaV80MVZ2R1ZRZUEwZTlUMUVKTnRtQWwtVlNkUlI0TGpPVW9zTXNOSDk3MmNCN2xOVlFhM3V3emxmcWtocnoxOXJJSUx0bXVEYXZ0QmJlOHNCeDlJNmYwWF9DM0Q3VEM4eHo4N3lNUDVERlFFc083SUgwUmZHWWVBUWtER2V1Y19XWkdSZUpmQmswMzhIXw?oc=5",
-     "date": 1796918580000
-    },
-    {
-     "title": "Chi è Dario Amodei, CEO di Anthropic di origini italiane scelto come Persona dell’Anno da TIME",
-     "source": "Geopop",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS3BmTFlib0dhWjRpMkctdER6VnNPMVJsNnI1RXZYQlRPYUlYeFZkZ0duY0U3bDJELTFyYzdaT0VMOXo2OTdXSDNweVZ5TWlsWHQybld3Y052eTBGeXMzY3BFY21oRjhqV2hUblM2ZEFRVF9EbWRsc3YxbGZQdHV1YXB2NXI4MmcyMndrNmlvekZxRl8tU1lhRkt0R3Q2VUcwZVJna0VjakVUTkpGQXpSNnlnSUh2QQ?oc=5",
-     "date": 1796918418000
-    },
-    {
-     "title": "Infarto, aritmie e morte improvvisa: cosa può davvero prevedere l’intelligenza artificiale",
-     "source": "la Repubblica",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQXdtcmJVMk5vVS1oaGRlYkd5SkdZTjlmOVhlN1dvNmdtMmx5WUphYnB3WkNoUmdOaFkwNmh3Y3RlU2NUYVRESGhrSWVGLW5CcXo2Q0xpcjNMbEdnRGlrTk42bEkxU3NwdGZScktmZ0htN25tUUNZTWtJVGVHSXhsUTBCeGJXMEk1ZndPNS1jU0tDWWVpR0czUXVEQkVFQ0dLRnQzUUpfNGI4dFRMaW9ib1pwZF9GWm9UWVJTR3RTVms?oc=5",
-     "date": 1796918400000
-    },
-    {
-     "title": "Dario Amodei di Anthropic è la Persona dell’Anno per il Time",
-     "source": "La Voce di New York",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUmFSYk9TY29rZmN0U3l5eXg4QWIta0k2SEtWUWtlRjJ5TTlfTDF5WUY5OWUtT2pNQ3ZNMzVzWHF1ejk2dHhNNUlCM0Y1eHNHRm1VWklTdUI0MzlndGhldjRIejlEQVVxVEN4c2hhdVA2QkRiVVBtNHlraC1ocHBEaGZPU1JTcnRuUXV3UVJLcHlGc0RMcDJ6ZmNJRFBZdXR6eEh4WG1iVQ?oc=5",
-     "date": 1796917121000
-    },
-    {
-     "title": "Perché le azioni di Anthropic salgono giovedì?",
-     "source": "Invezz",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVnJ1TkoyMWJLOXFJMVctWUJCa1daZ3pzbkRzRjZkcFhWS3Buejd1RlZSNVIwM0h2Y2hGWi1zbXlteVo4ZVJvbEtNT2p2S3g2eHJRWlhBaGNCQkhPdTFYcjZoMGF5MVhhS1NmazJFdjJnNmh4SkZ4bldHbDlnaTI4Qk1rWXo3RThqQlVyc21zdVY?oc=5",
-     "date": 1796916900000
-    },
-    {
-     "title": "VON TB LG Anthropic 113.0 B 113.0 OP END",
-     "source": "Milano Finanza",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbFFtOFY3UXd4YXBwZ2Ixc01PbGI1eUZtRDRRUzRHamd6OWpENURCekhFZDJPdTJNRzVrRjZLWmJnc0lxYVpHTmlDOVptUHRkdGh1MmwyR1Y3UVEtdU04cVhyRXZLQ2xrVy05OTVvRFJDYk9sUGE2cjZneTJ2bWVlZnFLOXFwQnY5dGE2UTIzRmxCLU1adFJORWZ0ajFFQVU?oc=5",
-     "date": 1796916789000
-    },
-    {
-     "title": "Intelligenza artificiale, il confine tra uomo e macchina al centro del dibattito",
-     "source": "VareseNews",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQU1yVTV4SEJIRG16d0lJZ2FOeHdnZGtGNHZzSlQ1SW1zcGZiUm9kMnNaa0ZGS05ib2lpOUpKTlM3bDhUNENpVGwxcndBT0s5NGpsNzNPUUtDNlo0b29OLThteUc2WVpkY1NxOVN6TU5paDdzd0toMEUwb3VSSVhBRlpqNlJkUFhZYTRCeFNJZ09NTENBVEU0TkdCeHduWFRBLXdpWjhjMnJJWEZZa3pZTDhlUVBSYlRGXzhyYk44Zw?oc=5",
-     "date": 1796916077000
-    },
-    {
-     "title": "Time, Dario Amodei di Anthropic persona dell'anno: origini italiane e patrimonio da 28,2 miliardi di dollari",
-     "source": "Virgilio",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONUpaelZtNXBkWHgzNGZTcEIyWnlLeFBuV1dSTjMxVVZKZXJkSEJocVhaOV8wZkZQYUlPM2F4OWk0Sm41RGpRUGZHeHVaR3BZQ2VHSDRqdFFrdU4zYmhhRkpvTEZQWXZrenhGY05xbC1uOWhYUkVNOUxJTm1TamRDRk0yMHlFZ3NidEZ3V2hROWN1d1hUeTI0Y2JYVExSZVBpX1hhSXpWT0JNbjB0TGlWaFNyX2xLVEp6bVpMWDlvQ1NxSnIwUFg5N3ExS2ZUZk9adHhvVTZoSkZSZTctZ3JB0gHkAUFVX3lxTE4wVjJTX3hDNmhKME9ka0N0bHo0QmFpUUhwZUJvZWxNbEdMYTJyOU5TcWtZQWlNTnY1V25FX2ozUzRMMVJSaHB4WERmVTZoTEVMWXpBa29fbUhjYkoyeHo3N1JqRG5Wb2N1bzJ6ajY4U3R0YUhZUnYwODBkaUpMc3p2TTVDSzJtaHVmS2FWQnpSVjgyS1hRRWd2VDJGVDRfMTRBMTlRLV9GN3Y5am1hNVJJRzVSWG0wbHVnRTRrSzNRRXh3bEJPZUF1YlR3ZHVueWhNX0JfZktVNVdfZzVTSjV0a0o0bA?oc=5",
-     "date": 1796915160000
-    },
-    {
-     "title": "Eurogruppo: oggi in discussione dai bilanci 2027 all’intelligenza artificiale",
-     "source": "Corriere dell'Economia",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTG9mT3VmVlZhUkpEVENhUjgtMFNqQ3lzckk2cVNhTm9CcWJPYlNBUlpvYWFlbmZodEYxT1U0bml0ZEZudWpsUkRSUmFFdXEzeGFjTE5BMERhcEVqT3NZZ19YV1F3MU1sTEx2Y2pTTVBiNjRrWHdjXzZUUVRXUUdIdHZndGVrazQ4NU85dHo1RTAzb2NTVWl2dFF1dDRsamphVUltZm5jSU1sMEVvMEoyVW14NWgycWY2OFFwVUVsZEY?oc=5",
-     "date": 1796915033000
-    },
-    {
-     "title": "Intelligenza artificiale: perché le raccontiamo ciò che non diciamo a nessuno?",
-     "source": "Mondosanità",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMFF1MTNtMEhRam5MRnFBVDBIWGg0RkNQRDY0RFVGa2JSMEtBaFVESGFGbHh6SHZOdG9od3hDUjlVb1VXeklXS2Faam56S3RtcmdHQ0ZvVVdwaFpuaF9sdkliSHJ2WkhkaGlZRlY5eVY0MFlyQWZaSTZHb1kzaUl6T1NXMDN3LVZJckpmdVh6dXYxRXEzQWxEaTZEcXJnbVF5bDA0Q0FzZk84eWdNMkdtaEk1Vkl5Z0lZZGMwbTFzRHRqVWtYU3c?oc=5",
-     "date": 1796914800000
-    },
-    {
      "title": "Investing in San Francisco",
      "source": "OpenAI",
      "link": "https://openai.com/index/investing-in-san-francisco-housing",
      "date": 1796914800000
-    },
-    {
-     "title": "«Profeta dell'era AI»: il CEO di Anthropic Dario Amodei è la Persona dell'Anno di TIME",
-     "source": "Invezz",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdHkwLU1aQlpMWjBVZk12bXV5bnptQmxCS1BZS3k3elMwaFNrLXdtMEg3UVlXVlpjRlB3UkhtYWhvNDRReTRpTFlaVFU1WWNKU2RBWnRoSWN3aklyNURwS1RQVXlvaXhndEdqLXcyVmIwWFVSVmhabUg0TU9HY0hXYzV4cC10THRxaS1VZzVpY0xPRkNLX2RLQUUxX0FadHlqNU9FYnpoYjdWZ29KX3VzTnZsLXhINEltdmNNbGhEY0g?oc=5",
-     "date": 1796914620000
-    },
-    {
-     "title": "L'intelligenza artificiale nella pubblicità di moda: quando usarla, come dichiararla e come evitare polemiche",
-     "source": "FashionUnited",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRWE5eVFJeXlXMmFYNUpIMXNwVjlDRnRLWXllQm1CUG10cnA4amtHV0tmMS1VQXZTT1ZERGFZMWsyX0FFUm5yM0RteWJDUjFqVHNNem56UmszSHFOZnpRcWt1SVhPLUhhdUh2RHZzOXJYLS04UFNhTDFFWW8yQXBNQk5xZDkzSllXcnZEc3lZNS0yVmRYQV85X3IyZldBRVZTNlg0RC1sNmhyM0lmT3Q0c3dLZVRfeGU4eWIyZG40OTlIQUlaSG8tR2tSdjRyaTJaTEMxN1NGeEU3UHBKSjQ2ZF9RS3NOaXNaM2hV?oc=5",
-     "date": 1796914609000
-    },
-    {
-     "title": "Dall'urbanistica all'intelligenza artificiale: le sfide delle professioni tecniche al Festival di San Patrignano",
-     "source": "San Marino Rtv",
-     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQWxlbDdOX3VlcU5mZDFwSE9IOS1QWE15YnZDRlJFbDdPeC1Nd05iTnVMTHhvQUNrRENMQmMxNl9CQk1xX2U5MHh1b3luZ0hLZlRBLTczeGtPc1VRTUJfd1hjUC1VRndrcGVNdnZobF9nYlVGc0V1ejk0MmJhNHB1RE1oYVhKcXBnTnNlNjhkYjd1U09GYjhFc0dKWlZiLXZfc0pOSXB5alVvVlNiMHVvdmtfM3g0M0FHSU9VbG9TYzRJSGZYS0JBblhsYTRGWW0zamhHVnY2Uk9BeHZKRlRXMVhTYUxoMHdKbFdpQktEMlZIZw?oc=5",
-     "date": 1796914560000
-    },
-    {
-     "title": "Le sfide dell’intelligenza artificiale / 2. Disarmare la tecnologia",
-     "source": "Il Regno",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZXJPeXl4MkY4SDduUW5LckgwMlloYVVvSzRURGdXcmFLVDY2bFNWaklPV0x0d1dqZm5pakZDSThaSXBQRkx3RWl0clRpbG5mXzNrb0tEZUw0S1FPWExvVTcyRTBmZ0V0eS1Ka3lQWTlUNnppVjVESENnS245ck9XalNZa1JnUmhkYkJGbWFhTHJZRTBnWG1IcURmSlU2WEoxM2NuNnh4QzRCcUU?oc=5",
-     "date": 1796914235000
-    },
-    {
-     "title": "Macron proclama la «quinta età della guerra» con l’intelligenza artificiale: «Il bilancio raddoppiato non basta»",
-     "source": "Notizie Geopolitiche",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdDMxWXJxVnBZVmJmRXVnd1VodmJkRFBiS2dYa1ZpMUltbmtXZjlyZm54dFc3WDFuZGdBUktaTHJsaTlRY1o2SDhFTmZkTDdfMDBKdFRVNGREM3lYd0M4RnhYQmhVYklBNzh4VDFrOHY3R1FBWlJxbXRDY3RtZV9obVZSMXBqY2dwcGhFSkxLWFNoQ0RWVGdsTnB3aUhxZ0FYOFZUMGE5WUZrN2xrZ2hSVDAtbVpoV3M5UXNWdmRJNC1KMWRLZno3WnU0ZWhNZk9tZ1BKS1hhdUhwS1k?oc=5",
-     "date": 1796914089000
-    },
-    {
-     "title": "L’accordo da 45 miliardi di dollari di Anthropic negli Stati Uniti si blocca dopo che Elon Musk ha avvertito di una possibile carenza di liquidità nell’IA",
-     "source": "Yahoo Finanza",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPS0YzQkFJRVhSeXlrYWJtUHhIZjh3X3hTcXBQTHNWcDZMMWFwa3pVVEVHRUJ6a3BJV1R5VkJRSTIwYmYtSnFLaW5JMmlqeS1oR01iZ0RmMUxmcVo0ZFBfRjJOXzhCR0JkZWp3RFFWRWJudVV6X21HTFh2OVhGc1ktMmZn?oc=5",
-     "date": 1796914026000
-    },
-    {
-     "title": "Time sceglie Dario Amodei, capo di Anthropic, come persona dell’anno",
-     "source": "Agipress",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeGxNTXN0YndUb1h0cFh6Zmp4djRWczZZSUlDLUpGZURUekhKT1RteVY1WU80N1Q1SzNzMFItRTNLcHVpdGQxTEdwTHRyZ0Rya1hiVUFyMFAwdW1fa1BUbl9xb3Q3Xzc1cnBVRkc3RmY5V056NjhQRTBmY2FfNFQ1cVlIbDV0bWNGOF9uTHlKR3VRU0N1?oc=5",
-     "date": 1796913979000
-    },
-    {
-     "title": "Perché il titolo Anthropic è in rialzo oggi? - Investing.com",
-     "source": "Investing.com - Quotazioni, Borsa, Economia e Finanza",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRFFqMkREdmZaN1VLbmxhZ0Via2pJQ1VYblY0SjlEZFNKcUZneDU0NTM2NnU3M3lTb2Y3UHFTQUpIZElyTnhJazhKMWNOS1NGVXhreGlQYVhMaUVvZUw0NFdBaVVMTHJxanM1VDZ2dW1kVzFWeEYzV0hoQnd6NHh5QldnTHhRTnJ1anZPMWc1aHZvc2RMVUJKcnprUVpCbk5SUmRyY3pkbw?oc=5",
-     "date": 1796913600000
-    },
-    {
-     "title": "Intelligenza artificiale nella PA: la Giunta approva il Piano strategico 2027-2029 e le regole d’uso per il personale",
-     "source": "Città di Bagheria",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMkFWam4xZHNGRDRVRl9kaFM4WjcyV2dFajZGNkR5X2VWRHU3aWZfd1daZDRiM0pIbl9sbmtnTUxwelBpNjJMNDA2LWZIVG9taTRuaVB2VEFDNjRyRlBfWUFzYXJpbE5TZ0lvZ0lzdGtxNkdwb0hGQzd3TzhZNk15NzRhSHZiNWFZTUZuQUVuUGlDd0ZwSVZ1UGEtWFJxUHlBN2Z1NFNOM3dDLVdDZzNNZ2xOUEJteEZwY1d4YjFySVIyLVBnR08tRXBYenJ2R0FNY0dlbVVyLXVkN3p3aHhUWVZKeWpDU0RVTUk4WWdn?oc=5",
-     "date": 1796913246000
-    },
-    {
-     "title": "Dario Amodei di Anthropic è la Persona dell'Anno di Time",
-     "source": "ANSA",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcW1GVFFjYWdFYVlJc2JwcFRGSWxJSVVRTF81Y09uUzV3M21meDBscWFXTEM5SlYyV2htTHJFc3FsS2hueUI3YTU2RUNtc1ByamhCbkFJdE5GUVJFbzRmOGFNVTRQZV9MaEZVTkFOMkRZd1ctdVlkTl9IV2R5ZmwzaGFaMDNCT29oTnRvNXRsd3VIaFJiODl6eXZhY3pvam13bzF1TXh5MmM1aDhQV3IwVUZ1TWF6SlZCSHhYQ3lUclZLVm9qcWdBbFNLamQ1eWphS1VmTDZjd05OVnY3ekZxMNIB5gFBVV95cUxNT05sUDBTUEFuRUtWM1h4c1JzT05pWVA4NmJKWDBIT2l5QmZQYWE4c0NvdUlDaEpILWFGaWpNYW02ajlGZ3kxYTNWTVBZUVNhUE9mX0VnUGNxZmctUWItQ1lEVlkzTG5LTG5rS2lleGdyZEZVTEV4MkZLTzQtZnZzeXFjNEJxd25DMFo2RDFLRVFXaTk1dG5vZzNhUU5Jd1VQcFhEWXNNUmFHdDdvOUVmQW5WcXRIMEhHYkZNZHBaWFltdUQtQXFxc0JpV2pwZU5laDBUMVVmeDZLSVY5enVNV3gxVkp3dw?oc=5",
-     "date": 1796912820000
-    },
-    {
-     "title": "Dario Amodei of Anthropic is Time’s ‘Person of the Year 2026’",
-     "source": "Il Sole 24 ORE",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ240RWI1eDcxbS14enBtbW83SWVQQWR1bzhqUEVNNzRwZklpLXhwV0JnYm9fdkdzME1qZ2llN3Iwb1ZDNUpDUmJjdEZSUXo1WEtlUmxDV2lWODJ4MjR4Q3ZWMHdNRl9nU1lpTVF2MWI5eDBhZlFHUWp1aUl4eVQ5SG55dC1kMDNtcnZEb1FONTdUbTFGRnlVUVlfTk4?oc=5",
-     "date": 1796912770000
-    },
-    {
-     "title": "Premio Pianeta Galileo: intelligenza artificiale, Nello Cristianini premiato per la divulgazione ai giovani",
-     "source": "In Consiglio",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNT2VwQ0QzTFcwTkVMRHBUOHNDYzlTY1c3QXNLNW9oS00yR3U3MFp3bGFpTWFwQUJzQTZGeW9WejlSa3MyM21zajdOaXZId05ncnp0Mkp1RFRqc3RfVm9zUDRFd3FOc2tQamdncWJDUFBOVXdKWE1ELTdHSGtrUWd2SzBJMEsxOUxnRzBTT21Fel81NW5nelhOVzJjaUxVYWRCRGx6ekhtbEl3RFFXMDJWbWxnVWtTdURKdlk4WFlmV1lYSF9ONW5VZWx5emhWR2lrZlYxNFpiRTRaMGwxeXVfdQ?oc=5",
-     "date": 1796912768000
-    },
-    {
-     "title": "Strategia uso intelligenza artificiale lavoro triennio 2027-2029",
-     "source": "Quotidiano Sicurezza",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWXc1MDZ3Znd5OHIwVDd2SV9aV0tab1ZWeU5HekVWX0tuZm1uZ0FETUotOGtXSjVyXzBZelRWQkxDYTFkc3draDA4QWR2VnBVZkx2TUpTdTFiV2h5WUNCVHZXN1ZmU3l1OS1sT1AyLVg0MkJCNUM1enp0UHRjci1ldjB1UlhFTXEtZVNUQkFMTzkyOWRwSUVmbmk0Nk1BcXlocWJFS2VyY3pndmVLS193MzVITFhtc0pscV9v?oc=5",
-     "date": 1796912462000
-    },
-    {
-     "title": "Wolters Kluwer: l’intelligenza artificiale spinge produttività e competitività dei commercialisti italiani",
-     "source": "ANSA",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQllXZG1ZNWEwdWRsQWFCWmk3UVNJbUthb3l1bk44MzVyLThIeVBTc0ZjbjVSXzFOclVfdUZCOUJfdDUxZFZLazFMcE0wRzMyM1hrcVlaa1BSR2JZT0RralFRZFN4OE01alNGeXliaVNZQWJSMlNpc1JhcVRVdzNudUtpZndYbmRXa3pJOGpJRUY2YXVzODNkS21yamZzNGF1dnRoeEhZSEYxa2RPblQyT2xkb0lqMno2NXFDdjhUTC1JYmJDWk9EbVVleUJjbk5HcFdGcDh2QXE4WmZEQUlzOHVkVlVfUQ?oc=5",
-     "date": 1796912408000
-    },
-    {
-     "title": "Emirati Arabi Uniti, Assolombarda porta il modello italiano dell’Intelligenza Artificiale industriale a GITEX Global a Dubai con il progetto forgIA",
-     "source": "Assolombarda.it",
-     "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPNzYtcjhLbjg0X1phVzFNbHV4cUUtTnNnYXhwNVdNRUtyUGlUYVUzd0l2VHo5SGtKb3ExN0dnNW4zX1VRa1ZtdXhZUDZXQ3VaZ3JwcTdyNVlKWThKeFJQY29kWHJkMFFINkwtYjZLNGNXMXNfdC04RkhpUXZZMlI5eGsyZ2RSS0p1WWdMSzVERUpQQTFnQkZpZ2JvQm5FMG5wMjAtZjRoMVRFMDRMNTlwSFExYmtTeDhzTTBGdUY1RGt6VGVoM0J2cUF5aVFCaWVJaG1vQzZuNkhiX2lsTGlhTnFXT1FkckxWeXJEZXJiQ1dvaHNIWnR3YVh4VjM4TDN4N2F4azlJX3VfWFJIbW0xNFJyT3lkalRNc2E2dVg3OThxY044MFh0Tg?oc=5",
-     "date": 1796911519000
     },
     {
      "title": "Honoring human rights defenders",
@@ -1744,16 +1279,172 @@
      "date": 1796911165000
     },
     {
-     "title": "Dario Amodei di Anthropic è la persona dell’anno di Time 2026 - ART News",
-     "source": "ART News - Agenzia Stampa",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMjNCMmFCUlJHOFR6Q2QyQWJpNEhHU2l4QUpRU0lyc2RXazdCODd1THlUNUlDRkpjZmFyTURSU0lNSTBSaUVGZzNLbFNheXBkMEoxNnVwUnYydjA4OTJfeU9icmIwQW9YVVFqRlg3cEpwQ1JFUzgwTDdoWGJONV9wODVfUFdwakE2SHBacjBn?oc=5",
-     "date": 1796910556000
+     "title": "Additional privacy information for Australian users",
+     "source": "OpenAI",
+     "link": "https://openai.com/policies/au-privacy-information",
+     "date": 1796904000000
     },
     {
-     "title": "Dario Amodei di Anthropic è la Persona dell'Anno per la rivista \"Time\"",
-     "source": "Tgcom24",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcHpHdGJYNnVHc1BLdVB0X2VaX1dBVy1ZbVV4UW1OYzFqMHlEeTNjWXpYZ29mQjdMX1RuTHhvRm5aT01fd2cyWEVqbWNkanNFbUJDdnl4akQzNXhJTkpCU0RzYUg3RUhWZ2s4c1ZicllJbzI2RzNwRXplQ2JvT2s0dk5nakVvU0V1RC1yMlI4d0VibWc1a2h1M2llQUJRVDl0NmhaZFg3aG9NOGpYRjlUY3MxdTVFN2U5ZHZnUTg2d3BDY181ZGJzYnhJNFFBREtjYk14SUFGZ9IBaEFVX3lxTE92VkRkSWpJdnJDVUkyR0xFR1UzZjROYkdXcXVKbXdMZktlc2ZTSE9Fb05nWmRsZHBaWGNNZVU4NGF4LUoyOXphN3lnRnZVbkFkTXFhU1RKSllwQkg3ZWZ0WXZOb3hOb2FZ?oc=5",
-     "date": 1796910540000
+     "title": "Show HN: FolioWiki – LLM wiki in Git with real-time editing and MCP for agents",
+     "source": "Hacker News",
+     "link": "https://github.com/evergreen-it-dev/folio",
+     "date": 1796892191000
+    },
+    {
+     "title": "Reconstructing molecular structures with AI",
+     "source": "OpenAI",
+     "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+     "date": 1796889600000
+    },
+    {
+     "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+     "source": "Anthropic (mirror)",
+     "link": "https://www.anthropic.com/news/risk-report-updates",
+     "date": 1796860800000
+    },
+    {
+     "title": "Work has a new rhythm with Claude Duet",
+     "source": "Claude News (mirror)",
+     "link": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+     "date": 1796860800000
+    },
+    {
+     "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+     "source": "OpenAI",
+     "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+     "date": 1796839200000
+    },
+    {
+     "title": "Show HN: Partite Mesh – a managed agent platform written in Go",
+     "source": "Hacker News",
+     "link": "https://github.com/partite-ai/mesh",
+     "date": 1796833633000
+    },
+    {
+     "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+     "source": "OpenAI",
+     "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+     "date": 1796832000000
+    },
+    {
+     "title": "How much water and electricity does AI use?",
+     "source": "OpenAI",
+     "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+     "date": 1796806800000
+    },
+    {
+     "title": "The political economy of multi-agent governance",
+     "source": "Claude News (mirror)",
+     "link": "https://www.anthropic.com/research/multi-agent-governance",
+     "date": 1796774400000
+    },
+    {
+     "title": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
+     "source": "Claude News (mirror)",
+     "link": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
+     "date": 1796774400000
+    },
+    {
+     "title": "Find and build on artifacts your coworkers share",
+     "source": "Claude News (mirror)",
+     "link": "https://claude.com/resources/articles/explore-artifacts",
+     "date": 1796774400000
+    },
+    {
+     "title": "Keep agents working while they wait for tools",
+     "source": "Claude News (mirror)",
+     "link": "https://claude.com/resources/articles/async-tools",
+     "date": 1796774400000
+    },
+    {
+     "title": "Scaling a coordinated response to critical vulnerabilities",
+     "source": "OpenAI",
+     "link": "https://openai.com/index/vulnerability-response-with-ai",
+     "date": 1796752800000
+    },
+    {
+     "title": "Nano Banana 3 brings precise creative control to your images",
+     "source": "Google DeepMind",
+     "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+     "date": 1796739638000
+    },
+    {
+     "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+     "source": "Hacker News",
+     "link": "https://github.com/riseandignite/minimail",
+     "date": 1796734056000
+    },
+    {
+     "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+     "source": "OpenAI",
+     "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+     "date": 1796716800000
+    },
+    {
+     "title": "Millennium expands access to OpenAI models and expertise",
+     "source": "OpenAI",
+     "link": "https://openai.com/index/millennium-expands-openai-access",
+     "date": 1796706000000
+    },
+    {
+     "title": "Unhobbling agent harnesses",
+     "source": "Claude News (mirror)",
+     "link": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+     "date": 1796688000000
+    },
+    {
+     "title": "Our PRs doubled every 45 days. Here's how code review kept up.",
+     "source": "Claude News (mirror)",
+     "link": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+     "date": 1796688000000
+    },
+    {
+     "title": "Bringing QuickBooks Financial Platform into Claude",
+     "source": "Claude News (mirror)",
+     "link": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+     "date": 1796688000000
+    },
+    {
+     "title": "Workload Authorization Grant: an open standard for secure agent access",
+     "source": "Claude News (mirror)",
+     "link": "https://claude.com/resources/articles/workload-authorization-grant",
+     "date": 1796688000000
+    },
+    {
+     "title": "Claude Tag is now generally available in Slack",
+     "source": "Claude News (mirror)",
+     "link": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+     "date": 1796688000000
+    },
+    {
+     "title": "How Anthropic's engineers turn ideas into AI agents",
+     "source": "Claude News (mirror)",
+     "link": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+     "date": 1796601600000
+    },
+    {
+     "title": "Do cryptographers trust they can prevent \"Harvest Now, Decrypt Later\"?",
+     "source": "Hacker News",
+     "link": "https://news.ycombinator.com/item?id=50775015",
+     "date": 1796487535000
+    },
+    {
+     "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+     "source": "OpenAI",
+     "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+     "date": 1796461200000
+    },
+    {
+     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+     "source": "Anthropic (mirror)",
+     "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+     "date": 1796428800000
+    },
+    {
+     "title": "Expanding AI access for California’s public servants",
+     "source": "OpenAI",
+     "link": "https://openai.com/index/expanding-ai-access-california-government",
+     "date": 1796400000000
     }
    ]
   }
