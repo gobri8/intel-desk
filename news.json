@@ -1,153 +1,136 @@
 {
- "updated": "2026-12-12T06:30:52.231Z",
+ "updated": "2026-12-12T07:01:02.336Z",
  "categories": {
   "calcio": {
    "name": "Calcio generale",
    "ok": [
-    "Google News",
     "TuttoMercatoWeb",
     "ANSA Sport",
     "Gazzetta dello Sport"
    ],
-   "failed": [],
+   "failed": [
+    "Google News"
+   ],
    "items": [
     {
-     "title": "L'Inter alza il muro per Esposito: nemmeno 100 milioni basterebbero",
+     "title": "Inter, infermeria da svuotare prima di Natale: Chivu fissa l'obiettivo Supercoppa",
      "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/inter-alza-muro-esposito-100-basterebbero-2302894",
-     "date": 1797056761000
+     "link": "https://www.tuttomercatoweb.com/serie-a/inter-infermeria-svuotare-natale-chivu-fissa-obiettivo-supercoppa-2302896",
+     "date": 1797058621000
     },
     {
-     "title": "Genoa, due rientri per De Rossi: Otoa e Baldanzi in gruppo, a Bergamo ci saranno",
+     "title": "Napoli, André Cury atteso in Italia settimana prossima. Si proverà a chiudere per Pedro Morisco",
      "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/genoa-rientri-vista-atalanta-otoa-baldanzi-gruppo-bergamo-2302850",
-     "date": 1797056580000
+     "link": "https://www.tuttomercatoweb.com/serie-a/napoli-andre-cury-atteso-italia-settimana-prossima-provera-chiudere-pedro-morisco-2302824",
+     "date": 1797058398000
     },
     {
-     "title": "Udinese, Alaba: \"Inaccettabile perdere così. Dobbiamo renderci conto della situazione\"",
+     "title": "Juventus-Monza, le probabili formazioni: Conceicao e Alajbegovic dietro a Woltemade",
      "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/udinese-alaba-inaccettabile-perdere-gara-cosi-dobbiamo-renderci-conto-situazione-2302893",
-     "date": 1797056340000
+     "link": "https://www.tuttomercatoweb.com/probabili-formazioni/juventus-monza-probabili-formazioni-conceicao-alajbegovic-woltemade-2302732",
+     "date": 1797058200000
     },
     {
-     "title": "Como, avanti verso il rinnovo di Perrone: i dettagli. Occhio a due jolly del Manchester City",
+     "title": "Atalanta-Genoa, le probabili formazioni: recuperato Kessie. Traore e Vitinha alle spalle di Osmajic",
      "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/como-rinnovo-perrone-accordo-2031-occhio-jolly-city-2302890",
-     "date": 1797056138000
+     "link": "https://www.tuttomercatoweb.com/probabili-formazioni/atalanta-genoa-probabili-formazioni-recuperato-kessie-traore-vitinha-spalle-osmajic-2302731",
+     "date": 1797058200000
     },
     {
-     "title": "Jorge Mendes la prossima settimana in Italia. Parlerà (almeno) con Juventus e Milan",
+     "title": "Napoli-Milan, le probabili formazioni: dubbi sul sostituto di Rabiot. Politano e Lang con Hojlund",
      "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/jorge-mendes-prossima-settimana-italia-parlera-almeno-juventus-milan-2302821",
-     "date": 1797055800000
+     "link": "https://www.tuttomercatoweb.com/probabili-formazioni/napoli-milan-probabili-formazioni-dubbi-sostituto-rabiot-politano-lang-hojlund-2302728",
+     "date": 1797058200000
     },
     {
-     "title": "Le prime pagine dei quotidiani italiani e stranieri di oggi, sabato 12 dicembre",
+     "title": "Parma-Fiorentina, le probabili formazioni: prima da ex per Pellegrino. Romero scalpita",
      "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/rassegna-stampa/prime-pagine-quotidiani-italiani-stranieri-oggi-sabato-12-dicembre-2302892",
-     "date": 1797055501000
+     "link": "https://www.tuttomercatoweb.com/probabili-formazioni/parma-fiorentina-probabili-formazioni-pellegrino-romero-scalpita-2302724",
+     "date": 1797058200000
     },
     {
-     "title": "Inter, i tre inglesi non decollano. Il mercato nerazzurro è ancora da decifrare",
+     "title": "Inter-Torino, le probabili formazioni: out Thuram. Dal 1' la coppia Lautaro-Pio Esposito",
      "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/inter-inglesi-decollano-mercato-nerazzurro-decifrare-2302759",
-     "date": 1797055200000
+     "link": "https://www.tuttomercatoweb.com/probabili-formazioni/inter-torino-probabili-formazioni-out-thuram-1-coppia-lautaro-pio-esposito-2302722",
+     "date": 1797058200000
     },
     {
-     "title": "Roma, Balerdi scalda i motori per il derby. E quella frecciatina che fece infuriare i laziali…",
+     "title": "Lazio-Roma, le probabili formazioni: recuperato Taylor. Mancini out per infortunio",
      "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/roma-balerdi-scalda-motori-derby-frecciatina-infuriare-laziali-2302885",
-     "date": 1797054780000
+     "link": "https://www.tuttomercatoweb.com/probabili-formazioni/lazio-roma-probabili-formazioni-recuperato-taylor-mancini-out-infortunio-2302719",
+     "date": 1797058200000
+    },
+    {
+     "title": "Como-Bologna, le probabili formazioni: Douvikas torna titolare. Orsolini in panchina",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/probabili-formazioni/como-bologna-probabili-formazioni-douvikas-torna-titolare-orsolini-panchina-2302718",
+     "date": 1797058200000
+    },
+    {
+     "title": "Cagliari-Venezia, le probabili formazioni: Nzola al posto di Mendy. Panchina per Adorante",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/probabili-formazioni/cagliari-venezia-probabili-formazioni-nzola-mendy-panchina-adorante-2302712",
+     "date": 1797058200000
+    },
+    {
+     "title": "Lecce-Sassuolo, le probabili formazioni: Esposito torna titolare. Confermato Geubbels",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/probabili-formazioni/lecce-sassuolo-probabili-formazioni-esposito-torna-titolare-confermato-geubbels-2302715",
+     "date": 1797058200000
+    },
+    {
+     "title": "Trento, Tabbiani: \"Non siamo stati presuntuosi dopo Cittadella, 0-4 col Renate esagerato\"",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-c/trento-tabbiani-non-presuntuosi-cittadella-0-4-renate-esagerato-2302897",
+     "date": 1797058140000
+    },
+    {
+     "title": "Valdepenas si rivedrà nel 2027 (come Parisi): adesso per la Fiorentina un terzino è prioritario",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/valdepenas-rivedra-2027-come-parisi-fiorentina-terzino-prioritario-2302804",
+     "date": 1797057948000
+    },
+    {
+     "title": "Favola Fabregas? Il Como deve ringraziare il capitano del Brondby. E un po' il Bologna",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/favola-fabregas-como-ringraziare-capitano-brondby-bologna-2302726",
+     "date": 1797057660000
+    },
+    {
+     "title": "Camarda all'Inter e Amorim pazzo di Hutchinson: due retroscena di mercato",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/milan-retroscena-calciomercato-francesco-camarda-inter-omari-hutchinson-2302797",
+     "date": 1797057420000
+    },
+    {
+     "title": "Il tesoro viola: Croci subito con Vanoli, vietato cedere Kouadio, Martinelli deve tornare",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/tesoro-viola-croci-vanoli-vietato-cedere-kouadio-martinelli-tornare-2302895",
+     "date": 1797057240000
+    },
+    {
+     "title": "Beppe Marotta nominato Commendatore, significato del titolo",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/altre-notizie/beppe-marotta-nominato-commendatore-significato-cerimonio-2302899",
+     "date": 1797057215000
     },
     {
      "title": "Probabili formazioni Serie A, le ultime sulla 15ª giornata di campionato",
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/probabili-formazioni/probabili-formazioni-serie-a-ultime-15a-giornata-campionato-2302639",
-     "date": 1797054600000
+     "date": 1797057120000
     },
     {
-     "title": "Ekhator si prende la Juve: Spalletti pronto a concedergli sempre più spazio",
+     "title": "Claudio Pasqualin: \"Udinese, mezz'ora regalata al Frosinone. Solet, così difficile avere mercato. Derby, Lazio favorita\"",
      "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/ekhator-prende-juve-spalletti-pronto-concedergli-spazio-2302831",
-     "date": 1797054348000
+     "link": "https://www.tuttomercatoweb.com/a-tu-per-tu/claudio-pasqualin-udinese-mezz-regalata-frosinone-solet-difficile-mercato-derby-lazio-favorita-2302886",
+     "date": 1797057000000
     },
     {
-     "title": "L'Udinese paga ancora l'atteggiamento di alcuni singoli: Monterisi punisce i friulani",
+     "title": "L'Inter alza il muro per Esposito: nemmeno 100 milioni basterebbero",
      "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/udinese-paga-atteggiamento-singoli-monterisi-punisce-friulani-2302889",
-     "date": 1797053400000
-    },
-    {
-     "title": "Serie B, Sampdoria-Vicenza: sfida fra poli opposti, D'Angelo vede i playoff",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-b/serie-b-sampdoria-vicenza-sfida-poli-opposti-angelo-vede-playoff-2302766",
-     "date": 1797053383000
-    },
-    {
-     "title": "Serie B, Cesena-Palermo: Diamanti carica l'ambiente, Inzaghi cerca il cambio di passo",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-b/serie-b-cesena-palermo-diamanti-carica-ambiente-inzaghi-cerca-cambio-passo-2302887",
-     "date": 1797053040000
-    },
-    {
-     "title": "Serie B, Pisa-Ascoli: scontro d’alta classifica all’Arena Garibaldi",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-b/serie-b-pisa-ascoli-scontro-d-alta-classifica-all-arena-garibaldi-2302685",
-     "date": 1797052680000
-    },
-    {
-     "title": "Serie B, Mantova-Benevento: i virgiliani a caccia di un successo per sognare i primi posti",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-b/serie-b-mantova-benevento-virgiliani-caccia-successo-sognare-primi-posti-2302888",
-     "date": 1797052362000
-    },
-    {
-     "title": "Udinese - Frosinone: 2-3 | Serie A - Risultati",
-     "source": "La Gazzetta dello Sport",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMDV5dVBRaW5uSDI2OTBWdG96Sk5RTXpyU0FkREh4RGJtdlRWZHVxQjdJdWNBcFNKbUdqSDdVVHZxbkZ2a29lWHZZSFc2RTk5MV9FbWdYSkJQOUUtZFNQNnc4ZEdVOVVVZzdIQVZKSDJYcWxjaGxqWFozMDZlRlRrc0tEVVFRcldST2Rr?oc=5",
-     "date": 1797052183000
-    },
-    {
-     "title": "Serie B, Juve-Stabia-Padova: sfida tra due team che hanno cambiato allenatore da poco",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-b/serie-b-juve-stabia-padova-sfida-team-cambiato-allenatore-2302878",
-     "date": 1797051960000
-    },
-    {
-     "title": "Serie A, con Lecce Channel in Campo la diretta di Lecce-Sassuolo",
-     "source": "Telerama News",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNTZwYWxPTGFLNzMtYWt0XzYtZDYyV0lHWWZFQ2xYODI1VDNhVE80S0JnTFRoZGFMVWpJSzUyOEYxTnh1c3NqSUlaWUhqVmlRTWZwamxIVGJzZVFVWnpsTlpQak5UNnh6T0w1UUVRQndTM09JNEtKYmJnbVFSRGpxNzBlanlfUzJBdDRFS0hmYWl3czVxY25z?oc=5",
-     "date": 1797051616000
-    },
-    {
-     "title": "Un talento al giorno, Thomas Corigliano: il 10 della Juve con il modello Yildiz",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/il-talento-del-giorno/i-un-talento-giorno-i-thomas-corigliano-10-juve-modello-yildiz-2302721",
-     "date": 1797051600000
-    },
-    {
-     "title": "Calciomercato, \"Malen poteva andare al Milan\": clamoroso retroscena",
-     "source": "Planetwin365 news",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT21EdVhFVjJDQ3poNGJiWHR0bE1IMXhHVk9XN2czTmt1QmFmZjdNSkRYOUhZVTBpYVlwWkc2TExyVGlYQ0JESm9TYThfOGFuRk52UHJBMFZ6MzhDeVd0NnotRGRrenZvb1pRU3AtNmFRaDVmSUJlYzJiTEJPaXIzZnNzb0RTZWdFcTlaSXRaRlU4MUJvb1ZPbl9BeHpWaUNBLUdxY0xuUDJ1WG1wTjRmaW1oSzN4YU00cnFncFc2eGM?oc=5",
-     "date": 1797051079000
-    },
-    {
-     "title": "Oggi in TV, Serie A: dove vede Cagliari-Venezia, Lecce-Sassuolo e Como-Bologna",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/altre-notizie/i-oggi-tv-i-serie-a-vede-cagliari-venezia-lecce-sassuolo-como-bologna-2302702",
-     "date": 1797049800000
-    },
-    {
-     "title": "Michael Olise, quattro settori giovanili per trovare fortuna nel quinto. E dire di no al Chelsea",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/nato-oggi/michael-olise-settori-giovanili-trovare-fortuna-quinto-chelsea-2302006",
-     "date": 1797048020000
-    },
-    {
-     "title": "Le partite di oggi: il programma di sabato 12 dicembre",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/altre-notizie/i-le-partite-oggi-i-programma-sabato-12-dicembre-2302703",
-     "date": 1797046208000
+     "link": "https://www.tuttomercatoweb.com/serie-a/inter-alza-muro-esposito-100-basterebbero-2302894",
+     "date": 1797056761000
     },
     {
      "title": "Calcio, Panini prepara l'album dei Mondiali femminili 2027 in Brasile",
@@ -156,202 +139,10 @@
      "date": 1797035081000
     },
     {
-     "title": "Alvini si gode il suo Frosinone e scherza con Massimo Marianella",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcGZhZDZNZHBXR1NfSWgxeWdNTXRYZTZiTDFXYVRxcF92dXVWNGdYWklNUHlEMzd0LU55TGg1V2hxS2htaVdCTHZKcHBJYTF6X3Y0Vzhpc3gyNHVkSjNmMUNuMFY4eWZCRVUtNTFFdlJyTTIwdGZVLS1ma2VNV3VZYngzSUpYWTV0X1R6SGJpYWVFdw?oc=5",
-     "date": 1797033317000
-    },
-    {
-     "title": "Calciomercato Napoli, Zambo Anguissa può lasciare l'azzurro a gennaio. Il centrocampista è cercato dal Marsiglia",
-     "source": "Il Mattino",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUTkwSkY1VTJib2JLNUZBajVUWW9vTFQwOUxDUDFoeXZVSGRYbUlpdGpvSXZlNnZrNXNPWERHOE1ySkxJLTFyRlpGNHVPdG5lOTJ2WEE0REVrQnBWZnZfVjBqTHQ2QURCU0luaDdaNHpVNTJQamFaajBjbTRiRmh3R2JSbzUzeENPck5HSDBSbDJ2YjdMNEVBZzZ0VG9aZ1dva2pqaXUwVGxiOGV4djByWjliS0JEVXI5aHA5UXZLd2RZZHZ2QXd0N0pR0gHCAUFVX3lxTE41WUNqa3ZmSlkyQWdWQWpoZUljRDFhU25nNzhRbHlNNkxTaXJ6dDNNdHdwTHdnU1BZWG93X3ZBTlNaVVd1ejBkQTlBcGxfdzRPclFIbHFnbWYwb0lvNlM2NkNxWXVUOV9rQWQyWmNfYkNocktZaDFVYXRYdVd0TTUyODJKLWEzNER2Q2hmSGQ1ZU0yVTc5ajkwbDhfZWxIcEt0ZzU3eGU5cGRCbFJvb2J5QzNNX0xDV3Q4VUJWM0dqdEhn?oc=5",
-     "date": 1797033306000
-    },
-    {
-     "title": "Juve, occhi su Delap per giugno. Ekhator verso la conferma a gennaio, Scamacca resta un'opportunità",
-     "source": "La Gazzetta dello Sport",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRVhmZWFXOFdzdzdGZzhtd0RvZVV2bkh2UDhBdW5jbExVenJ1V0pwc3JndFd0dFV2VTgtMC0zYVFLbk82WVZYVGFJT2tad2gybTB1ZmswS0ZzcW40dnV0SjMtdnJ1cE8xNmNFSVA3eHBldkVCOWxlZ2lYeUJtLTAzMTFHVGxmVk4zQmU2aEJZbmNPR0UwcnY1WTZ0bUlDX0FFR08yVmRqcWJ4UldUdnk3YWVLSFFXYTNTQVdyMGxiVUxDTnRETmhFOWR0X3JuNHVaRDBDUkE0a2liblVTR1IxQXFiMV9xUE3SAewBQVVfeXFMTXFCRXVETmJfbFV1b0ItdTAwajRYcGwySnlVZG5xTzRidXVYX2RhNGFGNlZWd0dkcUVuZndGRU1UbUd0SGVPTE9reFJ3dTMyUUk5MnNWX21GZnNZeGJ5MDJQWF9MU0JLdXQ5d0ZBVXF6ejZGN2plNm1LcFVjeWVINUg0UlBoWDYwcTU4SlJRR3dEams4Zng5S0M4R3FaaXowOS1Fa1FIVEZnSDNfTGdlWFNBNEhZUEhySXRWYlhSUEJUQ1Z0a0pzZFZGQzhfVUFGaHJQX0pHRk42bVRraGptTmxDQ3prcWVWZVYzZV8?oc=5",
-     "date": 1797030953000
-    },
-    {
-     "title": "Calciomercato Napoli, De Bruyne vuole la cessione già a gennaio. Il Psv Eindhoven insiste ma devono convincere gli azzurri",
-     "source": "Il Mattino",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWGI5WHRxZURWVElDVXgwTl94NEs0YnBGdDlpVnVLX1k4c3VDUzdEdVBVdHhNSTEySjJZT0M5Rks2LXlLTkJyV3pDMHlWMzNIeGs5Nk9YTHN1RENPQlg4OFh5S2FWUWFGczNlaXhQRFo3ZlA5anNCRHVKVFlBVXBxWWhFOFZQWk52TFEzRlgzVHVJRWpwWnN5SjBqREpfRWN1cWdaanhJWnMweVNmTloxY2hOZHpvaS1Fb2p5NkViZWxJNkJyT3JuRXlR0gHCAUFVX3lxTE16amNUTXJKdFNuVlNreW1VMmpKMm5TVFpGY3VHRWRjRGZXWE1ERlNoYm1ZVkJfQjBZejJsbEJZbXJPQ3JMZ1lnUGtVLTVjTng4X1dWbnZqeW4zN2I1UFAzVkQtZUhxYmRSSk1GcmlzenZtanhpbUJQMzJPMG5IcmlOZE1ESTM1Q29WVXZPTUVyWnhPc3p4eVZLZ1VISjlJVFB0azY3RVBQQ0xaUElmNkFpQlNkSFBJdUNKUHpHdDdqTUxR?oc=5",
-     "date": 1797030926000
-    },
-    {
-     "title": "Calciomercato dilettanti, altri movimenti per rinforzare le squadre in vista del girone di ritorno. - pianeta-calcio",
-     "source": "pianeta-calcio",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaHIxeHphVlFDQzViVHNiZmhhY0hiVmJCR2F2MUNfVGRMb3YyWjc4VThsRlM4ZjdXNndnWHZzMHpZZ3NVMUtfdXI0c0pzdU5RR08yUGxlVVBxbjJTdTFzdEdPS1BpRF94bHZOa2hFYVJWeHo3YlE5Z19SWjhBX2ZNcGVwdFljanNtMXBOOWluS2xrZm1LNzVIVlJZQmU4ME1EWGRGTkdZR25hRmU5Z1diTDhqaHpyNThla0dzZ0JtR0JFb0ZaNVBfR0JaXzl1bDFrT2c?oc=5",
-     "date": 1797030480000
-    },
-    {
-     "title": "Lazio-Roma, le chiavi del derby: i dati su Noslin e Malen",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRHRSZE5GcF91UlpBYW0tNEN0c0w5M2hRbWpVRDRsTVNnS3BGQ2RDdGFMbWttcTRmc2Fzbmw4bVRGZ0FQXzVNTjl0S1MwQWpnQm41UzF2cmNnbHBnbVI2UWI2b3Z2THBlQkduMUtneUV6NVlXam9rLWcyWEcyRmlVc2RyRVFvTTl5YkRMUzBoTG9jSzlfZVdHd1lvcE1zajh5cjd0WFI1UXY5aUFxYUhGNQ?oc=5",
-     "date": 1797029374000
-    },
-    {
-     "title": "Roma, un nuovo Malen con Gasperini: statistiche a confronto",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUmFFaUhoRXp0Zzc5Unl2YU1ZMElpMEhBUVNwS3M0N1hfZFRYZkRnREdzai1FRkxvRWhCellhNUhRN2ZNdjZucHFXZ05zSkVzN3JDdWZydTRrVEJLNzA3M29HbzlDSkVhNktDelFqMDh0ZnhyUWRpWXFKRjdyWXMwM25pRmJXU3hQRHZOVURSTjBsQQ?oc=5",
-     "date": 1797029217000
-    },
-    {
-     "title": "Lazio, l'esplosione di Noslin con Gattuso: i numeri",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTk5SRm5QbXZhTnhiU3FCd1ZBaWsxNjhtdXRHOFljN3pWT29qekJVWHFCSnU1d1JyWnlaWDFCeDJwTGRvR0ZhSmVUdVFvd2xxWkw4RmhqbE1IRG54NVBmRWlwcW9Dbk5aUXV6ZWV4a2NubzBnbmpuMHJLelhtdXBGSW8zdlltOWRJdFlmY2gzYkpVSm8yOU9nVA?oc=5",
-     "date": 1797029011000
-    },
-    {
-     "title": "Serie A KINTO, Meta Catania e L84: due successi diversi. Derby al Napoli. Roma e Benevento, pari con Capurso e Pomezia",
-     "source": "Divisione Calcio a 5",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NOGQwcWRiNzZfYVFCX2ExMnB6WV9HUHNWTEQ4YjA4Rnd2LXN3SDFRVldOZDh0eHowVjUyTFdidTJmYWpjYVcxQlRwSlhyVEluN0dBUGhrUzZmaFR0U29jc1VZNlE0TkpwV3NWTDQtMA?oc=5",
-     "date": 1797027291000
-    },
-    {
-     "title": "Serie A, Frosinone corsaro a Udine: Alvini a -6 dalla Roma",
-     "source": "Siamo la Roma",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeGpjZ0VhSl9iUkxjYXM2SmlKS2tyMk0tSHZneVgxV0habEFOWGpMLTR3OUM3SGdFRUdjQkF1dEFlb2xHVFRVR3RjeldMbUtGandVRnVoSGtiTXFRTW5IU2tkRWpCXzRaSUJiR2t0STdrQlhndkkzdU9PTlNwMWJpYWdENkFWSzZ4R05OYnI0d2UzaUxQLUNJZE53?oc=5",
-     "date": 1797027180000
-    },
-    {
-     "title": "Serie A, Udinese-Frosinone 2-3: Monterisi firma la vittoria per Alvini al 93’",
-     "source": "Sportmediaset",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRWNqV0NwVUtjbGVsVXBvdHo1V3NRVDFydkZ1WjFGMFZtVmNQQWNRdXROdUwwckRRYjdoQi1mdGQ4Z3Z5RFVfZ25UX2tYNjV3MWFITHFZM1Ztb3BZSVpmRUVOM2NUYnA3R2l5NktQNzVFVjBORThhOFk2eFBqNFFjTzVNZlM5TWZxOEFQb3BpU3BTLXduMnNOUElQcFZMU0pqRTI0MG9LUzNlMFJ4VFNkaDRzRzQ3Z3lqX1V5N3RrTzRmeTVndmlKMWh2ZnJ6aTdYZHh5ZkhWM1MzLXJRQS1FYlZucF_SAXhBVV95cUxQVVQ2SENvREVzb0tqQWVhWGliNVlzWWRVOTJnMFU4OUk1SFhJVVFnMEZWOWpiSzIxdTRnMEJRM3phWFljWC1VVnEyMjVfREhseHhkb3NDZUlQN05ENWJsN056OS1fcXVzUG9qNWs0Um02akN5ZXBxNUc?oc=5",
-     "date": 1797026820000
-    },
-    {
-     "title": "Udinese vs Frosinone | Serie A Enilive",
-     "source": "Lega Serie A",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWHBDb1F1cE81R3hVZWxCUWRubnFuUS1NUkZQQjZXb2hZdWFDU1hqXzN2Mk9iZE5sczVMS2l0Rk52LWN5LWxWOXdyeDJWejVNbXdISHdZZHFjbG5GVEVNU0ZZTUdxYUxkMjZiNW1zV3lXX25Wb1Z2RjBySENjdVdnZmtINWp3dnE5QmFDNWFGV25FSkFRS1ZXR2xSSmY2amlOMjJaOWtoeVFEZw?oc=5",
-     "date": 1797026718000
-    },
-    {
-     "title": "Serie A, Udinese-Frosinone 2-3. Video, gol e highlights",
-     "source": "Sky TG24",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVUhFd0JGaFBOUUpvalgxMmtsaHVjb19weVNIWm51V1QzX2loa1VHbzNZQmZxcUtRZnp2aWVkSEJ5b3A0ZG52Yy1SeTFSU3J5dW12ZHg1a1lzbzVBVjZGM0hIdGI3RWpsTDZLcWVGVkdCZDgxOUZ3UDRMcnBDc1U2T3pkNldnMlctZ0JIU1JNcjc?oc=5",
-     "date": 1797026580000
-    },
-    {
-     "title": "Futsal, Serie A KINTO: Meta Catania e L84 Torino, due successi diversi prima dello scontro diretto. Il Napoli si ritrova nel derby",
-     "source": "Corriere dello Sport",
-     "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOcEdpZjllUlI3TElidjViNkFWZjR3NkktVXk5aFFzTDAzaC1xVUZZTGM5UmJRMFdVWkpnZXYxaWQxa2JaZ3NhUGFNVnllSHdLU1FpNlJwV0ctUDAwTHdLY1kzNWRBNmZTcjc3RUl3OG9uZzU3Tm9sdDMyWXVnVGNJM1VHalJUc1Y2UmZyMGpza01tQ0VsX3BWRzFIbjkxWGJwTFJrSnhKT2dEU3g5ckZWRkpBY1ctZUE2emJZYUJnVXQxbEt1UzhaUlZORjFmYUZNelJfWWp1dUJPV215Mll4aEZ3QTJJaTZKU1F4UXJUMGhKVW4xWGtveGI2LUFFb09sMUMwTEpLUFJPdGJaMzdqVmlHbTJZX25oNDJBUFdLLWxodWJ60gGnAkFVX3lxTE5ZcVdpS1g2ZGVEajlQN2k2YnRvQXE1eGZnMDVYbHhsdHR6OVBEMkJUYm00UEZUcTlfb1FuVzhpU3hmZDJmei1BT0o5aDRrS0FPM0ExR25Ncm82QXNSTURUT3N0eS15QmVheG9rLU4xLXdfaDhkZlBEMkFWNUFyM3E1SVBMSFY1a1lNdVY1S2x1bjZHYkxQSWN5X3lUR0FlUk5uTDhuX2JXVEVEVXY0UTNKR2FJaGR2RXhFRngwQnRYZFRmTUlBbUlLcll1bFdKZ3RkdERacnhmcFRYRlRZaTdQRVBzcmxYVHNUNlFaSEpBVFc3anB4RG5mbE1tREtHQ2R0SXFZbGlfWmpqSk1EVDlzQmFIWnF3RjllMlltUDY2QUgxZS11Wmc?oc=5",
-     "date": 1797026560000
-    },
-    {
-     "title": "Il Frosinone dà spettacolo, passa a Udine e insidia le grandi",
-     "source": "ANSA",
-     "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOQms4QUdsbXVTTWxSVWhXX0U4eGxlTm80cENXcGhOMndPYzhXOU82TzNOX2s0WmdyWkFWbGhDS1lDQU91T2ZiMVpUZlVJWWVfOFBUd2t6aE9fd1R6bTdqcjFjZlNnY3E5OGtWTGNjMlhjRWs4ZGxHdXA4TW1CSVhyY1NoVlNpb0pFUWVINmRINUU4YzlXTXpBSVRZajNIcEtZcHdlT2NhdzYxNVIxc0Z0dTZIckpzeHJ3eWZSWFNyWF9hWWpjUUJjV1hHVk9XQjVQQ2J2TVBpVnA3THBYUXp3SDFYNnRQTVJLWkh6SkVUTG1ZSV85R191RDhVR1NJSlQtWkZndnhYODZaOWR4SGZ5WnF5UEJwcWlyRVE?oc=5",
-     "date": 1797026220000
-    },
-    {
-     "title": "Calcio a 5: Meta Catania e L84 vincono in Serie A. Esulta il Napoli, due pareggi",
-     "source": "OA Sport",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVnVaT0tSRjRmajRoZEFCeWhabjY1U3l2Znpkc0FCVEZMb2FqZFNLbTdOZVRSLUNwclptOVFQaC15aGZ6bGNGbEx6Ty0xeGhMbjY0Mm53ZDkyTGR1WVpMdm90OG1SUFVJYUlQYVVwOWdNb0s3bUI2WndJSUxtSjlkci1uNlF2aWs1V3pvdVphY3luVE9EUzl6VzdtbUtyZkxkT05rZDhIdEU0QkxaR1HSAbMBQVVfeXFMTlQ2ckJMdTUyQkVXb2gwT1g3N0dYQ1gtZVc1VE1INmFNeEJhNHhLYkNNc3UzZU91c1VuZ0pfMHZpUlZtTWk2cllwbVlreC1tazdnRl9PcWtHb3lqVGp3M3EtckhDODBWZ3BnaXpDNk10cmw5a1RtTGQxWUR1aFpjV2JJMThtbFJVZ3FEa1BfYWdpY2I5a3RPeXZqRVNsZ3pHQWFtMk9IZVR6RUxEVG1Ud2w3alk?oc=5",
-     "date": 1797025817000
-    },
-    {
-     "title": "Serie A, Udinese-Frosinone 2-3: ciociari schiacciasassi blindano il posto in Conference",
-     "source": "RaiNews",
-     "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOcEdGbERJOEthZkplTzRNc1JTMUpHSmx5d2dCZlNxUVREY0xFWjJ2ZkRST2lBS2xkdUhKcTN0MnpuRkJXbE11MmROa2JoWVlaSGszbzNVa29yZWRvcF9nUDdaWEVtV0pKUVotMWp2aFFCbmItWlVUa3Jxd001eHo2MS03TXRaaHFFdzMyREhaaU03eVJlUGtJcVhfZmtGbnpEMlU4WEl1SGZPcGJKczBDc3lST0V1NG9mM3lTck9QSXJEQmFYamR2Z2E3a1M3bnZia2Jsam1VcU96Yk1Xcy1XcjZlLWdvOU81SU9sdjljeVRWaS1FR0JzMDE0YW5uTUFTNDhsbkF2QXQtNTFPbXBBdklxRnp5Vm51M0FUS2ZQTzlQMnlIUzNtd1VHU0Z6U0FpNHhZZ2lTOVA2NWVBemFGcXo3LVV4X3pMeGhkbVlsVWxrenpWMzg40gHcAkFVX3lxTE1KMVk1V0YxX1hNUmY0TC1wektXenlaQWtTeC1JQVhNV0RpTlJjX1hIZWwxc2lIQkxTVmhSLXZRRmVVWk1rS0k3VWt0cmh4NW5TcUJLMjhfLXQ4UEJvQm53cW5heW84MHNLblY2UUs1dWE5YWpJM29GdWRLWjk5UmlDRWZwZ0VFekhmclJnZkVReGZ4Qm9ZUzJWMktXSm5Vcnp5OWZ3MGktc241cGQyWVVTNnphV3phNnZHTVFQcElXQjB1Nlo3Y0ZKS0JzdEdfR0hyYXJzLWxUX0dCUzM0TVJ6bWhQMjFvZkdNaU01WXNRclZVbnA1anlEbXg1V2RhcnFWVlRneVpYRlpwZ2ZkY2owQzVYZEM0ZFB1bUg1cHJCQ3BpU1daTE1YQ3Z4S0dSM3dHUHRpcExRbHU3ckFqTVlwSmh1R2xkaWJ2VEdFZ3RybTJwSjJISHNQb3JrRw?oc=5",
-     "date": 1797025800000
-    },
-    {
-     "title": "Serie A: Udinese-Frosinone 2-2 DIRETTA e FOTO",
-     "source": "ANSA",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOV0E5NmdEYWNQZXNmYXJrNENMUzV6S0dIS0RSUUNZZ2hReFJYWEYzZE54WUItM1g4SHhBYjk0RUlvMUEyN0N4YnJaSTZRelozOURYTmx5cno1djEwYmRrei1oX0QwM2dOVjhuaWdOemphU1lGQXZkUmNOajNablY2ZW9fU3B0NWxVUFd0MUYyX3h6M3d1b1FrZ0hTLV9xM2tHVjhvWWtGQ01razlQMzlaWUd4aEtCVS1aVDR1RmNQSDVZeXZudy1kLTlwdFFmMTFGMm1ObnZpZkQ0X1k?oc=5",
-     "date": 1797024073000
-    },
-    {
-     "title": "Roma, Dovbyk e Robinio Vaz possono tornare dai prestiti: il punto",
-     "source": "Calciomercato",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN2pUZmxmU29fa2xSM0prREZMRjdwRnFwTDktamxQcV83cTFGMm5tcUNkQlNoeDRXX0VSZ3hIc2VJM0FBQU82bDhxa05RZFFFazRkYnNxT3l1Mzh1NDJiM19GMVNncTQtVGdiaWplQ2M4NlFlN2hDMWtiMk5rZ3dyY0RYa0NCbXg5YXNyRVZfVTBMYk9hSmRDcmxMa2sxa2lyVHI5Ri13Q0NfckxLR3VHUWUzcWE4NzdrX3psWFVB?oc=5",
-     "date": 1797023610000
-    },
-    {
-     "title": "Figc, Galliani favorito dopo sostegno Lega Dilettanti",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV3hQYkJINDlENDFSU1BVWE9vaC1TUXdIb0ZnV0YwaHVKUjY1Z2tlZUJyNkt3UFdKX19RVHFSRlB6VHY3VGhVd2RWNVhBUlVLTWVyZnhRN2VsRlhQWkJGLU1hcDN1MnpYeW1fUmE5LXZOMmZMc3lPU1l6MjZLWk1ubmh0aTNMcVZ4NnBKTGRZcmM0TU5M?oc=5",
-     "date": 1797021834000
-    },
-    {
-     "title": "Italia, gli Under fanno miracoli ma in Serie A non li vede nessuno: il dato clamoroso dell'1,9%",
-     "source": "Virgilio",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQlpHanFqdml3RlBZWEl4VTlIQjN0cG8xbno0c1VNSG5WMHJlRFhMaW1PdmE3b2lpOWJKY3ZCZTJRbm95YmpuRUtPTjZISVZIQ1FMcVJTTFZ2c3F3ZkVxeFFlRnNfS3ZuMERQZHZReWFsM0h5bkdicGFUNzFtSXEzNGJjbndsM0VFQUt3LThSM2Fpai03VU9tRFB6R3paLVFhNTRUMWJ4bkpMbHhubWlrcNIBtwFBVV95cUxQbmlfUEE3ZDBIZ1RlQnVEdDZvR2VZU3l6Q1VrVjRVZER3NjBTell1YlBDc1dmYjAwNHhkX2J5bkZodFVOUkh4N2ZJUlJOeWQxQ1puMmRjMVNaQTV3TjZ1djhIRWRTTUhzaE5LY281SnZJaXNlRmkxQlFNNFNYYk0zWUNCRnJ1cmM4UkcxTkdpa0FkTV95NzMyRjVJWWhxWFZSSDNPc3dwcm80bUFObDlIc1RoZ213VkE?oc=5",
-     "date": 1797020520000
-    },
-    {
-     "title": "Pioli: \"Leao al Milan non è stato protetto abbastanza\"",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUWdDSDBQZ3haR2I5U19uS3BRLVRFT2JhRDdjdHFBTzlPWmN0ck1pSUcxRjBEX2labFVubTdfVDg0S0c1dk1KbkZ5Q3BoaEpLZkt2V2M1ci04Mms4NmJDY04xYkZnRmRhYjVOZk84U2ZmdmpRR0ZXbF9lTWY3MjZreDdoUS1PTHp6Y0kxSlFkM05WSExMcWFoeHZaV24wY0Z1RDd2U1BoU2JjTDBDVzdQSTJqcTRDZw?oc=5",
-     "date": 1797020106000
-    },
-    {
-     "title": "Juve, e adesso che si fa con Ekhator? Ecco perché la sua gestione condiziona il mercato di gennaio",
-     "source": "La Gazzetta dello Sport",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR01LeUNydkZUTnpVUGhrWFhMVTRiODEtSmhBVHpSdy1YU1IyWE1MNG9ibjc1cHJZMWJfVUNCRExIeS1tUWpzbC04b0RJdEt0dV9lc2trZHlWN0hnT1pYem82T1V2UVZIaThNNWpUaG1zZ1dRZ1VhblVRc0lWRlM5VE1jUXMxcVFhVWRFTnRsNE01YXo2Z25Sa0JjMTZ0U3pHQ0lia3dITlhDcVJUVjBIUnVnZmR2NDJSVTNXTjNaanVzUdIBxwFBVV95cUxPZm9pRmozemRYd01pZU1MU3N6VjhYZmhHQWdrbmEtYkpkM2RDcExWb0U4Y05ZblVzNkxZem9vbmI4bWZueHF4aEJYdWtfTmNHWTZGbVk1SFh4a3dzeldueEFLb2xPc0d0Nm0xMDZ1U3d0NmFVM19TRDVwWGxGdzVMc3dmRWtxVUJoU1h5Rmd0RTlFNWdEZWdPcXBBOG1kbzRzSDZCWkNGU181TXlWSXlrM2o4TTFYU3R1ODVfNDJseHNXNHZQdzhJ?oc=5",
-     "date": 1797020055000
-    },
-    {
-     "title": "Calcio femminile, ricomincia la Serie A: fari puntati sul big match tra Roma e Inter",
-     "source": "OA Sport",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JMEF0ek5iVnl1R3hIZllLdXVwb29ZUEZ0THZzOE4wZG9kaDdGNElwTEpxWlRnNXZlVEhsend2Nm9IU1BlSWZLM3JEXzZtUDNP0gFWQVVfeXFMTnJqd01iM2hzYXlBb2w2ODBtNEZsa29uMmxSNVFQNjlSaWRKdVFTU1kwYU1hdnRZYzVGWmxPNVVWN1k4WXRiVlJVUTktZjRVNjNOMVZEWXc?oc=5",
-     "date": 1797019231000
-    },
-    {
      "title": "Mondiali U17: Malagò 'questa nazionale la strada maestra del nostro calcio'",
      "source": "ANSA Sport",
      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/11/mondiali-u17-malago-questa-nazionale-la-strada-maestra-del-nostro-calcio_28f33213-38b5-4e35-b688-25caab86ce97.html",
      "date": 1797019142000
-    },
-    {
-     "title": "Udinese - Frosinone (2-3) Serie A 2026",
-     "source": "la Repubblica",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeFNUZjdwTUxBQU9mSjlmVm84Vy1uMlMtZWt1Y3BNRUloZUl1MFhXQlhCYVpPdzZlTk05Mko3aUhLS01uSW5MR3JhUHYwNksyTFRONzBla3ZTRGFlZjV0V1MydnAxWjlCNzNnbzF2NTAzU2xnaVNETlQzNi1IV1NOLUtPSnZDWDZOSFlndTJMNjdoSnI5SHQxQXpaTQ?oc=5",
-     "date": 1797018300000
-    },
-    {
-     "title": "Formazioni Udinese - Frosinone: Serie A Calcio",
-     "source": "www.eurosport.it",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOXRaMmtTQ3RiR2xwbF9JYVhNZy0tMWRmREhMLTdQTXF1SG9hM3NDNFdkUXhlRnZwMUdvMHJ0SmQ5UU1mVUFSVW8xcWNZMWsyQkNoeFMyR2tqNUJLMkdKMEhOdmZQem5vSnYtS0dIMGdMc2M5MDVubExBSXFJbVVpRWotRnkxSTdtX0NJb0VRMnVZT0kxbzRoaHU4YzVzUQ?oc=5",
-     "date": 1797018300000
-    },
-    {
-     "title": "Udinese - Frosinone in Diretta Streaming | DAZN IT",
-     "source": "DAZN",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOajZZUk1HeVZWNFdtVGd1bkJLcmJCYnV5cTIxVE5YLXdwbC1qWkttUHZMVkt2RW1qcG9oakdsQ3Q4ai11bWpfc3NuMEJ1QVBvOV8tcWNadUV1b0hHSFNRcnBjLWxOWXEyWGhqc0xhRE1ibFJsajNhcTdXY2JaYTBvSXVNVjlMeVZYeldTRw?oc=5",
-     "date": 1797018300000
-    },
-    {
-     "title": "Lazio-Roma, le probabili formazioni della partita di Serie A",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQmpEV3Z2YTJnM3N2WFg1d2s5clNIbE5WYldJNEUtdm80T0VQRF83bFdDSEtfdC16QlNZaTZ4aGI1UG85Y1pKTnlkRnlaeDFUN24xNTFsYk5CV2VVY1RQMi1JLXVZRVU2NWJfeldCVlA0OWJUM1h5WF9UczdzOW9sUG9KTk5EaGRtSHhWbW9JaENRRnl6?oc=5",
-     "date": 1797017487000
-    },
-    {
-     "title": "VIDEO. Pioli: 'Non mi aspettavo la Lazio prima, felice per Gattuso'",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNd25XeG1RcXFyZ2FlY010UjBUWWdqaGNDUlU2RG9DZzdnZmF4bTFrMXFCdXVwRERGNlRGMmxiUzVIbWdaOUxPTV92NUJxZW9GcW5FelFWV3dISGZDQVVtS1MyRTBRa295REVRVUtsblpZb3VsbjY5N2liaWNKYURweFpiVFFTVVFnb01IRGVFZ0hUVTNGMVQ2WnFiRU5xQzVOWE1TOW1aRTlNVG5LV2J3dDRaUHpRZw?oc=5",
-     "date": 1797017071000
-    },
-    {
-     "title": "Segnò al debutto in Champions League con la Roma: oggi a 40 anni insegue un miracolo in Serie C",
-     "source": "Sprint e Sport",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPc3BDczU3dF9tTEFnbWJEWDRoR0s3VHBuOTV5TDZSX2h0VUVBWUxZM0lCTlRNbXlnS29zT2pUNDh1Rl8wX1p4bjZXTDhsMkh5WGJWT2d4YjFnb3lrQkVYRXlYbnFNTU1jWHhxYmhIYmlGSjNTUENILWdzV0hzSlFORlVBSTR0ODFnRlNRUTlqT1Q4MVFrMHR4X3dzQm1CblVPdzdManpmeU5wZi1TVzd0bUFjWnVISTlyNC1SOTRNNmFqWmFDcmYxeW1tVTYyelR0UXUxbzdZZmtEWEhhYjhHSUM4TWhuNE1nRlQ3aQ?oc=5",
-     "date": 1797016523000
-    },
-    {
-     "title": "Serie A: Roma, Inter e Milan sognano il poker in testa alla classifica",
-     "source": "Giornale di Brescia",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaHd0QVM4UWhnMzBHLXpJUmM2c00waFpPdjM3OURHR25ORFRQQVljYVR3YlRsbTFVZTFCcFpZWXpjb2dhTmM4cFpWUUMzWUVkd0VhaVo0cWFpWUJ6U1d4d1NJOFI1R01PZ0pWTE40RllUeFA1bHFUS1JHYURaMkhoTDVwVGI5TTBXMi1iSzZLTjFxS1pqdTNETGNhMExyeGFyaXRaSEhfUllHY2JsYkF2Yjc0NF9jUjEzSDVxSzM0OHg?oc=5",
-     "date": 1797016514000
-    },
-    {
-     "title": "Serie A, oggi Udinese-Frosinone: orario, probabili formazioni e dove vederla",
-     "source": "Touchpoint News",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQzl0ZTBnYWh3QWtOTk81d25GT2lDQWNSUVFhUFBwYW5hUGk3TUkzXzZWUkFGeW9NMU0tUy1tOWR2UFZDTEJlNkRNTVRVaGNPekdBOHVHaUlJcFN4eFlCTTNYaVpZeUotSVRiRUpFZlA2RU1XU2xuT0x2RDdvVmVhT3I0SFVQYVZvc3NhSkVvTWlhbjVianYwSEk2YklvTTlrNl9pQnEzeUNPU2Z1OFM5UXRFZw?oc=5",
-     "date": 1797016131000
     },
     {
      "title": "Calcio: Sla, 'il rischio raddoppia tra i giocatori professionisti'",
@@ -360,16 +151,70 @@
      "date": 1797015068000
     },
     {
-     "title": "Serie A, Udinese-Frosinone apre la 15ª giornata",
-     "source": "Il Sole 24 ORE",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYW9jT1JRQXBKOC1BWWJQSWZZSmE1N21iTTJocU5PVlRvejhLbDRJSmQwa2tNVGFabjNLeDY1WWpWVTVjNEdQMkMxUW00a3BPc3ZBTjRLTFItUjEyVEg1ZlJ6bHZkQ2wtWUVOYlhBemFDd3plQXYtQWh2QlU5SW1UZWpHaDRxakJ6NmhVcWVqaElCZkhZSzJva2tIVGhpc2lRUWVzUlU0NA?oc=5",
-     "date": 1797014433000
-    },
-    {
      "title": "Calcio: Fabregas \"dobbiamo essere bravi, solo due giorni di recupero\"",
      "source": "ANSA Sport",
      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/11/calcio-fabregas-dobbiamo-essere-bravi-solo-due-giorni-di-recupero_ae425884-bc17-4b84-9f70-14154467ed8d.html",
      "date": 1797013144000
+    },
+    {
+     "title": "Serie A: il Como alla riscossa, con il Bologna cerca vittoria e gol",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/11/serie-a-il-como-alla-riscossa-con-il-bologna-cerca-vittoria-e-gol_f91b494f-dce5-4880-872b-f0ebe41919c5.html",
+     "date": 1797008076000
+    },
+    {
+     "title": "Serie A: ora è il Milan di Amorim, dopo l'Europa focus sul Napoli",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/11/serie-a-ora-e-il-milan-di-amorim-dopo-leuropa-focus-sul-napoli_7d566dac-a000-4e7a-bca4-2b6f4380d14c.html",
+     "date": 1797008064000
+    },
+    {
+     "title": "Serie A: sabato alle 18 in campo Lecce-Sassuolo DIRETTA",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/11/serie-a-sabato-alle-18-in-campo-lecce-sassuolo-diretta_3dcdf169-786e-4ecd-8f38-0acf9d2576e6.html",
+     "date": 1797006497000
+    },
+    {
+     "title": "Serie A: a Roma un derby di vertice, l'Inter può approfittarne",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/11/serie-a-a-roma-un-derby-di-vertice-linter-puo-approfittarne_544df78e-2243-4a59-9ba5-4568f1082de2.html",
+     "date": 1797006023000
+    },
+    {
+     "title": "Calcio: il clou è City-Chelsea, Arsenal e Bayern in crisi",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/11/calcio-il-clou-e-city-chelsea-arsenal-e-bayern-in-crisi_8e814190-0533-409f-a6a1-b4308cb30cf7.html",
+     "date": 1797005845000
+    },
+    {
+     "title": "Calcio: Juve; Cabal operato a Londra, rientrerà tra tre mesi",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/11/calcio-juve-cabal-operato-a-londra-rientrera-tra-tre-mesi_f1431eb3-0f3d-4457-8cb4-57b135ee68ce.html",
+     "date": 1797005228000
+    },
+    {
+     "title": "La Virtus Entella esonera Chiappella, il nuovo allenatore è Marcolini",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/11/virtus-entella-esonera-chiappella-nuovo-allenatore-e-marcolini_c8f67f0e-efa0-4360-a0cb-9b324e7bbbfd.html",
+     "date": 1797004845000
+    },
+    {
+     "title": "Calcio: Atalanta; Kessie torna in gruppo ed è disponibile per il Genoa",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/11/calcio-atalanta-kessie-torna-in-gruppo-ed-e-disponibile-per-il-genoa_214e1139-fe67-4f37-a2ec-0655949f4541.html",
+     "date": 1797004784000
+    },
+    {
+     "title": "Serie A: sabato alle 15 in campo Cagliari-Venezia DIRETTA",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/11/serie-a-sabato-alle-15-in-campo-cagliari-venezia-diretta_82fa8c69-30bd-4e19-a84f-384533fc0bda.html",
+     "date": 1797001291000
+    },
+    {
+     "title": "Calcio: Roma; Mancini niente derby, distorsione caviglia con interessamento legamento",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/11/calcio-roma-mancini-niente-derby-distorsione-caviglia-con-interessamento-legamento_3266b50b-7c49-4065-8e1a-ea7da4061114.html",
+     "date": 1796991753000
     }
    ]
   },
@@ -378,13 +223,19 @@
    "ok": [
     "Google News",
     "ParmaLive",
-    "ParmaLive Mercato"
+    "ParmaLive Mercato",
+    "TuttoMercatoWeb"
    ],
    "failed": [
-    "TuttoMercatoWeb",
     "ANSA Sport"
    ],
    "items": [
+    {
+     "title": "Parma-Fiorentina, le probabili formazioni: prima da ex per Pellegrino. Romero scalpita",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/probabili-formazioni/parma-fiorentina-probabili-formazioni-pellegrino-romero-scalpita-2302724",
+     "date": 1797058200000
+    },
     {
      "title": "Gli highlights di oggi",
      "source": "Il punto sul rinnovo di Bernabé, Britschgi sempre a parte",
@@ -644,12 +495,6 @@
      "date": 1796583152000
     },
     {
-     "title": "Serie A, le formazioni ufficiali di Milan-Parma",
-     "source": "SportPress24",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOFJHX0pfOXlmZGU5Wk1HTk12RmxwWVNDMHdrbE12SUprOWo4RlRIZnVXOGlpaDNmdm5XRjlvUHNFVmtNbEtZR3NmSTU0THFNRzlEN05lSGxXbUYtQ29KbklMQlZxdDByNlZyX1hiMnQ5ME1QMTVzNG5FRVhxSzhjaHlraE91SWI0TV9SeExrbXY?oc=5",
-     "date": 1796582340000
-    },
-    {
      "title": "Serie A, oggi Milan-Parma: orario, probabili formazioni e dove vederla in tv",
      "source": "Startupbusiness.it",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUkZSbGl5RGkyUVNBLUp5eFNJcFlZYVV0dVU4VjdZVDhYc1A3anNWdXhBVGZYNkxQM1kya2U4bDNSSHVNSmNSTm1sUzExOHlfcFBGRGlCY0ZqdlgySXA0dVdjNnloajF3ekJlWDJBWVpMd040bUdLTFNxT0lvNmw0OGtFb2NRc2FQdFdFdmpVYzBVLU5ycnA4aUMwS0F3UGFQZW9ZZExNTmhhOUNXYjBkMk5n?oc=5",
@@ -660,6 +505,12 @@
      "source": "Sky Sport",
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS0RNcXFza0Y4RERmQnVHN3ZfVzFPTWJkNlFoelV5cG9XMHNocGNQWEZMZExBWmF0WEtUMWRtZkRvWlp0RkhLUEJYN3VZSnhfZWgwZFluWlpTMU1qLUJVQ2lwNUtfQW5QWWVrT0FjYS1EWUY5WC0wS1dEc1NHclRxSGZEb1BDZ0puNllF?oc=5",
      "date": 1796571901000
+    },
+    {
+     "title": "Notizie Milan - Parma: Serie A - Calcio",
+     "source": "eurosport.it",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb2h1Y2RkYnNicWFyOVhiZVNpZHR2MmdjSjQ2Y1BiV2RrcGo4akdoX2ZfbkxWZ0pFcDBjVzBteTlRclpWVmF0dDZ5VDVXWmFYal90cUhuTTg5OVV5Sllwd1VFQUlCWWg1WHVxM3BnRmMyR2N3eTlTbTJXYWIyTXdTZlNoeXY5RkdPLTFnY1kzdHpNUXc?oc=5",
+     "date": 1796560603000
     },
     {
      "title": "AC Milan-Parma, Serie A Enilive 2026/2027: statistiche, classifica, arbitro e squalificati",
@@ -684,31 +535,13 @@
   "rap": {
    "name": "Rap Italia",
    "ok": [
-    "Google News",
     "Hano"
    ],
    "failed": [
+    "Google News",
     "Rolling Stone Italia"
    ],
    "items": [
-    {
-     "title": "Night Skinny pubblica Silk Road: un album con 29 ospiti del rap italiano",
-     "source": "megamodo",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RbVJvaDlIX2tWMFlxWDJ0UjRaSUFsX2JIdkJnM2duZ1dkd2hPX1FIVXJhNUZ6Uzd1TXVwS2FkTlpVcGJOR2ZGRVE2Uk5udTRLMVkyZVc0dkRkblZwNkZOM045OE9lbDNSRzU4ZHhB?oc=5",
-     "date": 1796981599000
-    },
-    {
-     "title": "Ugo Borghetti è l’ultima vera rockstar del rap italiano",
-     "source": "Billboard Italia",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdHU5RmFxVl9VS3prLThSQjJiTkNleWU1cU95cWVyeE02OTEtS1lPRmNDaVIxZHZHaC1ONkhuVVJUYjJVLWZpQ3FxWDRQMndFYi0tVFlZUjh6X3RoZFJNVzlUcDVoYS0yWm9CamtnbTJUSGtLdVZ5WlBnX2VVdGY4c2s4aFBFUDhIQXdFVTFRVGJBQQ?oc=5",
-     "date": 1796894430000
-    },
-    {
-     "title": "Piangere in Lamborghini: la trap italiana e il ghetto diventato un marchio",
-     "source": "Blog della Musica",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HdndLRnQtRE92aWVQLVZhTGJwUHpKb1huMG5ZLUY0RUROakR1dm5MUEFGcl9TNkFRWERLbkd6VmdLdDhuMXN2QWdwVmlKUTROUWU2bVgySDBTTHBpcWNTWWhfNi1kVldhNGNGVlQ5YUN4N291?oc=5",
-     "date": 1796857197000
-    },
     {
      "title": "La Pazz, Funkazzisters e quella sana voglia di fancazzismo",
      "source": "Hano",
@@ -722,160 +555,10 @@
      "date": 1796832190000
     },
     {
-     "title": "I 10 migliori dischi di rap italiano del 2026",
-     "source": "GQ Italia",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9LcTRwTVJZN3lCRlNJbkc2eGlxZ3ZDOXB3RkgyLUh4VVZPMFhnVUJMczdmQkRodUtLallhNnJ0UVBLN29ueHhMQmJkMDNnNW1mZVJqdTdpemJSOW11OHJfZFdsTFM4STd2aU42aTlxazZ2eVFfS2Zz?oc=5",
-     "date": 1796826600000
-    },
-    {
-     "title": "La base più famosa dell’hip hop italiano",
-     "source": "Il Post",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wZXVqZEZ4MHJLZXJiVEtWSVVfQXBmajV5YlgzZ09BRFBwMEVPaEM2Z0RtUTlvTHZaUUc1T3pTR1pnc1ZhQU9TVnVGdnJvZ0xZT1E0b3dqSjJCMVdxbU54NTRZWk55UklCZ050dw?oc=5",
-     "date": 1796655061000
-    },
-    {
      "title": "Intervista a Tusco: “Negli States mi sono immerso completamente nelle radici della cultura hip hop”",
      "source": "Hano",
      "link": "https://www.hano.it/intervista-a-tusco-negli-states-mi-sono-immerso-completamente-nella-radici-della-cultura-hip-hop/",
      "date": 1796644324000
-    },
-    {
-     "title": "La lunga strada di Ice One, padre dell’hip hop italiano: «Stiamo ancora imparando tutto quello che ci hai insegnato»",
-     "source": "Domani",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTWJEU1VsZEp0MXFMSmtxb0Y5TkU4c2hFNVhPb0xMU0pSVW1pREpoaUxuNDZIT0ZHaHdodHRLa0NLcWphdy1nWmloV2IyWXlPSHJUdElTMWNaalFld3pEZnlXc0lIX3JZOG52UGwwb0pfejAtMGV1MmQtWHhPNXZtazFyMlNZV1lZR2tQSTNtcHFpNVlHNkUtVWJPcWo5NWZmRGJGa2h5WmhQY1JNYThDVFlCNXRZT3pzX2pNVnprTmRwaWFKUW93UWV3eG16ZEJBb1g5blNHQ1NZTV9wQ1E2ckpqQzlqUFk4OWc?oc=5",
-     "date": 1796640600000
-    },
-    {
-     "title": "Ice One, prima che il rap diventasse mercato",
-     "source": "onlinemagazine.it",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE83SEpCMHBYdmRaZ21uRC01bUlVckZ1SVVTaWktWC1peGV5cGdtR0R4VE1JQ3pXZHRoMXFva3dqSlRBVFFpZTd6VTlLN01QZGJidWRyVE5DNTlyMWF4TDJ3dmN1T0EyemRvOG9uY2FXR2dRRlNVQ2E0MHQxNA?oc=5",
-     "date": 1796591367000
-    },
-    {
-     "title": "Addio a Ice One, figura fondativa dell’hip hop italiano",
-     "source": "Indie For Bunnies",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSXNZQ2k4OFdnMDVXRDg5WjY5NkUtQ2VTNTFveTVJVkdfdUxENEszTW9PWHlwUGYyRVBqM3VsaDlMOFJDX3RxdnhyYTJvYm1DS2FOOEZOYnVibVNzUXJuODFiaTRRSnk1Yk5VLWJ3OE5mckNkSkRMbVlFeC1wOUMza01mSWdHTkdNclRLLXl5UnhkRENrSHdFcUQ5RE1Udw?oc=5",
-     "date": 1796573906000
-    },
-    {
-     "title": "Ostia, addio a Ice One: morto a 60 anni il pioniere dell’hip hop italiano",
-     "source": "Ostia TV",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZGszRGU5amo2SkhqRmhPR1JzR2hsT1E4Vlk4R1RSNUlDTFBlaEVId25KMm1OaUpHWHZVbDFmT0pOS0c5aC1EV3hsbGZaVUFDYXptQmZueGdCa2FEOXEwSDVVdDg3S1NVWWROTVdJR25tNTFSUUJNMEl0TGlPcDktdXdONV9ZY3VMNmhFUnRmd3F3TGE4Wi1kekdQWW1VZmNu?oc=5",
-     "date": 1796570675000
-    },
-    {
-     "title": "È morto Ice One, tra i padri fondatori dell’hip hop italiano",
-     "source": "SentireAscoltare",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY1BGZ0MwS3AzVHlDNHd0SmFVb1NfQ0JzVEdLVTZiT2lndzZzbVZCTUVoNDB4bFVobTFLUlc5d0dMLTMySTZ2UVlLcWRBd2pQQlE0RWlGaXBpR2xRTjNKWk45UkpoUTBkVVE2VGxJY1NfN19hMFlPaDZRTHhiUEJna0NHbG1ybFNxMVJERlZRNDdubTB0Zm40RmJXby15UQ?oc=5",
-     "date": 1796558748000
-    },
-    {
-     "title": "È morto Ice One, Sebastiano Ruocco: pioniere dell’hip hop italiano, cresciuto a Ostia",
-     "source": "RomaLife24",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS1ViVnF3QTlQMDc5LVFiZUltQmhrTWpKdXplQXp5SXNuM0tXVmFiWm9CN1ladzVOM3RmN3dQbFVTNUdpQ3ZYblVxM1JHa2YzNHk4cWR2SDBHaktSVDlUNlZIdW8xRDFGTHpaaDJWZ3pyOVY1emlmb2w5V2N3eW5OTHBXdWhyeXJvRnZlYU1lWG9pT3RENmdaSXprUFJSbEZwZFZqOHFyd2VEUHBzbkY2bXhVMHNvb2s?oc=5",
-     "date": 1796548860000
-    },
-    {
-     "title": "Morto Ice One, addio al pioniere dell'hip hop italiano e produttore di \"Quelli che benpensano\"",
-     "source": "Tgcom24",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ0JteVpkekJ5SjRQZzlNNlpIZnFpeTNmekhwZFBfaFdDa1RUWWJhQzJuVjdMOXpXSC1Sd1d3YTdHTnpGSUlsY2NQc0FDUVI2Ynhsd2RpWGh2MW55ZEZEaERwbzBqdUh6NDNhNUM3MzZkejFJRXZyMG9ybW16Rl96anN2dnIxWFc5SUVjbkVucDZZU0ZtX3ZacmlKX3VTTFVpV0h1YjZGQTBoVXfSAWhBVV95cUxPc3V1a0dyTG5RS0JacUVnQU5nYzk1Q0dzRWUybkNxdFJUc1dJTncweDFYaldkZnBEZjRZN1p3WE5KbUpQaXFMbWhwOUhtNy1LUU81OHA2UkZVOGdWTzVUOXBmdjRSWC1TMg?oc=5",
-     "date": 1796546924000
-    },
-    {
-     "title": "Addio a Ice One, pioniere del rap italiano: aveva 60 anni",
-     "source": "Il Fatto Quotidiano",
-     "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPMTVhZ0VUaTh3V0xzWWVVX2NsYVdyNHlDUXllTUZxUHB4QWhNempoY0w0bFVBSTFtUVkwVTJ0emdybFV4WXRCUmQ3VXBtUGlCYlNEYlBsQ2ZYbFN5T2pQNENXUDFNZVAzaXpROERHSDFPUG9oaVVGX1FZY3pqanRQamNBNzJic2hONkpRQUg1Y0xYQVpscVRFMEZqVDY2S1hSTkFNVEdjNWQyQlJYSXp5dGdWbHAyMFd2SkJyZmVENmwzb3pKMW0zUW1xYmRjcGlRbGdPZEkzTGdJRmJ4NTVEYXZ1NmE2QUdpNkVTaVAyeWJ5c2xMNXQ2a1hlVmtnQXNiYmZsMjc5dkh1MVBhdUgtcUVYcWdiZw?oc=5",
-     "date": 1796545994000
-    },
-    {
-     "title": "Ice One è morto, è stato pioniere del rap italiano e cofondatore dei Colle der Fomento",
-     "source": "La Voce di Venezia",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZzRVVzNxNDc0ODE1ckxWMG9DS2E3OWlJT2Nka0tNUW9PUE95cWsxUFQ3Yi1fLXJnOUllWkF3VHF4cHdzVVZnYVNWbFlaRWhMQ3QySmwzbEVKV0I2S0diYURMNk94Y2FwS0UzaVBTQTZWNDdfcGY2Ym56alBSN185WkxiVXdPd0xab05uMTBqdmZkT2d4Tmc4VE94ZFhpclF2TEVrSzZGNUFaMk5DRFdFeE1Wc1VMZDE4?oc=5",
-     "date": 1796541481000
-    },
-    {
-     "title": "10 canzoni per ricordare Ice One, pioniere dell’hip hop italiano",
-     "source": "Rolling Stone Italia",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTG5OTm92UnBrQTVIUzZRZ2pydm1vT2d2M1BIUmJDOWE3RThXbm1WZUF4aUVDMHNwMmRQZVlQLXhlczVzLW1zeEdqSktzNGZfUWk5QTZZRWx4cnhONVNLTW8xVlVwTVJCX1hLelVoMHZSS3BYM1NDRGFBZDhfOVI2TVpiVDZfc1MzampETUFyN09EME5VX0F1YjFOUi1SUWxMcV9Kck5JalBvUE03WDNDODF0ZTR4clB3NkZQeDFLeDZjdEIwRkZPdzRjVQ?oc=5",
-     "date": 1796537460000
-    },
-    {
-     "title": "Morto Ice One, il pioniere dell'hip hop italiano e produttore di 'Quelli che benpensano'. L'addio di Federico Zampaglione: \"Un artista straordinario\"",
-     "source": "Libero",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aRUI0MFBBR2V3Ylk2TVE1cG9qOGZySjVWZDFfU3d6ZHQ5QzFhc3pTRXliS0JSYWI5RjZGNG5aZGQ2RnM5SjhqRnBOd25ZZXVON0hnbU9RX1Faai05VC16R2VwMmF0OFHSAWxBVV95cUxOb3RrZl9vZ1VfS2pWSC1tXzRCS05SYTNYbHFoWW1KRWE1aE5qaUJqVHZ0YkdQLUZUODRlOXpiWVdZT2lEQ3JVVW1QMm1fTF90ZzlNaXo1VzRIbW5FNWVtenBIR3hqSmw0d1dKNG0?oc=5",
-     "date": 1796537400000
-    },
-    {
-     "title": "È morto Ice One, pioniere del rap italiano dai Colle der Fomento a Quelli che benpensano",
-     "source": "Spettacolo.eu",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3Y1h2MEFUY01xdFFIdV9naTdleFlMUkZOYzZHTllIMHdYeXNiaURHajJYeHBuWXlPbk5JcUZzdWdBdXlIenlWOEo0NEViNFE3OHRxdGp5bEpQN2s?oc=5",
-     "date": 1796515127000
-    },
-    {
-     "title": "Morto Ice One, addio al pioniere del rap italiano e fondatore dei Colle der Fomento. Sua la base di «Quelli che benpensano",
-     "source": "Open",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRWdCR0VLMUo1a3B6cmFuTWJuNWdPZ0FHWXJhUHlQQWs4M3BYTW5yUHNKQmNnTjl0RTBhUWFNcS1hYmdRN04tOElKdk9lNmNxaGlaSGpfaEhQTDdfMEhwdnNyMXVEaTR1ZHZjNjZhaktaMVI0bkpDdGhQQTZnTkFjQg?oc=5",
-     "date": 1796507281000
-    },
-    {
-     "title": "Ice One, morto uno dei padri dell’hip hop italiano. Il ricordo di Jovanotti e Frankie hi-nrg mc",
-     "source": "la Repubblica",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSG5JUFJPYldOX0dLdmYxT0lwTGRMSU9TNGRoTWZ2bWFpRVc4ajB1clN4b2cxbGVsMVhGYldwUjRSc2dkd1lkY3VPLWpoS3ZKb194ekJzcUk4MXcyWTFqXzFFdmctamdBRFBhMGMyal9BZWhlcWs3RHdHVXRkdDBnWXJSZ2ZzWkdfcDFuWGk3TTU4ZDNoVmZSU3pWOVlFWF9PemJB?oc=5",
-     "date": 1796504511000
-    },
-    {
-     "title": "Morto Ice One, addio al pioniere del rap italiano: il ricordo di Piotta e Jovanotti",
-     "source": "Virgilio",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQd1RTVEdlTTJRdUw5UjVmUUFTbkY5VkJsM25YamRPUUp4dmFrYnFkSGxzRWtRczRfRGh0Q00yaGVKY01oRHFpdFZqYzdPR1JzU2hkUnNKaWtRZ1NhZTNUUEZMTVVuZHdyNGcyR3VKWWxsM0FNVVlwTzl4UTV4M1lfcTdwUzlRVXpNYUtITV9GT2toV25QYVFNRkFhMC1oVFhYZ2FCNUR4SXlzWGcxcHJSaFQ2ajRJeWZqMHlQQ0xn0gHDAUFVX3lxTE5WWmlPaU5BMzEweVpGTHBlNDlXUm5Fd1p5bVZKZkpEbV9yRW1MWXBBX2tRXzZWTi00UmttbDU5d2lCXzVaVk96eEQ3WGtGMXkzVF9vVlQ5VnhrVVFWb2MyU1c3UVJOZDVQRHVnbnRXdU9KTXZJVUtnbDgtRzM1VGl5UlZQNUtSWnZXX2JJX2J3NGpjay04WEVNaG1Ld0dIQ0Zvb3hGY1pCdE1jSUV4cjU2MGE4RDUydnNIaHp1cU5IM3pRVQ?oc=5",
-     "date": 1796503440000
-    },
-    {
-     "title": "È morto Ice One, pioniere del rap italiano dai Colle der Fomento a “Quelli che benpensano”",
-     "source": "OndaRock",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQTYwZXpnYmtDWVhxV3Yyemxjcko0UVZGSnlhSUpiVkR1WlpLank2T0lRLWduVkFDd3hSTHlQNk50MEFkSFRwcEF3b21OcDAzXzh0TVZrZjZhUjh2N2NsTjhXNmhsNUstTUJMaksxRU14ZTFwQW5SM2lteVJ1TjdWR2lfV2NsVXF3YmlJV1VaWHhtNEJHNkkxUzBFTEw4aTNEd0tQbV9rMW9HRDV0M19ZYWVGNnhGSmNzNXJMVQ?oc=5",
-     "date": 1796501072000
-    },
-    {
-     "title": "È morto Ice One, icona del rap italiano",
-     "source": "Rockol",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CY3hLZGpMNHRPS3dWTmViRWo1dlg2LTktZVRodWMzWFBzU1piNVYzWm85T2xsYkRlWjJzRURmbEV0Y0xwb05PaF9IZlMyMjhCVFdwRlFmQW5uODN1VHlmb3U2Y0swdmI0cC1HSUs0cllXRlBNb29KelZB0gGCAUFVX3lxTE5IOF96SUhrVzk5Wndqdi0tSWFnODdvOWdwRVVzRU1kajVuTUpab1kySHlSS1VOanlnTjF1ZEM1QjZzdEZiMnNjZGhrVHA5UDg5UzVHdWxTYXRMOHNMNGY3bXVfdkphT2IxOFFxbHJwV29WVXZ3d0xUVGpjRHdBcS1Hamc?oc=5",
-     "date": 1796498617000
-    },
-    {
-     "title": "Addio a Ice One, morto a 60 anni uno dei pionieri del rap, ha lavorato con Piotta, Jovanotti e Tiromancino",
-     "source": "Adnkronos",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNl9hWEZYNTlKaHphdFgxYVctcElrWVp2S29hRGl6Uk5rdEp2dnZTbzJRZ3hKUV9QSGhZbko2Y092SU5vRThZeWpRNWQzZFIwT2hXLUszT0xlQm90SVZvY1pISnlHT2hLVVRxLTJseVNPRXhIRFFEZXFLLV9fT3lYaTZzRGZJSU9nT0N5MFhiSQ?oc=5",
-     "date": 1796498400000
-    },
-    {
-     "title": "Ice One, morto a 60 anni uno dei pionieri del rap italiano",
-     "source": "Sky TG24",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTEFwT2l3N3FmdVNPSXBpMm5iRjVXLUVkU2pNTzZQN082Qnc2dHNDZlFLSVhLLVdOamp0VTc1UlhNZFVoNGFwN1dlQ2t1dWYyY3o3Y1VHaVM4YU9VdGVlRlVOdm15cTRNdXFlUU4tN0dxczBfaDhyamF2OWJOakdIUEZSVENvRDQ?oc=5",
-     "date": 1796497831000
-    },
-    {
-     "title": "Addio Ice One, pioniere del rap italiano e fondatore dei Colle der Fomento. Aveva 60 anni",
-     "source": "Quotidiano Nazionale",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWHRfWkR1a0lHQlFlYWpOa1d4N0VRX2Z4bXJmenVDdExOMks5d1JtTkxEZl9yWVBrbFVDb294NkhZbmhrUVFfeHY3bGQwWTM5ODVEVmVLSFlKeEd2VHFlSTJGbGphSnZ6UzlmZzVJa2VIM1lZdHRsZlhZbDEydkhUa3NkOGpvUDNnUEVZRTZHX0tYN1d2WmxaWTNWWEFDWTEtUm9oTlo3VExaa1I2dVZFX21vaGQ?oc=5",
-     "date": 1796496115000
-    },
-    {
-     "title": "Ice One, morto a 60 anni uno dei pionieri dell'hip hop italiano e storico volto dei Colle der Fomento",
-     "source": "Il Messaggero",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbkNpTHMwRHp3a2dnQ1NnemJZNjY0Q1ZGWHpUSVpURkhscngzRlVpeEs1WGM4Q1RiY3AxUHYwTVFvdUhab0NmcFZYT3dJcUVkbmo1NG1DLVYwRnJQQ3JHcXZ3Wi1EMzczblI3TDNVT0ROMUxub3F1b19aMlllRi1wemU0ejgwbXJsdEFQNWxTQ1BYYmw0YmdfMllPdFBtVkFuSUJtYWJGaks2WEFQUUFISlJxQVFqZ9IBuwFBVV95cUxQNUxPTmsyLW81eEtHXy1rRXA4Tk9PNTVWaGJYVnlIQXpLMTAyOVpLNkZleWFnVTV5LWZCZFZqNnc3QmxmYVlveTBic1RGOUtjdXhnSTZ5ZW9QRE5kUzc4SS1XRFV2aWhMZklqcHc2Qld5dEQ5enJQNHBFaUMzWU13ZmlvaHJKVmF1bXZJcGRQaHcxT2V6cE5QTHQ3RDFxSThaMzl0SUNhUy1HM0dRdmpsdEdVSVdLa1ZrYVRF?oc=5",
-     "date": 1796494433000
-    },
-    {
-     "title": "ICE ONE, è morto il pioniere dell’hip hop italiano. Aveva 60 anni",
-     "source": "Newsic.it",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaHVTaENGa2thWHRKZ2JnMFRrbEVQeWlNZTVWdEhPNlVDcEhkeXlJcmhEUDBVZTZPTHVyLTRELUhzVXhYU3REVzdHSXgxbDdCV29wRnN4T2F1b1hXTWNvTEl6ZFFjTXlmYmhSa1RUSnhPbkZWZVRWMGlzR0dlS0hQN2VfWnZ3TWYzSzFVNUhn?oc=5",
-     "date": 1796493768000
-    },
-    {
-     "title": "Addio ad Ice One, uno dei pionieri del rap italiano. Aveva 60 anni",
-     "source": "La Stampa",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rZzZHY2ZTMWpGODEwa1E3RDQ0dWpsdUpUYjdHR2F1NXhWT3NycG9tc0kxbWlRVE5IcWt1Sk9Yc0IyLW1uOWRIV1RXcGdpN3Z1OHRremRHa3otc1JEcnBuM0d1aXo5UUFjV3A5bkg0b0gtYWlNR090ZmlSR3VFVms?oc=5",
-     "date": 1796493600000
     }
    ]
   },
@@ -1030,6 +713,12 @@
      "date": 1796904000000
     },
     {
+     "title": "Crédit Agricole lancia ITACA 3.0, servizi finanziari per 180 gruppi industriali italiani con fatturato fino a €3 miliardi",
+     "source": "Il Giornale d'Italia",
+     "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOMlJFczY2NzllbE1zWGRNaHhWUzBPaXVCeElHTlF1YV9xQ2piZTk3RHdyTm9PUEtIYURYUUdpUHdYazdCSUFNM3lXLXRpOVV0NWU1VXBiUTJkR21pVzhBQ2RYOEswVnlxa29XN1NjYkJBS05aNDJuaUVLakZIcFV5MzFZbTY3bkViUTBSOXlwUjc5Wkt5NzJGZkhqd21FSkpJbXE2WEhtRTNQcERMUE51V2U1cjdjVG1YbEVWRlQ0RHpwME1fVGFlaWd1TXRiR01ISjNxdVUtN1JIZTRmSDUtamZ4bk5ETGI0S1Z3a0hMSlI0VUxIeUVlNlpvVVdiS2tMaFVPX2ctWVctMXNpOGwwMg?oc=5",
+     "date": 1796896907000
+    },
+    {
      "title": "Euro digitale: ok Ue, ma le banche italiane non sono contente, ecco perché",
      "source": "Borsa&Finanza",
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2R3hDeW1qejFIV3FVeTh2U2hGWWpTM0diV0IyaERnZFRNb3p0VXdub3lUNktITktxWVFlRzhQNy1HU0xqSDgxaWRxWXFQX0FPa05vem9FcjhydjdrclpBUXNrSkVwbDc0S0ZOTWQxVQ?oc=5",
@@ -1094,11 +783,11 @@
   "citta": {
    "name": "Parma & Industria",
    "ok": [
-    "Google News",
     "ParmaToday",
     "ParmaLive"
    ],
    "failed": [
+    "Google News",
     "ANSA Emilia-Romagna"
    ],
    "items": [
@@ -1371,48 +1060,6 @@
      "source": "ParmaToday",
      "link": "https://www.parmatoday.it/attualita/dalla-generosita-degli-amici-del-cuore-nuove-donazioni-per-l-ospedale-di-comunita.html",
      "date": 1796977881000
-    },
-    {
-     "title": "I giocatori del Parma portano regali ai piccoli pazienti dell'Ospedale dei Bambini - Video Foto",
-     "source": "Gazzetta di Parma",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbVJiaEFDdURqOWVodE43cWMxWTQtUU1aa084bE9LbVRPekNnd01KTjdSVmpIYWVVcFN5UlNqMDBveVphZVNhblctS2RtdDY5VFRkaGlSVDY5REpONmkwbUtxRkJ4RmdzX1drampHRnVpRlV5ZUNUNFdwNHVJUTdfU3dLTVJ3bFU1NllyamxXRXM2dnVYWXRlN2NsWjNfT2kyNFJIZVd0R2pxcHRqSkNuREVTaVc2VnVFc1NfdGdaNENFcWpIVG0wNkVBc1NDekZSWktqTWkwVmNqeGdsMmlLdGNxZU5FaTd3ckc0V3ln?oc=5",
-     "date": 1796936359000
-    },
-    {
-     "title": "Il Parma presenta al Comune il nuovo concept di sviluppo dello stadio Tardini",
-     "source": "Gazzetta di Parma",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQ0d5U3M4eUI0S2xsVVdkdDJIV3RTUUptLWxfOTlNcENQUGkzTjJhMXZHVW1xdUZWekY1V3c0a0Z3cEM2MG1WMmttSWhkS0tzZEI4SHY3TUZZUzFYY0E1blctZXREMDdyamlYLS1QU1NSeDlyWHJyZ3phYjZQSG1uSXUzWGpTT2ExS2VhN1FjejRabkQzM3JUNEJPLWdaUUJNUzdrNTYzcklTUzhlOWoySEtqT1hFY3VEc09vdVFMbWNDYjJrd0VVd3NVZHdNY29XaUVvR2tNYw?oc=5",
-     "date": 1796916900000
-    },
-    {
-     "title": "«Belve», Lino Guanciale: «Chiedo scusa alle colleghe del teatro a Parma»",
-     "source": "Gazzetta di Parma",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUnBWTkZ1eGRjdno0WG5vRC1GTzc3SENSSW4zZmVVMVJ4THRHdHpTZ09oQ1ZuQ1JtV2pyMEFqQmpxdGkzVmtnUk1sQWpUd0xfblhLdHBpODhWbFR2czRxWmRTSFlVQnJ5TFFWNlpKNXc5bFhyMXltSVRaM3dxOUI4MmdSVFVzaHpnNzl5RTkxY3ZTNUQ4RzhmdDVTZzNpZ2dQaTNnVk5rYjVfUUZ0Z1BkZFBseWZBYzU1Q1NMT1FOT09rd3FYcnhHbg?oc=5",
-     "date": 1796832061000
-    },
-    {
-     "title": "Garlasco, Il tenente colonnello Alberto Marino trasferito dal Ris di Parma",
-     "source": "Ore12",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMUZVeGZfeFd1RmZhYTVuY2VUbUdzalREbWhFNDFUa0FKaXpNUDlIdE5yQ0M5S0ZiSEQxWC1mVHVISHVoMzJaNG9ybGwzdndPbG5wVHRkaDlPUThhZTlHOHZNSjVpck41Mk1KV2xEZVdCXzVrTE44Z3o5VFUzVDk1WktXUWdnVHdPb0Q3MHFQUHU2YXd4d1FtYVFUSGE?oc=5",
-     "date": 1796827193000
-    },
-    {
-     "title": "Top Imprese: l'economia di Parma raccontata dai protagonisti. Il nostro territorio cresce nonostante il periodo difficile",
-     "source": "Gazzetta di Parma",
-     "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOVk8xSS1VbWs4Y09CQ0hiSzEtUld4MHowRDNBZFpkdHV5WGR2SVA4YUZ0Ui0wT1h3YkQ3STdNdmRvVjd3S2xlZmpLUDdoc3ltU3N3RDgtaDFBcUw4cEJYRnNqRDg2OXF5OWxXRHR2Sk5RVDVKQlFJZDdYaXpoUXVNa1Z1ZXZTdS13NDlqaXN4MDllcVdFRGh0OFdrNUxNZ3RBUlhTWDB2cXMzc2swbFJ5eXRBRTZEeTRCUzh1cFV5VUt6RHF2WWxjdzN5MUVKWDFJNXg2TFJqUllXandJTGc3RWxBVGZya2N5cGdpMkJUTTltck9QbU9Cb2ZGVVhFMVp5eFBZX1Z0VlRwOHRrRDhQNDJB?oc=5",
-     "date": 1796825415000
-    },
-    {
-     "title": "Garlasco, bufera sul Ris di Parma: Alberto Marino trasferito a Bologna",
-     "source": "BolognaToday",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZS14NmF0RnNFWmpza0dvTjBoQ3lfa0ZhX19MaW1HalVMWnFYRE5TTGdXTXlvbWdRWHBVdXJnRjNKdHNCd2NiYjRtaWY5VF9DZncwdVlRZno5UjBYc20wWW9udWdEMFYzTWF6NDFZMHRwWmdrSGxoWWdDZWhaVTgwNWlISWNvZ25aS3FEdUJtOHlXaXBQSVJLTnM2c0o?oc=5",
-     "date": 1796742592000
-    },
-    {
-     "title": "Serie A. Milan-Parma 1-0, la sintesi della partita",
-     "source": "RaiNews",
-     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPT2t2TGs1LWYwcXlSOWN4MkU5a0pEeVNFRmhLX2tFVmd0SUdmV2VnYnBMeENEQzU0LWFKOFNoemVmWTBMNUE0c0tXTTZqaDE1YWdwcDhiQXU2QzJXd0Uyb1FXczNuRXFDcUozYmlkVWxLV2tpVXNtNzhwWEw0WFpfWWVSX1h5UG5uUThWelJlUFIydlZwNnRXYkxmQ2FURjFORnlYbDZhMDh3VFJzNG5sU3hjQTFUZjQ2WDY5LXRkZVlBRFJpQ1d5SzVGdk4xUnZhc3R5cDR4a0tCWjhEeGlqQk9xMlMzMTVFVTh5N014b1d1Q3V1M0M3ajNR0gH_AUFVX3lxTFA1UzliZzl2b0tSdlQtX1JURGotLUkyb0FZOWdWQXZpWmw2dVlpdDdsWktoenRNVkNoR1hId3R4aVlWRm0tYjR3VmFzWXJoNjB6NzBCcXRCQzJmaHJQcndqdWdqQjB5cmdGYmdZUXhZbV9HM0FFZUgyejgwX2otNUZpaEh6TW92b0ZtUm1penA0YTFTSnZUUTlMTjFObmdfNHloQzBsMnA2WnAwUElTSlFVNktYX1RFV2Z6OUlvTHNrUEJuZ1lFb1dySGw2SWtCdWJFTHpZbFRDOG9LMy12UkEyZUZuTnNoNTlGTmItRlUxVFFCMzU1VnRuRVBkNTd5Yw?oc=5",
-     "date": 1796596380000
     }
    ]
   },
@@ -1429,6 +1076,24 @@
    "failed": [],
    "items": [
     {
+     "title": "Claude ed ESP32: il chip cheap che porta l’intelligenza artificiale nel mondo reale",
+     "source": "CorriereNerd.it",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5nQnhPYUdCQ0JQbzQ0OHJUXzVVM0NyeV9EUHRaWEdPZGk5MHRPWmhYY0V3cDBkVWo4YkxEWmVOc0NkWm9WRTJETzZ3?oc=5",
+     "date": 1797058531000
+    },
+    {
+     "title": "Google apre i dati sul traffico generato dall’intelligenza artificiale: gli editori potranno misurare i c...",
+     "source": "Editoria.tv",
+     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPSWlJYndBdnBCWUl3QktRdmVYVmtiMGU5M19jSm1ULTF4OWk0aXJxcDdKYTA3RGgzTUE0aUFCZ01KY3dZZFQtakxNYzBoRGI2cUlIcGJBX2IydzZVX3p0a2YyWU8yMldVSHNfT0oteW9CZVVGNDlsaUYwQ0ZYdndheE9UcnBOVHVKQjZqaXdvYVBEUVFFalNrU016SXlGb1VUMy1uLUR6dENfSmJZSTQ5cW5EWGREUEZZNkQ2QzlhdkQyZ1VJd1dlWTdObG1QX2ZWY3c5T3NGMjl1U2wxbjNpRWhra2tWYnhTeWVvbFp2RTF6ZllIRWdya9IB-AFBVV95cUxPSWlJYndBdnBCWUl3QktRdmVYVmtiMGU5M19jSm1ULTF4OWk0aXJxcDdKYTA3RGgzTUE0aUFCZ01KY3dZZFQtakxNYzBoRGI2cUlIcGJBX2IydzZVX3p0a2YyWU8yMldVSHNfT0oteW9CZVVGNDlsaUYwQ0ZYdndheE9UcnBOVHVKQjZqaXdvYVBEUVFFalNrU016SXlGb1VUMy1uLUR6dENfSmJZSTQ5cW5EWGREUEZZNkQ2QzlhdkQyZ1VJd1dlWTdObG1QX2ZWY3c5T3NGMjl1U2wxbjNpRWhra2tWYnhTeWVvbFp2RTF6ZllIRWdyaw?oc=5",
+     "date": 1797057322000
+    },
+    {
+     "title": "Immaginazione, creatività e psicoterapia. Quello che l’intelligenza artificiale non può restituire",
+     "source": "Il Domani d'Italia",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdkF1cnFxQzFkaHNHOGdTTUJQNXdhVHRmSElGZFltdGFQdDFpRExzaUZLRTRTanNGUW5HNmpYX0t4bnhORE9fVHJldG5DZnVkUnlDcm1pcE91bjh0S3RrR2pGSHhkVk1fR18wcng5TmdzZ0MyRHpFZlZuNnVtWDVNZ2F1aTZXQXJDNnlIc0lqTlc3VmVaWXQyY05tWkh3WE5hMzczc0ZuelZlVXhNWEJJN2tDTDNhS0kwSzVaOFl6ejk?oc=5",
+     "date": 1797056980000
+    },
+    {
      "title": "L’intelligenza artificiale nella pubblica amministrazione. Chi risponde delle decisioni?",
      "source": "Il Domani d'Italia",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZVdHUzl6LTdDX2hDSTMtczlGaEdVTGxFYXZOLVVXckJQdWltNFRNV21iekNNeHhKNUFJSVQ0V3JrSDhHbjN5Zm81NW55Z0N2OFZEMHdmTUJDQXRhWjBPWjdtT3dTbzYtN0JaRlpQeVNhZ3BxbmY5UmZ1S3U3bDh6aXNhRmFyQTV1U2sxemhXR3l5T2IwbnhvNENEaFQ3bU1wU0lMb19henIzRXpFcVN4VVJrQQ?oc=5",
@@ -1439,6 +1104,18 @@
      "source": "Startmag",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYUI3Sk4xQlkwcUJXeldWdTRJcFVSX21IYUhRRlBTUkNIbWVqRFBFVFNmdGZKbzNxLUtxZzg2SkZwS3pmY3FmajZDd0hJZVVEVksxcU9JdmYxbWhibGhLR0c5UE5Wa1ZDQmJFdDJnSmVSVS1pcmRNc0pJQU5NbE0zWEZnUUx0dlJHT2VmOFpqdmZrUjItdFhkTVBicXlwdUVaQlhQSDRsQTh4Vy1jUmlEb01oREhMeERLYlBlYnJzUjl4RkU?oc=5",
      "date": 1797056280000
+    },
+    {
+     "title": "In un paio di anni al massimo l’IA supererà l’uomo (in tutto). Parola di ricercatori Anthropic",
+     "source": "Startmag",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdWgtU2tjMWMwdlhCVmlCQWNzZ1BJU09ONGszejlob2dSVHdFcDU2akFUMXBHME5Nc3Nsc0xURlN1TFJQZkhXTjRqa3VGVmk4VlJueEZNd2Vjb2EtSHFvWHI0SDM2bFAwMm9CMU9wOGpUWUN6eXQ3NGYzVS0taVBOOXdyUVZySG5faU9zNGI2Tm1CQWZJaGtsdGJtakd6NWJ2ZmdkUzQ3VFIzeVJfTlRTOGZ5RkZkalNvT3ZEQTVxby16V1FI?oc=5",
+     "date": 1797056220000
+    },
+    {
+     "title": "Modificano la foto del motorino con l’intelligenza artificiale. Ma la truffa non va a segno",
+     "source": "Il Resto del Carlino",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdGF4TW9rMGJtT1AyOVJTTWNmaU84c2MyRzFoUlZKTXdXNnRzQVFrLV85REFkMHo1Zl9IdXFtbW9NOUVjX0JWQnBFbVFQbW5EZW5oemtXSElta3lSWVBpZEN1c09vWm5QRVVPQnFHYnNzZDVINTVMVUM5VXMxZVgxY3BBTHFtT1ppNHJUNmhlUmU1MEhV?oc=5",
+     "date": 1797055292000
     },
     {
      "title": "Non basta conoscere ChatGPT per saper governare l’intelligenza artificiale",
@@ -1489,16 +1166,10 @@
      "date": 1797033854000
     },
     {
-     "title": "Un assistente, non un sostituto: l'intelligenza artificiale nelle botteghe e negli studi del Molise",
-     "source": "nelmolise.it",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSHBfUXBQdVlkRW5XV3RFN0JHYThtRy1YQTFBOXJON21aWmpxUWx3aE5ZRlNlX1J0NjBYOUFBTGMzTkhPTkRqT3hZeTlHYXRfalI4SmI4YVNhY2FPWktEU3J5RmdHRXhKYnJNb3A2Mmo5ekpBQ3NNVzhRQU9OLXZ0Y0YwNWY4WDZyRVNKWkpLUmR6UFp3UnA1UnlhT2hGV1RzLVM4bHBjcWotYlQ1TGQ5U04tdEp1LVZVdnFuVWhwM3pxbjFmNnF6VmxR?oc=5",
-     "date": 1797031973000
-    },
-    {
      "title": "Robot, suoni e intelligenza artificiale: dodici laureandi protagonisti a Cremona",
      "source": "Cremonaoggi",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNXlSVjdDZDdweENla2FHQ3NHYkxXLUNUa0ZRdnZ4QXhydVZvak9mdERycWtOeXdCTkx5LVNKeFBOcG9VSUdBNHRLZVlSR1dfeHhqZmZMd2NPaDZnWElaQ1paZzN5WlBWdUNHUTI3Vzd1YUk1UExHTmR5SUltNU9WN0RSNUlxVjRBZjFPYUdBRjVXQXg4bGR6TW9GMnpLenI1Tk9tQWl1djhvN0MxM0pkMkZwX01qV1JR?oc=5",
-     "date": 1797030900000
+     "date": 1797031505000
     },
     {
      "title": "Quando l’intelligenza artificiale descrive il mondo a chi non vede",
@@ -1525,6 +1196,12 @@
      "date": 1797025275000
     },
     {
+     "title": "Intelligenza artificiale, studio Anthropic-Stanford: l’IA potrebbe superare le capacità cognitive umane entro il 2028",
+     "source": "Agenparl",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRE1JWEMxTGV5TE5NQnNmU3VidzA4bnV0Q0pJME5uSHMzMmw1eUE0Y19pU2xLQkNTNmxLTG9kTnNKQ3dSZzZpTEgyWUhzcUJxaWFwdXZPVDBoSHNjNUJSeW5NbTNhc2dVRG5pdzZjY2dCbTM1VVhCM2R0TERaX1FndER2U2hENEVSZnl4eTBvNWZKZWNXempDM1NPUjJOUEg4cVRYYmkxX0NhajZTaFVrUkhYdGhxTnhiUUE5S19SME9ZRVJ3NmRLTHVJTlZxUGFia3Y1b09GN0p4NVRRWlpZ?oc=5",
+     "date": 1797024973000
+    },
+    {
      "title": "Intelligenza artificiale, il Lazio accelera ma non per tutti: ecco chi resta indietro",
      "source": "Milano Finanza",
      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQY004WFp6OEZVZk9ZUkpxeHhTQXpEanQ3dnNZckxGOUJNMmlCc1VydW5LXy1qNE8xWEctS2FFMHdTb2EyLXE3emVLM01DMkxiaDAtZnZQbU1kT1I0dGo5TGZDTjZIQ1pxTDBGaXFxQi0xZVFIcFlXaG9uTV9YWDVmT1Fld3J0dXZlamNEYVJ0Zm53TU9FUlktNlBGMEphaXJBWGxtRHV4cHBCSkFLY0pzSEw2RUJpeXgxNXJXZXdaV1J3VEtwbHRxQngyb09GbWItZEE?oc=5",
@@ -1535,6 +1212,12 @@
      "source": "Santalessandro",
      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWnVvNC1GdFBzM3RySlg3N0txZ2x3VU5CZzdnX3ZFcWdXbC11akpRcllmVGdCcmNTWUNBWkZEaXZJRXB3b1NMVmtsTFRGUk4tNXFOUm5wX1hRMXVUQWVGSmxXZU1OLWs3QkdUbVg4MmNZOUdOYTVZR2tNT2x1OWpmMjRtb01kb1pmTzdZVTVlLVdxMVh1NkdyamlLTENRNVJkMmRXQnQtVXFmdWdpXzdlNEQwcXZ1WVN5ZklZZnpicmRhWWEtWjJDTHYtcTZLbm1IRmxfUjhfRlkzUDNmODk1Ng?oc=5",
      "date": 1797023647000
+    },
+    {
+     "title": "Frank Matano: \"Intelligenza artificiale? Non ne ho paura sono apocalottimista\"",
+     "source": "ANSA",
+     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNYmY2ZVd5Qk0zUXdqbzR3c0FTVDNBSXlVZDU5RExyb0tNdklGZ1lsT25VSFRPR1k4bDJ3LWNQYlc3dmNONzNRZU92dVh5OUFjNzRERUFnSXdsVUJ2alBlajIxd3NFSEp6YTRkRFV6ZFZMZ3UwREZkblR4ckpSOHpBMVZQUVk5Q3RPWjRKN2ZMbnowTjNHR1RvOFpDVUN3MjZ4NjQwWWJTbmptUUNCbFlqSFowZ3J2ZkdFUGJXdkdyNE9aazRKTmpiNXhISFh5SzhOZXNTQ05tczFPaF9waFpxYVVFWWl4aXdOTmVaS0ttZENWX2lzN201XzMxbWFEOXdQbFpkMTk5MA?oc=5",
+     "date": 1797023220000
     },
     {
      "title": "La donazione da 2,3 miliardi di dollari di Anthropic ai bambini statunitensi si differenzia da quella di SpaceX per un aspetto particolarmente costoso",
@@ -1553,12 +1236,6 @@
      "source": "Università di Padova",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcjZ4WE8tTUVXOEJGbl82b0N4UXlIMzBFUl9QdjJkN2VlemVJTi1SR01kLXVkR1NtT203aEVHN0ZTOEFlVUZLMmozQlJ2TnJRbU1RY3NRc0wwMGJ1d3pOYWVkaEJWWmNfWUF0cHFTVjZSRUJXUW8taFU4YkVEYjF4bThhWE9TdDN1REdYRnFsQWp1V1VZRFhHV25lMnZYT2thZXN2QjdQR1ZOaTAwV08wcjBlRjdISTBPOE5Z?oc=5",
      "date": 1797021053000
-    },
-    {
-     "title": "Intelligenza artificiale in medicina, brevetti in crescita del 22% all’anno",
-     "source": "Notizie d'Abruzzo",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZG5vRXNET2Q1aUtmRDhRbjFnTkJfQWxoMy13MzZaaFluMVNWUXFSNWU3Q3BoVUFGUWd1WkZBemlhS1ZTSWFod0dqbWtqR3pETkFlYXhQYlVpQWN6NU1oc2tzR2J3SFRfMFZvWkVpelBFSWRncDA1SnFTR21fOTRsQ24zMHJJWDlJbDl6M2M4aVJfLWtnZ2lNXzdkSWQ0NUwyQWJzY3haTzZUVVprR2NSc1g5UXFVNUhZdTV4WHN3?oc=5",
-     "date": 1797020362000
     },
     {
      "title": "Intelligenza artificiale e professione forense: obblighi, responsabilità e regole operative",
@@ -1711,6 +1388,12 @@
      "date": 1797000180000
     },
     {
+     "title": "Hera porta a Bologna l'intelligenza artificiale per la raccolta dei rifiuti",
+     "source": "ANSA",
+     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxORlNzdWlDQUVvZkNOdlBmNFpyLWJKZUh0X0pPWGxWM0s3d2pkRFlyekNqY2wzYV9TVUplUXZxalpNd3Q4Y1ZnaHk1OXZJczI4OEVUTFFWTmdGYmF4T05NbGJzd2FjTkFFbmNtSzlUZzRPeE5FdUhjQ3Y2cTZudFpEaXJweXBhMmpaYXluWnZBcnFEWVdITk5tUmtNZnN3SXJhcWV6cUplOU1lVUI5b3QtSkNWOGc2T2N1TllWSFRSekg4VkEwM3J6S0NMX2c1TGFzREhTb1lSZWRLZW1Gb2E5YTYyUFdyTDFPWnlhWkpKMUNpUzhFbzV0UFFsRHNDZ9IBgwJBVV95cUxNaFJEcFNqZHdUNE8tUFdMZFQ0T3Vhc0dmUVI0S0wyT3A0NzRycWNUQlNROFlYWjFhUlowQXBNYmdsaXA1aE5DYUYtSHczMmNTbGIzZEN3czZVbC1iZExMMU8yNjRXOWdpZVdsREZyMTBtOXdwR3gxV21NMnZUbTQxZTd5cVRiV1F2ZFNxNk15aFA0ZllONjF4akF5cUNQNWVLRTdvWmR3WXlSQ1RZTlFrSHNNQjFxaHJmTkFCRWxKcHR5Y01CdDBzSEFxRkNMT1FCOHFaVUx6cHZvRlB6eE9XZHphWkgzUGJCZnE1dzQ2aDhpWWc4NGk0T3dwSDY0UDVvN0R3?oc=5",
+     "date": 1796999520000
+    },
+    {
      "title": "Digitalizzazione e intelligenza artificiale: in arrivo contributi a fondo perduto fino al 70%",
      "source": "Confcommercio Firenze",
      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOR183a19abDFHdzNRQnEybFQ0bDdkOVZPMVdoRmxrTHN5MHE0ZlVQaWtNZ2xITzBRY0h6YUxTN09naU9WeUJnb2NwUkRtM3g2VEw3LUtsbG5jaHVFR2NoQWhpM0UwcTRTS2lxSmMtc0IySUNpMFhtckF2am5PWk90YkgzbTUxRWd4N3EyZ2dFa2d4N3E3SGpZYjQyNGM5M1kwS1pZaFlQSURPRFB4dWNXX24tQnBSSzBYOHNrSEhDSjBQWVc0eEpqVVlhcE5tTWtfWUs2SkdkWVNqVWEtVkM3djlHNUFIN2drMEVMQkF6SlkwaFRYUm9CTQ?oc=5",
@@ -1751,42 +1434,6 @@
      "source": "Panorama della Sanità",
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVzl3eEYwS3VEWVRzeV9ZeGRKQlpyeWFRdjU0UlhIaFd5UTN5RmFHMTl6T3Q3OGxGTUlQSTBJQV9mMVFPbFMyRVhiZURIUUNpVERQcUpySGJ3ZnVBenVuY2dHMlpWYnluZkdfbHpWNXh2bjE2MXVEUXpqLW1TOXVhN3c3dk9TeUpaYnpqdkhCN1NGUm8tdnoxQk41R204MVE2YnRnTVdCUDBiOGVHb0paMzhwTFNCVW8?oc=5",
      "date": 1796995381000
-    },
-    {
-     "title": "Intelligenza Artificiale e professione psicologica: OPL ospita la prima presentazione nazionale delle Linee di indirizzo CNOP",
-     "source": "Ordine psicologi Lombardia",
-     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQejhzdGo3by16VGhObFAwdE5oYUVFcW1XRHJWeEZxUFpFSW9FRTdIU1hZNEJINmJBOHozanhFUWJsa0JISDBmbGhveFFSSlRsZmtkbEF6MGhtbUdoQWMxTEdiVXBNM3hEOXNKUFBQQjVEMUNvN193RF9uOGZoUlZvbURjTDZzQ1EyalVUZFY0WUh0S0JFeUFnVnF0QmoyZEJlWmtBZHFSQjFTRjZtR2RuZUNuTnFDZUJ0NkFaZVdnZ1dtX0F4UVFKeTZKVUVHNmtDVFdNaWVyYXA4c0JVRnBPUHlpTGs2WUgwTWFJUTJuWWdOM2Zf?oc=5",
-     "date": 1796994742000
-    },
-    {
-     "title": "Anthropic protagonista del rimpasto ridotto degli indici Russell",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01V1RWUHFEUE03QUdjQXVuck9Qa1ZCTFVjd2ZMLTZWQWJIYndyT0RwTGdUbzF2OG9fNzhGSWRNQTl4N0NGb0tTdENreDBvb2pYTTNvelM0czNJMEhJTmFhUEozWVplM3dvXzgwNWR6U2hNdEVYS0E0?oc=5",
-     "date": 1796994033000
-    },
-    {
-     "title": "Blog | Claude Duet in cinque punti. L’agente di Anthropic arriva in 153 Paesi, Italia esclusa - Info Data",
-     "source": "Il Sole 24 ORE",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdWdKR0N2d0hGY0ZpdE1JMGJoUjhCU0x0V0tLc0RTX2RjNnVyRmlpaGJmOUZSQldRRng5Q1UxcjJ6TUwzNlZjbTBxWlI3QWhHUWxvRFFzbmJXdmlVX3VyR0tlWm9WUUU3T0tuSTFscUxFUXpWa0N4VDBzNE1qQklYXzhlNmNxQlE5V0JjaEp6ZUNjTFNYVjlrQ18tNjNrWE85SlpvTF9NYmp2Sm1HSEZjWm1MWXI2VTVkUHBhX2wyTzJrZlBsMVgtRVhyVWQ?oc=5",
-     "date": 1796993971000
-    },
-    {
-     "title": "Anthropic non può promettere che la sua ultima IA non vada fuori controllo, dovresti essere preoccupato?",
-     "source": "Yahoo Finanza",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb3EwWDVIU1FLaTNGTDRVbmJtUkJUQXNQRFRVeE9sVUZqNWFUTkhtWE0zbEdtcTFmN3lLeVZvdk9uWEJoYzRaQmtUdVdHeDRrYVAtWExIREppU1V6X3lMTjFWSkNlUE9JSVVrV01hRWgxaWwxNDExenEwVDFWNzN3S3VMQnlWaGNneWtyU1BMd2ItLTQ?oc=5",
-     "date": 1796992344000
-    },
-    {
-     "title": "Intelligenza artificiale: perché il dibattito sull'IA riguarda memoria e libertà",
-     "source": "Studenti.it",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ1R2bGFWem1iT3A2WlZCaFJZNzhrZXgtZVRrNEJ5Zmx0aHZlWmRqaTJIUWNYbmw1dFp0YUVuOVhRWFNnTVdGZTJJaWxuVjFsMUMxRTVGTGdzR3QwTEZrLWpEOGEzeGZEcjFaR3RLTy13TV9BaW9QWjVQYm5SRVBFaE1tNjdnZzZoY3ZuLXlGNElBejUtanBWaHhoUWhiaHpfcEROM25BZzlGckNv?oc=5",
-     "date": 1796990905000
-    },
-    {
-     "title": "Intelligenza artificiale a scuola, dalle regole alle scelte operative: 14 facsimili",
-     "source": "Sinergie di Scuola",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSzN2Y3A0Y0pwS1k3YVM1T05aNVN5ekZrSmFzN3l2NDFpaEJxdDQyUFRidnNSekNZNlBiS0xRaElqM2s5a19YSW5JZ3NHMjJ5S1NRVlM3V2w1cS1yYmRXZURXRnF3d3E3VFZOV3JXTnBtYUotSTVsd05LdzQ0T2dra2dIVVRfcUVaNG9SV1F6R2t6OHloQWQ2dkdfM3o3OXp5LTIwV0ZrZFV1YXdVQURMUEEycmtmMkdFSzlfUVk2S05PMHZuZ0h6cXBJMTNnQUdTRWc?oc=5",
-     "date": 1796990493000
     }
    ]
   }
