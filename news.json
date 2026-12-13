@@ -1,21 +1,118 @@
 {
- "updated": "2026-12-13T18:30:52.768Z",
+ "updated": "2026-12-13T19:01:07.555Z",
  "categories": {
   "calcio": {
    "name": "Calcio generale",
    "ok": [
-    "Google News",
     "TuttoMercatoWeb",
     "ANSA Sport",
     "Gazzetta dello Sport"
    ],
-   "failed": [],
+   "failed": [
+    "Google News"
+   ],
    "items": [
     {
-     "title": "Juventus Monza, le probabili formazioni della partita di Serie A",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeXY5NWhsdE45bkF6OS16b3BjQk9uQkpFWkhZQWdTUl92eE9iWEJLYU1uY0V3MnJhRTQxMW5PclJwaGlhYUl0OWZUTUVoem5Tb25maTRSLTR5OEp6LTJXZ1lkY1RPQmtodkJKUG5PSEJCeXJ0QXQ4S1htdWh4eHdicldSSFFURTEzbGoxX0NuVXpWWnJXYUFQQTB3?oc=5",
-     "date": 1797186296000
+     "title": "Serie A, la classifica aggiornata: il Parma lascia l'ultimo posto. Fiorentina a +1 sulla zona retrocessione",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/serie-a-classifica-aggiornata-parma-lascia-posto-fiorentina-1-zona-retrocessione-2303467",
+     "date": 1797188268000
+    },
+    {
+     "title": "Ligue 1, la doppietta di Balogun non basta al Monaco: Rennes travolgente, 4-2 e Dia-gol",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/calcio-estero/ligue-1-doppietta-balogun-monaco-rennes-travolgente-4-2-dia-gol-2303463",
+     "date": 1797188173000
+    },
+    {
+     "title": "Abodi: \"La giovane Italia conquista il mondo. Adesso facciamola crescere bene, anche in Serie A\"",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/abodi-la-giovane-italia-conquista-mondo-facciamola-crescere-bene-serie-a-2303466",
+     "date": 1797188045000
+    },
+    {
+     "title": "Mastantuono 'tradisce' la Fiorentina, al Parma basta Elphege per tornare a vincere dopo 4 ko",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/mastantuono-tradisce-fiorentina-parma-elphege-tornare-vincere-4-ko-2303465",
+     "date": 1797187923000
+    },
+    {
+     "title": "Italia U17 campione del mondo, la Serie A celebra gli azzurrini: i complimenti dei club",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/italia-u17-campione-mondo-serie-celebra-azzurrini-complimenti-club-2303461",
+     "date": 1797187741000
+    },
+    {
+     "title": "Battute Belgio, Brasile, Francia e Spagna: sì, l'Italia U17 è la squadra più forte del mondo. Ora far giocare questi ragazzi tocca ai club",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/editoriale/battute-belgio-brasile-francia-spagna-si-italia-u17-squadra-forte-mondo-far-giocare-ragazzi-tocca-cl-2303464",
+     "date": 1797187732000
+    },
+    {
+     "title": "Napoli, De Laurentiis: \"Compro il Maradona o faccio lo stadio Napoli Est, ma da capo-progetto\"",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/napoli-de-laurentiis-compro-maradona-stadio-napoli-est-capo-progetto-2303462",
+     "date": 1797187525000
+    },
+    {
+     "title": "Italia campione del mondo U17, Perillo eroe in finale: è stato il primo colpo estivo della nuova Atalanta",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/italia-campione-u17-perillo-eroe-finale-colpo-estivo-nuova-atalanta-2303457",
+     "date": 1797187364000
+    },
+    {
+     "title": "Croci campione del mondo con l'U17, Vigorelli: “Un predestinato. Il suo sogno è giocare in A con la Fiorentina\"",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/croci-campione-u17-vigorelli-un-predestinato-sogno-giocare-fiorentina-2303460",
+     "date": 1797187090000
+    },
+    {
+     "title": "Napoli-Milan, le formazioni ufficiali: c'è De Bruyne, out Politano. Recuperato Gila",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/napoli-milan-formazioni-ufficiali-de-bruyne-out-politano-recuperato-gila-2303459",
+     "date": 1797187020000
+    },
+    {
+     "title": "Allarme Bayern: clamoroso tonfo con l'Hoffenheim, Kompany a -4 dalla vetta di Bundesliga",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/calcio-estero/allarme-bayern-clamoroso-tonfo-hoffenheim-kompany-4-vetta-bundesliga-2303458",
+     "date": 1797186999000
+    },
+    {
+     "title": "Serie C, Spezia in vetta ma con brivido. Cinquina Ravenna, pari per Bari e Catania",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-c/serie-c-spezia-vetta-brivido-cinquina-ravenna-pari-bari-catania-2303427",
+     "date": 1797186864000
+    },
+    {
+     "title": "Mastantuono si fa ipnotizzare dagli undici metri: rigore fallito, si resta 1-0 tra Parma e Fiorentina",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/mastantuono-ipnotizzare-undici-metri-rigore-fallito-resta-1-0-parma-fiorentina-2303456",
+     "date": 1797186854000
+    },
+    {
+     "title": "Pallone d'Oro del Mondiale a Federico Croci: la consacrazione di un talento da Nazionale",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/pallone-oro-mondiale-federico-croci-consacrazione-talento-nazionale-2303455",
+     "date": 1797186767000
+    },
+    {
+     "title": "Inter, la difesa è un colabrodo. Ma col Toro bocciatura anche per Stankovic: si cerca una diga a centrocampo",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/inter-difesa-colabrodo-toro-bocciatura-stankovic-cerca-diga-centrocampo-2303439",
+     "date": 1797186601000
+    },
+    {
+     "title": "Avellino-Empoli 4-3, le pagelle: Cheddira glaciale dal dischetto, difesa ospite horror",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-b/avellino-empoli-4-3-pagelle-cheddira-glaciale-dischetto-difesa-ospite-horror-2303454",
+     "date": 1797186493000
+    },
+    {
+     "title": "\"Italia campione nemesi di questa generazione. Una maledizione\": le reazioni dalla Spagna",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/italia-campione-nemesi-generazione-maledizione-reazioni-spagna-2303453",
+     "date": 1797186420000
     },
     {
      "title": "Roma, Gasperini perde le staffe in conferenza: \"Ma cosa ridete? Sia educato lei\"",
@@ -30,12 +127,6 @@
      "date": 1797186135000
     },
     {
-     "title": "Serie A: Lautaro salva l’Inter, 3-3 in rimonta contro il Torino",
-     "source": "dialessandria.it",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN2cwRkptUkE1MlZHV1NZamNnODNfUWtucklCdEJNdk44UmR4MjVCQkd5bjRVYjl5QURTZXBxSklOenJZckNKVlhEV1o1Z2haRXhIWUtNQU1OeGhXX1JPdWxuV0hmT2lrVFNwV0dheU1JZE9MRXdWUWE4dHI4U1M4aXJnS0ZqWkdkOS00NnNHNF9PN2h6aGN4QkJpVk9wMXRf?oc=5",
-     "date": 1797186112000
-    },
-    {
      "title": "Quasi amici. Napoli-Milan è anche Allegri vs Ibrahimovic. Dallo scudetto alla lite per il terzo portiere",
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/serie-a/amici-napoli-milan-allegri-vs-ibrahimovic-scudetto-lite-portiere-2303054",
@@ -48,208 +139,10 @@
      "date": 1797185996000
     },
     {
-     "title": "Italia campione del mondo Under 17, Franceschini emozionato: “Qualcosa di incredibile\"",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/italia-campione-under-17-franceschini-emozionato-qualcosa-incredibile-2303449",
-     "date": 1797185949000
-    },
-    {
-     "title": "Serie B, folle 4-3 al Partenio! L'Avellino ha la meglio sull'Empoli e vede la zona playoff",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-b/serie-b-folle-4-3-partenio-avellino-empoli-vede-zona-playoff-2303446",
-     "date": 1797185700000
-    },
-    {
-     "title": "Le pagelle dell'Italia campione del Mondo U17: Perillo, gara da 9 perfetto. Landi Re Mida",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/pagelle-italia-campione-u17-perillo-gara-9-perfetto-landi-re-mida-2303451",
-     "date": 1797185553000
-    },
-    {
-     "title": "Manchester City, al via l'udienza d'appello per violazioni finanziarie. A quando il verdetto",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/calcio-estero/manchester-city-inizia-udienza-appello-violazioni-finanziarie-arriva-verdetto-2303441",
-     "date": 1797185480000
-    },
-    {
-     "title": "Italia campione del mondo Under 17, la dedica di Perillo: “A mio padre che è lassù, mi ha aiutato oggi”",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/italia-campione-under-17-dedica-perillo-a-padre-lassu-aiutato-oggi-2303448",
-     "date": 1797185329000
-    },
-    {
-     "title": "Cremonese, Lickunas: \"Pecchia sta dando fiducia a noi giovani. Vogliamo ripagarlo\"",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-b/cremonese-lickunas-pecchia-dando-fiducia-giovani-vogliamo-ripagarlo-2303420",
-     "date": 1797185053000
-    },
-    {
-     "title": "Napoli-Milan, 15ª giornata di Serie A: Lobotka titolare al Maradona",
-     "source": "懂球帝",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBBcElmZEd1OGpBczQ0RmN6bGc2ckJuNTBid25vS1NGTm0zMDZhVzZaZXRrS0xiODZURDc4d3RvTE9fYVJJMGh3ME5kbnlrTkE?oc=5",
-     "date": 1797184980000
-    },
-    {
-     "title": "Lazio, Frattesi: \"Per questo derby ho tormentato la mia fidanzata per una settimana\"",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/lazio-frattesi-per-derby-tormentato-fidanzata-settimana-2303437",
-     "date": 1797184850000
-    },
-    {
-     "title": "Siamo campioni del mondo (U17)! Italia batte Spagna 3-1, a venti anni da Berlino",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/campioni-u17-italia-batte-spagna-3-1-venti-berlino-2303445",
-     "date": 1797184560000
-    },
-    {
-     "title": "Serie A Elite Femminile V giornata",
-     "source": "Benetton Rugby",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcGV2UWJzMEVZV251bW1ESFVGNDh6VVlYa3dFS1BVbkF1MjFGc2UtZlJ4V3YzaGZtNDdEalJPc2o0Q1pmWHRsVkJMVjMzdWVZV3FEWUozMWtYTmtvTEZlaHV5TFVLUnlBRWhvVWNpVlU2a01iSDFoNzVPbTFGTnRfQWM1d2VpUS12cmlISjZ2cjh3NlJNX3dab2F6TzNDbTA?oc=5",
-     "date": 1797184432000
-    },
-    {
-     "title": "Balde sul mercato: preferenza alla Premier, ma la Serie A è una possibilità concreta",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/balde-mercato-preferenza-premier-serie-possibilita-concreta-2303372",
-     "date": 1797184360000
-    },
-    {
-     "title": "L'Hellas si perde lontano da Verona: il ruolino di marcia esterno è da retrocessione",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-b/hellas-perde-verona-ruolino-marcia-esterno-retrocessione-2303398",
-     "date": 1797184194000
-    },
-    {
-     "title": "Casagrande!!! Tris Italia a Doha, la Spagna, in 10, vicina a soccombere agli Azzurrini",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/casagrande-tris-italia-doha-spagna-10-vicina-soccombere-azzurrini-2303444",
-     "date": 1797184169000
-    },
-    {
-     "title": "Un gran Parma la sblocca con Elphege. Fiorentina, soliti problemi. È 1-0 al 45'",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/gran-parma-sblocca-elphege-fiorentina-soliti-problemi-1-0-45-2303443",
-     "date": 1797184021000
-    },
-    {
-     "title": "Lazio, Rovella: \"Ci butteremmo tutti nel fuoco per Gattuso. Questo derby valeva doppio\"",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/lazio-rovella-ci-butteremmo-fuoco-gattuso-derby-valeva-doppio-2303426",
-     "date": 1797183910000
-    },
-    {
-     "title": "Da Pisa-Ascoli a Modena-Catanzaro,  le formazioni della 17ª di Serie B",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-b/pisa-ascoli-modena-catanzaro-formazioni-17a-serie-b-2302989",
-     "date": 1797183901000
-    },
-    {
-     "title": "L'Arsenal chiude a +6 sul Manchester City, Arteta: \"Molto felici di essere primi a Natale\"",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/calcio-estero/arsenal-chiude-6-manchester-city-arteta-siamo-felici-primi-natale-2303438",
-     "date": 1797183710000
-    },
-    {
-     "title": "Live Virtus Costa Bologna - Udine - Serie A: Punteggi & Highlights Basket - 13/12/2026",
-     "source": "Eurosport.it",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOG9nUHp1ZThkOXkwdWxqa1lKUHMzOW04SUdmcmRwb0lNRUFHLVhPR2pVeGtTa2dHZUM5NzNyM0VnVDNkQkpvUU1KTUxXQTBlWEFDZGFteDAwNTVuMktxSEUxNXlYakNuVWtDclJDWUkzMFhQQUFvSFVaY0EyQVJFUl9hZ0pwTHYyaEM3OV9JWENSNmVHbTgzcVpIM0ZneGot?oc=5",
-     "date": 1797183630000
-    },
-    {
-     "title": "Probabili formazioni Serie A, le ultime sulla 15ª giornata di campionato",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/probabili-formazioni/probabili-formazioni-serie-a-ultime-15a-giornata-campionato-2302639",
-     "date": 1797183600000
-    },
-    {
-     "title": "Elphege segna 'alla Pellegrino' e porta il Parma in vantaggio: Fiorentina sotto 1-0",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/elphege-segna-pellegrino-porta-parma-vantaggio-fiorentina-1-0-2303440",
-     "date": 1797183564000
-    },
-    {
-     "title": "Inter, allarme difesa: peggior dato dal 2014/15 e record negativo nei primi 15 minuti in Serie A",
-     "source": "DAZN",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQOUFUUi1UdHVwLVMzV2ZYbUpndF9YUk5YcG1SU3lXUFJQYUhwNXllSXNkMnR1U1NHdUJmaDRNNnlzM0tfZElqSE1KSFB1QVFFMmRObzlRdEdQeTFYU0NWb0xJSzRPRUtuZlBWX0pmWFJfUmltQjZaZzdwdi11XzBxSldwMkRRZ1BrNVdDWERfWEJTSjN6VThMWFdzZXpQWGhFRUNNdzUyWlVEdUlzSklVM0hDRE1IRWV3dnc3cS03LXNCNUxpMGpmVnl6cmJtMElRdjlxbnZmdGdocDZkLWJWdGVjVjlpV0FHQ1ppag?oc=5",
-     "date": 1797183236000
-    },
-    {
-     "title": "Abate: \"Arrabbiatissino, sono due punti persi\"",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTXBHaUdXT1Q1WHUwRVV1eTkwOGlqQWtLZEVDa1RBMWF0SURXc09Rcjl2VDF2MTlIb1JnM3IwYU5jN2pnRlAzVG5hWkVlUGhqR0dQd0RhVU9WMkJSOUVIUndFYkV0Vm5TdDItVkd2QV9NU0FiZ1VwcEpEVmEwSC1XRE83MXoycGZZNDNHakRTZlF6NjctamdGcGJKTDRRVWM1cHlmZWRmWVFMcFdKT3c?oc=5",
-     "date": 1797182601000
-    },
-    {
-     "title": "Virtus Bologna-Udine su Sky: risultato LIVE",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOWJHdmlkckJBd1Y2R1p1QTNXbzlPS0dWQTlNUXpJOEVBbTktd0V3VTNGWjRPdWJEV2tjTFd1bERPdl9fTE1wR2NObmt4WEtibEJmT00yT0x5dEhtNU5Fc3o0ODFiTXZrQjQzVEYyRGo0X3JJVnBBbXpLcGV1cUlhSWluREVlN3BuSGcyLWFzQkpRdw?oc=5",
-     "date": 1797182599000
-    },
-    {
-     "title": "Serie A, Inter-Torino 3-3. Video, gol e highlights",
-     "source": "Sky TG24",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQV8wMEt6d0NwQnloNUR3SW96c05WMmRMeFdzVHZUSjJqSmRsMk53YlBPbmVJa1FNUGE3MFBFNkRUa1RlcnRsalpZMmliVldVMzk4bWFDbTgxQ1dIc2V1bl9TWXJ5SUd1MTVpWUZUOWJsT0RuQVVOUk42cUVYRkh1YUcyRGd5WEJSYXpNTjdGMk1LTDFi?oc=5",
-     "date": 1797182525000
-    },
-    {
-     "title": "Chivu: \"Bisogna dare di più dal punto di vista individuale\"",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTnlBM0RUcW9PS0g2eGVxOTNZNDhnQW96bUFHYlRrMVV2ajlOZk5NNGFrbnFFazZIeGRQVWx2UktmWlB1LWpCendkRnNhVjdGRUhKQ1dESmt5eDM3UDVNU3Fya3BKOW92TXhoX0ZJTmVMamJoa1FwMVBzamhjRHAtNHBpYzZPekRHUUU2Z2E5RWRPNzVFM19YcGlCN0pQdw?oc=5",
-     "date": 1797182036000
-    },
-    {
-     "title": "Formazioni Genoa vs Udinese: ultime sulle squadre e infortunati | Serie A",
-     "source": "懂球帝",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tOF9EZWltN3hPd1VEdnpKeERpenRnUVJoeWpkdXhVN2pHY1gxZU4zVmlVbmZGVFF4dTFjLUdfSWQycWZTbXZvSHI5bnVYb0VULWR3VWNB?oc=5",
-     "date": 1797181367000
-    },
-    {
-     "title": "Atalanta-Genoa, le probabili formazioni della partita di Serie A",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNGtXV1RZN1NBR1Awbm1hdm1yS2pKT3V1Qi1YWk5fT3FVT21FdTNmelcyN2Exd1p2c1lCcms5aXVPMXcyLS1YeFZkR0lxR0hITTh4dzdfeTg1aTNNV1ZXTEJ0Qi1XQ29pMDdiWUR0dDVOTzVkdWtGYlFTcGVVcVZuNjFSc19QQ09yRC1pWFl0b1ZyZDBrX0puVlhB?oc=5",
-     "date": 1797181168000
-    },
-    {
-     "title": "SERIE A WOMEN ATHORA | COMO 1907-PARMA 1-1",
-     "source": "Parma Calcio 1913",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVnNia1B5M05VOE1UWHhONE9wWkg0MUVEY2UzOGpOemIybHJQLTh6dWtHUkEyVHBUNlh5TkRSaF92SHZGc3lFNWM0WWwzcEFVdkNmbW03MV9UbVdIVUhKa2FVczN5d2QzX2s2SlNLMDEtNzJacW9ETW1MYlFmU0JnUlVqaw?oc=5",
-     "date": 1797181036000
-    },
-    {
      "title": "Calcio: Abate, 'buonissima gara del Torino ma sono due punti persi'",
      "source": "ANSA Sport",
      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/calcio-abate-buonissima-gara-del-torino-ma-sono-due-punti-persi_07562771-170e-43f8-9849-6f88803f0f1a.html",
      "date": 1797180965000
-    },
-    {
-     "title": "Como 1907-Parma 1-1 | Match Report Serie A Women",
-     "source": "Como 1907",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1uV3ZoZmxxaTJrWUVkYmhxZzVJNnU0RlY5UENCQjYxUk1TN1NYTTY1RHhvcVNqR0p0a0pBNkYzVmItNktfdV9zNjh2QU9HTzNFNEc1b0lTbGdBQy1NbHZvTUxNUnJIOVU3ZnpQeTY3ZnF2TTdTVlVWUzBZUTI?oc=5",
-     "date": 1797180671000
-    },
-    {
-     "title": "Napoli, il tecnico del PSV conferma: \"Ho parlato con De Bruyne\"",
-     "source": "Eurosport.it",
-     "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPc3FyLWZwM0V0eU1BdFVnVzUxUWd0SnhmclZMUmVHckF1Xy1HLVp4bGkzUFRmZlNQaWJOVnd5NldJZmctdTZFaks5c2ZnVnVsNVNtSU9TN1AwT1F6aTV2NW5tTTB5T3M0SFRSQmNhdDdST25hdXB4Snh5TGpUYTVzaTY5eTAwblFzZEp6ZkJXOXd5Y240Mjg5SUtVOWh5UkRKTTk4WmhBY21WNFNuNE1ESndyQk1NbHlQZ2RyYmRhZFJvNG1VbllHUUJhLW9Fem9mVGl5VUh1RHE1NG5sb251M3hNOERBMmVKMTBmVk9DbGRQWTRFVC1BdUp4TWJFUFZLTnRTajg1RnBhR0xtY0R1Z3JVdnlSZ25oOVpua0lIaklNbmUyaTI3MVhtZ2hkWmdGU3hvYW90T0VLdw?oc=5",
-     "date": 1797180504000
-    },
-    {
-     "title": "Serie A. La Fiorentina cerca gloria (e punti) a Parma",
-     "source": "RaiNews",
-     "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOcEdGbERJOEthZkplTzRNc1JTMUpHSmx5d2dCZlNxUVREY0xFWjJ2ZkRST2lBS2xkdUhKcTN0MnpuRkJXbE11MmROa2JoWVlaSGszbzNVa29yZWRvcF9nUDdaWEVtV0pKUVotMWp2aFFCbmItWlVUa3Jxd001eHo2MS03TXRaaHFFdzMyREhaaU03eVJlUGtJcVhfZmtGbnpEMlU4WEl1SGZPcGJKczBDc3lST0V1NG9mM3lTck9QSXJEQmFYamR2Z2E3a1M3bnZia2Jsam1VcU96Yk1Xcy1XcjZlLWdvOU81SU9sdjljeVRWaS1FR0JzMDE0YW5uTUFTNDhsbkF2QXQtNTFPbXBBdklxRnp5Vm51M0FUS2ZQTzlQMnlIUzNtd1VHU0Z6U0FpNHhZZ2lTOVA2NWVBemFGcXo3LVV4X3pMeGhkbVlsVWxrenpWMzg40gHcAkFVX3lxTE1KMVk1V0YxX1hNUmY0TC1wektXenlaQWtTeC1JQVhNV0RpTlJjX1hIZWwxc2lIQkxTVmhSLXZRRmVVWk1rS0k3VWt0cmh4NW5TcUJLMjhfLXQ4UEJvQm53cW5heW84MHNLblY2UUs1dWE5YWpJM29GdWRLWjk5UmlDRWZwZ0VFekhmclJnZkVReGZ4Qm9ZUzJWMktXSm5Vcnp5OWZ3MGktc241cGQyWVVTNnphV3phNnZHTVFQcElXQjB1Nlo3Y0ZKS0JzdEdfR0hyYXJzLWxUX0dCUzM0TVJ6bWhQMjFvZkdNaU01WXNRclZVbnA1anlEbXg1V2RhcnFWVlRneVpYRlpwZ2ZkY2owQzVYZEM0ZFB1bUg1cHJCQ3BpU1daTE1YQ3Z4S0dSM3dHUHRpcExRbHU3ckFqTVlwSmh1R2xkaWJ2VEdFZ3RybTJwSjJISHNQb3JrRw?oc=5",
-     "date": 1797180360000
-    },
-    {
-     "title": "Serie A: il derby va alla Lazio, Roma battuta 2-1",
-     "source": "dialessandria.it",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT0sxWEU3c2I1MWFaT0dfSWxEWERkTGUzZk1mc2V2QmlFOXBheGo2bWJKRG4wd2VsNU9vSGVQeGlTUkRBakZzVnFEY1FEbnpvX3JaSFB2VUpjTzJGMkRUQkhLenRidGxScmp4UUc4LWI4OU05TnY4UE9UbDVRRHlrUm0zRVVSVGc?oc=5",
-     "date": 1797180075000
-    },
-    {
-     "title": "Lazio-Roma 2-1, le pagelle del derby di Serie A",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WSVBycWpkQjE5cTdSX3M2UVRoUXZqZDU1aS1EU25QdEZBNDdKYkNtR3pWTmlYYW9ab0t4azlidW9jcWRGVjk4dUJsbGNpbmF3bGV6VG9Bc0xrdnlsWDhiekd0cG5qb2h4LV9jNGYwcV9rOUU?oc=5",
-     "date": 1797179427000
     },
     {
      "title": "Serie A: questa volta è il Torino a fermare l'Inter, 3-3 a San Siro",
@@ -258,118 +151,46 @@
      "date": 1797179347000
     },
     {
-     "title": "Serie A Women Athora | Sassuolo-Lazio 0-0, il tabellino",
-     "source": "S.S. Lazio",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSVQ0TWI4cEpidFYzMnJNR1hMcDBNMTFVakhpUWFwSXFzdUFDTzBUbnJsY1JLb0o5bFU2QUJaYk5ydkM0RzVNaGFCZ0VUNkgtbDd1TlhZVmsxQkFOMkg2ZDM4NHh4M0pEUFV2MU9SV1E5X3J1aFdVRDJfZ3pJcGpmeGNHSlFHZHlXLTFoNEFZVmNiUjI2NVBsS29tSW1sZHZSVEUzdExySlJzRTQ?oc=5",
-     "date": 1797179299000
+     "title": "Calcio: in Argentina il River Plate vince il Torneo de clausura",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/13/calcio-in-argentina-il-river-plate-vince-il-torneo-de-clausura_53aeea00-e17e-4474-8b09-bd57d8d9f1f6.html",
+     "date": 1797175954000
     },
     {
-     "title": "Serie A: questa volta è il Torino a fermare l'Inter, 3-3 a San Siro",
-     "source": "ANSA",
-     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQX09NSDQzNGQtYkpmczBwZ1hFdUE0VHJ5OUc3OVREd3ZMOGc4TkZ1bjRpNzBxcWJnZEVxWkVVY2pXV2RjSHRMSi1xcEJNUmNaaVFfYVZwckpsMXJNTXlPZUo2emQ2VWxoaE94SmdWdW5DVUxFSmE0X0l2eXc0ZmJfYXFxc041dnMybm5laTNQOTVIYzkwLU9LTzVPR1gxdzlBSmhsV2U2ckdWRUxObndpSjNuZVpuLXRYNWNaU01vcDR6SzZ6WDRxVl9raFFsZkNEbWxHQ2lkWlVJbVg2RWc5WUtTQnBLal9JX3hjbE91Z0M1RlFE?oc=5",
-     "date": 1797179280000
+     "title": "Gasperini, 'annullare il nostro gol è da criminali del calcio'",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/gasperini-annullare-il-nostro-gol-e-da-criminali-del-calcio_5c335910-275d-41b2-8de1-e7dc0ec87650.html",
+     "date": 1797175150000
     },
     {
-     "title": "Altre pillole dal nostro calciomercato dilettanti. - pianeta-calcio",
-     "source": "pianeta-calcio",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZHkzWUVtWnRHQTVpUHRrMjBMSzdsY1ZqM0FuNDdBM0h2R0R3ejJjV09GdXFkME5DOXZ0ajhlUkpybmhINlg2YjZjdXplM0M1b3lCcEVjc1lXWDNsb2UtOUdWNklrNWdWT3pMNzEweF9PSDZoMjZrY2FCS0t3cU9OUkpjQ0pib3ZfQ0RlY2J5RGtKTWh1S0hFc3N3?oc=5",
-     "date": 1797178920000
+     "title": "Calcio: Lazio; Gattuso '-1 dalla salvezza, poi guarderemo avanti'",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/calcio-lazio-gattuso-1-dalla-salvezza-poi-guarderemo-avanti_39ed20d0-80b0-40d6-82fa-0ca85294f9c7.html",
+     "date": 1797175056000
     },
     {
-     "title": "Inter vs Torino | Serie A Enilive",
-     "source": "Lega Serie A",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUzRNbFR1ZDZCVnZab2RLNmlFb0UzeC03VDNXd3djS3Y1YllIVWZ5b0tlZzlUSkh4Q0lKWUxhYnNieXd6a0VzaXVncHFVOHRjLWtWRHFrczBNeGNaX0lHX1dtMWlseWVPZ2h6bDE2N0hDRHBsVlgyOUd5YWdDV1B5ZVVoSHJLYm1TUzZxeEMtQnJZMjI3THRGZng2V2VJU25DcHdB?oc=5",
-     "date": 1797178874000
+     "title": "Calcio: Chivu, Bisseck? Giusto prendere provvedimenti, tornerà in gruppo",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/calcio-chivu-bisseck-giusto-prendere-provvedimenti-tornera-in-gruppo_c3f164c7-da9d-46c2-9774-d5db3e7c8dc9.html",
+     "date": 1797169516000
     },
     {
-     "title": "Rugby femminile, Serie A Èlite: le Valsugirls dominano il big match con Villorba. Milano balza al secondo posto",
-     "source": "OA Sport",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNE1nTFBPN2dZRE5INHF2WjNtN2hUcW9xU0VKYVFndjV6djF6NnU1ZVoxYU1iU1hWZWVTUVVjVktJb2NEWDNSSlhMSEhRNUUzUWVkYnpMNEVVOEx1WFNpOEpwZ0pqYkY2MjN6OHg1alVPSDg1RFppVGpJbFN4YklmYlhFa1o4ZzBIZTF5Smtwc1JKNV9RNzNhZmlhWi1TZ2FPNVB3VnJ6MVVRdFRDY3VCQkhZZERPTVA4Nml3SXR6c1o4X2hTSjEzUWlIRkx3RVpzSE5HdW1GZ9IB3AFBVV95cUxQWGdJWElKUjN6c1VUX0V4Wk95TnBpNTQwZklFZ244aGF4SnZxODA0dW5BRi1TMTVhT2xlNkNFWmNNcXY3YWJLM3VnbXRxRHBPbnVfNm15VWJfZnRfaTFzdzBtRlB0OW5sM25aZ05kbURfb0xzUTROTHhJR1U3b3dyZ3p3NG00RXB1VFBobjJwNUdQSEJWLTNEenh0ZDNTekxkTG5HcjAxYkt6NVJxMGRkeXZSN3ZoV2wxWUJWXzN0cGNCbEVIVjlkbUVXMlhlVDRzdzR5SmxRQnBSZi16?oc=5",
-     "date": 1797178865000
+     "title": "Serie A: Ramon e Valle, il Como a trazione spagnola ribalta il Bologna 2-1",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/12/serie-a-ramon-e-valle-il-como-a-trazione-spagnola-ribalta-il-bologna-2-1_0efef432-e57d-4c51-acf1-150fec7785a4.html",
+     "date": 1797111588000
     },
     {
-     "title": "Serie A, Inter-Torino 3-3: Lautaro salva Chivu, ma la Lazio è a +5",
-     "source": "Sportmediaset",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcjJycktpYVdoUEM4YWgzY0JuM3RfX0lNeWNxWHItbHRrWVljcF9jWGxHLWU3MXg5WTJhV1ZlMnhsMVk3M29reVlpODJQZWJOVjJNRU1KMTdxanpwdWdqTDVjcTloclBaY2RacTVHT3NuVGhRTVUxN2xjUEV0emo4cTltVGJvSUplbVpxOHM1ZWpHSXJLdTcybUhsWUZWQlAxMGd2TTNKeGl1Y3ZwNmJab05BNE1UTEhRWWRZWlN2OWpYN09qVEF2R2V1S3FhNDVCeGI0RdIBeEFVX3lxTE1aczZuM1RnMWRuT1dlZ2JXMzc2Y0hGcUdYNnVfM2lpcnpJdkE2c25RSnlZOGRfMXMxNkxnWDRnRG0tU0V6Wk1sVW1DRldyQThQYUpmcmZhWWlwSWdRU3MwYVZUbnE0Y19pRjlDM3F4eVVhdmVrNlFucQ?oc=5",
-     "date": 1797178620000
+     "title": "Serie A: Lecce ko in casa e fischiato, per D'Aversa prima vittoria col Sassuolo",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/12/serie-a-lecce-ko-in-casa-e-fischiato-per-daversa-prima-vittoria-col-sassuolo_3dcdf169-786e-4ecd-8f38-0acf9d2576e6.html",
+     "date": 1797109673000
     },
     {
-     "title": "Inter-Torino 3-3, le pagelle della partita di Serie A",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMSllKaW9wSDlNM010ZDRfb1RuWW5aM3dFbWVJd2UyQXRxZGxRc28xdG5MT2hub3I1UVR4b0tidmVjUGs4Vjh5aThEWmhhdlVKa2c1UFNkTDFkZ3pDWUgyMWdOSXd2anF5T1ZZbEtGSm5tU3drUFE?oc=5",
-     "date": 1797178591000
-    },
-    {
-     "title": "Parma-Fiorentina, le formazioni ufficiali",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQR2xrME9udzVGQTFIRmlqOTVhTmtyMVo3aGtzUTl5MEZ0VFVkOVBPZnJCVndtTzk5akMwa3pTSUZ6VEs1aGE5dkt2WUJ4WDk0bUJVSUdjU1ZyTFVlR2Q4NHJwYWVuX3pRazZGbmxIaEk0dUh3YUtmNDlOWnhsS0RrcjlyS0UxN01yTERiZkhvU1pXOEl3dkhRYWhuRFhtRDQ?oc=5",
-     "date": 1797178585000
-    },
-    {
-     "title": "Varese-Maxima Roma 114-82: highlights Serie A. VIDEO",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT1lwUVh0d2NFREtNUzhGMFM3RUlteHk5LVNXSTk5NWJJdWV0YlEwclpoN09HRVNETkgzVGg2aDVoTGRzaktMdW5UUlI0TTlqRnEyNk1GZGdOUktMbWhoNVo3dG9xQlUzTXRocmJaOUhZNGF6TW5LRlpmN21EVGZLMzFXUml6Vnpic3Q5V2tBM29ZSFloakE?oc=5",
-     "date": 1797178454000
-    },
-    {
-     "title": "Serie A Women Athora | Le foto di Sassuolo-Lazio 0-0",
-     "source": "U.S. Sassuolo Calcio",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNX3g4bGF1Tm1WcC13ZllQWTV3NHZ4UWM3YmtRQlVpWWwxUWNqeWtJTGt2QVlaMGJfQTMybUtrVVlrbkY3Z3ZNR3NES3RYb1BnVEdpNTFBT0RnOUdoLWhIWlllQ0lkMGVJdTBrRVJHaVM4LS0yeGxjTVI4UmJMbXd3TmhaZVlXR0l3YUt3MjJma3hpNlVDODUzQQ?oc=5",
-     "date": 1797178402000
-    },
-    {
-     "title": "Le formazioni ufficiali di Parma-Fiorentina",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcmFTd1pqdURmZ2N3NkdXMEVIcEVWTEE1RGVCY25nSldhMDNpNzJWdkJlczlfU3pWdG9Qc0FTS3p2aDZjSkMxNUs5T0dWLUJZeEYxemVqdEc1VW83SElETG5zT195MndGRHB1amRCaVZVd2p1Y0ZEZDBXemJTSzFtWDlmWHpkTWRtWUZyRDF3RlpmNS0yUi0zbUdvNnY?oc=5",
-     "date": 1797178315000
-    },
-    {
-     "title": "Calcio femminile, solo pareggi nella domenica di Serie A. Il Parma ferma il Como 1907",
-     "source": "OA Sport",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMWhHMkdRcXEtNHRTdC0tWnJ5MXRHRm9UbldvbkxMMlRuOGYwSWJmQmZQTFJhMjVuckM5LXA5SEdaOE1pM28tYXgtVmNmdEJwMkZWbEhOa1dwR3plVDA0RTdmM2t1bGVFQjRPT2xmM2UzN19tc0pGUWJhd2ZTQ0hWam5vR1MtU0lBcVJ4YjV2Z3pOXzh4UU1vTzRHTVhDSzVCTXlXU21Vb2c0eHBSOW51ZnBQN0ItZ9IBuwFBVV95cUxPa1B4ZklEeW5fX2RRTVZvTWNsMFJBeW1QVHhUQ2xHY0dHUjNiQ1piUC0xZ3lFenNRNzBlOEt4Q3hUTDR5c0l3a0xCSlpfemVaU0x1YUN4NDdtSUlmOGFBVXlYalBjYVViQThHQUxhTF9vaFkwc0YtYVFMMlVDeGFSaER5alNVRUgyaU15QlhjV1pXNXptcHZ3dVhGVGlRTS0tNjFHeG9pLTdtRWNCZDJkNHNXdDJLVHlaLXR3?oc=5",
-     "date": 1797177743000
-    },
-    {
-     "title": "Rugby, Serie A Èlite: Valorugby schianta il Petrarca nel posticipo",
-     "source": "OA Sport",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMzBMdFJ5LVYtN3NFUFdPcXkwRVAtVC0wdzB0UFExTE9aNzdrREpZTWFEVGh1S1N5a2llNjFOYzB4dGFsLXR5RG41clpQUGxOMUJjWjdtSEFvLU9QSzR2T1hPNlFkX0xmZ2lNRkJXUFJueDA0RjFuYWpWTkZaNUx2S3k3MVBnNXVjMFJKMzdoOEFNb1ZqZ05HRVJaVmHSAaIBQVVfeXFMTWZhcTJWWThmTmg4QkNnQWg0dFBrSHN5MkNjYTJFMnlBQ3M3N3I5RjhJYkt6RDVVLV9KSlRBZ2l4NDBPbXRfWjR5Vnh1NGpUN19ra3AtazJXLXdablMySURmVFB6MThXaTBYdDB5bVJRcFlLQVduQkRYaVJLYzFsbzU5bl9DX05oYUtWS0hlTDQtbmtma3h4QTlZOTFmUWd6ZHV3?oc=5",
-     "date": 1797177403000
-    },
-    {
-     "title": "Serie A: il Toro ferma l'Inter (3-3)",
-     "source": "RaiNews",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQjZWWDZLZU5SbURabTJGRWhLQ21famozUTk5b0JGVEJtUjliTzdEZlhxdVdfZ05fWHYtclNmbVF6NEdhaThIaEgyU3B0UlA1QUNTcjVMd3AtNzVhMDZxYUtDa0pnNnd6WWJXZzBtTDlKYXN2ejIyX1pMdUlkVGIzeTZaNlkza2hnNTlRZllWdGFlWGxlSlhhdEQyeHpoSmtYSnpLYmZJaFlHTnJBVEVZME85emxod9IBuwFBVV95cUxOaUNiOHVwMmxlR3pBRGpIdl9fOHFLcU1oWHp4LTV6UUJCQnBwY2NkR3hhTkJpNi1BY3RCV05fUTI2eGIyMHdKNUQtRnNwTlk3WGROVDRFd0JValVySTNNVDRVTE9tYXVzT0JvY2tpWUM0dUtWV2Y4SzJmekE5RDNvS3pmNUJUNmxCTXpDM0FidEdWXzRfclh5REhPWXZWSFFvV2FaUmNaeVVmZ0xvOWdhOVlLS01rQWIxbkpZ?oc=5",
-     "date": 1797177240000
-    },
-    {
-     "title": "Milan, in trasferta Amorim detiene un record assoluto in Serie A",
-     "source": "懂球帝",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40VDB4Zl9lX0gzWm1jNXNYZTBJbnlwa29Eck1uU0tRNVhnRDJyTVRNWEFoNzBaQy1lWHFpX0UwejlUNHpTZ29Pa1F1NTFuVUk?oc=5",
-     "date": 1797177000000
-    },
-    {
-     "title": "Varese-Maxima Roma 114-82: highlights Serie A",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPY0VNMHVBMURxUDcxQkktTkE5b0NjRm8tT0QtYzZDTmNMakk3WGoweklCLXpwR0RuaEZBZGxsVmpxY2JPZ3B2VnJyX1V0OXJMRjU0V0NUdm1lN2hZcWJsbEIwX2FaMV91SWJwcGkzYnotVmtwWmZhdkJRQVczSWdWbzBFLTVDaHEwekxsMjJVYWF3Y0NWZC1HRzln?oc=5",
-     "date": 1797176971000
-    },
-    {
-     "title": "Olimpia Milano-Reggio Emilia 79-64: highlights Serie A. VIDEO",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONW92XzlUckxzcG5UQmJjN1k0Z3QzZjVBaDBFZHFJZVlwYVZKOS02OHFWZzdjaGdHMVJNSzI4a0FERmdEQUw2VW5wdldEY0pYdlRlb1NUMFU2V1VqYWYwV0EtSFdrU3VPNEliMFRYc0ZFTGcyNkJkNkxwMF9BdWVucTJHbkR6Zk5pLXJWVEQyQjdTcU5CYXN4NmlJdmR3UGhleWs0?oc=5",
-     "date": 1797176740000
-    },
-    {
-     "title": "Dove vedere Napoli-Milan in tv",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcGl6b0h6X2xLRUZKUFF6empTU21wUy1nWlAyUm56dDl1MkxLbnUxalRHdGI0Zk5Jdm9aZVh4YTZUNDN6SXdNMVptTWJ0REpFbjZ1bW5OOXh4Ri14dFljcFp4djNHSG1EZ0cxSzBWVDN1eXBhRDBJdlF2NVdGTzFjemhFRHRLcTNpQ2tPUg?oc=5",
-     "date": 1797176701000
-    },
-    {
-     "title": "Serie A Enilive | Lazio-Roma, le dichiarazioni post partita",
-     "source": "S.S. Lazio",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTEZZSmg4UHREUDZPTS1mZ3RaRjlTZEI4c2tncE9NYVhmN0RkZlR3OTFJMkZxZVF1TEdoaEFoVHZMX1NRdlZGVzhjel81dDlkTDgyb1M4RXMyUEM3REN4YWJYQWZWeW5kWENMY0JyLVdVbVl2VWtXLUptVkp6ZVFXS3JHaXB0WjVfeWl4X0N2NG9hQ18zRXdlUUtld0dKM1hpRHFpbVZTRzdOWFU?oc=5",
-     "date": 1797176320000
+     "title": "Serie A: Thorstvedt la decide, il Sassuolo espugna Lecce nello scontro salvezza",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/12/serie-a-thorstvedt-la-decide-il-sassuolo-espugna-lecce-nello-scontro-salvezza_845c2d01-e6e6-4013-b1c0-c48b9326d1c8.html",
+     "date": 1797101852000
     }
    ]
   },
@@ -377,55 +198,37 @@
    "name": "Parma Calcio",
    "ok": [
     "Google News",
-    "ParmaLive",
-    "ParmaLive Mercato",
     "TuttoMercatoWeb"
    ],
    "failed": [
+    "ParmaLive",
+    "ParmaLive Mercato",
     "ANSA Sport"
    ],
    "items": [
     {
-     "title": "LIVE! Parma-Fiorentina 1-0: auto-palo clamoroso di Delprato! Crociati salvi per un soffio",
-     "source": "ParmaLive",
-     "link": "https://www.parmalive.com/primo-piano/live-parma-fiorentina-257711",
-     "date": 1797186300000
-    },
-    {
-     "title": "E’ tutto vero! Diallo e Varali sono campioni del mondo! Battuta 3-1 la Spagna nella finale del Mondiale, primo titolo per gli azzurri",
-     "source": "ParmaLive",
-     "link": "https://www.parmalive.com/ultim-ora/e-vero-diallo-varali-campioni-mondo-battuta-3-1-spagna-finale-mondiale-azzurri-257737",
-     "date": 1797184440000
-    },
-    {
-     "title": "Un gran Parma la sblocca con Elphege. Fiorentina, soliti problemi. È 1-0 al 45'",
+     "title": "Serie A, la classifica aggiornata: il Parma lascia l'ultimo posto. Fiorentina a +1 sulla zona retrocessione",
      "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/gran-parma-sblocca-elphege-fiorentina-soliti-problemi-1-0-45-2303443",
-     "date": 1797184021000
+     "link": "https://www.tuttomercatoweb.com/serie-a/serie-a-classifica-aggiornata-parma-lascia-posto-fiorentina-1-zona-retrocessione-2303467",
+     "date": 1797188268000
     },
     {
-     "title": "Under 17, occasione persa a Genova: la Samp vince e lascia il Parma secondo",
-     "source": "ParmaLive",
-     "link": "https://www.parmalive.com/settore-giovanile/under-17-occasione-persa-genova-samp-vince-lascia-parma-257736",
-     "date": 1797183900000
-    },
-    {
-     "title": "Elphege segna 'alla Pellegrino' e porta il Parma in vantaggio: Fiorentina sotto 1-0",
+     "title": "Mastantuono 'tradisce' la Fiorentina, al Parma basta Elphege per tornare a vincere dopo 4 ko",
      "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/elphege-segna-pellegrino-porta-parma-vantaggio-fiorentina-1-0-2303440",
-     "date": 1797183564000
+     "link": "https://www.tuttomercatoweb.com/serie-a/mastantuono-tradisce-fiorentina-parma-elphege-tornare-vincere-4-ko-2303465",
+     "date": 1797187923000
+    },
+    {
+     "title": "Mastantuono si fa ipnotizzare dagli undici metri: rigore fallito, si resta 1-0 tra Parma e Fiorentina",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/mastantuono-ipnotizzare-undici-metri-rigore-fallito-resta-1-0-parma-fiorentina-2303456",
+     "date": 1797186854000
     },
     {
      "title": "SERIE A WOMEN ATHORA | COMO 1907-PARMA 1-1",
      "source": "Parma Calcio 1913",
      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVnNia1B5M05VOE1UWHhONE9wWkg0MUVEY2UzOGpOemIybHJQLTh6dWtHUkEyVHBUNlh5TkRSaF92SHZGc3lFNWM0WWwzcEFVdkNmbW03MV9UbVdIVUhKa2FVczN5d2QzX2s2SlNLMDEtNzJacW9ETW1MYlFmU0JnUlVqaw?oc=5",
      "date": 1797181036000
-    },
-    {
-     "title": "Fiorentina, Goretti a DAZN: “Ci serve solidità e identità, è stato sottovalutato il tempo di assestamento”",
-     "source": "ParmaLive",
-     "link": "https://www.parmalive.com/avversario/fiorentina-goretti-dazn-ci-serve-solidita-identita-sottovalutato-assestamento-257735",
-     "date": 1797180720000
     },
     {
      "title": "Como 1907-Parma 1-1 | Match Report Serie A Women",
@@ -440,94 +243,10 @@
      "date": 1797180360000
     },
     {
-     "title": "Fiorentina, Goretti a Sky: “E’ una sfida importante, dobbiamo costruire un’identità”",
-     "source": "ParmaLive",
-     "link": "https://www.parmalive.com/avversario/fiorentina-goretti-i-sky-i-e-sfida-importante-dobbiamo-costruire-un-identita-257731",
-     "date": 1797180300000
-    },
-    {
-     "title": "Cherubini a DAZN: “Le aspettative erano diverse, ma troveremo le forze per uscire da questa situazione”",
-     "source": "ParmaLive",
-     "link": "https://www.parmalive.com/ultim-ora/cherubini-parma-dazn-le-aspettative-diverso-troveremo-forze-uscire-situazione-257734",
-     "date": 1797180190000
-    },
-    {
-     "title": "Keita a DAZN: \"Dobbiamo fare punti, ma sarà difficile\"",
-     "source": "ParmaLive",
-     "link": "https://www.parmalive.com/ultim-ora/keita-i-dazn-i-dobbiamo-punti-difficile-257732",
-     "date": 1797180000000
-    },
-    {
-     "title": "Cherubini a Sky: \"Mercato? Se ci sarà qualcosa da fare interverremo, come in passato\"",
-     "source": "ParmaLive",
-     "link": "https://www.parmalive.com/interviste/cherubini-i-sky-i-mercato-interverremo-passato-257730",
-     "date": 1797179940000
-    },
-    {
-     "title": "Fiorentina, Pellegrino: \"Grato al Parma, bello tornare qui. Ma vogliamo continuità\"",
-     "source": "ParmaLive",
-     "link": "https://www.parmalive.com/avversario/fiorentina-pellegrino-grato-parma-bello-tornare-qui-vogliamo-continuita-257729",
-     "date": 1797179700000
-    },
-    {
-     "title": "Keita a Sky: \"Tante partite sono importanti. Dobbiamo rimanere uniti, siamo tranquilli\"",
-     "source": "ParmaLive",
-     "link": "https://www.parmalive.com/interviste/keita-i-sky-i-tante-partite-importanti-dobbiamo-rimanere-uniti-tranquilli-257728",
-     "date": 1797179340000
-    },
-    {
-     "title": "Parma-Fiorentina, le formazioni ufficiali: Gila sorprende tutti, 4-3-3 e tridente affidato a Frigan, Elphege e Almqvist",
-     "source": "ParmaLive",
-     "link": "https://www.parmalive.com/news/parma-fiorentina-formazioni-ufficiali-gila-sorprende-tutti-4-3-3-tridente-affidato-frigan-elphege-al-257716",
-     "date": 1797178446000
-    },
-    {
-     "title": "Femminile, Como 1907-Parma 1-1. Distefano acciuffa il pari su un campo difficile",
-     "source": "ParmaLive",
-     "link": "https://www.parmalive.com/parma-femminile/femminile-como-1907-parma-1-1-distefano-acciuffa-pari-campo-difficile-257727",
-     "date": 1797178196000
-    },
-    {
      "title": "Calcio femminile, solo pareggi nella domenica di Serie A. Il Parma ferma il Como 1907",
      "source": "OA Sport",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa1B4ZklEeW5fX2RRTVZvTWNsMFJBeW1QVHhUQ2xHY0dHUjNiQ1piUC0xZ3lFenNRNzBlOEt4Q3hUTDR5c0l3a0xCSlpfemVaU0x1YUN4NDdtSUlmOGFBVXlYalBjYVViQThHQUxhTF9vaFkwc0YtYVFMMlVDeGFSaER5alNVRUgyaU15QlhjV1pXNXptcHZ3dVhGVGlRTS0tNjFHeG9pLTdtRWNCZDJkNHNXdDJLVHlaLXR30gG7AUFVX3lxTE9rUHhmSUR5bl9fZFFNVm9NY2wwUkF5bVBUeFRDbEdjR0dSM2JDWmJQLTFneUV6c1E3MGU4S3hDeFRMNHlzSXdrTEJKWl96ZVpTTHVhQ3g0N21JSWY4YUFVeVhqUGNhVWJBOEdBTGFMX29oWTBzRi1hUUwyVUN4YVJoRHlqU1VFSDJpTXlCWGNXWlc1em1wdnd1WEZUaVFNLS02MUd4b2ktN21FY0JkMmQ0c1d0MktUeVotdHc?oc=5",
-     "date": 1797178091000
-    },
-    {
-     "title": "Parma - Fiorentina (0-0) Serie A 2026",
-     "source": "la Repubblica",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM1JOX1psbkhZalVjVXN3RWN3b1hBdVVCWUMxMUlBU3Rvd1I4eURFYXd1Mk16M1l2eUNvRFR3UzhNdmQtalh3ekZJSWFxVWd5QkZMOFg4a0FjRWlKVnpMSkZwdXpLanpqYzYwSnRvQS1JZG1aNGdZaG9qbGxUdWNPdnFuNlFOaUY3RlNqZ2lEYlNCV3JGcGVtaWR3?oc=5",
-     "date": 1797177664000
-    },
-    {
-     "title": "Serie A, tre volte vantaggio Torino, tre volte rimonta Inter: montagne russe a San Siro, finisce 3-3",
-     "source": "ParmaLive",
-     "link": "https://www.parmalive.com/news/serie-a-vantaggio-torino-rimonta-inter-montagne-russe-san-siro-finisce-3-3-257713",
-     "date": 1797177547000
-    },
-    {
-     "title": "Parma-Fiorentina finisce 3-2… tra Under 18: festeggiano i gialloblu a Collecchio",
-     "source": "ParmaLive",
-     "link": "https://www.parmalive.com/settore-giovanile/parma-fiorentina-finisce-3-2-under-18-festeggiano-gialloblu-collecchio-257726",
-     "date": 1797177420000
-    },
-    {
-     "title": "Under 15, sconfitta all’ultimo minuto per il Parma: i ragazzi di Puzzillo crollano a Bologna",
-     "source": "ParmaLive",
-     "link": "https://www.parmalive.com/settore-giovanile/under-15-sconfitta-all-ultimo-minuto-parma-ragazzi-puzzillo-crollano-bologna-257725",
-     "date": 1797176400000
-    },
-    {
-     "title": "Under 14, netta vittoria del Parma sul Carpi: 4-1 contro i biancorossi",
-     "source": "ParmaLive",
-     "link": "https://www.parmalive.com/settore-giovanile/under-14-netta-vittoria-parma-carpi-4-1-biancorossi-257724",
-     "date": 1797175800000
-    },
-    {
-     "title": "Galli: \"Il Parma giocherà come fosse l'ultima chiamata per non scivolare più in basso\"",
-     "source": "ParmaLive",
-     "link": "https://www.parmalive.com/news/galli-il-parma-calcio-giochera-ultima-chiamata-scivolare-basso-257691",
-     "date": 1797174720000
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMWhHMkdRcXEtNHRTdC0tWnJ5MXRHRm9UbldvbkxMMlRuOGYwSWJmQmZQTFJhMjVuckM5LXA5SEdaOE1pM28tYXgtVmNmdEJwMkZWbEhOa1dwR3plVDA0RTdmM2t1bGVFQjRPT2xmM2UzN19tc0pGUWJhd2ZTQ0hWam5vR1MtU0lBcVJ4YjV2Z3pOXzh4UU1vTzRHTVhDSzVCTXlXU21Vb2c0eHBSOW51ZnBQN0ItZ9IBuwFBVV95cUxPa1B4ZklEeW5fX2RRTVZvTWNsMFJBeW1QVHhUQ2xHY0dHUjNiQ1piUC0xZ3lFenNRNzBlOEt4Q3hUTDR5c0l3a0xCSlpfemVaU0x1YUN4NDdtSUlmOGFBVXlYalBjYVViQThHQUxhTF9vaFkwc0YtYVFMMlVDeGFSaER5alNVRUgyaU15QlhjV1pXNXptcHZ3dVhGVGlRTS0tNjFHeG9pLTdtRWNCZDJkNHNXdDJLVHlaLXR3?oc=5",
+     "date": 1797177743000
     },
     {
      "title": "Serie A, le formazioni ufficiali Parma-Fiorentina",
@@ -536,28 +255,10 @@
      "date": 1797174005000
     },
     {
-     "title": "Una sola vittoria per Vanoli contro il Parma in otto precedenti. Risale ai tempi del Venezia in B",
-     "source": "ParmaLive",
-     "link": "https://www.parmalive.com/news/sola-vittoria-vanoli-parma-precedenti-risale-tempi-venezia-b-257708",
-     "date": 1797173100000
-    },
-    {
-     "title": "Ancora nessuna vittoria da allenatore contro la Fiorentina per Gilardino. Oggi l'assalto ai primi tre punti",
-     "source": "ParmaLive",
-     "link": "https://www.parmalive.com/statistiche/vittoria-allenatore-fiorentina-gilardino-assalto-primi-punti-257707",
-     "date": 1797171480000
-    },
-    {
      "title": "Risultato Como femminile vs Parma Women (1-1): formazioni, tabellino e statistiche – Serie A femminile | All Football",
      "source": "懂球帝",
      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8teHdWV2hPLUJvVEhZWWs4SXRWQVIyYU9yNFhJWHEwQ0RSZXUtNFFiQU9IN3RyOGV4RmN5aENmTDNQYXE4Z3k4Vk1yLTlOTTl6UkNj?oc=5",
      "date": 1797170400000
-    },
-    {
-     "title": "Femminile, le scelte di Sottili per Como-Parma: Distefano guida l'attacco, c'è Christensen",
-     "source": "ParmaLive",
-     "link": "https://www.parmalive.com/parma-femminile/femminile-scelte-sottili-como-parma-distefano-guida-attacco-christensen-257705",
-     "date": 1797169800000
     },
     {
      "title": "Formazioni ufficiali Parma-Fiorentina: le ultime sulla partita e dove vederla in tv e streaming",
@@ -590,7 +291,13 @@
      "date": 1797149346000
     },
     {
-     "title": "Parma - Fiorentina: 1-0 | Serie A - Live | Corriere della Sera",
+     "title": "Formazioni - Parma - Fiorentina - Serie A",
+     "source": "La Gazzetta dello Sport",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdlhsY1d2c3ktZG9tX21xWjJZZ0JkZmJ1TlkyclpuVEs2Z2hhNUdTWm5JRExxaU5vUnM3T1l0MS16dmM3UGZUNTlXcGVLWHZGMUlzVnJRTWIxTlhoNXBXdUg5dUF6N0ZoMVZFdEx5QzI3dzFvNUFrVnk5b2Z4d1VCa004Z2pERHYzeDNj?oc=5",
+     "date": 1797148800000
+    },
+    {
+     "title": "Parma - Fiorentina: 1-0 | Serie A - Risultati | Corriere della Sera",
      "source": "Corriere della Sera",
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOHVGeGU3dV9lWENGejBGMHM1Tkp4TXFIMUNOSWpCaGJYVFAwRVkyc0NtOGMyZE85WFJNbHY4cTRnWHNqX3c4UHRlRW1uWl9RWWNiQnpyemJhVmtIS3BWQjByUG9EZkVKY2s2UzcxaWp5ZE5kLVllVDlNbjFCaW1XYXNqNU1LdGhkZUE5SUE5NA?oc=5",
      "date": 1797148800000
@@ -662,18 +369,6 @@
      "date": 1796997980000
     },
     {
-     "title": "Romano: \"Bernabé e il Parma ancora lontani sul rinnovo. Diverse squadre interessate al 10\"",
-     "source": "ParmaLive Mercato",
-     "link": "https://www.parmalive.com/mercato/romano-bernabe-parma-lontani-rinnovo-diverse-squadre-interessate-10-257626",
-     "date": 1796972400000
-    },
-    {
-     "title": "Parma, è profondo rosso: il peggior attacco della Serie A, ultimo pure per tiri in porta",
-     "source": "ParmaToday",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSk14dzJCRHdEbDEyZnZNVHFKMDRTM0VwRGlZYmFOTjdGWHhkZXlyeUFOVWNvRmFzZE5lTF9RX19CdzFXYUlLSi1oUmRBT3hZLVpZOWY4NDJkakRrd2E0MHd3MVpabG04Zk5zcy1OVjBab0R2NjdRWE1GRF9iVGgwbkllcnRWTnlWZHcxdmw3cU1rZzl1V29tNTA4cHR0a3ZKTFFzdGtCRUNwYWt6Q2djTjN0dE1CdXFNXzIyb19mdw?oc=5",
-     "date": 1796882400000
-    },
-    {
      "title": "Milan - Parma: 1-0 | Serie A - Risultati | Corriere della Sera",
      "source": "Corriere della Sera",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc0xReWt0TlBidk1jY1FQb2pkWnFWX3JQSGZVcTZHVDF0c2dTeTRMV3hvMnRqVXFYclZPOHRVVUx0b1Ezb3BsVTVKSnNLb3lOOHN6N0p2em5jemVhOExuQW5PSWltWm5obVBXcW9MVTBscURWb3lFazQ1bWdTZmZrRS1oQVRsV180?oc=5",
@@ -704,28 +399,16 @@
      "date": 1796597340000
     },
     {
-     "title": "Serie A, il Milan batte il Parma e raggiunge Inter e Roma; la Lazio non va in fuga",
-     "source": "Radio RTL 102.5",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMEpBZHNxcUEzZkFLNkNQSDgtSkxTaW9HZTBzQXhkOUUxV3kwTTZFS1FWYmc1OC1hQjV5VEUyaTV1Tk5lUFhmcUJWYk5MVzRMM0JMTFgyVE9LU09LTEp4YkZqdldTVmxxbVpQOUpGakRyWXhKRnpmNXBmY3ZlbklKWjBMV29hODVhNUxDWUZJQzBKQXNmVmx2YW16OTc4a2ZHLVF2eU5MWVJjR1pzbDNrbWlqUdIBvgFBVV95cUxQTHZmWXBFQlE2MGttMnpkNG5tNU1GUHJYS1pDUzB3TndNeWlIMnFDTUNLX3BuQnQxWVcwODhmbU5BNHQ2dGJnVnIxSS1RNmZ0bXBscms4QW5pQ1Y4dldydE1JUjZUNFRMODlPb2l6Rnd3clV4YlZGNXJoWkpBZ3ZFd0U4UXM4Yk1fdVFqdlRYQVN4RlZ4NUc4aFZKUHRaRlh2dlRfbG9MZVQxa2dPMzI2elRMX3hlUFVTQ1p4cXpB?oc=5",
-     "date": 1796597233000
-    },
-    {
      "title": "Serie A. Milan-Parma 1-0, la sintesi della partita",
      "source": "RaiNews",
      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPT2t2TGs1LWYwcXlSOWN4MkU5a0pEeVNFRmhLX2tFVmd0SUdmV2VnYnBMeENEQzU0LWFKOFNoemVmWTBMNUE0c0tXTTZqaDE1YWdwcDhiQXU2QzJXd0Uyb1FXczNuRXFDcUozYmlkVWxLV2tpVXNtNzhwWEw0WFpfWWVSX1h5UG5uUThWelJlUFIydlZwNnRXYkxmQ2FURjFORnlYbDZhMDh3VFJzNG5sU3hjQTFUZjQ2WDY5LXRkZVlBRFJpQ1d5SzVGdk4xUnZhc3R5cDR4a0tCWjhEeGlqQk9xMlMzMTVFVTh5N014b1d1Q3V1M0M3ajNR0gH_AUFVX3lxTFA1UzliZzl2b0tSdlQtX1JURGotLUkyb0FZOWdWQXZpWmw2dVlpdDdsWktoenRNVkNoR1hId3R4aVlWRm0tYjR3VmFzWXJoNjB6NzBCcXRCQzJmaHJQcndqdWdqQjB5cmdGYmdZUXhZbV9HM0FFZUgyejgwX2otNUZpaEh6TW92b0ZtUm1penA0YTFTSnZUUTlMTjFObmdfNHloQzBsMnA2WnAwUElTSlFVNktYX1RFV2Z6OUlvTHNrUEJuZ1lFb1dySGw2SWtCdWJFTHpZbFRDOG9LMy12UkEyZUZuTnNoNTlGTmItRlUxVFFCMzU1VnRuRVBkNTd5Yw?oc=5",
      "date": 1796596380000
     },
     {
-     "title": "Serie A, Milan-Parma 1-0",
-     "source": "ANSA",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaXRSZ1VQRW1QbjdQeUJiSnZKYnVfRmdIU1Z2YTJELUp4d2ZYWTk4RlFlSnMtOGdpcDRhclZrWUtJRk53WlFHTXdTMlNnVWNDTnVRUjc4YVp4SHdNQ3lNZjZ1YVhmQ0R2MUNVckk0WTRkbDFsNlFVWEJMZWJPeXBmNjIyMFJyaGdsak92bXpkTS1IazZxd0VsUXZuWXBUbDhpeUozYVlRZ1h4SU8yaW5hTkRfMmRIOVRTdzdPZUNCYVdaZDZ0?oc=5",
-     "date": 1796593369000
-    },
-    {
-     "title": "Milan-⁠Parma, Serie A 2026/27: gli highlights",
+     "title": "AC Milan-Parma 1-0, Serie A Enilive 2026/2027: match report",
      "source": "AC Milan",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNzlpd2J1RE5hcWJVSUdyQzc0cld1elNVTi1kYzJrak5CR0JaWVlMUXFrOUZQM1BlQ3ZPUHhjUFNmUV9MSFY0WjJ0T0NvS1Q3bzVzb18zdjJNc3dVWjlodGUwQUdLSGxCWEJBZmw2ZmpkNjNRd19HdmdUMC05WGZtSWJxUHMwWEVNSzZhTDd5a1NmRFhxRzNVV1Btb2c0RmxTQ2QwZXdn?oc=5",
-     "date": 1796590800000
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLTdfN0VOS0JwQUFDVkxFX25LdFFUd0JPU2VDdXJXOHRFM2xhU3RMQVVkdGZOVHNnbTNZdnR1aEUyWkFmY2FoUmVoaWVpdXZmWDRwazJxRnFJbnpCTG5hdWwwU1l6VG15QnN2ZldZTk9zYXZXNS1OdXZLTmhURy0xSFlJYmpYVTc3Z29LNnRBbE1wZkJZZ3NB?oc=5",
+     "date": 1796587200000
     },
     {
      "title": "Milan vs Parma | Serie A Enilive",
@@ -1005,10 +688,16 @@
    "failed": [],
    "items": [
     {
-     "title": "LIVE! Parma-Fiorentina 1-0: auto-palo clamoroso di Delprato! Crociati salvi per un soffio",
+     "title": "Parma-Fiorentina 1-0: Elphege e Daffara firmano un successo fondamentale, prima vittoria di Gila al Tardini",
+     "source": "ParmaLive",
+     "link": "https://www.parmalive.com/primo-piano/parma-fiorentina-1-0-elphege-daffara-firmano-successo-fondamentale-vittoria-gila-tardini-257740",
+     "date": 1797187950000
+    },
+    {
+     "title": "LIVE! Parma-Fiorentina 1-0: finisce così! I crociati esultano al Tardini!!!",
      "source": "ParmaLive",
      "link": "https://www.parmalive.com/primo-piano/live-parma-fiorentina-257711",
-     "date": 1797186300000
+     "date": 1797187920000
     },
     {
      "title": "E’ tutto vero! Diallo e Varali sono campioni del mondo! Battuta 3-1 la Spagna nella finale del Mondiale, primo titolo per gli azzurri",
@@ -1125,12 +814,6 @@
      "date": 1797171480000
     },
     {
-     "title": "Femminile, le scelte di Sottili per Como-Parma: Distefano guida l'attacco, c'è Christensen",
-     "source": "ParmaLive",
-     "link": "https://www.parmalive.com/parma-femminile/femminile-scelte-sottili-como-parma-distefano-guida-attacco-christensen-257705",
-     "date": 1797169800000
-    },
-    {
      "title": "I Nostri Borghi: accesi l'Albero di Natale e allestito il Presepio",
      "source": "ParmaToday",
      "link": "https://www.parmatoday.it/attualita/i-nostri-borghi-accesi-l-albero-di-natale-e-allestito-il-presepio.html",
@@ -1155,7 +838,7 @@
      "date": 1797158673000
     },
     {
-     "title": "Parma-Fiorentina 1-0 | Elphege la sblocca",
+     "title": "Parma-Fiorentina 1-0 | Daffara para il rigore a Mastantuono",
      "source": "ParmaToday",
      "link": "https://www.parmatoday.it/diretta/parma-fiorentina-1-0-cronaca-tabellino-serie-a.html",
      "date": 1797156619000
@@ -1409,12 +1092,6 @@
      "date": 1797170063000
     },
     {
-     "title": "Le vendite di SpaceX dovrebbero quasi quadruplicare nel 2027, davanti ad Anthropic e Nvidia",
-     "source": "BeInCrypto",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TdGEzbTRpRk94c0h3bVFUdjlweDF5QXBFaThIcl9xTXBmdzdaaEtmZVIxdGgtVkI3b0FyMFoyVElEbVVNaHN1bHB3cE5oSllGbmhrYkhxSDkyYm5nMmtDUzhhSzBvYXl1Yk1Da3ZON3JSSUJuc0N2SmFUbnE?oc=5",
-     "date": 1797170040000
-    },
-    {
      "title": "Physical AI, la via italiana all’intelligenza artificiale",
      "source": "StartupItalia",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KY3hXZ3Q0U2I3NjFTcWh3cS1COEpaQlQ1QUd6a2J1V2xkYU9aMEFwdThKWi03RzBFM2JCMDhObDM1WkhqN20xVzJBZkVfYzJjaXdfSnRHN2VMd1VnQjNJ?oc=5",
@@ -1499,12 +1176,6 @@
      "date": 1797153060000
     },
     {
-     "title": "I criminali informatici utilizzano l'intelligenza artificiale per aggirare i sistemi biometrici; gli esperti raccomandano di proteggere le applicazioni alla radice.",
-     "source": "Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb2NETmxEdzNfTFJya0JoN0lKdzBGZUVFaFJ0SEdyZUtUVDBndzAta0FRNUJkcjItazVsZGNXUjNkak1MTTAtOEhmYzZ6WVlnb1UwZkNoN0Y3M3VnXzREVFRER0RYV016OG1xR2JCV2RCXzVBWWQ2R2dDbERsQ3JEWmNhaFJGak1YZkI3NW5xVjQwVElWUG54WnBJbHNQRU45Tjd2bG9kVVR6QTE1M3VGUi0wdw?oc=5",
-     "date": 1797151215000
-    },
-    {
      "title": "SCUOLA E INTELLIGENZA ARTIFICIALE: LE NUOVE REGOLE MINISTERIALI",
      "source": "Formazione Anicia",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWTBNbnpuZGZoYTJkNWRJUlBtcF85X2JlZkdwOFpiSURQV1M1SFBzcm5Ec0oxMENrTDhxMmVMUl9wckM1ZnE5NDZVVlExN3l1UkZ3LTgyNVA2VHFKV2Y4ZFNOV25rUFNDMTNRNi1nSF9MeHUxLVF6M0xRbDl3R2RNRkxQVjBCd2Z6OExQTmdWWHp4NjU5NGpaWFhGTQ?oc=5",
@@ -1575,12 +1246,6 @@
      "source": "TIKR.com",
      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSWh4Q1R0NjVYMkRNTWQwSlJ5TFNManY5cFlTZFdCWVB1YTlwb21kQksxd1o4ZEo4MGI2WEN4Qk50bjd1bU1kWHdBb040S0N4dlFzNWdiQXEzbUxGVnZTM3VXV2sycTc1R2RRSmFyM0hxcnEyMm1icUpucW03dF9rX2pVU2RqWjJWV3ZQQl9fSThjRlIxaDl4Y2VlZ0NvZlA3RDBXaWpTOUZOQ05sYWtTaTRzWWFNa0FxeXktVERmeS1YQWFNY0t6Mg?oc=5",
      "date": 1797123595000
-    },
-    {
-     "title": "Olbia, la sfida dell’intelligenza artificiale nel libro di Fabrizio Filigheddu",
-     "source": "Olbianova",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUmljaGRHN29kOGxLQk41UV9uRmhYQkdRdHh3OUF4NTJiUGkyUkRYeDRlNUl6ZHdHXzJDaVJEQUpNV2dUS2JTSWhxUndWaTdsQnpuR2NUX0xTajRQeU5EZnl6d1V6UHpQeVprTW8zRFdqLWx1RU1aeGlDbEpOSHdXeUR5b2pSYVpuMTFUU05VNExwU013Ql9oZ0tYVjk3dnBVUjJ5R1dNU0VYdw?oc=5",
-     "date": 1797115797000
     },
     {
      "title": "Anthropic, perché il rischio della ricerca automatizzata passa da basso a incerto",
@@ -1695,6 +1360,24 @@
      "source": "Milano Finanza",
      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOY3N5bEVOb0dIOGVTbmlqdTBzQWVBSEp1TWQwV256RnJwTk9zNWdTVGtkRGEybTM4YVpsOVlUUnkwQk1NYnZmS29qMDdkYkhCMmNuN0Y4dWFoRVpVYWZNOEN3SmlMenE4c3EyYXpvOUluRktFZTFjYldHdjNWZnN2dTRvMjI1RVpsWjRWWEY1UUJlNUpXUjltQnBRWXNEa0RIWTNvd2NmbEwzMzZnTGpVb1Jpa3k3Q01xXzBfejRrYkVHQ19lbm83WFpzRlRYRnpFZTlXMTJnTXhoRjlOOXZZ?oc=5",
      "date": 1797012840000
+    },
+    {
+     "title": "Dario Amodei di Anthropic è la Persona dell'Anno di Time",
+     "source": "ANSA",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcW1GVFFjYWdFYVlJc2JwcFRGSWxJSVVRTF81Y09uUzV3M21meDBscWFXTEM5SlYyV2htTHJFc3FsS2hueUI3YTU2RUNtc1ByamhCbkFJdE5GUVJFbzRmOGFNVTRQZV9MaEZVTkFOMkRZd1ctdVlkTl9IV2R5ZmwzaGFaMDNCT29oTnRvNXRsd3VIaFJiODl6eXZhY3pvam13bzF1TXh5MmM1aDhQV3IwVUZ1TWF6SlZCSHhYQ3lUclZLVm9qcWdBbFNLamQ1eWphS1VmTDZjd05OVnY3ekZxMNIB5gFBVV95cUxNT05sUDBTUEFuRUtWM1h4c1JzT05pWVA4NmJKWDBIT2l5QmZQYWE4c0NvdUlDaEpILWFGaWpNYW02ajlGZ3kxYTNWTVBZUVNhUE9mX0VnUGNxZmctUWItQ1lEVlkzTG5LTG5rS2lleGdyZEZVTEV4MkZLTzQtZnZzeXFjNEJxd25DMFo2RDFLRVFXaTk1dG5vZzNhUU5Jd1VQcFhEWXNNUmFHdDdvOUVmQW5WcXRIMEhHYkZNZHBaWFltdUQtQXFxc0JpV2pwZU5laDBUMVVmeDZLSVY5enVNV3gxVkp3dw?oc=5",
+     "date": 1797009720000
+    },
+    {
+     "title": "Aristotele, cosa avrebbe suggerito ai suoi allievi sull’intelligenza artificiale?",
+     "source": "Libreriamo",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE55ZnU3bGNKQkxiME4xRy01Mkw3R3BBVGo3Vk1iMTNVLURPeTJMUzlKcXRNbUNiTkowX255dWM2NEpyNkhrTTV3OUVVd3IycEFmbHBaZml2YkFsMUlWeUMydk5VOXpBTVNSeEk2eFQ4WVRzZ3Jzcy1mbmtHUQ?oc=5",
+     "date": 1797008186000
+    },
+    {
+     "title": "L’intelligenza artificiale di Fratelli d’Italia mette in discussione i risultati del governo",
+     "source": "Pagella Politica",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONmVDOUJDVlNLRVpoMWtsdVYzcHNRV0daTUU5Wkt1dTBLT0dqZ2F2UFMwZFhaX3FWd0cyMW0yLTBLRFo4eGd0R3ZOaHliOWdRcklabHIwdHZTR1ZuT2hGbW9NUGQ3a2FaZmU0NEIxOW15MVMwRF9wZlM2SXhZT3p6Vmh0N2lsN2VRb1E?oc=5",
+     "date": 1797006298000
     }
    ]
   }
