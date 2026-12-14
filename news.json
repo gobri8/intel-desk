@@ -1,21 +1,100 @@
 {
- "updated": "2026-12-14T22:30:52.492Z",
+ "updated": "2026-12-14T23:01:10.564Z",
  "categories": {
   "calcio": {
    "name": "Calcio generale",
    "ok": [
-    "Google News",
     "TuttoMercatoWeb",
     "ANSA Sport",
     "Gazzetta dello Sport"
    ],
-   "failed": [],
+   "failed": [
+    "Google News"
+   ],
    "items": [
+    {
+     "title": "Malagò, mille scelte sbagliate e una crisi di rigetto. Viva Galliani, ma non si illuda sul governo. Il paradosso di Marotta, il grande sconfitto: che strana la A di Lazio, Lecce e Udinese",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/editoriale/malago-mille-scelte-sbagliate-crisi-rigetto-viva-galliani-illuda-governo-paradosso-marotta-sconfitto-2303757",
+     "date": 1797289200000
+    },
+    {
+     "title": "Torino, stabilizzazione alla spalla destra perfettamente riuscita: il report su Belghali",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/torino-stabilizzazione-spalla-destra-perfettamente-riuscita-report-belghali-2303882",
+     "date": 1797289180000
+    },
+    {
+     "title": "PSG, Zaire-Emery esalta Luis Enrique: \"Qui vivo la mia passione, non un lavoro\"",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/calcio-estero/psg-zaire-emery-esalta-luis-enrique-qui-vivo-passione-lavoro-2303837",
+     "date": 1797289018000
+    },
+    {
+     "title": "Minelli: \"Derby, trattenuta su Malen c'è. Arbitri, passo indietro su trasparenza\"",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/altre-notizie/minelli-derby-trattenuta-malen-e-arbitri-passo-trasparenza-2303768",
+     "date": 1797288808000
+    },
+    {
+     "title": "Martone: \"La Samb viene prima degli interessi personali. Mercato? Conta come si spende\"",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-c/martone-la-samb-viene-interessi-personali-mercato-conta-spende-2303890",
+     "date": 1797288546000
+    },
+    {
+     "title": "Juventus, Spalletti: \"Grossa occasione persa, non si può ridurre agli episodi\"",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/juventus-spalletti-grossa-occasione-persa-ridurre-episodi-2303850",
+     "date": 1797288471000
+    },
+    {
+     "title": "Juventus, Spalletti: \"Abbiamo perso dei punti importantissimi\"",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/juventus-breve-conferenza-stampa-spalletti-2303862",
+     "date": 1797288451000
+    },
+    {
+     "title": "Monza, Juric: \"Fiducia enorme dopo la vittoria col Como, ora siamo positivi\"",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/monza-juric-fiducia-enorme-vittoria-como-siamo-positivi-2303851",
+     "date": 1797288314000
+    },
+    {
+     "title": "Il Besiktas di Italiano vola: \"Vittoria pesante\". Poi esalta Oh: \"Devastante quando entra\"",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/calcio-estero/besiktas-italiano-vola-vittoria-pesante-esalta-oh-devastante-entra-2303907",
+     "date": 1797288177000
+    },
+    {
+     "title": "Ascoli, Gori nel mirino di tre club cadetti. Ma il club non sembra volersene privare",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-b/ascoli-gori-mirino-club-cadetti-club-volersene-privare-2303842",
+     "date": 1797287890000
+    },
+    {
+     "title": "Juventus, Spalletti: \"Difficile dare spiegazioni. Errore grave dell'arbitro: Ziolkowski da rosso\"",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/juventus-spalletti-difficile-dare-spiegazioni-errore-grave-arbitro-ziolkowski-rosso-2303930",
+     "date": 1797287640000
+    },
+    {
+     "title": "Juventus, McKennie: \"Dobbiamo cercare dentro di noi questa energia per combattere\"",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/juventus-mckennie-dobbiamo-cercare-energia-combattere-2303929",
+     "date": 1797287420000
+    },
     {
      "title": "Palhinha fa impazzire il Da Luz al 95': Benfica-Braga 3-2, le Aquile restano a 3 punti dal Porto",
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/calcio-estero/palhinha-impazzire-luz-95-benfica-braga-3-2-aquile-restano-3-punti-porto-2303925",
      "date": 1797287213000
+    },
+    {
+     "title": "Monza, Carboni: \"Il mister ci sta dando la mentalità giusta\"",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/monza-2303916",
+     "date": 1797287027000
     },
     {
      "title": "\"Per sempre parte della nostra storia nerazzurra\", l'Inter rende omaggio ad Acerbi",
@@ -24,34 +103,10 @@
      "date": 1797286982000
     },
     {
-     "title": "Classifica serie A: scatto del Monza a quota 18 punti",
-     "source": "Askanews",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOTdmYjE4NjlHUWdUcFpqZzE5U0ZQcFloc08xQUl2Q01HSmJnbjV4a1R2SDJkX1lNWVRaQVNlUzhnN2VJaE1OaHV0MmZBRmZLeXRjR2FmNUlpWGRXUXdLb3dmQkpTWVJYSDBENVBBUXNpNUdRRzhtVGpOaEVOX216YVZyS2xIOFlNSGotaQ?oc=5",
-     "date": 1797286885000
-    },
-    {
-     "title": "Serie A | Juventus-Monza | Le interviste",
-     "source": "Juventus.com",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTUJRdXc1UnQ5RGUxcktXbVc1azlKZWhUU3BONWlZTy1GYzFIaG1MR0pKbWlULXBSVEY0UDA2MUlNZG1pLXdUcVYxZzVQZkZSaWpKMzBzU1EtbDQ3dm1WdHRQc2p5bUpqOFF5QzA2VVQ1bFFLMHhKX1J6ZURPajdmS05XVzQ?oc=5",
-     "date": 1797286725000
-    },
-    {
      "title": "Juventus, che occasione sprecata. Il Monza vince a Torino e la Champions si allontana ancora",
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/serie-a/juventus-occasione-sprecata-monza-vince-torino-champions-allontana-2303919",
      "date": 1797286680000
-    },
-    {
-     "title": "Serie A, la Juve cade con il Monza, vince l'Atalanta",
-     "source": "Radio RTL 102.5",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOWdMNTVFWC04QzBCcEhtVnQwS1VhTTlWTDBLeHNYNE9MSDUwSW1EU2RUbkJUTmttM2pqanlpVU85OWF3ODBQMjVnRWo5aGFkdW9kTTNJS0p3TjlGSDhyTnBoMGtMQ19fQ2JVNXhzc0NOTkpmX2lQZzA5aUREZ3NxZjlBcTEyMFlWU1E0WmhyMXVPS2xk0gGWAUFVX3lxTE14QVVTZkxLR0xIb3h6aF83MEY3ci1NQUlXbS0zWGFBaFRnR3N0MnJTeHJNZ1AteXdEWk5LRk5MMDEtbkNQbF9HMTc3QmU2TTNUa01XdEozcnFHOGtzRFh1ZVhLTzNtRzFwRWw5cUlyOUp0TUYwMFplMTgtZjZjdE1zUklWUkU1aDdyaWVxSGxfUW9qUzMwUQ?oc=5",
-     "date": 1797286656000
-    },
-    {
-     "title": "Juventus, a breve la conferenza stampa di Spalletti",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/juventus-breve-conferenza-stampa-spalletti-2303862",
-     "date": 1797286651000
     },
     {
      "title": "Monza, Touré: \"Molto felice per questo gol, anche se ho segnato alla Juve\"",
@@ -78,154 +133,10 @@
      "date": 1797286101000
     },
     {
-     "title": "Calciomercato Udinese, per Bonazzoli il primo nodo è la disponibilità della Cremonese",
-     "source": "DiariodelWeb.it",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNUFpcWNuNG9JRV91c2pUWkhLclVORnlYSTBDWmJTUmNwTTRTNzJvN3ZzVjVGV3VydVAxczByVk95TlJNZlZhS0RueGswcGY3TkVpMl9zU1dXSnJ1LU5BdThwSzRNdGNXM0VyUmdmVDI2MjFwb3o1Y19OMURwRWp4MjlzY3FWUFVTalI5ekxWNVdrWDNtT2FUZ3hCUVpybXBuLVlj?oc=5",
-     "date": 1797285965000
-    },
-    {
-     "title": "Si è conclusa la 15ª giornata di Serie A: tutti i risultati, i tabellini e le pagelle di TMW",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/probabili-formazioni/probabili-formazioni-serie-a-ultime-15a-giornata-campionato-2302639",
-     "date": 1797285900000
-    },
-    {
-     "title": "Espanyol-Celta, un pari che non serve a nessuno: termina 1-1 il posticipo de LaLiga",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/calcio-estero/espanyol-celta-pari-serve-nessuno-termina-1-1-posticipo-de-laliga-2303913",
-     "date": 1797285886000
-    },
-    {
-     "title": "Serie A: la Juventus cade di nuovo, impresa del Monza e lo Stadium fischia",
-     "source": "ANSA",
-     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNNFJRbkZ4ZktzWnRIX1gtTUVidTdNdVlJMGpmczB4ai1HS0FCeFJ2UHRoVXpxYjQ1WDU1SVUzX1hEUmd4TjJSYWEya2N0TnBsQThWNlB3cU5YbHNLbFIwQ3o1ZTJHNmEzN2pBeW9xMWEyajVlbTh6MHNRQ0RiWmVXbFdRSGpCWHE1Vlp1Qkg3TUl4eHBtUng2aXZPVWs3VlFoYWZqbnRlbmpxMDhXNTNKb09KU0IySVdtM1RaR3dlQW9ZU3pMY1dicm5mSFJDa092S3BMdmREREhxby03WDJVQlBGTUx1YlV2eFVVXy1aM3NxYWZuRzBBRDMyVDVMV25y?oc=5",
-     "date": 1797285846000
-    },
-    {
      "title": "Serie A: la Juventus cade di nuovo, impresa del Monza e lo Stadium fischia",
      "source": "ANSA Sport",
      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/14/serie-a-la-juventus-cade-di-nuovo-impresa-del-monza-e-lo-stadium-fischia_9ca52bd4-cb5c-421c-8149-b3cf0bdcd550.html",
      "date": 1797285846000
-    },
-    {
-     "title": "Monza, Pessina: \"Siamo una squadra di livello, dobbiamo continuare così\"",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/monza-pessina-squadra-livello-continure-cosi-2303902",
-     "date": 1797285637000
-    },
-    {
-     "title": "Premier League, De Zerbi k.o. nel posticipo: l'Hull vince 2-0 col Tottenham ed è 6°",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/calcio-estero/premier-league-de-zerbi-k-o-posticipo-hull-vince-2-0-tottenham-6-2303911",
-     "date": 1797285535000
-    },
-    {
-     "title": "Vlahovic spegne le voci di mercato: \"Notizie false, resto al Besiktas. Qui sono felice\"",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/calcio-estero/vlahovic-spegne-voci-mercato-resto-besiktas-felice-2303899",
-     "date": 1797285373000
-    },
-    {
-     "title": "Assist Fantacampionato: tutti i +1 della 15ª giornata di Serie A",
-     "source": "La Gazzetta dello Sport",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMllhYUdCaXFfZzRBQ3htSl9IcGJLcWY1VlNaNVdMUVdkUVdERUVWWXJ2U2ozRGV2dDEyckFObXlHRVFsck9kclJkekEwdDEzUG9tanlOek5ZTXAyOUNVam15S3RBb1J3TVljX2ZVVWk5c0U3RWJrUW1XZmlmM2dZOW04c0NlNDhHZTRkVjk2X1VESXN2QVFCV2h0eThEajlfcTZXblpNUTNPZVRfRHBFT0ttM1pSQ2RuZ3VNektKdll3eWU1RFNLUNIBzgFBVV95cUxNTGFpRkszOExoV2Mtb3J2UTBHREdZSU0yeXZPRUlHd2QtbHUxeVBxcWJ6bVR4cm5JX19kUFJPZ2dYR2toMGh6UmZBU2F4U1VvV05UeGRVZ2ZPMDRrWmNrOFNua1hrenIwcHNEbElQR0QyeGk3Tm90cmdINjJ1WkI4eFUwWlVoWjdib3lKc2ZmaE4zWTRZejZGT1JFRTRKOUVUd1RTeUJGaEpDNG9MUHBLOWRLQjdvRzd4bXB2N0hNQkhOMUtXMzZZSVItM1hxZw?oc=5",
-     "date": 1797285342000
-    },
-    {
-     "title": "Juventus-Monza 1-2, le pagelle: disastro Gatti, Woltemade non basta. Capolavoro di Juric",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/juventus-monza-1-2-pagelle-disastro-gatti-woltemade-basta-capolavoro-juric-2303908",
-     "date": 1797285235000
-    },
-    {
-     "title": "VIDEO. Juventus Monza 1-2: gol e highlights Serie A",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbnRhRkxFQWVYdEhJRjhQM2c2OW1BYVZzUENrNVZnenBub29QMlNvMk1GT2EtS3pUZVZpNFBPQjFHQmlVVjY0NGxjMzFIa0JEa1p2UFVsaWdkNDRoblUzQV9KQ2E3RjdjVFBFNGtINTVUZGh6T3dJZ2FGMDBzVklzeFRBVVJoNW9GQnJlRjF6QVhwWlhtc0llcWw0alFBSWc?oc=5",
-     "date": 1797285079000
-    },
-    {
-     "title": "Calciomercato Torino, l’espulsione di Comuzzo cambia il test prima di gennaio",
-     "source": "DiariodelWeb.it",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZFlKNERrRXhZaGRVekprcHhWQ2NGQWtZajdYV0F3V01iV3NxRFZaQi1MQU5IeXlkX1ljYXV5dnhJbk5RRnpRUU94NFJfRWNtTF9PUlpGNm1QMTc0alg4dDBoSzNOMmNfRDdvTWZTbk12ZURmSlVNalpxblpjMTlCemo2cjg3OTFzcnVzWFBiZUs3bUtBc0E4MnRzc2EzYjhiRVB0N2tNZUN1Wm8?oc=5",
-     "date": 1797285059000
-    },
-    {
-     "title": "Calcio, Juventus rimontata e battuta dal Monza nel posticipo di Serie A. Atalanta sul velluto",
-     "source": "OA Sport",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdVh4Y19QUkw0TnhSS0ZmcWJpMW9uUWNIM1lLR0R3dTI3clhoaU1Gc2ZsZDliQXNRZk84NDVQdjEzWFpVLUgzbjhZQ0lGU3BXUV9mV0xraVBIZkF2YUhWWXR5UThSRk9WV1k3US1vWjJfcEdjY2VGRnlrUHdQWXdpSEZHMGNfMFVPZG1lSUNFMExnTWk3MEM0SFlkdWRRZ3V4OXdJbEVXVmxfYTlIa25POU51NWRaeGF0cFVjZ0NJQ0LSAcYBQVVfeXFMTTljSDJIUHRJUUwxdWZ6aEgtbmIzcXVfNDZla0QxdHR0YUlBc2FyRzh6TDM5dktKd0J2ckcxRzlkejhYX0VHcVBHVTJRWXFKUU96T1BKRW9sRDBWX1NMcTR0STVVNDVoNzZrYVNwUW9IYkd0bGVVVndwTnVvNmtOUzhKS0NKbi1kTi1KX3d4RGVzbVNEM01UQjJxNHRLVWVyV21weHVzQk1pV2h3MTE3YTR1QVhTS0tIajQ1bERzMUZBbUxsWEtR?oc=5",
-     "date": 1797285019000
-    },
-    {
-     "title": "Juventus-Monza 1-2: il tabellino della gara",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/altre-notizie/juventus-monza-1-2-tabellino-gara-2303909",
-     "date": 1797285009000
-    },
-    {
-     "title": "Serie A | Juventus-Monza | Il tabellino",
-     "source": "Juventus.com",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdmRrZFdpbjQ0Z2lnVHlybGdXd21IQV9SZDJMMl9TLWhJTXNMRlRXWHJUZG5FS3VwUGxtTDhGYzR1dG1iNjZ3SHpzLUJxRDFWaW1RWHRxcVhkekFNLWpmaVNOMHVwQzFGTFJZWHc1RjBxZGk4SWRMVUVYZVJQVHZPMEFHNA?oc=5",
-     "date": 1797284961000
-    },
-    {
-     "title": "Serie A | Juventus-Monza | La partita",
-     "source": "Juventus.com",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQakhyeU1pZjh3dmg5ZnhZWnBCMmlzSWtLOWtBT3QzRXZvYTFJSDNfZ05qNjZmb3U4MnlsaWNtZWxrZkpVNGY2WVZTTVRNZlRKY1g3a3Q3ZWQ1MVRUX25iZU10ckVEYXd5eXZlUWZKMFlFVUpEZU5tOTA0NDRtMGhocw?oc=5",
-     "date": 1797284944000
-    },
-    {
-     "title": "Krstovic non si ferma più: già in doppia cifra e punta ai 20 gol. Acceso lui, l'Atalanta vola",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/krstovic-ferma-piu-doppia-cifra-punta-20-gol-acceso-lui-atalanta-vola-2303903",
-     "date": 1797284940000
-    },
-    {
-     "title": "Maurizio Sarri: \"Partita di qualità\" | Atalanta-Genoa 3-0 | 15ª Serie A Enilive 2026/27",
-     "source": "Atalanta",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQU3h6TjYwaC0tOTlCUVVVLWJGMDQ2NGd0TjJjNzYzR0hwNzBPS2pKd3JjajBwUTN2aUNOVW9mQ0J0enZyVGYxWHJrbTZUUlJtLWNUVEh6VXZydmhtS0NESG12UkY0a2o0dHROMWRzUU5sMHptUHdIR2N0NDJyZEdGMi1jeG9lNzROd2NuUHJVREhyQlBtc3BNRERrWVIxTW1hblB6bDBBcHJleEpwQW84?oc=5",
-     "date": 1797284881000
-    },
-    {
-     "title": "Galliani vicino al calcio, Malagò isolato dal contesto romano. Under 17, segnali di speranza. Lazio, puoi sognare. Inter, tanto da lavorare. Fiorentina smarrita",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/l-occhio-del-ds/galliani-calcio-malago-isolato-contesto-romano-under-17-segnali-speranza-lazio-puoi-sognare-inter-la-2303905",
-     "date": 1797284881000
-    },
-    {
-     "title": "Gallery | Serie A | Juventus-Monza",
-     "source": "Juventus.com",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMi1tWC1EeWpLcGFMaUFkbzZXdF9xOEoydWtOYkxDcjhnSl9VZDFwM1NfNzVnNHVKbmtkeGJXejJKNlhVNGp2S0kwUi1iUXFRUzY3MzEwb2Uxcmp4a0JmV3VzZXFsVUhLY1FxcWZoQldud1I4VDNKTTRhWU5WaUZ2RDc2dw?oc=5",
-     "date": 1797284874000
-    },
-    {
-     "title": "Bologna, occhi su Raskin: il centrocampista potrebbe aiutare Palladino a gennaio",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/bologna-occhi-raskin-centrocampista-aiutare-palladino-gennaio-2303808",
-     "date": 1797284747000
-    },
-    {
-     "title": "Serie A: Juventus-Monza 1-2: l'autogol di Gatti condanna Spalletti",
-     "source": "Sportmediaset",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZGh5cVVhZFRQejZXNldHakloYzdaRHprQlhTY1MtM2xhR0VoazNRYzNHUFBTUFRNX01RSEg5S0F6QkRrNnI5MGFTSjFGaVh5Qm1GeG5IZUpUdV9ydHRrQ2N5V3dDRkJrOXVqTU1rakJycmJIWTQ3aGZRUHQxbG5nbm5fWTlrYVhZY0xnT2FZSWcxV2VwVzlwVzNubHBTUFFEejdtQS12N050Wm03N3I3UmtCODM2RU5xT2hQY3B1MVBlYml1QVJsZ1pYb19nOVlJVWV5UHJxb19uUdIBeEFVX3lxTE96ZTdYNzVpblhKc3JMeExWeUZsTGRxSVRDVHVCQnlXbmk0Mmt6MkNnbi1fa0N3czVESmU5RWFJNkdUQmhZSkxhbDZybGZBZlJ0ZUFLbHh4QktyTHFVc1R6VXRHWWVuZUgzZEIwZU1hbno2M3ppTTFkRA?oc=5",
-     "date": 1797284700000
-    },
-    {
-     "title": "Serie A, la classifica aggiornata: che salto del Monza, la Juve resta a -3 dal Frosinone",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/serie-a-classifica-aggiornata-salto-monza-juve-resta-3-frosinone-2303898",
-     "date": 1797284546000
-    },
-    {
-     "title": "Posticipo Serie A, Juventus-Monza 1-2",
-     "source": "RaiNews",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNU56Tml3Z2N5QXk4dkNYcUhFOXZyNkpFbW5DUWJxcmMwRnNhcWhhTmlBMUdtSk5aUzNOWTJzTXNXYi00TkNpQmo5YlZybzRQQUcyVkFuSzY2dDYtQ0VrekdFeHNZMVZwY0w4MU1oTUg1emszQlNpeHdmems4UjdncXN1cTc2eFdtRzNoX09ETjVoNHNoZ2ZONUljdFUtT0F1NFZ0enVBYlI0U2tab2g5d0Fnd2ppTllYU0x30gHAAUFVX3lxTE9nN2w4XzRlQ0pneTJkbGYteVJqWlhKV0tUZ0FLdkEwUDZxNVp1UkZya25jRExfMUgwNU9uVGx1SmtZWVpubGE3NG9NUVg4bzF2anJQUk5lVXB0ZXdXQUxoRjIxNzcyOUtOemxFQzRvU25WUXNUY3VhY3VBMHJ6ZnJVcDNPZ19mLXVmNWtDbGNod1ZxZEUzRXJheWszRHh2cnRhc0IyRnVaUU5hd2NlQTJnQ195ckZlYzVRRWZleGVxWg?oc=5",
-     "date": 1797284454000
-    },
-    {
-     "title": "Clamoroso tonfo della Juventus. Il Monza passa allo Stadium: 1-2, decisivo l'autogol di Gatti",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/clamoroso-tonfo-juventus-monza-passa-stadium-1-2-decisivo-autogol-gatti-2303897",
-     "date": 1797284454000
     },
     {
      "title": "Serie A: Juventus-Monza 1-2",
@@ -234,142 +145,76 @@
      "date": 1797284372000
     },
     {
-     "title": "Serie A: Juventus-Monza 1-2",
-     "source": "Il Mattino di Padova",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1heXQ1ZWhuSHZJMmpNZXhNakNYQ0k3TmNCMUxGbkVjRU1TQk82RVVidjVFN1VIc1pINkdNVG4yZlZhN050ajNvSmQ2c3RaVmxFRWFXT1JaOGw4TXozcGNILV9za0pmeFo1eXhLc3lJQ3hzSE1oYkdJT21rRQ?oc=5",
-     "date": 1797284363000
-    },
-    {
-     "title": "Calciomercato Cagliari, Kofler operato: la difesa si misura senza il jolly",
-     "source": "DiariodelWeb.it",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX0tFdHQtYzlUUm5zZjI3d081Sjlnb3BtcldIWkIxQ2g0YnJJMnozelRWUG9jUUp4bms1TkhKbDJhdjcxSV9JT2NxRTRjRGlGV1pudzh0M3hMRjNZdUNqam50R1REejdoVzVyOEowNktNeG9FeXNBbklKZ2FZM3NqWEJXV1pqbmxoYUhJdTZlcFFMOW1NV21RWHJNakwxSTZJc0JUMlRoMXdWUjdo?oc=5",
-     "date": 1797284352000
-    },
-    {
-     "title": "Thomas Kristensen: \"Grande prestazione di squadra\" | Atalanta-Genoa 3-0 | 15ª Serie A Enilive 2026/27",
-     "source": "Atalanta",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSHZPX0FiV3piT0VFVXh5eWpQdXI2eVMtUkJXWXlTbkNDZVhtOEVpcGF0cUhhRE9qSEFWRXY3M1cxaVBRUGVBS2NIN0UydVJWRkV0RktSYkZQSlZaMUtESkJYdDVMT3o0UXJYX2xScWpFS1NBVHN4elkxbDBBRVhYdi1HeXh2REdnTGJramtmSWF0dEpnRlJ2d3kzdFZxekk0eUNvYXFPT05yN2EwcnM5STZYUG5zLWR3SnpmRnFsRkcxUQ?oc=5",
-     "date": 1797284290000
-    },
-    {
-     "title": "Calciomercato Genoa, il 3-0 di Bergamo riapre il tema dell’uscita dal pressing",
-     "source": "DiariodelWeb.it",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM0EtMTV5UDh6NktGS3VrR1RlM3B6VnhwOUQ0Ym9tbVRkNEhGazJFbWRaZnRWUkxSTEJ2RWdMZmZfaU5aR0dmZDVBcnM0Z1MwZGU0bUF6MmtMbk5ZWHo2NWZxaHcwbmJDWk5yUHAtZ2dudXBzYlV0Sm9rYkMzMmozS3JncmtZWGhxNFFBTGwwQlF5QW1vUk5KRE1HRlUtcXZ3eTVvOHVrZGk?oc=5",
-     "date": 1797284156000
-    },
-    {
-     "title": "News | Coppa Italia Frecciarossa",
-     "source": "Lega Serie A",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUUFGOWVMT3pGTGdlV1o2RDM5akM1TjZPUGw4Z1ZhTE9KYzYycnlqMFFzTC1WUGZPQkg2QWpTdzZpRjJGNjdOV0N0Q0JiRkJuR1YyR1pOb0tqUjhjcVhKNlZKSjBSREpLcDFxSUZ4VDY2cUxCNVdfdmZ3QUFSLXpmT21PUldQOTh4QnFQWk1ZOWhzeER1Tzk3UXF2WTk?oc=5",
-     "date": 1797283410000
-    },
-    {
-     "title": "Credem Banca Serie A3 weekend’s results",
-     "source": "Lega Pallavolo Serie A",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZXNncWRMeTVGOTR5LU50bWJGUDJYRUdDZ25BUXVTaVhIeFBYY0Rob3RTOG9ES1c5b19rOTZXeEJHbEFERmppaE5EcXJmZXlUSmVCTzhNcVFzR3poNWhSeHVMUmJuSlBSWGRPOWZlUV9CbWdmd004SHo5UG1oWFEwN1BSRTViWmlO?oc=5",
-     "date": 1797282395000
-    },
-    {
-     "title": "Credem Banca Serie A3 numbers",
-     "source": "Lega Pallavolo Serie A",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1VVnZrMGQ4MFA5THVFR1ZSMnJUb3J4eGh4OHBEZnhNTGhCcmd5a3lqeEpacTdRYnNlSmtNbnNSZHhQVUlJSm45WVZEU3p1V0d3bEpTV3ZUZUxobXk2RFRsNlRhalRySEpqR0pJTG5yNF94eDdpWHlLZjFQRmw?oc=5",
-     "date": 1797282392000
-    },
-    {
-     "title": "Credem Banca Serie A2 numbers",
-     "source": "Lega Pallavolo Serie A",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zNVVzSGlkUmotMkNwRk13cXk0cnFJbFpPb1lwbW9hTXM2VkgzOWFaS2hzbnpQS0t5UHFRNGZHR3JTOGdJZUhSdWgyRU02Sl9TV2oweGs3NFZDTE5lekc4OXByOW1YSjJLakh0d29sNEkwMEpwa0VqUXFOSTU?oc=5",
-     "date": 1797282392000
-    },
-    {
-     "title": "Daffara eroe di giornata: para il suo primo rigore in Serie A",
-     "source": "Il Biellese",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONWRuZC1xVVFPSWlodnVVcVNXME5MY3BaMXczT1hST25rSWoxM3Y2cTZrN1N6SW1VbGl6MC1UWG5zY2kzcDBfR1BTMnRNNkZtMkVOeF9LWFBlMllmU1RBb3pWY01aUF9zczZHVW1SbVVTT3k4VkxicUdkcTRIQWpER1JYM1B3d2ZabHJhYmtxZ3FIYVZ4Qno1T0xpcWNxY2JjWTYtc0hvU1ltaDBaMDZVY3pPekUyR2JyMkdMdw?oc=5",
-     "date": 1797282207000
-    },
-    {
-     "title": "Le immagini di Atalanta-Genoa | 15ª Serie A Enilive 2026/27",
-     "source": "Atalanta",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZC0wbF9naVJjeXhkTmtJZmJfaTVLMEtVNHU2WlNaWVItNlRpODd1ekR3T1BoMGQ3ei0zaUJMb1R6OG5pYUJ5aWc0alUtaWhiUXluOGVidDlKQ0hOQ1FrR1NLX1JrMGxLOWg0YlowRm5xeFphQjBaM3VwM25ob21wYkNUMGR0bnYtckxIZ01Ndw?oc=5",
-     "date": 1797281409000
-    },
-    {
-     "title": "Perugia ready for World Championship",
-     "source": "Lega Pallavolo Serie A",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZTc5NFNfcHBfSko0WXlybWk1VTA3Wi1DX0hsb3FLM0o4NDEzNUNhdFJCa3VOc2NVVGFKel9MRDAwREVRenlRTjBTRFZWblhfSGVuUjZpaVQwVE42aTJYU2VXU2lJMWwzcXR3ZXlHbWtoOWhJMnBMRXFMMHRQQWdvMVF3?oc=5",
-     "date": 1797280826000
-    },
-    {
-     "title": "Atalanta-Genoa 3-0, le pagelle della partita di Serie A",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WVTN6SHdNQWg5dEhxVDF3N1YyX0tmeEVaeEgtV2poYTNSUi1NaWl3QmlfWDdoZ2lQZU44VUFFTUpkMlJuLS1UMl9IR3N6NTE4X3VtVnY5bHdKRVh4MHEtcTl2dlk5MENGb3pVUlNDdlpLZldFWDNiZQ?oc=5",
-     "date": 1797280196000
-    },
-    {
-     "title": "Serie A, Atalanta-Genoa 3-0. Video, gol e highlights",
-     "source": "Sky TG24",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV01UamdEekY0UEIyd3UzSGxLV21xU010U00xUkUxbWQ5dXhEc1c1dVlMM1R1UDktNDVpSVFyQjhpRWFRd0dWeUpUZjBYYjNTS2tMNjV6VG9LVE1VTm1BTzVqRmpFR1Rkei0xVmwyWVowLUtQMkVQaTF6YmdadFB4d19vcFRyRTk2U3YwSHh1emFlUFdZY2hz?oc=5",
-     "date": 1797279584000
-    },
-    {
-     "title": "VIDEO. Atalanta Genoa 3-0: gol e highlights",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPM2ZTTXJmMm5SYzlsX0dYbGRnOVFkQmgzT1JnQnVXN2h0cXJhTFVXTWZjOEtZRGcwbFNlV19CdVN5LVVFdnZwb213cWE4X1pvWDdRY1o5V2kxa1JGNW9sUjdyRWItcTYxQ2NGT0w0NlNqdWtNWG1xd2RMSFc4ZVVCVVZJWUdfeE9UZ19fcUJYZ1RnR3pr?oc=5",
-     "date": 1797279095000
-    },
-    {
      "title": "Calcio: 3-0 al Genoa, l'Atalanta di Sarri non si ferma più",
      "source": "ANSA Sport",
      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/14/serie-a-atalanta-genoa-3-0_7ed2c08c-ab35-4f32-be36-c7e424ae573f.html",
      "date": 1797278880000
     },
     {
-     "title": "Calciomercato Como, Valle e Couto cambiano il peso delle fasce",
-     "source": "DiariodelWeb.it",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLVZOeDdxMkxDUDdSMXdSZXJ6b3AzZGV5cF9GVXN5Y2s5a1Qxd2g4UzJ0ZEJIeENxOEd0djUtMEJZbGhPSFM0UjYxbjNmNDlCMmlwLTJvRUEyQzNUenNJZ1p3QThRSVVfRU02dVI3RTRQcllSeUV1MlhQVGZqUURuZS1qbUFnRFJoMTJxV3B5cEg2OUkyVUE2NUZn?oc=5",
-     "date": 1797278625000
+     "title": "Serie A: Atalanta-Genoa 3-0",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/14/serie-a-atalanta-genoa-3-0_4fa437d1-b85d-41d1-90dc-2b469b8b22ee.html",
+     "date": 1797276291000
     },
     {
-     "title": "La Juventus ricorda Ale e Ricky prima del Monza: il video",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUm5OYVpKNHd4Rk5vVzFfaUtrSkRkNWdOaWRtVUlBaDdtb0R5MEdCc29XZ0IzVXU5b19xWUh2OV80bXlOaUR0dkNDd3lwblJZRmc4ZTROcnhSQUtIU01pbXJYZm80UjhjcXhRbk03SWFMY2xodkJmdFcwdV81ODlCeEUyUzRFMXU1cmNDQjdzdlJrMXNHS1ByMm50TQ?oc=5",
-     "date": 1797277824000
+     "title": "Antenne e grande Milan, il geometra Galliani per quadrare cerchio del calcio",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/14/antenne-e-grande-milan-il-geometra-galliani-per-quadrare-cerchio-del-calcio_910fe0ad-41b9-4392-8d84-26e11d64a6f8.html",
+     "date": 1797270264000
     },
     {
-     "title": "Juventus - Monza (1-2) Serie A 2026",
-     "source": "la Repubblica",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPR3dLLUNfa2JQZDRyaEJxVzRRZzhGWWRlN19XbGUzQ05LUDVTcF9vTXdxaDRXZFNOMkZVbHpWaEVBTkdqRDFGbWNFSW1iNVZmdlNvRU1Od2FKWXBCWUZwUjFFaGlUWFlLd1BzOWEyd0t3N2I5V1Zlckg4NWlrajR0d2tXbzhGOTI4cjBieUxMcnE1UjJ0ektR?oc=5",
-     "date": 1797277500000
+     "title": "Calcio: l'emozione della mamma di Croci, '10 anni di sacrifici per il Mondiale U17'",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/14/calcio-lemozione-della-mamma-di-croci-10-anni-di-sacrifici-per-il-mondiale-u17_6f454a6a-68df-4a59-91cb-5bffb5184c7e.html",
+     "date": 1797269392000
     },
     {
-     "title": "Atalanta vs Genoa | Serie A Enilive",
-     "source": "Lega Serie A",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdTR4U0VjNDhoZE9ob0lxVUhxbUMzTjhzRzBXV1F6MGJSQk5IOURvQ0NIOUwwYjZFZTRuQm55VW5uOFdPbjNlSnU2RkZJb2ZScjNhQWZiUERWVTY5Q1VmYkRLY01zV2dlQnhiOTN4RFBKNjI4RnVqaE9TQUxteFpDUjZ0VlVRMWQ1VGRVWnVlOGFObmVZaHotRzV4bHQ0ZEkyOW93d29B?oc=5",
-     "date": 1797277205000
+     "title": "Marotta, posso aiutare il calcio anche stando fuori dal consiglio federale",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/14/marotta-posso-aiutare-il-calcio-anche-stando-fuori-dal-consiglio-federale_6c24473c-ef83-4a1b-9931-b533392c91a3.html",
+     "date": 1797264782000
     },
     {
-     "title": "JUVENTUS - MONZA : Serie A 2026-27, 15ª giornata",
-     "source": "Il Messaggero",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN3FPSl9KSE45Z295OVBaeHQ5VVo3dmNhbUVxWW1nWmRsSm84UlRybHBBMm9QZW9FUFYybkxMMTExTEVSWXJ6RHJTQnF2YzVZb083aWpva0ltZVdGN2xma2ttdFhVZVMxajRmOHFnVVdnbksxMXlvZVVCenN0Y2I4YWtqcXVmeUJ3cG9ibUxJZ1JFTDVPTy1CX1BMaFljRVRPRVM2Z1FLLU5pOXQyNDdwVkxR?oc=5",
-     "date": 1797277180000
+     "title": "Galliani 'io uomo di calcio, Governo non c'entra nulla con la mia elezione'",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/14/galliani-io-uomo-di-calcio-governo-non-centra-nulla-con-la-mia-elezione_be5c9dd8-82d0-41d3-93a0-7dc49e17c9d0.html",
+     "date": 1797261033000
     },
     {
-     "title": "Posticipo Serie A, Atalanta-Genoa 3-0",
-     "source": "RaiNews",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZEJLb0NBc3hKVjlERnl6Tm5tTGdoWlFIQmtGdThGcHZGWXhsVjdNV3pzSkQxWjhiRmVsemlIQkR5QlA5UGo1ZXo0dEE0SnRfTkgxdDI2b3FHa3VQWDh4cG5NZXZIclBfSHh6ZnRESkpTeEc4MjZNR09fY2lWb0cxTTFGWXlXaUk0eGxLc05VRmlXNkVFUmVJWjJqSmpMajhEcXZsb0RpTE1DZ1E4NGIzOFNXNmhRblY4SDNNb9IBwgFBVV95cUxPRzU4Yk5NRUZ0bFZ4LUZjbk1ORlhRYWd1YV9JTXJKbEpzMnl4TEQ3Ry1WYXZUS3E1WjhRY2ZWcHRPRU0xbVJtcmZkNV9VUGtXNVdmMHQtenE3ZElkY0F4VFRjRWhsMDZJc0duYjZWcjlGZzdJWEp5U1ZQODR5dGxYWF90V2UtMmRTVnAzdUo5dC1RNFBLNjYzVlV3T3JPVWpqREp4Y3I0cmR5UkEzRUdKR0dWSHhSbHRoV3FYMkNtY3JpZw?oc=5",
-     "date": 1797276902000
+     "title": "Festa a Fiumicino per la nazionale di calcio campione del Mondo U17",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/14/festa-a-fiumicino-per-la-nazionale-di-calcio-campione-del-mondo-u17_861b5ac1-cb80-46bd-89a0-c74d4e3de542.html",
+     "date": 1797260447000
     },
     {
-     "title": "Serie A, Atalanta-Genoa 3-0: Elmas e Krstovic fanno sorridere Sarri",
-     "source": "Sportmediaset",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOWRpMTJIRVlzYkNJY0ZPbGFYMWpMRUdJS1pXb0Y2eTUxRWo5ajBqM1JLOG5ZcHUwSF9xTFFNanZScUFqRmFzUnotajVkaU44aFZQX3ByUENCY0ZJZGJUX2FHekYtREdxTjVMaDUxNU5KUGlRaHBqUWxiWnNpTjhJZHdoUzRCWW5kRjVmb0VOS1lmamI2WVdxQXFrbXp5ajIzWkVKTDEtemI4eWlsZUFlQkNWX2JXU0pjeDl6LU1icEJ3SlR1REtVTmxsVWFuT2FtUWlNVmowdXDSAXhBVV95cUxNeGw0c0ZILXVSc2Uzc2dQQklqQnAwVW1lc3lGcnFiSkNCQkpWamQ2dXFrc0RQSVlQVmVKcFIzMGpOMFNjalNIUENmemtEWlVtQnZjeE95eHRjZURCVVpkaC1xZFZicXRBRkxOQmZKbmR5NkQ4U2Zmc0o?oc=5",
-     "date": 1797276720000
+     "title": "Malagò 'nessun rancore, il calcio ha perso un'occasione per cambiare'",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/14/malago-nessun-rancore-il-calcio-ha-perso-unoccasione-per-cambiare_ae3c869e-5f84-493e-b7ce-f05b770e6e85.html",
+     "date": 1797258374000
     },
     {
-     "title": "Elmas, Krstovic e Scamacca lanciano l'Atalanta: 3-0 rifilato al Genoa",
-     "source": "Eurosport.it",
-     "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPcnBhaU1OSGV5TUpWVUFRWHdESHl5c0xJbk5UdTZwdm5aR3l6a2RaMERIV0ZiV05lM0VJWmJENTUtTFpMdWVZQ2pPN2MxdFZ4NEQyQVJ5dlkwd3RGN3l2bnpuTEdWaEo5Tm5sYWMxVVNkbnRzb3h2akFVcUY4aWFoQTh3V2FRckRMeE5iZlItQVQzaTRpUEZoeE1ZcDZ2cVRMdVpjZWNwMHNNNUMyYUhmZGVzWXJaM0psS0VhNlJIckxzWWUtWlFVM1NSYVlzU2Y1NzVJTXYxLXF2azc5VEJ2TUhHVzdNak0xZTl2bzE5YTZwVDhhM1VfeW1JMUpBUEdnNHFNUjNCcUxtTFJ1MUFkTlI0YkhUQnRxcjVPNEpIOEl4bmtraVZURXRiTjVkYWc4cjlXekRqWld5Zw?oc=5",
-     "date": 1797276505000
+     "title": "Elezioni Figc: Simonelli 'la Serie A collaborerà per un sistema più competitivo'",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/14/elezioni-figc-simonelli-la-serie-a-collaborera-per-un-sistema-piu-competitivo_c9d73559-512c-43fc-b6aa-d98146f32b48.html",
+     "date": 1797252610000
+    },
+    {
+     "title": "Elezioni Figc: Galliani 'il calcio non ha bisogno di un uomo solo al comando'",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/14/elezioni-figc-galliani-il-calcio-non-ha-bisogno-di-un-uomo-solo-al-comando_28bc913f-d5dc-463a-af11-b00ed9350564.html",
+     "date": 1797251281000
+    },
+    {
+     "title": "Elezioni Figc: protesta ultras fuori assemblea 'per calcio giusto e popolare'",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/14/elezioni-figc-protesta-ultras-fuori-assemblea-per-calcio-giusto-e-popolare_e9db9cc0-94fe-4bca-b087-dbfef6920609.html",
+     "date": 1797243248000
+    },
+    {
+     "title": "Elezioni Figc: Sticchi Damiani 'il calcio riparta ora in maniera seria'",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/14/elezioni-figc-sticchi-damiani-il-calcio-riparta-ora-in-maniera-seria_227c9b33-c2b8-4b04-8662-bc0038cd8f03.html",
+     "date": 1797242871000
     }
    ]
   },
@@ -385,6 +230,12 @@
     "ANSA Sport"
    ],
    "items": [
+    {
+     "title": "Gli highlights di oggi - Le analisi post Parma-Fiorentina. Lesione per Diego Carlos",
+     "source": "ParmaLive",
+     "link": "https://www.parmalive.com/primo-piano/i-gli-highlights-oggi-i-analisi-post-parma-fiorentina-lesione-diego-carlos-257801",
+     "date": 1797287400000
+    },
     {
      "title": "Femminile, Distefano segna ancora e pareggia i conti: gli highlights di Como-Parma",
      "source": "ParmaLive",
@@ -516,12 +367,6 @@
      "source": "ParmaLive",
      "link": "https://www.parmalive.com/focus/moviola-parma-calcio-fiorentina-giusto-rigore-mastantuono-manca-257771",
      "date": 1797259140000
-    },
-    {
-     "title": "Ecco il nuovo Presidente della FIGC: è Adriano Galliani, che batte Malagò",
-     "source": "ParmaLive",
-     "link": "https://www.parmalive.com/news/presidente-figc-adriano-galliani-batte-malago-257792",
-     "date": 1797257520000
     },
     {
      "title": "Formazioni Sassuolo vs Parma: ultime sulle squadre e infortunati | Serie A",
@@ -710,6 +555,12 @@
      "date": 1797166800000
     },
     {
+     "title": "Live Parma - Fiorentina - Serie A: Punteggi & Highlights Calcio - 13/12/2026",
+     "source": "eurosport.it",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZTVBQkVFX3ZRUmRGX094aTFEd0tHZ25EZy1KOE5NMVdGZFBCeTNsN2xMT04wNk5pcmdjOG9pdDlkS0htc1hjT0lIVzQtUU1Pc1dLdHVMU1BrWFJnLXRWdmxHYTczZ2RqSURCR0ZsUnpkME9GbGh6WVhYX1lGVnA0c0VYMXJSYjU5VkFfUEp6bnVUZjA?oc=5",
+     "date": 1797148800000
+    },
+    {
      "title": "Quote - Parma - Fiorentina - Serie A",
      "source": "La Gazzetta dello Sport",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYmIwZ3V6U3FPeVBnMUpJM3FBTm12c1o4RlpEcXJLNG1aRFpUeDVlQzBPazIxMnJEMzVJdTQzS0h3SklZSk5OUDA5YXhFX1EzM0xCMm1yRUFGOXZuN0FWM2hMUDUyeFpLTTdwX2tMT1JVS3FCV2dCZ2ZUSENYMHU3RDJKemM?oc=5",
@@ -738,12 +589,6 @@
      "source": "La Gazzetta dello Sport",
      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNLU5PbThHbkdwWkJmMnotNmp1ZTlsUWgyQ2ltZlJ6OTdublFDMWRIdjQ0RkVhdVlzTEhFVXpCdmp0SkVHNkUweVdFOWRtN0g3a1NOQnltVjluN2NXVG1QMTkxcWwtN240VldxbUk4cXlJOTNIYVNVOW9aVGR5bVNjQjdwc213MVFSSFc1X3hUUVNjMURGQVcwdWFvcWlwdXd6TzU1Nm1mMjFIZFVQbk0tWi1idWo0VUdPZ1ZndUp4RG1PMzJlV2xHV0pnRF9NQ2VPa3c?oc=5",
      "date": 1797082327000
-    },
-    {
-     "title": "Serie A: alle 18 in campo Parma-Fiorentina DIRETTA",
-     "source": "ANSA",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVW5IV2ZGV21sR2gtVi1FQnYzaU5yRnRqbDM4a2ZkTlUxQnlZSDZMME13R1pMSkt2RzJPeERKazZTU0ZldlRVX3pVajROS2JxZVdfeWJMbU5VMGxtZXc5U1VCVjZsX08yYlI0UFNtZnhmcTlNZ25GQXBqR0hsdU84WjVFSW02QVp0elR0ZHFLNzBwMUZmUnM3OFpGYnRUNHZMZkhoTlJnY3RZNWM0Mmo0S0xub2RoVk02WFpMdGhCNTJ0RlVJZmdkMnJJeF9sdXlrUkd0dm0xN0FyT2VybDl0aDNsbEtxS1J5d25YZE9R?oc=5",
-     "date": 1797081651000
     }
    ]
   },
@@ -969,6 +814,12 @@
      "date": 1796978739000
     },
     {
+     "title": "BCE: tassi al 3% a marzo 2027, cosa cambia per mutui e mercati",
+     "source": "Borsainside",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeWJZZDBrdFR1ekpwQXJheGk4cTI5Q3JXQlNvNW5OellZamZ1NFQ3NElzSnFYcThvMmZya3MtV05FeDFZd1JYSDc3RWhyS0NrVU1yU01oOE83aHhjc1ZFRy01R1RCRk9SZnVzOHBUb1RBY3BSLUtycktOME5ycGUwZVA1RUx2Zw?oc=5",
+     "date": 1796974196000
+    },
+    {
      "title": "Crédit Agricole Italia annuncia la chiusura di 16 sportelli nel 2027",
      "source": "First Cisl",
      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWnlpel80cmJNb0V5NVFBMnpQX25CT0tBa3FLaVhkYTB0QXBDS1ZqOExtRDRwcnRFbDJCNlFRenZpVG1tVjc5MzNwOFV3VkdCWjd2XzNoRE5ENXZQY1o3VG85aVdrdC1TUnVHc3F6SjV2a0hpNDdQeGU5d1J1LWg1cWt2VjlQRHdVRFJ3ZU9KZTVuSUdLd1hYVWtON1JPOTFFZXJpa1h0T0xaUUZBazFoQjlLNXZtOWdFQnZBUkNiLVZHM2xP?oc=5",
@@ -1064,6 +915,12 @@
    ],
    "failed": [],
    "items": [
+    {
+     "title": "Gli highlights di oggi - Le analisi post Parma-Fiorentina. Lesione per Diego Carlos",
+     "source": "ParmaLive",
+     "link": "https://www.parmalive.com/primo-piano/i-gli-highlights-oggi-i-analisi-post-parma-fiorentina-lesione-diego-carlos-257801",
+     "date": 1797287400000
+    },
     {
      "title": "Femminile, Distefano segna ancora e pareggia i conti: gli highlights di Como-Parma",
      "source": "ParmaLive",
@@ -1287,12 +1144,6 @@
      "date": 1797257662000
     },
     {
-     "title": "Ecco il nuovo Presidente della FIGC: è Adriano Galliani, che batte Malagò",
-     "source": "ParmaLive",
-     "link": "https://www.parmalive.com/news/presidente-figc-adriano-galliani-batte-malago-257792",
-     "date": 1797257520000
-    },
-    {
      "title": "Doppio oro per il judo parmense: Owusu e Valeriani campioni italiani assoluti",
      "source": "ParmaToday",
      "link": "https://www.parmatoday.it/sport/Judo-Owusu-Valeriani-campioni-italiani-assoluti.html",
@@ -1309,12 +1160,6 @@
      "source": "ParmaToday",
      "link": "https://www.parmatoday.it/cronaca/autocarro-incendio-a1-14-dicembre.html",
      "date": 1797256398000
-    },
-    {
-     "title": "Mastantuono sbaglia, Elphege no: il Parma vince 1-0 contro la Fiorentina",
-     "source": "Fantacalcio",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOHlITzlxWTFmZWJfYUN5M25JVGlPUGJkenp5OUZjSTFhak1wSnF3clVtZlhwendGMUxOLWdEUE1iRU8ydTF4OWVsa0NSUnJyLXNUUjJXSFl1NDdwU2g4dDlDR1FydkVXSXd2LU1XemZGa1Rrd2pycnQ0UjRjZzlxSG1DUnlkTmpneE1wY0l5Zk50WGUzVFNaNHpqeFFVaHVhQTJUcHpGcWlfSjNjOWJkRWtmZlRqejZrWnJrNnkxRGdDTXJmRVo1RDhIVFgzYUljUjZ5ZFoxc24wWlBjei0tc9IB5gFBVV95cUxQVHBOYkpHVWVXZElEUENMNW1GOXdwYUxaaDAzcDB3MFVfVkgtWmYzaGxOZ2ZnTWh1VUxzWTIwZVZvM3M2WlNXU3l4OEsyUTJySXFHOExsS05sN1VBa0FQaUt5ajVWTDRCcVU2S1JNODd1cHhMalYtR1JTeEtFVzRDVnljQXVsTjI3Sy1ZYlNMTUlDNE5TMncwdFVraEl6YmxIS25LeW1ZV0NwaXhXVXY1STBOT1BVZE00WlRQaktnYTRiV2xPVmNrdnNRQ1p2dnA0RGZIV0V3SUlwaGJwS09TUGFNTEV2QQ?oc=5",
-     "date": 1797187980000
     },
     {
      "title": "Parma-Fiorentina, diretta e cronaca di Serie A",
@@ -1378,6 +1223,12 @@
    ],
    "failed": [],
    "items": [
+    {
+     "title": "Meta Platforms deve mantenere WhatsApp aperto agli agenti di intelligenza artificiale concorrenti durante l'indagine nel Regno Unito, afferma la CMA",
+     "source": "MarketScreener Italia",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQazN6TmZjUWlsZHlLQ1VQU3h5YzFOY3dNcE1kRDJoQ29GNjFwdDhxZmZtcmtVSEg1NzRWaEkyVGNILU9FejVmRXl1NkRpd3YtSmFPTnVCQmg3ZGJYdG1jNTJjQ3ZES2NJcWg3dnp0WFk5LU1JcFR0UUJsMW5ZM0pxVi1ZRzZxb2RNV3pUaFdsN2h5cGd0VENfNU1YUk91Qmk0czY5WEw1U3lmcDJKYkhSV3lkS3lIdFd6eHUteElMOVhaSGwtTExybXVvLXpOdC1wbVBtWFhNN3dxMTBTR2pCVVAzVVRTU3JKQThN?oc=5",
+     "date": 1797288078000
+    },
     {
      "title": "Apple rinvia alcune funzionalità di intelligenza artificiale sugli smartwatch per timori legati alla privacy, riferisce Bloomberg News",
      "source": "MarketScreener Italia",
@@ -1445,10 +1296,10 @@
      "date": 1797274800000
     },
     {
-     "title": "Comprendere l’Intelligenza Artificiale, incontro al Manzoni",
-     "source": "Ondaweb TV",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMmprYWhSejhlZTFjRVZxcGx1SUxCbzdSQ19FaC1tcWpqaEJsWHBEXzFPdmFNZkNZZEc1VjlfN2w2NHZfTU5KeXExTTVyZER4VklKSy1fbW1nUFF5WlhFT3g1cU1qMm9SVlIwMm90ZzlSdHkxTHNYZ3o1aWxqNzFTZGEtUE56WHY0Y3dj?oc=5",
-     "date": 1797274018000
+     "title": "Applicazioni dell'intelligenza artificiale nel settore energetico",
+     "source": "Università di Siena",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWTFkV2pPdmJzakZvQnJTTmFMU3pwZ3FjLWp3TTVSUUdqbnRId01rQlVYQUVwQ0F2eDk0Z3B0bkZiNTFPZnFzYXdqeHNKQXV3VG52d1ZlX2loajB3RzhudmVESUtWWDBRTEZBazVOLWNnQzZWSEs5T0lTQmJ3UjZDMy1wSWEwQ2tlR3dpZ01Hbk1nTVNlQ0I4bVllYlNpZHF3ZnpXUA?oc=5",
+     "date": 1797274312000
     },
     {
      "title": "Anthropic beneficerà dell'impatto dell'intelligenza artificiale di frontiera sull'umanità, secondo Deutsche",
@@ -1523,6 +1374,12 @@
      "date": 1797269045000
     },
     {
+     "title": "L'automotive, l'Intelligenza artificiale e una rinnovata alleanza con Bergamo I dossier di Streparava per l'anno nuovo",
+     "source": "Corriere Brescia",
+     "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQM0Z2ZDRYUzljZXdsUW1adTVvX091WmZLSnQ3ZWt5RDN4Qy00QTdvT2I0X2NXaHBWeWZCbkVBX3E5YS10NWE0eVNjUmRtRHNZR1JiY2lqck93dTR2UzNGQkhtR0hvUzZpZnl0bUZHZmloYjhVa1dRQ1RVQWtnd3h5WkMyaWI0bVY0dUNVVEd6R0E5OWVRWWxsSi1BZWQ3TUN1YkFnTmpGNktYSmFVZEtZQU9HdXFkNmRIQVJzdEhjM0NXUEpjVGI2SzF1NkVyOWZaMzRLTzJRSEYtQnY2WDluTTVYRUFZX0xaaDNEOGs3Uzk3U01IVFRBUVZBRFg2cXZEVXZHR0YzVk9sc0UtWG5HLWtYX1dLd2tOME5iMnp1d2pSVC1Fcm9VOFB0bllxanZKcGVVb21vMTRXWHpiUHhkSExB0gHHAkFVX3lxTE1kR29kUnFxd3RYcWlUcDJHRTU4SURiOVVNYnBPMFBTNFRLY09WQjBOdmFzNEJWNTFYME8yYUYyWXJhOXl2VlRrWDFURzRTdm02bzlrUFE5THdPdTRWalhndDQweGl1QW9BNEMwSlJieTNDQ0ExS1hmTk9KS1Ita2JXOEFRYi1qY180Zm9wUmRRUjZEcEJmcW5SZ0ZwYlY3SUxKMnV5TXZ0VFl1RTdXZVk5bFFHYU44aldwYlFHYktVNVIxMEw4Uk9zcnlZRUVMeVA5R0FXdHdCNlZod0xNcnNEZk5ubWpoLVpfLW1wN1UwZ2sxbW5TdXl1TFpZdTVKdDBSdHY4eU1lS1V4UnVZTXZpVHdaYlFEUm12aXlQZ1NRLTA2SC0yWVZ5YnpBT0NTaFdCVGRkaVVBcHlNaUlFWnd1UmpzdUQwNA?oc=5",
+     "date": 1797268960000
+    },
+    {
      "title": "Ora l’Intelligenza Artificiale arriva anche su telefono e SMS",
      "source": "La Voce di New York",
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeXpfek9PVHQ5dnFHTGt1RU4wU1pZZ0pVb0FnTjlQUjRFdUNBalJaeUdFX0dHalVoY2FGMVNTMDlvMjB1al80YS0wVUJmelF5dU9QeG83UUlvaVV2RlE1WllTdnlILWlzMXNyT3JvRVpSWHRhRTYtMmlvQ2YtOWpjbjU5MHJwcm9ObnZmN2NZMzJ3dUZLaXhYcUV4R0I4aHZsZV93eE1TN0Q?oc=5",
@@ -1551,6 +1408,12 @@
      "source": "TIKR.com",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVHpJS2xJOE1TdHdia1pvNUdSLUZnSTB2VlV6dnotN1E1bklTSzNOM1FYYzZVenlmdGNiTXJRdlhiZUZyNGpfWXFrUDhoNDRwV2F6X1FsYnF2RnZPcng4V3lYX05weGtfTTExeUhtNXdPTXFxeDJUOTNWallGaExGci04cDdSWExEa0NuWHMxQUw5OFlpekR5b3RENTZvQVVoc1RpdVd2aVlzTkRjQmVwM3BNNnF5NGFKcnpJ?oc=5",
      "date": 1797266902000
+    },
+    {
+     "title": "EarthGenerator: un'intelligenza artificiale per capire il nostro pianeta",
+     "source": "ilgiornaledellaprotezionecivile.it",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZGZMUXZDVHVMcEdjZHBRV05Od2FHd0hQemw3eG1TbW9NdU1IMGhpajlyZmM3b3BHNExNenpnTmZsNGkyR3IwTHVZQUpwUW9WNWk0ckJtOUtzbzRPV3pvTW5wVUsxNDZhYVA3UHhraGUtTHZBZEhSeGxzbU9VRlRvUTVqOFhKMEkyQ052UHRYVUJ1RXdqanIzSzJ1UVRWb0Q4UFhMZTAtWmJRWVgtbW9FWTJRMThNcTdkUUxV?oc=5",
+     "date": 1797266280000
     },
     {
      "title": "Anthropic, PBC: RBC rimane Buy",
@@ -1661,12 +1524,6 @@
      "date": 1797256800000
     },
     {
-     "title": "Blog | Intelligenza artificiale e errori scientifici: quando l'IA sbaglia e chi paga",
-     "source": "Il Fatto Quotidiano",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZmlSbnZRMjZ2SHhxZUdnUEdkWmxJQlc3UmpZajJVaDZHeFpMejFBZDZDUllITWZVQzVZVzhPQVlZRFJONXRDdmwtUU5RelUtVFk1N1FlbTNKYUxaT3JtZEVkdmtTd1JYQTBMaXNKRUZVUm9rZXVjTWxnWVhUUVozeEgxNTVXRldPN0puaThPc0tyZVo3WTBvNlN5R2xSZDY1RGRsV3dqLUVqNXNNTmNYenpVdkFwM2Za?oc=5",
-     "date": 1797256663000
-    },
-    {
      "title": "Anthropic giù, scadenza lock-up oscura giudizi positivi di Wall Street",
      "source": "TradingView",
      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAxTGhyOXRpa0VvbXQ2enl4ZXk2TWJmMjhuM1VVSDhSWG1ORkZsQnJROXA5MjU1TmtSUW1LdGVYbHdKaHBUX0tDU1A4VTBpdDA2ZkQxT1RUdkdRRURtVmRtdkZ0WEctdlpvQWZ0S2t0S2s2dmRIa0JR?oc=5",
@@ -1725,18 +1582,6 @@
      "source": "èTV Rete 7",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRF9ncnpldVVpSFJVYzVDVGZrU25RTEtaNE4yOTJMZmkxSXUzQWxfbVpmWEpmX192ZU9JOTduTmo1ODBzNF9KX1dFQ2tfRWVvbXFtcGNiZkY3OEpMelFDMUpWU3ZZUkExVTZjZGxXUXpVYlV2aE9ZVHNyWWVFMm0tVXozUXU4Ti0xTVZjZDlnSXNaZUcwcDNxUVFHNzFkRVRGRmo1YW1n?oc=5",
      "date": 1797254221000
-    },
-    {
-     "title": "Intelligenza artificiale e terza età, la Cisl pensionati apre una finestra sul futuro",
-     "source": "OglioPoNews",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVG9vd3pNdVpHTzFFMEpiNXF6UU1OTlVwSlllRjlXWTFsOWRSMExOLXZ1ektxWUZNNHpzNy1MVTlLRXBRdF9YUWNNT0IyR3drclpmOGhYWE13ZzVGa3A0UGlxR2p0enNGaFRPSndqNkd4UDVnRXR6QVpPdkhSVW1Ob0VUNXJSYndmTGp1a2NLZmZtZk51WkJNNldkdGJsODNjaElTRFQtb3EzOEY2ZzI0WEUyYndxdUU5SDBwVlprMks?oc=5",
-     "date": 1797254022000
-    },
-    {
-     "title": "Intelligenza artificiale usata per scrivere sentenze: una giudice italiana a rischio sanzione",
-     "source": "RaiNews",
-     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPMklsR1UzNkowbjVzWE05cF90VXczc1A2cFRWb0ZjdDdQSXVEdnhENkFYMUxjQkRwazlwWXRLbjRIdm9XcUxFRFoweTVfdW1NZjVQX0tybmpRXzNRckJDYVNKQjFVY1M0UEY2c1NTdDBfRl9WTlhySkhaQTJBOENPb2M4VVNSVFAwWFFDVmg2QmxWMDlZbjZiWFhzWXo0eTItVm9nS3B1YzhRZHZkR3J2U2Q4MEZ4ZnkwUjF3QzJaREhrX2h6Y25renBXSi1hVUJ2YUxwMGNxV2dqMy1HMmRmUGE1bWduZ3M3SXpKR3A5cnVlN1NIeUFQQzdwM2hLMzM00gGGAkFVX3lxTFAtYXo5NXFJbG15NVBBSFlPMTJkVFhkTklBejRlc3g1QXk0VmlNODNFRGw5bldyTE00LTVZaDdjMXZYcTVtNS1FdzhhdEpPNVlOLUlsTTRRV2FEWkxHVURQNXlXZmtZdHFuNXFwSmFDbWdOc1ZFY2xzRy13cFZTYUJJT2ZONld1UjU3Uk02M2JTcXAzc3hhYUxHb2hrNVdpX0FCNWM2NE9taENyQ2p5QnNpeXZhczAxamRNLXRJSE9UZGM1eFhrQkxDY0FvSGpkRVJDUUF6Wl8xZk53NVZ2bGlIM1J3ZnBudjdzbGlWeFVrNWhfeVBoUnRVWjhkMXpJZG1iR1ctbkE?oc=5",
-     "date": 1797253440000
     }
    ]
   }
