@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T01:01:04.595Z",
+ "updated": "2026-12-14T01:30:50.775Z",
  "categories": {
   "calcio": {
    "name": "Calcio generale",
@@ -376,20 +376,31 @@
   "parma": {
    "name": "Parma Calcio",
    "ok": [
+    "Google News",
     "ParmaLive",
     "ParmaLive Mercato",
     "TuttoMercatoWeb",
     "ANSA Sport"
    ],
-   "failed": [
-    "Google News"
-   ],
+   "failed": [],
    "items": [
     {
      "title": "Elphege segna, Mastantuono sbaglia. Il Parma fa ripiombare la Fiorentina nella crisi",
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/elphege-segna-mastantuono-sbaglia-parma-ripiombare-fiorentina-crisi-2303515",
      "date": 1797205262000
+    },
+    {
+     "title": "Parma - Fiorentina: 1-0 | Serie A - Risultati",
+     "source": "La Gazzetta dello Sport",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRG5pM29BU0ZjSUdQa2xjMHNibXlDaG40Nm5rMERDWWpoVUNVcm9ObjhJQ0FjcDV2WGU4dlRUUXM5cE10eFNrSl90TEhpb3VJaUVHUFhEbjN2S3JaYzBsUlAtMkNBQzN6ZlNxVUJZZnBJTTJJQ3o2cUhRcS1YMnRWSEh3YTBaODF0YnVHLQ?oc=5",
+     "date": 1797204413000
+    },
+    {
+     "title": "Highlights Serie A: Parma-Fiorentina 1-0: gli highlights Video",
+     "source": "Mediaset Infinity",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWlo2R1M4cXZlczd3bk54UGhsVWFPenlPZnZMSzJrU1lWZkdTYnh5OHZzekU1ZjFYUlZBZkpDU0NmeWtrSXRKMTlUUG5PUTVyeUgxeWVhSVdjUzl0QlhqM1lScUVRWVEzQmNjclZtN0ZGQ3FvaEh5ZXdtMzFELUhRT2dDUTF5TnQ0U1ZNcTcxR1hBdXJqRW9NdTRvbWxZb2IwRW1Dc0NNaGlkYmhzX3d5b0dB?oc=5",
+     "date": 1797203361000
     },
     {
      "title": "Parma, Daffara: \"Se giochiamo così diventa dura per tutti. Rigore parato? È un sogno\"",
@@ -404,10 +415,22 @@
      "date": 1797201000000
     },
     {
+     "title": "Serie A: Parma-Fiorentina 1-0, la sintesi della partita",
+     "source": "RaiNews",
+     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQaUo4aTR0MXRyMlFXZ3VNendmX3N1RDE2UEJBaDRpZUVobnh5SWtINDIwSlY3YmFYMWJQbVlkb3FVS3B4UFF4Z0JDSXBTd0wxQS13WTZDRGkyR3loaHNsMzZ6RUFwQXE4UkoybXVXbmNoZ3FSOERwcnZHeFNVVXFnS1Q2TFE4WlNKZS1sY3c0OGQzRXl5M0ZkeFhwblNZcW5NZC1aRzZRWDZFT3VPd085R0FBeVBXMjdwRFkzUlZuUG1IdWRIUUpDalR5RWR4RmtIRGRpQXB2M01iVGV2ZzlmS2ZSM3RGNUh6c2w3WVVvQlQzRmVv0gH6AUFVX3lxTE5DNnRrXzZQRmdEOVg0c0JiVTZuMXV4T2g4bnNVSGJvcTJYcklKa0VMVW1ka29QMTlaQ1VtaldISXN3U0dsTTNiMWNfa3lWUHZiaEZhZ090cVdiQUhvYjRKU0hrMkZ6Z3RhQXRwWU9uUHZZbzJPV2hsWTBvTkljRWRZT1Y1cE9GLV96UlBTRThqUUJmLXByUm1rb2Y5ZkphTzNFeWdBRTluSmw2eWFWRHltb0RGMFJRTHg4SUp3YXV6Q2JJMVA3OVItQWNpVElDS0xlcjZma21hV2loODNPSmtFcFhJNWV3bWNZM1k4MnV4ZldLMklWSmRvbEE?oc=5",
+     "date": 1797199920000
+    },
+    {
      "title": "Serie A, il Milan pareggia a Napoli: finisce 1-1 al Maradona. McTominay risponde a Pulisic",
      "source": "ParmaLive",
      "link": "https://www.parmalive.com/news/serie-a-milan-pareggia-napoli-finisce-1-1-maradona-mctominay-risponde-pulisic-257754",
      "date": 1797199200000
+    },
+    {
+     "title": "CALCIO SERIE A- Altra trasferta horror della Fiorentina, sconfitta anche a Parma.",
+     "source": "FirenzeViolaSuperSport Live",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORjhURjNJOG1KRnhWVGF6TGZxc1ozQm1WM1lBcG9ibEFNUjlIdGhIbFhsb1lBLTdlc21zSXd3ekdKczFZcTNtNkNGRFdNWWVwbi1ySWJNOVdlMlRLQklmeTRLMG1RZU9FSEgwekRwemU3b0JHQjVNbW1GSlc2TUdoRDZNeTZOT0NnNDRfdWlIcHZyZnJ0bjRINlM3emxGWXotZDBNaVUtYk1WWXIyS29pOFpyUTlITXJGRDdmNQ?oc=5",
+     "date": 1797197717000
     },
     {
      "title": "Fiorentina, Vanoli a DAZN: \"La questione è mentale, non dipende dagli uomini in campo\"",
@@ -416,10 +439,22 @@
      "date": 1797197700000
     },
     {
+     "title": "Parma, Gilardino esalta la squadra dopo la Fiorentina: «Vittoria di vitale importanza»",
+     "source": "Fantamagazine",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMlVRZGVWaTlHU00xdGhpUlBtY18tZ0lVMVg3Q3hMSzJlbWVnQkR1amNVZU5HZjVEdmlwSDhwYVZRaVF6MmV5SEJUTFEwTnJNTDZRUXBZUWxpMmExdGNHWEN5dXF0MUpJdC15T19mMlNKNnhJNENaZmhST25iaU9BS3Q4WGRKclVZMFE4?oc=5",
+     "date": 1797197036000
+    },
+    {
      "title": "Valeri a DAZN: \"Daffara ha fatto un miracolo. Da queste partite si costruisce la salvezza\"",
      "source": "ParmaLive",
      "link": "https://www.parmalive.com/interviste/valeri-i-dazn-i-daffara-miracolo-partite-costruisce-salvezza-257750",
      "date": 1797196800000
+    },
+    {
+     "title": "Parma vs Fiorentina | Serie A Enilive",
+     "source": "Lega Serie A",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZVJWVWdFVVljZ2t1STdSN0plS3ZRbEFiQmFBdDNwQWZCXzJGRHRFa2NtM2ZaSzBnWTc3cDhJMmFIR1dObDY5cDZlbklUcnlVSVVDWTVIeTAwTVJ6MFk0V2tiMTMxazhrSUZJUWFwbFRGTFA2U2hEdGthTVNSaFBRbUQ1dFM2VkI2RUY1dW9DYUdlOEd3NWxlY2xvX2d5Z2tFa0E?oc=5",
+     "date": 1797196417000
     },
     {
      "title": "Elphege affonda la Fiorentina, il Parma torna a vincere",
@@ -440,10 +475,22 @@
      "date": 1797195000000
     },
     {
+     "title": "CALCIO SERIE A – Parma-Fiorentina 1-0. Le foto",
+     "source": "FirenzeViolaSuperSport Live",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOUlmckJmQUc2LXZuWVY1c2NPSFp2UjJHNVFRbk1uRjlpRjJKcjF4c3JGVmpfT29kT3N2VkViR2dnYzJWOGpEM1hmZTRsbXFwQkh0VUpQWngyTDlhMk1zRXduZFQ5LWZKUnB2TEl5R0tSWV83c3U2ZWUyYlFkVEtTZTh0cklWa214V1FWNGFJSG1fUmJjX3g3ZE1lYk5yZGR0eDFtSnBaSGtmOFhCaUNJR0Z4bw?oc=5",
+     "date": 1797194191000
+    },
+    {
      "title": "Daffara a DAZN: \"Emozione unica. Lo dedico alla mia famiglia\"",
      "source": "ParmaLive",
      "link": "https://www.parmalive.com/interviste/daffara-i-dazn-i-emozione-unica-dedico-famiglia-257747",
      "date": 1797194100000
+    },
+    {
+     "title": "SERIE A ENILIVE | PARMA-FIORENTINA 1-0",
+     "source": "Parma Calcio 1913",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYWNwTFFqOUFZMFlRMG41OTJQZW9Pa0Z3SDJlVjlUOEVWMXFBSjdoR1pkdEMtNEtBbVVPNUs1dFFRdy1CRlN3VHc3dEhjOEJaXzNsUmtLVzVvRldrV200X1hBVFJJaEVBZTNqWUgwVm8wcmZYWGVtSnA3a0szWmtvUA?oc=5",
+     "date": 1797193312000
     },
     {
      "title": "Fiorentina, Vanoli in conferenza: \"Responsabile per l'approccio, devo trovare la chiave giusta\"",
@@ -452,16 +499,34 @@
      "date": 1797193200000
     },
     {
+     "title": "Gilardino stremato dopo Parma-Fiorentina: \"Sono morto. Ieri non ho preso sonno fino alle due\"",
+     "source": "Fanpage",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeUlQSEVFdEVDc0VBQUV6NzZzQ0JhQ1BQYmZZeWJNaHZTZlZKQ1pKYkNPTUZ6cnVicjQtV1ZDNkl0a0Itbmd0RmhPSHQ3TUFvc1NHakNRVU1rRU96OHpmOXFuVXlvRHRiUmZnWWUtekRmdEFsUnktRFlXT3VSUnJ0c0ZrVG9saVAtMHRCVjJCZUc3NURLZGcxa2FGelpSYVI2bHZaTDZFT2xSbGpEeS0xdDg2NEd6TW9wMGlHRXdMMlZvVnFY?oc=5",
+     "date": 1797192953000
+    },
+    {
      "title": "Gilardino a DAZN: \"Come se avessi giocato anche io. Grazie al supporto dei tifosi\"",
      "source": "ParmaLive",
      "link": "https://www.parmalive.com/ultim-ora/gilardino-i-dazn-i-come-giocato-io-supporto-tifosi-257745",
      "date": 1797192300000
     },
     {
+     "title": "Parma-Fiorentina, le immagini della partita (Fotocronache Germogli)",
+     "source": "La Nazione",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPT3Z1R1VnWlNna01aTlh6d1hiU24xNGlMdFM2ejhHaWkxNmhJRHluLXBKNm1pTFJYYXpfVngwT2E3MVVMOFdkc1dQS2xZTGZvZXE0TEdESkJ3eDFELUhGTkxPYTgyMl9vNUswUWw0NUVaSVBUSlJwY1d3NE1SRV9YZ2JsOTRRTmxBYzFPWWEzMnVIWk1tMVZRTW4xT3V1RjNyOXNCNFQ4OWEzSmNQaWxwdXJXd01jWDFja0xKVWRnU0o?oc=5",
+     "date": 1797191936000
+    },
+    {
      "title": "LIVE! Almqvist: \"Lavoriamo sull'intesa. Mi piace attaccare, ma oggi serviva anche difendere\"",
      "source": "ParmaLive",
      "link": "https://www.parmalive.com/interviste/live-breve-conferenza-stampa-pontus-almqvist-vittoria-fiorentina-257739",
      "date": 1797190980000
+    },
+    {
+     "title": "Serie A, Parma-Fiorentina 1-0: a Gilardino basta Elphege, Mastantuono sbaglia un rigore",
+     "source": "Sportmediaset",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNaXNQR08tYWpGOEVXcHNNTWF2MHVUVWlmRXJMN1VleXctbjMtSDlHTkFZTDVCTHdQbFRCMjF1ckJ6OEkydWt6OHVUVm85R0ZHcHBNUHR1bVpFVWVoa0I2cWRLUnVvM1BieE5VWGQzUVNBUDlKNW5IVm1JRjRxRDJvQzNDSWhKazh2T1cxOFEyYWNZWnhCbFFaRlRTMVA0RzN1Zjk0TnZsWTBIOXpNeTVna0xkeVpQNWlqVmY4YzlLR0c2WTFmalhFY2VRLUtFQ0dScHVvTndoQjFaSmI1X19LU1J1eGQ0eTQ1TzRkcENvQ1NDUdIBeEFVX3lxTE1CdEtYc2VfcnhhTGdjQnlwSk1pZTJoRE50RWkwalh1M1VlMU9hWEhveXU3TkVyUU9BLUlKNUxySTR5aXdyN0dQR0JwUU9DV2ljbGRGNFd5NEF1U2p0RTBTOWcxYkRKTkJuWlIwazgwX1FKWFo2SVJIeg?oc=5",
+     "date": 1797190873000
     },
     {
      "title": "LIVE! Gilardino: \"Mi ha impressionato l'atteggiamento. Vittoria di vitale importanza\"",
@@ -488,6 +553,12 @@
      "date": 1797189960000
     },
     {
+     "title": "Fiorentina, il Tardini resta stregato: col Parma i gigliati confermano due tabù",
+     "source": "DAZN",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNazhlT1U3N0cxbG1jRWM2QlRHTVRURnJYTEs3bGEyMUpUbkpFRjJFZXI3eVVweFduS0Z1b1JSLTk2eXdmdjZmZF9fSFBabDdtd3FxVzJMdGRla3puaXpCUTFPa0FnTi1NWkg1OU1Ka3dnU1pDM00zV01FVzlTQmNWZDFPVnllc0I2RG5PeUMxRHJoUFFzaERHU20xV3o2OEFLZ0xtV2JfMVdJQlItYkJCRWNWRG5QQ1RUTjV6Q1lzdG9hTFRBWmpjUW94X185U0tZUmRaWXhoczd3UHM?oc=5",
+     "date": 1797189847000
+    },
+    {
      "title": "Elphege scaccia i guai. Daffara ci mette… il piede! Le pagelle di ParmaLive.com",
      "source": "ParmaLive",
      "link": "https://www.parmalive.com/primo-piano/elphege-scaccia-guai-daffara-mette-piede-pagelle-i-parmalive-com-i-257741",
@@ -500,10 +571,58 @@
      "date": 1797189511000
     },
     {
+     "title": "Serie A: Elphege affonda la Fiorentina, il Parma torna a vincere",
+     "source": "ANSA",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQOTl0QlVLTUdVY09GUWFFNFE5VDA4QktJMHhhVmttYmEyYmJBUHVVUUpsanFxbjBxR212eHI0TWxKb185bk1iSFhDRHFTMW5DVExHclNhUzZRRG5JakFPM1NkSWpzMm5TN1ZnbnN4eGFmQUpZRGtfLUhOQ0NxM1YwZ2s4OTdkS2VydnlIUkFBX0I0bXg2bjlleTQ0LXJ4V1J5N3VJSF8yWFpBaUF2dHhZalplbVhmUEpEY3VaX1ZSRHBSSm8zVmZDcVFzZ3drNVFGc3ZIb3E4aFk1aDJsZ2NPSHNMN3h4MlhRdnhFVzBhRFdoWDg?oc=5",
+     "date": 1797189480000
+    },
+    {
+     "title": "Serie A, Parma-Fiorentina 1-0: gol e highlights",
+     "source": "Sky TG24",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ2Rxc0lDMV9tUGFTbHl5UFVfU3lvT0R5OU5yM1RaYnN0OThOSzFpZmo3dEx3WTlwSHZvVXRGYktGRHFmc2dqaUxNaDJ0VFowRVhoSFpvbldvNWtfT0V0blVIWmcxd3NqenJ1WXExekV4YWxUTHhDS3hYNzZSVkl5dnBheUNGckFyR1VuN2h2dm5tSmRUMnFidzJqdUw?oc=5",
+     "date": 1797189329000
+    },
+    {
+     "title": "Parma-Fiorentina 1-0: gol e highlights",
+     "source": "Sky Sport",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOHkybWlZX3F1YU52ZjE5d1VpX3JkODNlWUJNM0RlZ1k1NllRXzYxSlRFamFKVDJfWHdoWFFPUzJURnpvTFU4dmQwWFEtbU04T1Z4b0hkeFMyZFBRbEtYaUhvVFFlNUZlTlBPNzFRVFB3QXQ5QjBId1BMcDZvN09qQnJEMkZsQkNRenQ5cDVXbkZSTm5zYjZV?oc=5",
+     "date": 1797188925000
+    },
+    {
+     "title": "Serie A: le foto di Parma-Fiorentina",
+     "source": "Sportmediaset",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLUJNLVQyUTg2ZHpETUg0Z0lXR29fR3hVT3hoLUluajJxMy1haThxMjFpVW9RanVpUERDNzQtN3FRaVdONjk0dGpQNlhaUUF6VVJ2QmRXMFdsVlU5YTRrWlBvazhZUXZUaXhHVjV4b25GTUxEamc4VlhXZ3Z6T0hzbmtHakVzSFVpMGhzcHpsak1sV2puSE9acFlkWXd3TW16V0thVXVJb0NyZXlnbldoRXFoZVdIcEHSAX9BVV95cUxOa0t3QUlHX05jU3VxNjFxdEtsVXhuaGppVWhtdF9vcnJkM0N6ZHZDeHNhNFhHT3N3bi1FLV9IZ212bWlCSUtnUmtCQWxURHN6YXBWVzY5bjBqS0ZxeXVHQWFHTDBWX0VNVGk2Z184eFVOb21NdnZCUmpVaGpvQVBB?oc=5",
+     "date": 1797188919000
+    },
+    {
      "title": "Serie A, la classifica aggiornata: il Parma non è più ultimo, ma ancora in zona rossa",
      "source": "ParmaLive",
      "link": "https://www.parmalive.com/news/serie-a-classifica-aggiornata-parma-ultimo-zona-rossa-257742",
      "date": 1797188864000
+    },
+    {
+     "title": "Serie A: il Parma torna a vincere. Daffara para un rigore a Mastantuono",
+     "source": "SevenPress",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQVcyb1ZKZlRRamk0aG9WZEJYT3JWU0t4d0NGQUR5Zm9KVk5RRUp2N1paM3JHdXIxUGhCSzZZYXZjbE1wVE1jRGRnVUVNSFhhQXhGQUZQeGdSbVh6SWRVaHhWOFU2MTIzWWpPRFBZTVZBT2ZyNlVXWkI1X015enRkbnJlVDBmOHR1cld5TDBXNXprbnVaMFRJSXE5eC1JRUgyWHU3enJMbXBfQnZXTndkUjl6NWlqUQ?oc=5",
+     "date": 1797188378000
+    },
+    {
+     "title": "Il Parma torna a vincere, Fiorentina ko al Tardini: Elphege gol, Daffara para un rigore a Mastantuono",
+     "source": "Tuttosport",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQRlA3MFp1YXBqaTI4QXpkZGFPYk5oMUhfVWczY3ZNc201a0twLUxucHhVdkIzcjJKUFJFc0tMa2VBTVpPSnBhNk55Zk1yeTRwdkNBS0JudFFpb002RHM1cEZrdTQxclM1TUtSdFhaOUNkbTVESGtSR3RVR294cFRUS1NsZ3g4YTVPZ01JOFFkUy00d1hSMGZOMWVWVlFXYUpFc3FDd2ZOOVdhaTE1d0lWQklZRTVpV0pRY0laT21iLVlQVDVlV0N5TTFlZ1VoanF4bnV0ckRrRFQzb0N6cmE3UFg3Mm9FeGNHYUltMFg0Wm9iNEFtbS02MTRR0gH8AUFVX3lxTE9UQW1FSG1TV2xwRnJ3UnFxSW13ZHo1MUVPRVdsRmRuTm9xSThyMDZNVldwR2ZqVncwTUplbVRGcVZDYUFBLXFKLV93MWVmV04wVTZleFVabVpaUndGWjI4YnQySi1fcDU3d1F2VEVFX2N0UnpyeURSX0RQeWtjNGFQNHRJMURPWGgzaFQzNVRjNG8tLS1jMnBlcFdpS2ZGSW8xR1RPOUh3OHNWMi0zaEZoa2FmaGN4am80czkzc296X1VrTno1c0NFdlhSM2JUZGZtNnFRX1hUeFkwZ3U3MTBEeWg4UlY1cjZFbEtINmlpYVFRT09NV1BFMkl5cQ?oc=5",
+     "date": 1797188220000
+    },
+    {
+     "title": "Serie A,15° turno: Parma-Fiorentina 1-0",
+     "source": "RaiNews",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVFhQWFZwdW8yaThhdlRoNTd3Ylo1RW9td195clMwWEVLQjBZa1lPeDVNSkFTTWlBaDh3LWFfNUxTeFFReHdFaFF0UWIxWWZUWk1landDTzBDZmJNTWo3S0Y1OGZNSmhNSEJWVlg3cEUwMkNjUFBXbVZQamN5NGdOQkpLQjZoQllBZGladzNKRVNCNDRDTlhIQnlNQ2VpNVY5UXpyRWVxWGtSOG9yT09OOHFWaF9aWHB4Rm1v0gHAAUFVX3lxTE05TUZMVzNUNHEybWhXSTh0RUJpNlJpTlFvMU5COTVXTzREY1hIZ0hHTmZFcnM0S2pydGtxYVljNFNpQ3JxcEdpSXR2OE1kVHM1TlZ5bFZMY2xlZ0YwQS02YldZY3VqWWdDMUZQZmZaVzRZWkVPWlg2ajk5ZGhRUDloZ09LN05MN2JFN242aC1WX3BtTmROMW1CQm1ZcExNS3labEZsOENTYW04WWJHNjVIVkJPVkpYa1VNeDlqUndZNw?oc=5",
+     "date": 1797188100000
+    },
+    {
+     "title": "A Parma neanche un “rigorino” salva la Fiorentina: Mastantuono tradisce Vanoli, Elphege e Daffara gli eroi per Gilardino",
+     "source": "Virgilio",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUW9lY1BTSm9qdnNHalVVNGNlcElMRUtwUE5jWC0xWEdtRFBGOFh5VjJaOGdvR1d4SDVicV9HalhtMUc5MzZwb0hETnB5OEZLWUZQaFBWMnVZRXB0MzRDS1FVR29iME9naUZHOEgweDBKMzdWRU9oWERVNkdyMjJEMDVFTGNLUEJUQi1ZM01SY3QyNUVyVkptSHg4alVvVmdLU1N5UjJLN2JvdnJsX2taZ3l2d0puM0NXQUFKNHB6UzN4NFNaUjZsMG9lelFmbm1tUllwdDhzSHBnNzVKd1ZBQmFsMFV3WGw50gHvAUFVX3lxTE91NEtudjdROHRXOFgzamd6N0FTVkdwSEd6UDUtXzVER3hvTVI0YlVRRlZBam00N1RYUWtpNk8xMUFIMkttbUJYMGhTcGVaczNSZWt0anZnX0ZIbkpTcHNYbGVXOENJNjZGWFpwY21aOUJaWDg4d2ZMWFBla2JoZnpZZ19ERlNyVkx5ZW9ub3BJZVlYQXd3MVh5emw5aURYZWUtQnVpY3BmUkZwMTJDT3FueFpURkJ3YW9hNllJMXI2M1k1M0swOHRIREpQdWV3U1pYUzZRd01qVXo3RVRqcE85QTh4YjN0Y1BUY2UyZ3dV?oc=5",
+     "date": 1797188100000
     },
     {
      "title": "Parma-Fiorentina 1-0: Elphege e Daffara firmano un successo fondamentale, prima vittoria di Gila al Tardini",
@@ -530,16 +649,100 @@
      "date": 1797183900000
     },
     {
+     "title": "Parma-Fiorentina, diretta e cronaca di Serie A",
+     "source": "ACF Fiorentina",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWWI2RlpOSmRBdFFfQkNVSU5XcklweU43RmItcC1mbXRqOFl0TGUzZVR5UE9vYXhfRFN0dk42N2ViX1ctaXBLYXR5c3pEMWNzbU5Ra3I5OVRUOE1wLU11R254by1LN3pMVUhrZW9ZTkY0RWx5UEpGZXVOcWpoNWRpVw?oc=5",
+     "date": 1797182460000
+    },
+    {
+     "title": "Quote - Parma - Fiorentina - Serie A",
+     "source": "La Gazzetta dello Sport",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYmIwZ3V6U3FPeVBnMUpJM3FBTm12c1o4RlpEcXJLNG1aRFpUeDVlQzBPazIxMnJEMzVJdTQzS0h3SklZSk5OUDA5YXhFX1EzM0xCMm1yRUFGOXZuN0FWM2hMUDUyeFpLTTdwX2tMT1JVS3FCV2dCZ2ZUSENYMHU3RDJKemM?oc=5",
+     "date": 1797182225000
+    },
+    {
+     "title": "Parma - Fiorentina (1-0) Serie A 2026",
+     "source": "la Repubblica",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM1JOX1psbkhZalVjVXN3RWN3b1hBdVVCWUMxMUlBU3Rvd1I4eURFYXd1Mk16M1l2eUNvRFR3UzhNdmQtalh3ekZJSWFxVWd5QkZMOFg4a0FjRWlKVnpMSkZwdXpLanpqYzYwSnRvQS1JZG1aNGdZaG9qbGxUdWNPdnFuNlFOaUY3RlNqZ2lEYlNCV3JGcGVtaWR3?oc=5",
+     "date": 1797181200000
+    },
+    {
+     "title": "Risultato Parma vs Fiorentina (1-0): formazioni, tabellino e statistiche – Serie A | All Football",
+     "source": "懂球帝",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fV3IwTDRaWmNqS09xbDNyRWEzdzcyWko0alh3T1p6QTN3XzZoTkFJa0VnZVE1MUU1VFE0T3paeEh2MGI1SmEzOGdPbGZHaE82eTc4?oc=5",
+     "date": 1797181200000
+    },
+    {
+     "title": "SERIE A WOMEN ATHORA | COMO 1907-PARMA 1-1",
+     "source": "Parma Calcio 1913",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVnNia1B5M05VOE1UWHhONE9wWkg0MUVEY2UzOGpOemIybHJQLTh6dWtHUkEyVHBUNlh5TkRSaF92SHZGc3lFNWM0WWwzcEFVdkNmbW03MV9UbVdIVUhKa2FVczN5d2QzX2s2SlNLMDEtNzJacW9ETW1MYlFmU0JnUlVqaw?oc=5",
+     "date": 1797181036000
+    },
+    {
      "title": "Fiorentina, Goretti a DAZN: “Ci serve solidità e identità, è stato sottovalutato il tempo di assestamento”",
      "source": "ParmaLive",
      "link": "https://www.parmalive.com/avversario/fiorentina-goretti-dazn-ci-serve-solidita-identita-sottovalutato-assestamento-257735",
      "date": 1797180720000
     },
     {
-     "title": "Romano: \"Bernabé e il Parma ancora lontani sul rinnovo. Diverse squadre interessate al 10\"",
-     "source": "ParmaLive Mercato",
-     "link": "https://www.parmalive.com/mercato/romano-bernabe-parma-lontani-rinnovo-diverse-squadre-interessate-10-257626",
-     "date": 1796972400000
+     "title": "Como 1907-Parma 1-1 | Match Report Serie A Women",
+     "source": "Como 1907",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1uV3ZoZmxxaTJrWUVkYmhxZzVJNnU0RlY5UENCQjYxUk1TN1NYTTY1RHhvcVNqR0p0a0pBNkYzVmItNktfdV9zNjh2QU9HTzNFNEc1b0lTbGdBQy1NbHZvTUxNUnJIOVU3ZnpQeTY3ZnF2TTdTVlVWUzBZUTI?oc=5",
+     "date": 1797180671000
+    },
+    {
+     "title": "Calcio femminile, solo pareggi nella domenica di Serie A. Il Parma ferma il Como 1907",
+     "source": "OA Sport",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMWhHMkdRcXEtNHRTdC0tWnJ5MXRHRm9UbldvbkxMMlRuOGYwSWJmQmZQTFJhMjVuckM5LXA5SEdaOE1pM28tYXgtVmNmdEJwMkZWbEhOa1dwR3plVDA0RTdmM2t1bGVFQjRPT2xmM2UzN19tc0pGUWJhd2ZTQ0hWam5vR1MtU0lBcVJ4YjV2Z3pOXzh4UU1vTzRHTVhDSzVCTXlXU21Vb2c0eHBSOW51ZnBQN0ItZ9IBuwFBVV95cUxPa1B4ZklEeW5fX2RRTVZvTWNsMFJBeW1QVHhUQ2xHY0dHUjNiQ1piUC0xZ3lFenNRNzBlOEt4Q3hUTDR5c0l3a0xCSlpfemVaU0x1YUN4NDdtSUlmOGFBVXlYalBjYVViQThHQUxhTF9vaFkwc0YtYVFMMlVDeGFSaER5alNVRUgyaU15QlhjV1pXNXptcHZ3dVhGVGlRTS0tNjFHeG9pLTdtRWNCZDJkNHNXdDJLVHlaLXR3?oc=5",
+     "date": 1797177743000
+    },
+    {
+     "title": "Parma 1-0 Fiorentina | Serie A Enilive",
+     "source": "Lega Serie A",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3FER3FCb2dJeHlldHNFQVNaX1pqMUtGMVRvYmhjZENyQ0R3V2JxMDY3Y3IwVXNJRURXY2JYdm1Celg2Z0JTSHZCeVFzT3pPT2VoVTdZZWpsZkpGMkhXY1QwLTJsUmZKVXhnTktWS2cwUTZISGZOTnlQMnRDamZlU1o3QkcwdF9nREhzbTdHaVh4Tnk1TEw1VmhYTzFyM25qMnpzbHA0QVZZOU9WR194STJCc19HQ25xQVpJOTN6aVFTeXZmQWc?oc=5",
+     "date": 1797173039000
+    },
+    {
+     "title": "Risultato Como femminile vs Parma Women (1-1): formazioni, tabellino e statistiche – Serie A femminile | All Football",
+     "source": "懂球帝",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8teHdWV2hPLUJvVEhZWWs4SXRWQVIyYU9yNFhJWHEwQ0RSZXUtNFFiQU9IN3RyOGV4RmN5aENmTDNQYXE4Z3k4Vk1yLTlOTTl6UkNj?oc=5",
+     "date": 1797170400000
+    },
+    {
+     "title": "Formazioni ufficiali Parma-Fiorentina: le ultime sulla partita e dove vederla in tv e streaming",
+     "source": "Goal.com",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcXhORW9RTXQwT1A2ZkNVU1NtUDRFTWdhSmVxcWp5Z3NMbU1yMFZ3LW82eHp0Z0p6Y1pIcnZyWm82TGVrbzg2SS1Hc2Y1bktsZmFFdTltRE5UQ2JGZHEtWG8wbklxUUYxQlJ5Zmh2NEllRGE0SjVkckxkSUJPUWNkZV9UYnFkMFgwRjVUUF9YUXpHbEVkWFJqYnprQzVkY1R4bzRoRTRJWDhub1c3MXQ4WWZrQk56eEM1bWZpNGpudEpHd2ExcU84T3VMVVhzOXczTnc?oc=5",
+     "date": 1797167866000
+    },
+    {
+     "title": "Serie A, le formazioni ufficiali Parma-Fiorentina",
+     "source": "SpazioCalcio.it",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUUFhSEh1ajZXazdtTjNHZnFRS3E0cmc0M1RxZ0JnUjl6RWlzaTA1UnF2LW94QjZyODgycXhxb2R6cTZuTk5kLWFDMzY3NkxQYXpyWGNrOEtTa0Z3NDFYSFRQcUs0OGpOYTVFZHRXeGRRX0QwU0cxMTRORUtSQjhuaU9HQmRMeG1EQ3p1RlUyYUdTVFdGcUltdTkzMVd2ZGR0RU1n?oc=5",
+     "date": 1797166805000
+    },
+    {
+     "title": "Parma Fiorentina in tv e streaming: dove vedere la partita",
+     "source": "Sky Sport",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWGV1NWZRUmN0ZWhyaFJhZ3M3a3J3WUc4VldtRnBPcVRNSkdOaGdRa1E0T1R4NHhmcW1wcEpxY0EwRHByRzZzbTRNRzZFaXdrdUJiaFdxNERrenBFWmgxUnprYi1LS3ZmWm5yTDh6WXIzRUlvTjgzbGl2em5NVkdzcFRUcVVmUU1OTXpYc3NBRklfdw?oc=5",
+     "date": 1797166800000
+    },
+    {
+     "title": "Risultato Parma vs Fiorentina (1-0): tabellino, gol, highlights e classifica (Serie A) | All Football",
+     "source": "懂球帝",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DMUFOTXdHRTNnRXh2ZXhYQlZpendCZERPeWd6SnZOaVRQbEtqdm5vWlZPTHJmUlFLX2tZSmhHNHl4TzN0Q2tFeHNEdTNrNjRG?oc=5",
+     "date": 1797166125000
+    },
+    {
+     "title": "Formazioni - Parma - Fiorentina - Serie A",
+     "source": "La Gazzetta dello Sport",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdlhsY1d2c3ktZG9tX21xWjJZZ0JkZmJ1TlkyclpuVEs2Z2hhNUdTWm5JRExxaU5vUnM3T1l0MS16dmM3UGZUNTlXcGVLWHZGMUlzVnJRTWIxTlhoNXBXdUg5dUF6N0ZoMVZFdEx5QzI3dzFvNUFrVnk5b2Z4d1VCa004Z2pERHYzeDNj?oc=5",
+     "date": 1797148800000
+    },
+    {
+     "title": "Serie A 2026/27 - Parma - Fiorentina 1-0 - Video",
+     "source": "RaiPlay",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ21DVGxBQkhMYmRxWGhDZVJGNnlGREVyM2FESlEyemZvTzR4RHB0TXhZRWl5NDhoZ1dvNGsyUmwwXzVaLVRGaVRpVGFzR245ZS03dnVMQmo1MVN2aG5MSFdoMThoNzFBWERGOHV4enkzdjFibGdGYUQxZFk2bmZoTWFwZWJiTWducFkwQ21ZbXhiYUVHdUNmakk5WmdadklTc3RMWWpMdXRVVENVa1puNHZwVm1IZ3JP?oc=5",
+     "date": 1797120000000
     }
    ]
   },
@@ -623,12 +826,12 @@
   "banche": {
    "name": "Banche & CA",
    "ok": [
+    "Google News",
     "BCE",
     "Banca d'Italia",
     "ANSA Economia"
    ],
    "failed": [
-    "Google News",
     "Il Sole 24 Ore Finanza"
    ],
    "items": [
@@ -651,6 +854,12 @@
      "date": 1797173533000
     },
     {
+     "title": "CREDIT AGRICOLE ITALIA E CREDIT AGRICOLE VITA LANCIANO “CA VITA PENSIONE SMART”",
+     "source": "TuttoIntermediari",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZEJ5eFc4MlRSSlUxdUZMdlBkbGRMTEJTVS1ZZGk5M0JPNEtXVEdzQlBwUDZ0U3l4a0xLZnd3VmczY3ZXWk1rMld1cUlKTEdjSVU2RVlPSWVjZERjbXhwX0NsYnpkV1VJQ3ZTRHpLdlFXRWIzV2ctWmd0cnF5VHVzbXBGSDBoZEkzZ0tibk5FQXZSZy1TNHdkX1hBeXhGN1U2WHNSM29UQ0cxTWlOVFN2cA?oc=5",
+     "date": 1797091918000
+    },
+    {
      "title": "Riunione del Comitato per le politiche macroprudenziali di venerdì 11 dicembre 2026",
      "source": "Banca d'Italia",
      "link": "https://www.bancaditalia.it/media/notizia/riunione-del-comitato-per-le-politiche-macroprudenziali-di-venerd-11-dicembre-2026?com.dotmarketing.htmlpage.language=102",
@@ -663,10 +872,34 @@
      "date": 1797005880000
     },
     {
+     "title": "Crédit Agricole Italia, 16 sportelli chiusi nel 2027. Fisac Cgil: cinque comuni perdono l'ultima filiale",
+     "source": "Borsa Italiana",
+     "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPOWgyRjFNSVBrN1M0QXRSZmV2WHU1Tk5qQjc0ei02YkNFMk1SZHNTTGEwcEdMWF9ITU5QVnBCRTI5YlBKY1IwU2JIVzFseEJnajNGVFJrcmJBbUljSjRJRFd3cThRNW5RZUNHT01oQmFnNXFuT284VWMyYUZZOEh3QnZqeEt1OTZPR0x5T3ZhNFRqM0EwQmNDSlZZbVdUMndCSlRuWXpKemF0azloVWxDUUlScW9vMW9IYVRCNmFGYURKM1psQTJ0Zy1QSWxhRXlBZzFRbkFVdUtWVGs1Y2lYS3JlbmdiRmlnRExNcnI1WGFhS3FVNHNVendLVnhyanZRTzRFTTVfNUlHam1kVlpRTVM2RHg?oc=5",
+     "date": 1796998860000
+    },
+    {
      "title": "Statistiche di finanza pubblica nei paesi dell'Unione europea",
      "source": "2025",
      "link": "https://www.bancaditalia.it/media/notizia/statistiche-di-finanza-pubblica-nei-paesi-dell-unione-europea-2025?com.dotmarketing.htmlpage.language=102",
      "date": 1796981400000
+    },
+    {
+     "title": "Crédit Agricole: chiusura filiali e desertificazione bancaria",
+     "source": "FISAC CGIL NAZIONALE",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUmZ3OEZlQmQ3dnY2ajJ6dlcwLU8xa2t0VkliRnFpRWtGNHY3ZWI4WE42TWNadjJ0YWNEQjRsckwxWFlyVVROZi1ORDhtU2UxX2s3RzlOM3lyM3pfTEFPQW5RSjg2QURMU09xSWRuZzl6Q3BlQ3NmY0RIckZmS04xVVM2SmtLdFZpU3dza05PYWhqQ2ViN3h6QQ?oc=5",
+     "date": 1796978739000
+    },
+    {
+     "title": "BCE: tassi al 3% a marzo 2027, cosa cambia per mutui e mercati",
+     "source": "Borsainside",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeWJZZDBrdFR1ekpwQXJheGk4cTI5Q3JXQlNvNW5OellZamZ1NFQ3NElzSnFYcThvMmZya3MtV05FeDFZd1JYSDc3RWhyS0NrVU1yU01oOE83aHhjc1ZFRy01R1RCRk9SZnVzOHBUb1RBY3BSLUtycktOME5ycGUwZVA1RUx2Zw?oc=5",
+     "date": 1796974196000
+    },
+    {
+     "title": "Crédit Agricole Italia annuncia la chiusura di 16 sportelli nel 2027",
+     "source": "First Cisl",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWnlpel80cmJNb0V5NVFBMnpQX25CT0tBa3FLaVhkYTB0QXBDS1ZqOExtRDRwcnRFbDJCNlFRenZpVG1tVjc5MzNwOFV3VkdCWjd2XzNoRE5ENXZQY1o3VG85aVdrdC1TUnVHc3F6SjV2a0hpNDdQeGU5d1J1LWg1cWt2VjlQRHdVRFJ3ZU9KZTVuSUdLd1hYVWtON1JPOTFFZXJpa1h0T0xaUUZBazFoQjlLNXZtOWdFQnZBUkNiLVZHM2xP?oc=5",
+     "date": 1796920872000
     },
     {
      "title": "Chiara Scotti all'inaugurazione dell'anno accademico della Libera Università di Bolzano",
@@ -675,10 +908,40 @@
      "date": 1796920200000
     },
     {
+     "title": "Iren: Sustainability-Linked Loan per 400 milioni complessivi con tre banche italiane",
+     "source": "Energia & Mercato",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU244RE5HTzl0d0VSbTlYXzRCcm1rUGh5eTMyMnJJd1p2Ym1ib3ZYMndkRUJiaHFOd0V6RFJxN0p5TnNlSEltN0g0MHFTZjRXajBtNmp6T0lGQy15V3NaMFZ5amtFNmVvam9yUmgwY2wtSTRna1poeGpzVjRGVFNPVDRYSjVQcTFfalhIU2U0ZlBwa1hWTW1KbTNXUXl5VDkyRkVibHI3bHdKSDFTOEE?oc=5",
+     "date": 1796916504000
+    },
+    {
      "title": "Intervento di Sergio Nicoletti Altimari alla conferenza \"Innovation and Finance\" a Roma",
      "source": "Banca d'Italia",
      "link": "https://www.bancaditalia.it/media/notizia/intervento-di-sergio-nicoletti-altimari-alla-conferenza-innovation-and-finance-a-roma?com.dotmarketing.htmlpage.language=102",
      "date": 1796911200000
+    },
+    {
+     "title": "Crédit Agricole Italia rilancia ITACA, per servire 180 gruppi industriali entro il 2028",
+     "source": "AziendaBanca",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92eHhpbTV2eTR1dVNHeW9wUTQtbEFFSmphZGpjZWhQejA2QTUzY0lmSDJ3eTNpdVFyMWZkamJhSVQ4d2tEZTFLSHZ0TkhLeEl1OE4tVUxGdGM4TnBjVDNIZVg1eXlhT001VkhRRVB5ZF9qVHQ5bEg3dC1ZUE8?oc=5",
+     "date": 1796910287000
+    },
+    {
+     "title": "Banco Bpm, Crédit Agricole punta al 50%. La fusione con CAI può cambiare il risiko bancario",
+     "source": "Advisor Online",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNUdhQVYxVWdGMTVfUmVrcWpqU09RSHJialRCS3FXaFNFUkd4Y0VOZG9aUkU5WjIwaG92UVE0ZTNuRW1vbmMxVTE4aklzMkpKbGJwYlBmYlJ4MzUydFVsVW96VTZaaV90V0g1cWk0N1RLQkR6NU9mWVNuNTEyQmRKSmxnWS16T1l4WHZGSnJCN1BCZ0NrNUkzOG1DbWxFVUI1cWdiT1ZKSEcyUDFWTEZPVGxHdE81bFlobkhVSVd3dFA3NE96OEhqUS04UTVGVFppT3lqZXlLemhEUzg?oc=5",
+     "date": 1796904176000
+    },
+    {
+     "title": "Dopo il risiko M&A, S&P scommette sulle banche italiane e sul nuovo corso di Intesa Sanpaolo",
+     "source": "FinanzaOnline",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZVhuM2dobDNxSnlKZk92SUloaGRDbWFzb2h6UXVOWWYtT2ZjTUVVTWcxNWc1WWR5NW5qR0gzNVpuWWNKSG1OSndHUUJBTzNpZ3o2b1hhRDVUVGxjY2FOYnZ4a2dIWFdrYy1RNlVEcVFvZGZ1ZWNoWG1GeUJYbHVfNEx6YzZ1cmNvMWlOb2ZkSFlxanJmR2ctV1YzaWJmZmJCazBtaG9nVnpLTXdGN0g4X2dWVEtwdDFLVVB6ZDloWUJoby1RVGc?oc=5",
+     "date": 1796904000000
+    },
+    {
+     "title": "Euro digitale: ok Ue, ma le banche italiane non sono contente, ecco perché",
+     "source": "Borsa&Finanza",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2R3hDeW1qejFIV3FVeTh2U2hGWWpTM0diV0IyaERnZFRNb3p0VXdub3lUNktITktxWVFlRzhQNy1HU0xqSDgxaWRxWXFQX0FPa05vem9FcjhydjdrclpBUXNrSkVwbDc0S0ZOTWQxVQ?oc=5",
+     "date": 1796896800000
     },
     {
      "title": "Frank Elderson: Interview with Milano Finanza",
@@ -693,6 +956,12 @@
      "date": 1796837400000
     },
     {
+     "title": "S&P promuove le banche italiane per il 2027: solide contro le incognite geopolitiche e l’effetto IA",
+     "source": "Quotidiano Nazionale",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWmJtVWdMTWFNWGlhd3IwRkpubWZNR3dfQ2xXT0NPMnF5RTJUQURpR01YQjRna0VrVUhPejFpSEc3Nl9DTGdnSHNremJXX2VsREpWS3F2c25OWlZwbXRQSi1ya2o3U05yc19Bbm5VeE54Z2M5UFRWWk83YVZIN2RfSlZib0o0cnB1N3RTQ05TdVpWWFJ4Snl0c0d0WEJZUVZDbHlNaC1HMHliTUMzQVdmaHB4NFg3N2RJcFctSndYZlVCTjJFaFhuN3BJcnJPcE15cl9reG5XaS1Ga0N5U2ZZ?oc=5",
+     "date": 1796831840000
+    },
+    {
      "title": "Educazione finanziaria e servizi bancari online: nuove iniziative delle Autorità europee",
      "source": "Banca d'Italia",
      "link": "https://www.bancaditalia.it/media/notizia/educazione-finanziaria-e-servizi-bancari-online-nuove-iniziative-delle-autorit-europee?com.dotmarketing.htmlpage.language=102",
@@ -705,6 +974,12 @@
      "date": 1796810400000
     },
     {
+     "title": "Crédit Agricole Italia lancia CA Welfare+: un nuovo modello di servizi per aziende e dipendenti",
+     "source": "Bluerating.com",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSGVMczNCcDRacVBJU01iSGdjbTN1MzZKVGtOa01qZlJuVllaQkFPekZCekxRdm1GMDZ4XzJkRzZlb1c0aWpOWW5YcEZ1Zy0tWFkxc2lmSmJfTU83dVVsNHA2MWQ2Y21tdWlTMVBYVzVFclF5ZE55VHBlMElaSTRVN3JCeHZsRC13YTR5bGlGNnNvN1FPMF8zLXBDNm9zWnBxT0ZNZUYzWFVhRTBFYUNFNFY5eDM5QnRUcjA0MVQxTHlfWVF2MDdXTjZDWXc5UVJsWVNpVE1PRzU?oc=5",
+     "date": 1796809260000
+    },
+    {
      "title": "Philip R. Lane: Interview with Le Monde",
      "source": "BCE",
      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
@@ -715,13 +990,12 @@
   "citta": {
    "name": "Parma & Industria",
    "ok": [
+    "Google News",
     "ParmaToday",
     "ParmaLive",
     "ANSA Emilia-Romagna"
    ],
-   "failed": [
-    "Google News"
-   ],
+   "failed": [],
    "items": [
     {
      "title": "Gli highlights di oggi",
@@ -844,6 +1118,12 @@
      "date": 1797183900000
     },
     {
+     "title": "Parma-Fiorentina, diretta e cronaca di Serie A",
+     "source": "ACF Fiorentina",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWWI2RlpOSmRBdFFfQkNVSU5XcklweU43RmItcC1mbXRqOFl0TGUzZVR5UE9vYXhfRFN0dk42N2ViX1ctaXBLYXR5c3pEMWNzbU5Ra3I5OVRUOE1wLU11R254by1LN3pMVUhrZW9ZTkY0RWx5UEpGZXVOcWpoNWRpVw?oc=5",
+     "date": 1797182460000
+    },
+    {
      "title": "Parma-Fiorentina 1-0 LE PAGELLE | Daffara si riscatta, Troilo doma Pellegrino",
      "source": "ParmaToday",
      "link": "https://www.parmatoday.it/sport/parma-fiorentina-1-0-pagelle-voti-serie-a.html",
@@ -958,6 +1238,12 @@
      "date": 1797106920000
     },
     {
+     "title": "Centinaia di utenze al freddo a Parma: guasto al sistema di teleriscaldamento",
+     "source": "Gazzetta di Parma",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa0xVRmVTbkppeWRMX3dyRHNtcUtOaGNfcHE0T0tod3RiaDl5VlhjLW5aM0hybllvR2NmdHNUa29aRXNDSUVUZkRxNlh3LUdqejg5ZEtqT3g1eXJoQmdBVFN4S3JvV0FDWmRvYXpYb2w2ZU8zMTJ6ZzcyaHNFR0tteFBWVlNLM3BXbHVnVVZXckhPQlU0eDRDUG9Na2xraFBIODNXQloxYzVNaVFGaVhNdUZnelRhNkhZbHNmbW9sTWZXZHNGS2pGWl9zdnNFYkJIb0hOenVTVQ?oc=5",
+     "date": 1797103140000
+    },
+    {
      "title": "Guasto al teleriscaldamento, migliaia di utenze al freddo a Parma",
      "source": "ANSA Emilia-Romagna",
      "link": "https://www.ansa.it/emiliaromagna/notizie/2026/12/12/guasto-al-teleriscaldamento-migliaia-di-utenze-al-freddo-a-parma_acb0725f-102c-4142-9e3d-3fba4401cbc1.html",
@@ -974,6 +1260,30 @@
      "source": "ParmaToday",
      "link": "https://www.parmatoday.it/sport/parma-tegola-per-gilardino-diego-carlos-si-ferma.html",
      "date": 1797095130000
+    },
+    {
+     "title": "I giocatori del Parma portano regali ai piccoli pazienti dell'Ospedale dei Bambini - Video Foto",
+     "source": "Gazzetta di Parma",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbVJiaEFDdURqOWVodE43cWMxWTQtUU1aa084bE9LbVRPekNnd01KTjdSVmpIYWVVcFN5UlNqMDBveVphZVNhblctS2RtdDY5VFRkaGlSVDY5REpONmkwbUtxRkJ4RmdzX1drampHRnVpRlV5ZUNUNFdwNHVJUTdfU3dLTVJ3bFU1NllyamxXRXM2dnVYWXRlN2NsWjNfT2kyNFJIZVd0R2pxcHRqSkNuREVTaVc2VnVFc1NfdGdaNENFcWpIVG0wNkVBc1NDekZSWktqTWkwVmNqeGdsMmlLdGNxZU5FaTd3ckc0V3ln?oc=5",
+     "date": 1796936359000
+    },
+    {
+     "title": "Top Imprese: l'economia di Parma raccontata dai protagonisti. Il nostro territorio cresce nonostante il periodo difficile",
+     "source": "Gazzetta di Parma",
+     "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOVk8xSS1VbWs4Y09CQ0hiSzEtUld4MHowRDNBZFpkdHV5WGR2SVA4YUZ0Ui0wT1h3YkQ3STdNdmRvVjd3S2xlZmpLUDdoc3ltU3N3RDgtaDFBcUw4cEJYRnNqRDg2OXF5OWxXRHR2Sk5RVDVKQlFJZDdYaXpoUXVNa1Z1ZXZTdS13NDlqaXN4MDllcVdFRGh0OFdrNUxNZ3RBUlhTWDB2cXMzc2swbFJ5eXRBRTZEeTRCUzh1cFV5VUt6RHF2WWxjdzN5MUVKWDFJNXg2TFJqUllXandJTGc3RWxBVGZya2N5cGdpMkJUTTltck9QbU9Cb2ZGVVhFMVp5eFBZX1Z0VlRwOHRrRDhQNDJB?oc=5",
+     "date": 1796825415000
+    },
+    {
+     "title": "A Parma contributi fino a 10.000 euro per le imprese di giovani e donne",
+     "source": "24Emilia",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNjJ3QzhWR3k0RUhWMEZ4eWFTYWRXeTZmYjNQV09sdVNNNzVCUk9CbHBzOTNaVUYtR2pZb25SNHNrVWVLMlgySFBGTVUzU2ZTdDNJU1lxZnlNeG5HT2NuczdoR3p6ek1RZ3U1dVdvVk5RemlISHE0ZkJrOHo0amJtWnVqbmFwY1k?oc=5",
+     "date": 1796802190000
+    },
+    {
+     "title": "Garlasco, bufera sul Ris di Parma: Alberto Marino trasferito a Bologna",
+     "source": "BolognaToday",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZS14NmF0RnNFWmpza0dvTjBoQ3lfa0ZhX19MaW1HalVMWnFYRE5TTGdXTXlvbWdRWHBVdXJnRjNKdHNCd2NiYjRtaWY5VF9DZncwdVlRZno5UjBYc20wWW9udWdEMFYzTWF6NDFZMHRwWmdrSGxoWWdDZWhaVTgwNWlISWNvZ25aS3FEdUJtOHlXaXBQSVJLTnM2c0o?oc=5",
+     "date": 1796742592000
     }
    ]
   },
@@ -1188,12 +1498,6 @@
      "date": 1797153060000
     },
     {
-     "title": "Scadenza del lock-up di Anthropic: 303 milioni di azioni si sbloccano martedì, un quarto del flottante di ANT",
-     "source": "FinanceFeeds",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QTTZkS1g4clZaUFIxbTBkQTdQVHdmckotVldIbF9ndTNGV0FvVS15cjhoTVcyU0lzTFNNOG1nQ1BLYzFULXBYLVJTNmdTRnVsRXk3ZVlkQjI1YUVldUR3cjI4WTcxaDJaZFA4ZENjY3pibnJKMHo3SER4bFB0TnM?oc=5",
-     "date": 1797152135000
-    },
-    {
      "title": "SCUOLA E INTELLIGENZA ARTIFICIALE: LE NUOVE REGOLE MINISTERIALI",
      "source": "Formazione Anicia",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWTBNbnpuZGZoYTJkNWRJUlBtcF85X2JlZkdwOFpiSURQV1M1SFBzcm5Ec0oxMENrTDhxMmVMUl9wckM1ZnE5NDZVVlExN3l1UkZ3LTgyNVA2VHFKV2Y4ZFNOV25rUFNDMTNRNi1nSF9MeHUxLVF6M0xRbDl3R2RNRkxQVjBCd2Z6OExQTmdWWHp4NjU5NGpaWFhGTQ?oc=5",
@@ -1242,6 +1546,12 @@
      "date": 1797129617000
     },
     {
+     "title": "Intelligenza artificiale in corsia, a Genova la sfida per le cure",
+     "source": "Il Domani d'Italia",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRGlCeG5LZU5JaDlXeWxvTUpEUlFEMHlZOURlLXRnY2RQUUlmcDFIdi1zb2hIei16b0w0d2tmV2RFVFc4d1R4MTVCNkdDN29FTUR4aGFWcl9td3VYS0xNLXVIdjRCMjVOT2hNdFd5NTlJZ0J1dnFKWERLaFN5UnVSbnVvOW1RRkduQnJaT2pBVzFaRUxpeUtv?oc=5",
+     "date": 1797107044000
+    },
+    {
      "title": "Intelligenza artificiale, acquisti tramite Consip e requisiti di sicurezza per i fornitori: emendamento dei relatori alla Legge di Bilancio 2027",
      "source": "Orizzonte Scuola Notizie",
      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNeEZWZDJUcEltc3Z1Y1E5Y1NyajRoUE9kc1Y4cXloT1EzTzJBZHc2U1FQTGpGV2duRXctb1ZtRmUwM3FHa182WVZLdDYwZDBILXRoSVd3RER1VU9XUEtaTjVKZ0xxdm8xbHFDNm4wTUpVRTJrb0VWR19vNGllMU9rLVVqazB6bzZlcUg3SDJpTFVBSko0TFMxbHlJYnlrcG9OekgwNHczUUNrNmpJeTBpLVJVaEZNOERTZ3RJOUhPeTE0b29qOXhoMVJBd1U2YlRvNnBTUkJRaHUtankzaVhfYVBndThaclI5X1JaR1E0TzhCUDFSMFdqa1YwcmtWaGVPaVJNTg?oc=5",
@@ -1254,10 +1564,10 @@
      "date": 1797096960000
     },
     {
-     "title": "Rick Dick, metamorfosi sartoriali nell’era dell’intelligenza artificiale",
-     "source": "d la Repubblica",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX0lHamtwSkRWa3BPVDVXS094VWV2czdvbVQzSU1PTV9hMGVMVFBnbWZOYm5QTExIZUlEMnR0YnFzUkt3VzVOZVVKRkVIeWF6ckpFbk9XQWNzOXFEY3FYSGxhcndxS1dFQ3R1a0dLU0tfWWdPLTFfTXFtTEFDVG04eDV5QkctSFBLNndGYw?oc=5",
-     "date": 1797094800000
+     "title": "L’intelligenza artificiale racconta se stessa in una mostra al MUSE di Trento",
+     "source": "Exibart",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNDNmcjhScE5DUTk5YWp2S19MdnpjQllTOFoxQ2hrSWJ0Q21DTVlDQlRicWZ3ZmtfSElGLVVEQXd1TUR0UHpRRUpKS0FHeXFJdDctTExtWlQwdV9DMUkxd0ZnQ2tsNFA2MDJmTzNfdnJMOGJIRWtNWTdQVHlrNXZidTN4MTlDY09nSzVQMGNxV0xhS2FVbkRndEJNb3ZjWGh2ZjlWU1gyQ1VfMXhKQ1pTNkJ2VUtnYzE4ZzB0djRHNVPSAcYBQVVfeXFMUFJ5LWJkODVFYUY5N0cxS1hkdmx3Q19ZaFo0NzVBOTBZaE1vT1hPYnpvbXZ1TzZrcHBBcWN0Yk5vR1pJSmtpSTV5bU0yT3lYSkctNmE0Zm1iTjA1eEFvSzRrSnJReGVaVHJfZVpDbU1HZnVpT3NsVHl1U2gxZXR3b0wyejRzZjBobThhc3FKcjFDYlI0bVc2UHphdmRzVml0S1JXN3JiXzNXSEJMZk9od09nRzZpOERjQlV5X2VtaXZ2aEhqcllB?oc=5",
+     "date": 1797078622000
     },
     {
      "title": "Il primo grande investitore di Anthropic chiede uno stop ai nuovi modelli AI - Investing.com",
@@ -1302,18 +1612,6 @@
      "date": 1797066042000
     },
     {
-     "title": "OpenAI ha rilasciato un nuovo modello di intelligenza artificiale per ChatGPT, GPT-6.3 Astra",
-     "source": "Il Post",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OQ25na0FlS3ZDeGxnZUhoZ0JveG9uX1RCOVc1aEM3azB4QjJCdUxXb0NUWkR4UDFhMjhwS1RxVEVhWnhEaVBNbzA1NUtpaGFQS2FpV3dXVF93bGJZVmtfYW1aV0hETm1FVkJTOGllMDdGdTRjcmc?oc=5",
-     "date": 1797065166000
-    },
-    {
-     "title": "Intelligenza artificiale, Anthropic lancia l'allarme: \"Entro il 2028 potrebbe superare l'uomo\"",
-     "source": "https://citynext.it/",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaTlzUWg5MHZmWmI0QWxNS1BjZS1pNEdLR3hsbzZFaGRZQTRSUnVnRzAwcXdsOTAtRjItdDdPU2lLSWE4MEdGUHFYWGJhMHA5bWM1UTFTWWpuSEV3M3RIWDFZUnUzeUF1Z1gyWWxGeGJhd2RsUXY0UHJGWHdweGUwOW5XUDNJel9WRU9ETi1B?oc=5",
-     "date": 1797060498000
-    },
-    {
      "title": "Intelligenza Artificiale: scienza, autonomia e relazioni umane",
      "source": "Il Sole 24 ORE",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNUtBcFJicjRoeXR3SEk5UFBpTmdmY3ZtOHhxZzdTeV9XVHViRTB4aFZkcnJOcVkwRW1SYTRmVU5KYVU1NGZTRmxOVUdaMzdBWmhzOHozTEMwd3ppalFtbjU4VkhzQmZ2UG80UVBLaGJ4S25QbGxHbjNWdHc4RmlmakNPUnlQR19jOXVaMDZzTGRBTUhlUy1OcXZwOTRlcFYzeGUw?oc=5",
@@ -1348,6 +1646,18 @@
      "source": "Ipsoa",
      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNFpiM2pBSm95UlQ5MmZzN0V3QkxrOG9FZkNuUlNrYzlxWGJYNExvdDhKUDZlcExxSGNRZ0RLNXpTa0o4QW5JeUtnalVTWXNZelZLa005cXplRVpkUF9XWUtBekRhNnRDdFdtQ2lMWGF0RFN3dmpTYjZuT1d6RlVSZG1XajBHRHFQNkN3dnluMW1rblZ6SjdXRTY3U2M1Q09lSHdTVXFvU1pPVHNaUG9VT050V09HaWNUUmp6c0NVcGtJZUJfQUNQNTNoa1ZUMUx0VUJDSw?oc=5",
      "date": 1797018793000
+    },
+    {
+     "title": "Introducing GPT‑6.3 Astra",
+     "source": "OpenAI",
+     "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+     "date": 1797015600000
+    },
+    {
+     "title": "Micron punta sull’intelligenza artificiale fisica: la prossima scommessa è oltre i data center",
+     "source": "Milano Finanza",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOY3N5bEVOb0dIOGVTbmlqdTBzQWVBSEp1TWQwV256RnJwTk9zNWdTVGtkRGEybTM4YVpsOVlUUnkwQk1NYnZmS29qMDdkYkhCMmNuN0Y4dWFoRVpVYWZNOEN3SmlMenE4c3EyYXpvOUluRktFZTFjYldHdjNWZnN2dTRvMjI1RVpsWjRWWEY1UUJlNUpXUjltQnBRWXNEa0RIWTNvd2NmbEwzMzZnTGpVb1Jpa3k3Q01xXzBfejRrYkVHQ19lbm83WFpzRlRYRnpFZTlXMTJnTXhoRjlOOXZZ?oc=5",
+     "date": 1797012840000
     }
    ]
   }
