@@ -1,39 +1,22 @@
 {
- "updated": "2026-12-14T02:30:53.483Z",
+ "updated": "2026-12-14T03:01:07.177Z",
  "categories": {
   "calcio": {
    "name": "Calcio generale",
    "ok": [
-    "Google News",
     "TuttoMercatoWeb",
     "ANSA Sport",
     "Gazzetta dello Sport"
    ],
-   "failed": [],
+   "failed": [
+    "Google News"
+   ],
    "items": [
-    {
-     "title": "Allegri: \"Abbiamo avuto chance, ma nulla da rimproverare\"",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaEgwaUdkNXlyUUdUcEZ1Q3V6d2d4Qnp4djdsX0VsT0FRWk1EUVNnRnMtYmlBZlJWVldqbkZwcXN2N0VlQVltdkE0Z0E3Mk9YRDRnZ3ZLRURXY0dLNnU2RDFNOUxPMGd2bG4zekYwUGc2SkdPc2ZRNnYxektaaXg5WWpUZUdrVG93ckwtZWJQWTI2QW02NTZHaFhFdTFuanM?oc=5",
-     "date": 1797207275000
-    },
-    {
-     "title": "Serie A, il derby è della Lazio: frenano Inter e Milan",
-     "source": "La Voce di New York",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRC1yTnA5bGw2aWRTcHFwaGdzR2V3TW8tMXNpSXZxMnFXZ0hGcmYzY2FkQ0ZWTWhEelNWWk5IQ2p5ck5relRNZEF1ZzlBRS12MHplRE5idHc5NGxydkM1Q3l6em9sQkxCQmNRcHI0dzhhbnJOS0hSNHZFczUyUTZWdEVlRV9kZTNQOWRNTGpZSktZV2YzVDVpTXBhLU0yU3NRZDVVWm1qdkhDUjZxSWc?oc=5",
-     "date": 1797207100000
-    },
     {
      "title": "Calciomercato no stop",
      "source": "Indiscrezioni, trattative e retroscena del 13 dicembre",
      "link": "https://www.tuttomercatoweb.com/serie-a/calciomercato-stop-indiscrezioni-trattative-retroscena-13-dicembre-2303579",
      "date": 1797206400000
-    },
-    {
-     "title": "calciomercato invernale 2027",
-     "source": "懂球帝",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE45ZTR0b3E1VkdxaXdNQmYyWU5zdm1nb3VUcGpFUkJKZ1lfaGItY0J2LVRaeWRpel9BbGItTUVRQUdBUXFGSmpndjdzZ3FHZnM?oc=5",
-     "date": 1797206357000
     },
     {
      "title": "Serie A, la Lazio sorride e le altre frenano. La Juve può accorciare sul 4° posto: la classifica e le ultime",
@@ -66,12 +49,6 @@
      "date": 1797205262000
     },
     {
-     "title": "Librizzi nello show di Varese, maratona Treviso e Scafati sorpresa: il meglio dell'11ª di Serie A",
-     "source": "La Gazzetta dello Sport",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMGVRN2ljRklMdUdrZkJOSmh6amROd3dFY3MxRTZNTlhFZXlkUGFScTE2T21fV0lkazJaVElZanZCRlY4ZEExaTFEVWY3TFg0WXd2bWJScmxFeENtSldpRzNsTktUMmN6RnVBZ3FoYm5sMk5Ldlp2NEcxWndqVVFmbnI1UlA3d3J6S1N0Nks0ZUpQRmsxVmFfUFIydVlyODdtT2ZldmpBSmhFcVZpbFZPbVNQUzRIeFFNTEdHWldWdzkzcnBOVnRUNUNTRC02ZkhHZFV4RHdaODFvZzlhSkZiRzFSbzhpR2xyX1JqY9IB4AFBVV95cUxQajFUbHA5Y015Z01Hd3VqbTZpN2h2QzFucEJrNnlyRjRqdjUxbHZWXzQtbVFwSmtxVkw5dDc0djU0SEJyZTdtczRpck9NX25yZ3JCQU8xTDFveDZGWndYOVZyN2gwdVR5MGROdE9KaGdRUVA1NHowU2E0ZnprRGRobjdHY005T2NpbUJrVl9JNzNDMW4zR2QwSUZVUDhtWEtXZEdTVXVwR2h2bFRieHdLV3E4YjhzeUZZODUxR1BmQjczT3NKOTB5TzdhUEFqNi03Y0IzQWhsSUJwdVI4Z3lTMA?oc=5",
-     "date": 1797205259000
-    },
-    {
      "title": "Italia campione del mondo Under 17, fatta la storia a Doha. Spagna sconfitta 3-1 in finale",
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/italia-campione-under-17-fatta-storia-doha-spagna-sconfitta-3-1-finale-2303505",
@@ -102,28 +79,10 @@
      "date": 1797204181000
     },
     {
-     "title": "Amorim: \"Quando il Milan pareggia non è mai positivo\"",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObGNZQU00VHlMRTNUcC1ieGMyUnpHeUh0UGtOdE5PZ19KQTdBaFAyM212SERQOWpJdTZDR0RCdFVHdzJGZVNDemlDejJVRzhUWGZicmFEQlhmbVpZS3R3ZjVBZ0Q4aVcxc09MQzBlaTc2NHRmS0wwTmZSZlZCM1dRZEhNaVEwc0RIRW5ydGFad3RFdnJ3M0dESW1XQk8tUQ?oc=5",
-     "date": 1797203965000
-    },
-    {
      "title": "Grosseto battuto 5-0, Indiani: \"Oggi non c'è mai stata partita, complimenti al Ravenna\"",
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/serie-c/grosseto-battuto-5-0-indiani-oggi-partita-complimenti-ravenna-2303534",
      "date": 1797203963000
-    },
-    {
-     "title": "Amorim: \"Voglio che Ramos trovi più fiducia, serve tempo\"",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZnRZenF4ZkkydWw1R3JaYXRncUdoNWZOTzNrZkk0TmRMRm1HdE5oUFJmd3VwTVFMMXRCRFh6YmRQaXlQbVNnVW1fYWp1VGZHeDdHT29waUxXNkNwc2ZGSnlvZzRDSmFkYVcxbnhESUlwNmVrU19rZ21xNUEzR1hfRWJRNko3MGd6YXd5VGpFcTY2dUhDNDFfU0R1YUZFdkFHTTlhaElR?oc=5",
-     "date": 1797203938000
-    },
-    {
-     "title": "Pulisic: \"Buona prova col Napoli, la strada è giusta\"",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbmtHWXVEN0hqSlpESEhZR1B4ZzdOdGlpbmp1VHp5eFN3YWE1Qm1hYkZwWGd2bEd2aTdVbS1rTFVoZFRtbkt3MFV3TGxqNF9PX2NLR0ZyRUpQSGdwR01yb3pjbm1icHZsal9xRmwtTkZ0MVZGZEFuY2ZyQmdJQ09kTVVNUWo1VHZURWt3LVpVdnVYSV9RQTdkMjNTT0JjVnM?oc=5",
-     "date": 1797203927000
     },
     {
      "title": "L'ira funesta di Gasperini: il rosso nel derby riapre il libro delle sfuriate. Tutti i precedenti",
@@ -144,40 +103,16 @@
      "date": 1797203514000
     },
     {
-     "title": "Highlights Serie A: Parma-Fiorentina 1-0: gli highlights Video",
-     "source": "Mediaset Infinity",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWlo2R1M4cXZlczd3bk54UGhsVWFPenlPZnZMSzJrU1lWZkdTYnh5OHZzekU1ZjFYUlZBZkpDU0NmeWtrSXRKMTlUUG5PUTVyeUgxeWVhSVdjUzl0QlhqM1lScUVRWVEzQmNjclZtN0ZGQ3FvaEh5ZXdtMzFELUhRT2dDUTF5TnQ0U1ZNcTcxR1hBdXJqRW9NdTRvbWxZb2IwRW1Dc0NNaGlkYmhzX3d5b0dB?oc=5",
-     "date": 1797203361000
-    },
-    {
      "title": "Due 10, zero insufficienze. Diallo e Galliera, che rivelazioni: il pagellone dei campioni del mondo U17",
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/serie-a/10-zero-insufficienze-diallo-galliera-rivelazioni-pagellone-campioni-u17-2303491",
      "date": 1797203280000
     },
     {
-     "title": "Atalanta-Genoa: a Bergamo per fare il salto definitivo. Le scelte di De Rossi",
-     "source": "GenovaToday",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTEx4SzF2REIyQ1dwXzdvdDJ5N0U1Zi1INDc0LWoydzJ3SkNDSm9pXzV0OHRzRDJFNHJTdjNCczh2ZmF4RHVRUl9kRDN4MTFwckZELThFb3JSVHo3UkZEMTRzbDZzd0RxWjZELWwwSEpYdEx4dGZqQUQycW05NzFxNXlFV0ZmNEE?oc=5",
-     "date": 1797203182000
-    },
-    {
      "title": "Modena, Chichizola: \"Fa bene soffrire e vincere, penso che dia alla squadra un plus\"",
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/serie-b/modena-chichizola-fa-soffrire-vincere-penso-dia-squadra-plus-2303538",
      "date": 1797203098000
-    },
-    {
-     "title": "Highlights Serie A: Inter-Torino 3-3: gli highlights Video",
-     "source": "Mediaset Infinity",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQ0NtVGhzMVRhMC0yeXBtUlYzVVZubzJkUG51bzFBLVJuVDFQcGhlbEg5ME8wZGZxVU1kNHpfbC1iYzZGaVp2Y2FVWFg4UWpybFNtMDgyT3Bsb2ZCQkNmb1B2Mm9RZHd2N1M0NHB5TjhsZkNZOFU0TDBHRHI3djJLMGxBNVBNWThobTc0dFNOLUo5NTJQaFU1R0pOWGpNZDJ3UVpQYkV1OHRCWk43?oc=5",
-     "date": 1797203061000
-    },
-    {
-     "title": "Highlights Serie A: Lazio-Roma 2-1: gli highlights Video",
-     "source": "Mediaset Infinity",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX1JTOTBNN2VyRC1QR2JfQzJkUlhEZUh4em81NFdqX29pTjlhVndSTVJMN21IMXl4Ujh2UG1CakVhSDgzUlY4TXdJdnJPN3J6YVNtaGpwVGVLOUhITUxIc1pIYUE1c09lRzhsVEdPUGxfcmVFQm5TSTJmc3JVLVc4NzNuQmdlcFNRMWlyQUc0N3dpN0hzc2JKNjBhQ0lMZnJPMFQ0RVJScHhDdw?oc=5",
-     "date": 1797203061000
     },
     {
      "title": "Calcagno: \"Il cambio di rotta su Malagò non dipende da Viglione, si era impegnato...\"",
@@ -198,52 +133,10 @@
      "date": 1797202755000
     },
     {
-     "title": "Serie A: Lazio-Roma 2-1, la sintesi della partita",
-     "source": "RaiNews",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdWVTVjlfbk1Qa25mbWpCWUVrTDR0OHVaT3R6M0NxWEJodXVITjBaX1FNdXdHa21XRUFHWVpMRWE4SXVZYjRIdEhmMU54c0dFYTRxb1BoejRCdWZ3X2hmYUdTTW5oeDlTWm9XSEh3OEZLSXMyMjRFT09sdkdwbHJvbi10TE5pNDBSQVY2ZEoyeXVXT3VIeVZPWXhXR21ZWjFlal95MDYzVlR4T1R1MnJ6TE9GcG9WeVVTRGcxLUpoT0o5aUR3aTNCOFhWeFAxQTMzWUp5TGNVWXTSAd4BQVVfeXFMUGU0WUR1Q21pUFdMcVI3bVdiMXBXWk83TEhQMlFsaGlCNXM2N3lGdlNHZUlkRmpEaDY0WHlwWFprNnlTN3lFNU16MXRxNFNILTRUZHQ5bGJ0cmkzMUdEYXc0YURYZUY3UUg3eUdQLWd5dUxjTjlzMklfRE1qV0Y5aEltTmRHOTlKQkFPWm1OWnZZT242WktSOXYxeDRRMzZrcDNuZ0d0WlBMUmFUQ2VlMElCX1VPNGJ2dVRqSldPajZGb3dTbVFzYkw2RFNOdFV5SXNZR3Fmb0RxZl95aFVR?oc=5",
-     "date": 1797202500000
-    },
-    {
-     "title": "Serie A, Napoli-Milan Napoli-Milan 1-1: un pari che favorisce la capolista Lazio",
-     "source": "RaiNews",
-     "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOcEdGbERJOEthZkplTzRNc1JTMUpHSmx5d2dCZlNxUVREY0xFWjJ2ZkRST2lBS2xkdUhKcTN0MnpuRkJXbE11MmROa2JoWVlaSGszbzNVa29yZWRvcF9nUDdaWEVtV0pKUVotMWp2aFFCbmItWlVUa3Jxd001eHo2MS03TXRaaHFFdzMyREhaaU03eVJlUGtJcVhfZmtGbnpEMlU4WEl1SGZPcGJKczBDc3lST0V1NG9mM3lTck9QSXJEQmFYamR2Z2E3a1M3bnZia2Jsam1VcU96Yk1Xcy1XcjZlLWdvOU81SU9sdjljeVRWaS1FR0JzMDE0YW5uTUFTNDhsbkF2QXQtNTFPbXBBdklxRnp5Vm51M0FUS2ZQTzlQMnlIUzNtd1VHU0Z6U0FpNHhZZ2lTOVA2NWVBemFGcXo3LVV4X3pMeGhkbVlsVWxrenpWMzg40gHcAkFVX3lxTE1KMVk1V0YxX1hNUmY0TC1wektXenlaQWtTeC1JQVhNV0RpTlJjX1hIZWwxc2lIQkxTVmhSLXZRRmVVWk1rS0k3VWt0cmh4NW5TcUJLMjhfLXQ4UEJvQm53cW5heW84MHNLblY2UUs1dWE5YWpJM29GdWRLWjk5UmlDRWZwZ0VFekhmclJnZkVReGZ4Qm9ZUzJWMktXSm5Vcnp5OWZ3MGktc241cGQyWVVTNnphV3phNnZHTVFQcElXQjB1Nlo3Y0ZKS0JzdEdfR0hyYXJzLWxUX0dCUzM0TVJ6bWhQMjFvZkdNaU01WXNRclZVbnA1anlEbXg1V2RhcnFWVlRneVpYRlpwZ2ZkY2owQzVYZEM0ZFB1bUg1cHJCQ3BpU1daTE1YQ3Z4S0dSM3dHUHRpcExRbHU3ckFqTVlwSmh1R2xkaWJ2VEdFZ3RybTJwSjJISHNQb3JrRw?oc=5",
-     "date": 1797201600000
-    },
-    {
      "title": "Amorim: \"Buon punto in gara equilibrata, non siamo da scudetto\"",
      "source": "ANSA Sport",
      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/amorim-buon-punto-in-gara-equilibrata-non-siamo-da-scudetto_06f2a822-b94b-4486-bd6b-d57b2d3a55cc.html",
      "date": 1797200994000
-    },
-    {
-     "title": "Serie A, Napoli-Milan 1-1: la sintesi della partita",
-     "source": "RaiNews",
-     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPdTM2QmRMaG4xZS1HQl8yQmdwdXVxNTFfQXVtMWtSOWlNdzMtc2Zhc0pRTS1UU2szQlM3cFY2ak5HdEhfQ2xacWlxTjVYVmZ0d1lYbE52QjdHdlF6N0YzUmpHMHExbDhhQVZCd1VkMWJrSUh2eUphWlZCbUZjc3dTSF9YX0dDc212d0EzZnFhWHRvVmZvWUZMWEJmNl9NU0V3cGNmWW83OUl3enVKQVAxUi1KTnZXaVFxdGtuZHE5QUNHb0lBV0J3Vy1WYV9tRjg2MWNtWlN4WEl1SFkzUW85eHc3Z25qSXlpM3Q2ZHpCVWlybkg2RGxqbjh3VGs1V01sdktmc9IBigJBVV95cUxOR2VFRjNNRUlvMDdYZWVaQ01TOHFxa0h1UEVJRlJnSHIxUTcxbnNpSHhCMkQ3a05KdHA2RW5KMFlGeVRkTWZJeU9IWFF5aENOU3hTV0VZcE1sTGpVZ0d1N3Nxcll4MFhqREstOWlwczNnUWthSjJ4ZzhWODl5WnFJSDJnM042RTFSejlkYlFBX1JiUGZZc2ZMaFotaWs2NXBuRUJ0Rjl3Nktvd05FY2JKOWQ1blhoVElaYWV6aV9HdFdZSDBJM0hJSVdEbHhlYXRmNTR1clBHOG1BcEg4RUxCek5oZGJKZ0pOLUZNcmV6LV9FWXFhVEFDQUZPS3g2TU9xbFhPZnVLN3dOUQ?oc=5",
-     "date": 1797200880000
-    },
-    {
-     "title": "Calcio, in serie A la capolista Lazio vince il derby e aumenta il vantaggio sulle inseguitrici",
-     "source": "Abruzzo Popolare",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRlRLQkN4T19ycG1iWEJXMHk2cVhrbGFWM0lkOHpORmdLUnRnYmpfYlRDLUlfWllKZ0tQRXJQVG52WEFNaEtXVlJYX1FuTFdXWFNZQU5IeVpaVVhEYmZyUmluRjVUU0pLY0tURzVmSEs2ZUg2UXFzLUdreWJSMk0tZkRVRUlRYXlhWloya3dhUG1zcHFtUE1scXY1bw?oc=5",
-     "date": 1797200584000
-    },
-    {
-     "title": "La Lazio vince il derby e va in fuga in Serie A! Passi falsi di Milan e Inter",
-     "source": "OA Sport",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDhJWUdFY08zXzNSTTZCRXF0YlEtVjFUdGlCdEg0X2NGRzRUMVIyeGl5QjNzS2wzdXN0YXI0d1JZRkU0cFd6R3VxMU8wMW1xV0NNdXY4WUtGNEVDcUFpd0o3ZzViWS11SWRiUFhjU3A0d2RtQmtjWGh6bFlEWWI4UVhfcF8yb09SY25uaWFyZjNSTkI3NTA5SHF5UTBkR1BtY3dOSVhaZk9Eb0Jo0gGyAUFVX3lxTE5iTE1uVmgwOGZ4OHRaSy1hdVJGcHdWTVNXbmtLN2I1X19FVGVjQ2pMSF9EZDVqdFlHendreTB3eUNQSFV0eGM0am9uaG5jV2J6ODRjUmh4ZVIyWGNyaDJkekxsVXBmTFh0Mlh4TUFHcjBrOW4wTTlkeGJjbllYS19MQWxUcEhtMUxjczdubjc5dFdQZFdYbmVSMFl2X1U5YmljNkVZUGExTWwzNmdBWDVKSmc?oc=5",
-     "date": 1797200567000
-    },
-    {
-     "title": "Serie A, la Lazio vince il derby, frenano Inter e Milan",
-     "source": "Radio Bruno",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWERaaUdpUFZJY0tQWXpzd1hPNTFOM3VUanp2eVhNeUMyV2pDdVdwV3VZaDU5ZWJmMnFVd2xCTm1Wb3d2V3JxRjRnWHVmV3pjZ2ZqTktTNG9TU2VQMUJOZmc2eEJOUDc4bnZzdlh2TU5wUVV5LU5nZFk1SEVJV0R0eFlIeTNWSU0?oc=5",
-     "date": 1797200548000
-    },
-    {
-     "title": "Amorim: \"Dobbiamo vincere queste partite se vogliamo salire di livello\"",
-     "source": "Eurosport.it",
-     "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPQkFHdWR1TC1zZlZuRENURkduMWdOSlVwcno3X0pyQTQtTjlKRGdhZm8yNDM4eFotVm54b3V6MEFnT2dSTllvRTBLS2R3VlNJWHk4RWd5TXFNTWI2Q0pPcHl6WVZ2eDliXzlZT1VHVUNSb0FYNWEyN1NFSVpJbkpLNGRzRFRscmhndTZzN3Y4WWpnMUVPTFZWQlhyVEFqMC1RSkoyNW1xYW43c0VVQXZpdHZTUlFicHNrenNocGs1cGFndk12ZWZYZzdiNGd2YmVSMDJ0WFVDRzBWZlFqMWh6UkotNVhzZ1JRMDlXbm1ndmpXeGFyUDJBWGZkdkZ2YUV2Y1R5V3pWSC1VT0M5Nzk5ZmVYUm5lckliUm9YdHpGeDgtRjBXSkpvaEE0M0t2N3M?oc=5",
-     "date": 1797200490000
     },
     {
      "title": "Lazio sempre più in fuga scudetto, il Milan fa 1-1 a Napoli e scavalca la Roma",
@@ -252,82 +145,10 @@
      "date": 1797200079000
     },
     {
-     "title": "Serie A: Parma-Fiorentina 1-0, la sintesi della partita",
-     "source": "RaiNews",
-     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQaUo4aTR0MXRyMlFXZ3VNendmX3N1RDE2UEJBaDRpZUVobnh5SWtINDIwSlY3YmFYMWJQbVlkb3FVS3B4UFF4Z0JDSXBTd0wxQS13WTZDRGkyR3loaHNsMzZ6RUFwQXE4UkoybXVXbmNoZ3FSOERwcnZHeFNVVXFnS1Q2TFE4WlNKZS1sY3c0OGQzRXl5M0ZkeFhwblNZcW5NZC1aRzZRWDZFT3VPd085R0FBeVBXMjdwRFkzUlZuUG1IdWRIUUpDalR5RWR4RmtIRGRpQXB2M01iVGV2ZzlmS2ZSM3RGNUh6c2w3WVVvQlQzRmVv0gH6AUFVX3lxTE5DNnRrXzZQRmdEOVg0c0JiVTZuMXV4T2g4bnNVSGJvcTJYcklKa0VMVW1ka29QMTlaQ1VtaldISXN3U0dsTTNiMWNfa3lWUHZiaEZhZ090cVdiQUhvYjRKU0hrMkZ6Z3RhQXRwWU9uUHZZbzJPV2hsWTBvTkljRWRZT1Y1cE9GLV96UlBTRThqUUJmLXByUm1rb2Y5ZkphTzNFeWdBRTluSmw2eWFWRHltb0RGMFJRTHg4SUp3YXV6Q2JJMVA3OVItQWNpVElDS0xlcjZma21hV2loODNPSmtFcFhJNWV3bWNZM1k4MnV4ZldLMklWSmRvbEE?oc=5",
-     "date": 1797199920000
-    },
-    {
-     "title": "Serie A, Napoli-Milan 1-1: gol e highlights",
-     "source": "Sky TG24",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ1M3a3NQLVJjMS1VWjc2RkI2bWNFeUVTV2o4VnN3NHBhcnZBTlk2NE5YVGZ0X2JIdmxYME5OdnMxUFhTekJMSGhhVWlQd2dVQVVtTmk0MVpISXhZTTFkRkNaRGNyRm1oN0FtOXc0ZHpManVVVmRqMFdFejhkbUxQOXRvdnBNaWJqQzlRQlR0MnAxd1QtMmUw?oc=5",
-     "date": 1797199514000
-    },
-    {
-     "title": "Serie A, Napoli-Milan 1-1: McTominay risponde a Pulisic",
-     "source": "Sportmediaset",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbVBmYjJPWmx5aGs2TjllM1JJWklOb3lkWUljU3ExWnpjaE5Fajg1OERKcEMzYUpYOUNodVhYb2RSa0FWb3RobGJDTUViYmZOY3BieTFXQzRFNU10SFdpd1c3b21NSC1pTFk1XzQxN09xak1WQzFKZ1BIc3A0Vm9mMG9qaXZ3dWUwLU05SGljbnE3SVkwaUhOdl9fRDFNWGxLc3RIUmFSajBkX0pTUU9kRnVTdllYNHZYVC1INGdtV1g2OGxGT3B0ZdIBeEFVX3lxTFA2WXFxVVNHZmloLUN5VkpsakRoYVR5LUtYc0NPbTVENEhvWFc0ckIwbjNucGFKcm1uNDgxZnc2NmxIV1FKTlRoblpCREQwNlk2S3pQN0RsYjYtNlgzcVpiYjVPZ2dNWjFfalFLeXEzUVhsU1J5S0NxeQ?oc=5",
-     "date": 1797199320000
-    },
-    {
-     "title": "Highlights Napoli-Milan 1-1: McTominay risponde a Pulisic, rivedila su DAZN",
-     "source": "DAZN",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOUhFUGwzOVAzd09JSGdyVVFoTEwxQWIyTGFhLVZyaXJtUmtuckU1YXA5T2dGR2hFdzlZMTJjOVNmUWUtOGhzMk8yVTAxb2JPb0dxQVhKakFRTTBZejZQMmpWRm83d3ZzX3hQTHJoc1JUUFdnQUVJdk1nUzVmTmV1WlE3Rm9LbUNaQkM2MXRaSWJlQkgyUkM2cm9aelR1aVM0ci1nNGttMGdiY1g3YkswZ3FoQjB1WXpWTFhRdWpRSHFCWnczUXBPazhPLUhjT3d2Znk1Sw?oc=5",
-     "date": 1797199131000
-    },
-    {
-     "title": "Napoli, McTominay ancora \"imbattuto\": l'impressionante statistica dello scozzese in Serie A",
-     "source": "DAZN",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVzJCR242Rm5SeFFkWE5GVGVDTGFoOE51T1E0Zktka1ZzUHNZN0JXOHpqb1M2SkxuNm9vaFN4dFBFcmh0MEJYU0Vudko2N0lmQjEtOVBFWTdYMG9fNHJLQkFORTNjcmtsdlZrcGdYcFhYeHZiMnk3a3NlSERUSmo2RU42aURNUFAxR2U5V3RLd2ZXRkQtUEZOR2lZMThwQ3UweXE2dVZ4ajJLR0ZrYUx3OF9NRTBZZzdvN2ZmRm1xOFNBUTlsVVk1QVFJNFNXS2NrZ1lnZHFMY1VsbzB0NTgxTnlIeHFFbkE?oc=5",
-     "date": 1797198721000
-    },
-    {
-     "title": "Napoli-⁠Milan, Serie A 2026/27: gli highlights",
-     "source": "AC Milan",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeHVPVzRJTlM1dWpZMnYzZXJRSGZMWnF0am55dm5KaGVVUllWZEdsaExhR3AxX3R1Q2x6NlhZSW5EUmVTWmEybl95V2dpQl9yZFVpNDYwTlRkeUE4OG5lOVJmRmgyRW05Skhwd3pvVW9yM0YzaUpXaVRYZjc1UHJacExWQkR5cEltdTVfdjR0ZTdpRE96dWZhS1BQbFk0RkxfcS1wbHk4Yw?oc=5",
-     "date": 1797197400000
-    },
-    {
-     "title": "Trieste-Treviso 104-113-d1ts: highlights Serie A",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaUttWVotMGNFa1IzSlp6WlRHT05RcHJpUWlvSTRRTm0yMkhGcFlfQlJSSkdYMk11UzVJbXlVVHUyd0VSenZZcHhKUi1Udmh0M0gwOV9ucE5kaklUaWFiWXowdWlNdDRqTmMxMmJZczV5R2dXX2dSd3F1LUlIMmJQLUY2RHdMOFd5TFVPQVJNVzlLalhySkE?oc=5",
-     "date": 1797197364000
-    },
-    {
-     "title": "Serie A: gli scatti di Napoli-Milan",
-     "source": "Sportmediaset",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQzBIdi1CN1d0UEdNckd1eFhTM0NsZTM1a0UwenItZUVSN1JKMXlCTWt4M0ZjVV9ReVpEeHhTREdDNUc3WFZZNk93QjctaXlFUGYxSzhuQ0cwTzRoZjl5aG5Ec2JUbzZzbHdMN2JKb2YyZk1nSjB0djkzVXo0a2wzV3VCQld6LU1oMlMxOTRYN1cyNFo3X3hLamtoWUpSb2xfRW5Ta0xuZjIzUVZKV25rVC1QZFlQZ9IBf0FVX3lxTE5qMFBqV1A3a2I2YlFDbWZmTVV2d2lEV0l0R21BX2tjWmdYVFpoQ0ZQclgySTluLXQyb2RySDgtZnRvRVV0dHg1Qk9BZ0lHRWk4eHhOVkItV3dGZHd3NjUtZFByUDAyNWRDbnp3dm1YN0VFLU4yMjczSlBsb2lhWHc?oc=5",
-     "date": 1797197014000
-    },
-    {
-     "title": "Gattuso porta la Lazio a cena dopo il derby vinto",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSjVUQ1dnY2NRRktlbTNLdVUyc21YREYyS3Q1dllMRDI0TG9tXzRmOHFrU21TcjU4Z2pDWUVhZmt4eGV0TUlLQWVhYjc3SDcwQUpOSENMR2R2Y1FpOHRKazFCejZUVGJBLTlCYXVZTUVMMzBqV0dQbEo5WG9XWE4yOFpENW5QRGxBcHNqYVdpOVl4YWh6ZUE?oc=5",
-     "date": 1797196538000
-    },
-    {
-     "title": "Parma vs Fiorentina | Serie A Enilive",
-     "source": "Lega Serie A",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZVJWVWdFVVljZ2t1STdSN0plS3ZRbEFiQmFBdDNwQWZCXzJGRHRFa2NtM2ZaSzBnWTc3cDhJMmFIR1dObDY5cDZlbklUcnlVSVVDWTVIeTAwTVJ6MFk0V2tiMTMxazhrSUZJUWFwbFRGTFA2U2hEdGthTVNSaFBRbUQ1dFM2VkI2RUY1dW9DYUdlOEd3NWxlY2xvX2d5Z2tFa0E?oc=5",
-     "date": 1797196417000
-    },
-    {
      "title": "Mondiali U17: Ranieri, 'Troppi stranieri nei club di Serie A, il governo ci aiuti'",
      "source": "ANSA Sport",
      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/mondiali-u17-ranieri-troppi-stranieri-nei-club-di-serie-a-il-governo-ci-aiuti_739b2c6b-2884-412a-878d-7777c9141ec6.html",
      "date": 1797194670000
-    },
-    {
-     "title": "Mondiali U17: Ranieri, 'Troppi stranieri nei club di Serie A, il governo ci aiuti'",
-     "source": "ANSA",
-     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNSl9FODNjejU0YXJ4djMyeG02Y1liRTBpUFFna1BCNTJNakppV2JlRjViYkV5eTVYVWJ3cE9obV9HdHRhRjFBTE5sVjdJdExLWUN6SFhXby1ILVBlU1JnNmN4ZlNpU19fUVZnN0x3eUZmV2NJNTZLVWtKZHVRWmpnSW5hYWQyeFRoZVh2c0JnWk9zNS15M213bWxxTTFHUHR6aGdRQzVRUW81TzVWUkJpdnZ0YWNnS0loM1dSN0Z5MG5oY3lxTzNuR1pTUzNuYW9pYWY5aWR2Qm9GTGhQTlV1VGNfaVNuVDhPZEN0UU82ZW1oRG1wM2g4b0FuSnNMQlYzYXNmbDVGUdIBjAJBVV95cUxOM1JIX2R0aENxWmtfOXFSVS13NmpiblNWTnZra0hxT2RkMzQ4NXVRRzd0cnl2a3Q0aThqNVFTdXo1S0pXd2RVVVEyVFRiMnBFSjBvbmJjSWE2cUEwMFRZLWxielJtRGtBYzFocHZldWJkSWQwa1lNb0tVUjFwVW00M3NZZllHMUR0VlVQWlZJNkFVdHlEdkNHbkFreHV2SFAtcF8wOXd5eFQ2em5OMTFRRVl4M2t4M2FFbXV5RzZQS05XQ2wwUTFrMzZJYVpkM2Rwa00zYVZTM2N4S1JrWTduY1h1cDZDTlZsTTVUajRvYWZMQUR2azhjNVJNdDJ3SklIREFRNUFzTTJsbmxS?oc=5",
-     "date": 1797194580000
-    },
-    {
-     "title": "Mastantuono sbaglia il rigore, sulla ribattura fa peggio...",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRUQzbTczQ0JpNm1CRk9ZSkZJNzREM2NGVHdBWHpvazVOYzM0SDFGNEVucnlFUmIzWF91cm5SdjVWcmVYT1pzUjlWTHJSR3UwbXRvWG9NZFBvS3dNTHlzZzdHNDhwQVJ3SjJUeGJKWTQwTFExRVBqWXM3NGlUTThPa2dESGpySjlfM0JMR05IZGF4bUZhMVNoeEdqenplVzgzcF9TMHBDRUx3amNDeUE?oc=5",
-     "date": 1797193655000
     },
     {
      "title": "Calcio: il futuro azzurro è già qui, l'Under 17 campione del mondo per la prima volta",
@@ -336,40 +157,70 @@
      "date": 1797193512000
     },
     {
-     "title": "SERIE A ENILIVE | PARMA-FIORENTINA 1-0",
-     "source": "Parma Calcio 1913",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYWNwTFFqOUFZMFlRMG41OTJQZW9Pa0Z3SDJlVjlUOEVWMXFBSjdoR1pkdEMtNEtBbVVPNUs1dFFRdy1CRlN3VHc3dEhjOEJaXzNsUmtLVzVvRldrV200X1hBVFJJaEVBZTNqWUgwVm8wcmZYWGVtSnA3a0szWmtvUA?oc=5",
-     "date": 1797193312000
+     "title": "Abodi 'giovane Italia conquista il mondo, facciamola crescere bene anche in Serie A'",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/abodi-giovane-italia-conquista-il-mondo-facciamola-crescere-bene-anche-in-serie_bcbc6f48-7269-4f45-a266-40b655af433b.html",
+     "date": 1797191199000
     },
     {
-     "title": "Serie A, Trieste-Treviso 104-113: la Nutribullet espugna la Generali Arena, vittoria all'overtime",
-     "source": "Corriere del Veneto",
-     "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPUld5REFrRTJFYzBUb2tMX0RJdmZSdktta0Nqd3I4ckRGc0dSZ1Vma2lQampVWTBRSVNrNzBCYzE1Qk5iZFZZUExxMnY0LVVBU2xHU2d1SXFuT0RsQ0N3aHJpMldIenBZMjRzSUpaeHpMVkFPLUJ2Q19TdFpsenBLdVRRbTFhYmpEWUFfRVZ4ZDJ5MlRYTm92Ml9iaVFVMElXck1nVVpaRk5yZzJlenFyVHNLS0l5UVNOT1djVlRLbnVvY256NENNNXV6RHZkQ3FOdVBCd1ZQenRXbHl2eDdIMVEteTdaa3dWZFYxYVBrbDFjVVp4cGJOSzdKZ0NfR0RfV0hrLWEyWDlUck15ZVhiUFcyaHNnRTRXai1DS3k2NlRMOVZWTW9PVzZvYlBsZXJXdXR6SktJMNIBvAJBVV95cUxPWGZJU2E0OVdvYWVoaVRrTVoweXRLUWpKV2JRYVNKaXdaalg3bGpVTTVoalU4bTdhUjZVRExXZEVSRzBtMmNUNjR6aTktX1JYQ0I3OVFjRHYzNGFrWUNyRVh4R1EwRUlnbVFuVkgwUFpFaENZQTlBNWdOalBlb0hyenk3RXlyU0ROdEV2aUJWaVR3SFd2bXZmai1NRGZwUFctTkExXzFqaEsySWN2YlFCQU1taS1fSjRjejRKblNucEx0QUlDWlJHQXVMWW5KVUtnNHl0S09iVjlPMmhaUWdVQUhFbFdhYjc2ZHVrTXNpdUttY19BM2Q1MlR5dXM2ZHVrVkpRV09VS1RsMU41U1FMSFpPVTYxdjg1VEw0QUpsdkVTcGZYNVQxanFSQlFYVlpDVDhBc0JLWGk4OU9V?oc=5",
-     "date": 1797193086000
+     "title": "Galliani o Malagò, il calcio sceglie nuovo presidente tra i veleni",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/13/galliani-o-malago-il-calcio-sceglie-nuovo-presidente-tra-i-veleni_51dfb9dd-e55e-4627-ba4e-097eea857297.html",
+     "date": 1797190294000
     },
     {
-     "title": "Virtus Bologna-Udine 90-78: highlights Serie A. VIDEO",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV0loWVF0LVVNVXNHMlRWWnh0djNlLWJ1TFFTd29OUEozbEw0RWlVVXFrdnZwaExCckc3c3RLUzhsT21EektJeXVPUEJQTnRZNEdua2xHZURsZ2JncHNWS1dBeU4tUlNHcnBHT2tMVlItc09qN3Y4bjI3eThFRFN0MnEySWMzNjhOS193?oc=5",
-     "date": 1797193057000
+     "title": "Serie A: Per la Lazio ora è fuga scudetto, vince il derby e l'Inter frena ancora",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/13/serie-a-per-la-lazio-ora-e-fuga-scudetto-vince-il-derby-e-linter-frena_2ae343aa-fc50-4761-85a5-0839ab6983e2.html",
+     "date": 1797190043000
     },
     {
-     "title": "Serie A, Bologna sempre in testa ma Napoli non molla. Varese schianta la Maxima Roma: +32",
-     "source": "La Gazzetta dello Sport",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORHlEWXhMVlFsb1J2cF9mU0lVbXlUbmVnS29BbFM1TUdSZlBsQmYwZ2hJa2dJbDQ3U250Z3VDRS1iVGR0dXBKdmVXd3RyLUhETWhsdWR2cXN3NW5paTZTXzZ0MGs3bnBpUDFoc1ZHcjNOejFPLWIzZnVyQjEyak9zWEhtUklhcnl1eHM4NGpUUVZzTDZyaVNMNnQzMkdDalVPM2VKdENrU3BlQ3JOU2piSHp3YmNvLUs0Zi0zNjZ5YTh1NXJ0blpjUU56UUozLVhRaXkwNEtn0gHbAUFVX3lxTE9NSm43ZThCU1RqTnctZEg5Q2NTbFRmbnlXRHJXX0VGZF9ITlZIdWlraVR5bGV1c0I1SWtlWEl4NWI4S2ZWWjFNVmdvdFZsY3F0eWw0NElGZ2lxOUpYVUZNWnZCd3hhVkNHNlF5XzhsWXJib2wtTUk1ZG5TVXk5WE00RTIxYmtsZ1BiR0FvalNaaG9sWUVWaTR2cVFfSVRuNTE1NHU3ZF9jNHpYYzVFMWU0cHZjc2Z1RVJ1Wk45bTVFempCODhZWjBmMDc0NGMySDNCOWZNME1ydHM3dw?oc=5",
-     "date": 1797192660000
+     "title": "Serie A: Elphege affonda la Fiorentina, il Parma torna a vincere",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/serie-a-elphege-affonda-la-fiorentina-il-parma-torna-a-vincere_f005d8a2-e4f4-42b0-b821-072880d802c1.html",
+     "date": 1797189511000
     },
     {
-     "title": "Calciomercato | Lukaku-Fenerbahçe è finita? La Juventus mette il belga nel mirino",
-     "source": "Planetwin365 news",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRFpBQ0RQblpxRzlLZ3BEMVhaR1VzbGFDcmNBRk16YXdDOTFvaDAyRXN0dzlpSXgwTHBMaGE4WWVKM2hpQ2V2QWNTendLUGdVRXkzc3V0U0dTWU9HaDIwUzZFOUlmVGE2ZzRRMXdwbEkydmwyS1NWU0xuR1dSTjZITFRYbmRNLU9GMVYzSHZzQmtYWVZyRGRqRDlGd0NkLXhwYXlTWU11Z240SlRCeExmSkk0cGpGMkxzcTMwTGxBYmhlNVhLRGVQeWRBZjMyTGZpRkRFQg?oc=5",
-     "date": 1797192561000
+     "title": "Serie A: la Lazio si riprende il derby dopo 3 anni e vola a +6 sulla Roma",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/serie-a-lazio-roma-2-1-diretta_3f9d8680-b893-492f-8446-e3c88000071c.html",
+     "date": 1797186135000
     },
     {
-     "title": "Video - Pallacanestro Trieste - Nutribullet Treviso Basket | Highlights Serie A SisalClub 2026/27",
-     "source": "Lega Basket",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQelM2Tkg4ek9Lc202alBCc05YOEdCTzFSUEh2YTBiOXhMeXNKaDl1LWg1aU15UDVvT005TmZzV1hhMVhHeVVFNWFTdWVjUUlqUEUtcWJ2dkpuOGpCOXQ2QnRldG90ZkRsQXFZNlhvTnVvMnZUUk5RM1VSMjFyVWg5dVkwSDhIY3BYVk5vdHFzRW04R0xtRlFYelVfTzZqSF9yOC1Wd0xTMnhmLUdXZW9SNmozV1RvSjY3aUczX3IyVlZhSUJoSDEtUDdB?oc=5",
-     "date": 1797192360000
+     "title": "Calcio: Abate, 'buonissima gara del Torino ma sono due punti persi'",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/calcio-abate-buonissima-gara-del-torino-ma-sono-due-punti-persi_07562771-170e-43f8-9849-6f88803f0f1a.html",
+     "date": 1797180965000
+    },
+    {
+     "title": "Serie A: questa volta è il Torino a fermare l'Inter, 3-3 a San Siro",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/serie-a-questa-volta-e-il-torino-a-fermare-inter-3-3-a-san-siro_91b43728-7933-4913-aa19-9881800a8795.html",
+     "date": 1797179347000
+    },
+    {
+     "title": "Calcio: in Argentina il River Plate vince il Torneo de clausura",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/13/calcio-in-argentina-il-river-plate-vince-il-torneo-de-clausura_53aeea00-e17e-4474-8b09-bd57d8d9f1f6.html",
+     "date": 1797175954000
+    },
+    {
+     "title": "Gasperini, 'annullare il nostro gol è da criminali del calcio'",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/gasperini-annullare-il-nostro-gol-e-da-criminali-del-calcio_5c335910-275d-41b2-8de1-e7dc0ec87650.html",
+     "date": 1797175150000
+    },
+    {
+     "title": "Calcio: Lazio; Gattuso '-1 dalla salvezza, poi guarderemo avanti'",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/calcio-lazio-gattuso-1-dalla-salvezza-poi-guarderemo-avanti_39ed20d0-80b0-40d6-82fa-0ca85294f9c7.html",
+     "date": 1797175056000
+    },
+    {
+     "title": "Calcio: Chivu, Bisseck? Giusto prendere provvedimenti, tornerà in gruppo",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/calcio-chivu-bisseck-giusto-prendere-provvedimenti-tornera-in-gruppo_c3f164c7-da9d-46c2-9774-d5db3e7c8dc9.html",
+     "date": 1797169516000
     }
    ]
   },
@@ -395,6 +246,12 @@
      "source": "La Gazzetta dello Sport",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRG5pM29BU0ZjSUdQa2xjMHNibXlDaG40Nm5rMERDWWpoVUNVcm9ObjhJQ0FjcDV2WGU4dlRUUXM5cE10eFNrSl90TEhpb3VJaUVHUFhEbjN2S3JaYzBsUlAtMkNBQzN6ZlNxVUJZZnBJTTJJQ3o2cUhRcS1YMnRWSEh3YTBaODF0YnVHLQ?oc=5",
      "date": 1797204413000
+    },
+    {
+     "title": "CALCIO SERIE A – Parma-Fiorentina 1-0. Le foto",
+     "source": "FirenzeViolaSuperSport Live",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOUlmckJmQUc2LXZuWVY1c2NPSFp2UjJHNVFRbk1uRjlpRjJKcjF4c3JGVmpfT29kT3N2VkViR2dnYzJWOGpEM1hmZTRsbXFwQkh0VUpQWngyTDlhMk1zRXduZFQ5LWZKUnB2TEl5R0tSWV83c3U2ZWUyYlFkVEtTZTh0cklWa214V1FWNGFJSG1fUmJjX3g3ZE1lYk5yZGR0eDFtSnBaSGtmOFhCaUNJR0Z4bw?oc=5",
+     "date": 1797203476000
     },
     {
      "title": "Highlights Serie A: Parma-Fiorentina 1-0: gli highlights Video",
@@ -473,12 +330,6 @@
      "source": "ParmaLive",
      "link": "https://www.parmalive.com/avversario/fiorentina-de-gea-conferenza-stesso-film-volte-dobbiamo-iniziare-diversamente-partite-257748",
      "date": 1797195000000
-    },
-    {
-     "title": "CALCIO SERIE A – Parma-Fiorentina 1-0. Le foto",
-     "source": "FirenzeViolaSuperSport Live",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOUlmckJmQUc2LXZuWVY1c2NPSFp2UjJHNVFRbk1uRjlpRjJKcjF4c3JGVmpfT29kT3N2VkViR2dnYzJWOGpEM1hmZTRsbXFwQkh0VUpQWngyTDlhMk1zRXduZFQ5LWZKUnB2TEl5R0tSWV83c3U2ZWUyYlFkVEtTZTh0cklWa214V1FWNGFJSG1fUmJjX3g3ZE1lYk5yZGR0eDFtSnBaSGtmOFhCaUNJR0Z4bw?oc=5",
-     "date": 1797194191000
     },
     {
      "title": "Daffara a DAZN: \"Emozione unica. Lo dedico alla mia famiglia\"",
@@ -1360,12 +1211,6 @@
      "date": 1797197545000
     },
     {
-     "title": "Vitalik potrebbe perdere il 90% in un’”apocalisse” dell’intelligenza artificiale, ma adotta una posizione ferma come Michael Saylor",
-     "source": "BeInCrypto",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPOExKYmZEbXpXdDBlUzNVclRZMVVUclpWbWkwY202c0xhNDhoYXNFOS1RWkZFenc5S1UwNmw3RTRrcm1TeC1sT0VBdUduVjZXeUFvWDlXZkFjSG9Ob1NhY1BJdm5mTEg5dUtpb1EwMk1uOXZveEE?oc=5",
-     "date": 1797197520000
-    },
-    {
      "title": "Intelligenza artificiale e lavoro: al Teatro Gioia confronto tra Bersani e padre Fortunato",
      "source": "IlPiacenza",
      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQ0ZkVDUwODByekhabUNaY2U5MlV6eUZ1N2hSdEVXMFpqWDJrdHRoTDFTNFVkZ0JrcFo1NnliWVBGdXpodjJObG14eUlZYTAtSi1fQ3E5MkJOd2RsVlVabXpvUFJNTXBfQldIM0psb25namJVR19HanhoRVlMa1FzUmIxZTNJQUZyRlE2UVN2aUNjLXRHci1aQUp2aWdnMXM0WkRmUU12YWJJTUxjTGNCYXBCc1hTc21pUVhha0hfaHVaWGdXa0YxVjFB?oc=5",
@@ -1444,6 +1289,12 @@
      "date": 1797170063000
     },
     {
+     "title": "Le vendite di SpaceX dovrebbero quasi quadruplicare nel 2027, davanti ad Anthropic e Nvidia",
+     "source": "BeInCrypto",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TdGEzbTRpRk94c0h3bVFUdjlweDF5QXBFaThIcl9xTXBmdzdaaEtmZVIxdGgtVkI3b0FyMFoyVElEbVVNaHN1bHB3cE5oSllGbmhrYkhxSDkyYm5nMmtDUzhhSzBvYXl1Yk1Da3ZON3JSSUJuc0N2SmFUbnE?oc=5",
+     "date": 1797170040000
+    },
+    {
      "title": "Physical AI, la via italiana all’intelligenza artificiale",
      "source": "StartupItalia",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KY3hXZ3Q0U2I3NjFTcWh3cS1COEpaQlQ1QUd6a2J1V2xkYU9aMEFwdThKWi03RzBFM2JCMDhObDM1WkhqN20xVzJBZkVfYzJjaXdfSnRHN2VMd1VnQjNJ?oc=5",
@@ -1454,12 +1305,6 @@
      "source": "OrvietoSì",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT2ljT2x1VEZleW11SnJxVVZZVVZXUzZHWFpac1Bsc18xbEpRWEo1dm9USV9SZnNybmt6eHhrdDEzZ2x4YnNaTTNOYXVuSHIzZEdCdWZkZmVnSUs4VzZCMS0tUWlDZXVYaHh3OGtJcUhZWmpUbkhTSVNqRGt5LTVpNHU2LUFuU2FGR2taZ0VhOUNveWUzanFoVkl4eEMyU2dBaFhNT0pkQ1VBa283NTctMW4yQQ?oc=5",
      "date": 1797165690000
-    },
-    {
-     "title": "Terapia del dolore e intelligenza artificiale: a Taormina il confronto sulle nuove cure",
-     "source": "https://notiziesicilia.it/",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObm9xeWFwd0dvc3B1WTh4dEs1V00wU05UNzQ2eHJWYUFaVmlBR3hUZFV5b0VISmlLdEpyLU45QXl1R1NNa2dBQnRBNnRuMFVDWUxXM05ZbTdhN0FMQnZHRUlSVm1Xck1QdHhnbjN3UHM5VWFqMlpoZk9idWVBY1U2bGEyN2NkZzh1QlZFd2g1cVh1U0twX3hvWjYzd1FUcFczQW5ic3lWaFlkek15UlJnLXFEcw?oc=5",
-     "date": 1797164634000
     },
     {
      "title": "GPT-6.3 Astra, perché la nuova intelligenza artificiale di OpenAI potrebbe cambiare il modo in cui lavoriamo",
@@ -1550,12 +1395,6 @@
      "source": "Siemens",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcDl3XzFVQUFIQjk2SmsyNXZ1VDJ3Sy1EUDNNNUpGaGkxU0dEWjB3MGxFWWQwcmJyYnFjRnBWWlNFaVFTOXR3RDFWcTZQQXJVQ08xMUVsZ0laTlFRbWhDXy0taTI4U19sdWhxRG5QU0NLcjZGY0hqdXoyMnFTTUYtVWNqdWFjMmpMLURaSg?oc=5",
      "date": 1797129617000
-    },
-    {
-     "title": "Intelligenza artificiale in corsia, a Genova la sfida per le cure",
-     "source": "Il Domani d'Italia",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRGlCeG5LZU5JaDlXeWxvTUpEUlFEMHlZOURlLXRnY2RQUUlmcDFIdi1zb2hIei16b0w0d2tmV2RFVFc4d1R4MTVCNkdDN29FTUR4aGFWcl9td3VYS0xNLXVIdjRCMjVOT2hNdFd5NTlJZ0J1dnFKWERLaFN5UnVSbnVvOW1RRkduQnJaT2pBVzFaRUxpeUtv?oc=5",
-     "date": 1797107044000
     },
     {
      "title": "Intelligenza artificiale, acquisti tramite Consip e requisiti di sicurezza per i fornitori: emendamento dei relatori alla Legge di Bilancio 2027",
@@ -1658,6 +1497,18 @@
      "source": "OpenAI",
      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
      "date": 1797015600000
+    },
+    {
+     "title": "Micron punta sull’intelligenza artificiale fisica: la prossima scommessa è oltre i data center",
+     "source": "Milano Finanza",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOY3N5bEVOb0dIOGVTbmlqdTBzQWVBSEp1TWQwV256RnJwTk9zNWdTVGtkRGEybTM4YVpsOVlUUnkwQk1NYnZmS29qMDdkYkhCMmNuN0Y4dWFoRVpVYWZNOEN3SmlMenE4c3EyYXpvOUluRktFZTFjYldHdjNWZnN2dTRvMjI1RVpsWjRWWEY1UUJlNUpXUjltQnBRWXNEa0RIWTNvd2NmbEwzMzZnTGpVb1Jpa3k3Q01xXzBfejRrYkVHQ19lbm83WFpzRlRYRnpFZTlXMTJnTXhoRjlOOXZZ?oc=5",
+     "date": 1797012840000
+    },
+    {
+     "title": "Dario Amodei di Anthropic è la Persona dell'Anno di Time",
+     "source": "ANSA",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcW1GVFFjYWdFYVlJc2JwcFRGSWxJSVVRTF81Y09uUzV3M21meDBscWFXTEM5SlYyV2htTHJFc3FsS2hueUI3YTU2RUNtc1ByamhCbkFJdE5GUVJFbzRmOGFNVTRQZV9MaEZVTkFOMkRZd1ctdVlkTl9IV2R5ZmwzaGFaMDNCT29oTnRvNXRsd3VIaFJiODl6eXZhY3pvam13bzF1TXh5MmM1aDhQV3IwVUZ1TWF6SlZCSHhYQ3lUclZLVm9qcWdBbFNLamQ1eWphS1VmTDZjd05OVnY3ekZxMNIB5gFBVV95cUxNT05sUDBTUEFuRUtWM1h4c1JzT05pWVA4NmJKWDBIT2l5QmZQYWE4c0NvdUlDaEpILWFGaWpNYW02ajlGZ3kxYTNWTVBZUVNhUE9mX0VnUGNxZmctUWItQ1lEVlkzTG5LTG5rS2lleGdyZEZVTEV4MkZLTzQtZnZzeXFjNEJxd25DMFo2RDFLRVFXaTk1dG5vZzNhUU5Jd1VQcFhEWXNNUmFHdDdvOUVmQW5WcXRIMEhHYkZNZHBaWFltdUQtQXFxc0JpV2pwZU5laDBUMVVmeDZLSVY5enVNV3gxVkp3dw?oc=5",
+     "date": 1797009720000
     }
    ]
   }
