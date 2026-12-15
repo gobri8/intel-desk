@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T03:01:06.990Z",
+ "updated": "2026-12-15T03:30:52.517Z",
  "categories": {
   "calcio": {
    "name": "Calcio generale",
@@ -11,6 +11,12 @@
    ],
    "failed": [],
    "items": [
+    {
+     "title": "Le partite di oggi: il programma di martedì 15 dicembre",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/altre-notizie/i-le-partite-oggi-i-programma-martedi-15-dicembre-2303736",
+     "date": 1797305431000
+    },
     {
      "title": "Serie A | Juventus-Monza | Le interviste",
      "source": "Juventus.com",
@@ -40,6 +46,12 @@
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/serie-a-classifica-15-giornate-lazio-5-milanesi-juve-lontanissima-2303931",
      "date": 1797292593000
+    },
+    {
+     "title": "Calcio Serie A – Crollo Juventus contro il Monza: vincono i brianzoli 2-1",
+     "source": "Alessandria Oggi",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeDg3TnFtbE85dHZEaGtoV0RhWkgxeUh3WDhCdTJtRWFMekJLTWdVc29IZk81dlRvdHBvbjVfaUVBTURjNHc2S2t3bHE3QTlzR0pFNHcwb3FHSU9qcENpZHdnYUpHQi1WQUd2N2IyVldFd3Q1Q1BSUTBDM0kzWHNlMjRDc1RSemx1OElSb2tBZHlhUy1seVNVRDdJaFp5bnRqa3Y0NWJldWdZQWRzRTJKeWFQaklLVEVoQzM3Nw?oc=5",
+     "date": 1797292473000
     },
     {
      "title": "La sconfitta più dolorosa della stagione: Juve ko 1-2 col Monza e Spalletti fatica a spiegare",
@@ -168,16 +180,16 @@
      "date": 1797289200000
     },
     {
-     "title": "Torino, stabilizzazione alla spalla destra perfettamente riuscita: il report su Belghali",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/torino-stabilizzazione-spalla-destra-perfettamente-riuscita-report-belghali-2303882",
-     "date": 1797289180000
-    },
-    {
      "title": "Serie A, Juventus - Monza 1-2, la sintesi della partita",
      "source": "RaiNews",
      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYklNeHZrQTRPLXBld2ZWYUgteUJfSXhRai1wWVdVMnNXX0ozblpWOUJZSkNQQUZIZUMwaDVCOF9OXzdNLURqa0lPcmdUM05Dd3JqNURYUTdueUExUlhoZVdPWXg1M2N0aXN4RDd2akc0M0N0dXp5THJWR3NGUS1VYWVpYVhnZEtlTDhxNmQ0YkpKOGg5QWVOUFcwbmVPeWFQeTJnR3V1TVVXUURiemVMQno5YUN1a3RHX1NIdThMcTRBcF9XLW4xTWZn0gHPAUFVX3lxTE02RTF3SVhLNGZTcUJvZnBkTkhhVzl1Rkg0SDYwUjlhVFdydTl2aXM0aXlpVHdDMGgxUVN3RXgxdkNsRUZud1RDN2FGemJIMURhUnd2RDdtTmVObEQ0UGoxY09vd2w4TzhXOHRYbFZzX1BFWExhbk9EM0xqYkJ4VjE3Q1FHTHh5aGdQYU5XTGIwb3gwbVhTRDNPVUFYX09qLURqVHJKb2JvcC1uMGhIRWdfdXp1eFhkb2lGMTlpNXBIeXVBUzUtNVFHUlFtYkFqdw?oc=5",
      "date": 1797289080000
+    },
+    {
+     "title": "Juric: 'Sentivo odore di colpaccio, è andata bene'",
+     "source": "Sky Sport",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMHI1UjMzOWJnNVhwb09ldXVmRkVCczUxV2E4OEpVdTZzNk83LUlQdi1ETnliWEhqQnZwZFhOUUd1S2NTdFpNT3lnbzJMeWlodWtkRGNtUmRmT1NUMTRzOUdDWkJfZ2t6dzh0SDdWeGdyS3B6R0x1N09vVGxmTmptaEJzNWx4RzF3NXI1VQ?oc=5",
+     "date": 1797288999000
     },
     {
      "title": "Serie A: Juventus-Monza 1-2: l'autogol di Gatti condanna Spalletti",
@@ -192,16 +204,22 @@
      "date": 1797287964000
     },
     {
-     "title": "Serie A, il Monza sbanca lo Stadium: la Juventus cade 2-1",
-     "source": "SportPress24",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTWkwV2ZHak4tTzFLYkdJZnVyS3RnaTFjU0hoOHpHdExkeW5fM3p6ay1BaGNha1p4bllfZFVlOGhBSzJTX0Q2TlpXQzJxdXpMUHVzOUlkZTlTYnVoSC1jVFVxamFJWXdJM0dHZmtlSkRPRWhDbGVWM2JNcFByN3FRS1pMSVoxRXpmVXE5REhGNEw2NFh3d1A1WVFvVW0?oc=5",
-     "date": 1797287406000
+     "title": "Atalanta vs Genoa | Serie A Enilive",
+     "source": "Lega Serie A",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM0JRYXBXU0ZlRG9DT2hSRm5hc05Rc3BlVUV3aUNzaGdyV3o2VFlEM1hVSEhkSm5rclVBS19QRFF5clg5c1ZwU0ZiZ0doa1p1X24zdkJuUmoyLXluRE5jbVBnakdOT1dPaE1ScXNXcU10YUkwdUpGUTJHZkVwYWtXTG82M0taRWp2MnhSMWFnT21PRUw4?oc=5",
+     "date": 1797287892000
     },
     {
      "title": "Elmas, Krstovic e Scamacca lanciano l'Atalanta: 3-0 rifilato al Genoa",
      "source": "Eurosport.it",
      "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPcnBhaU1OSGV5TUpWVUFRWHdESHl5c0xJbk5UdTZwdm5aR3l6a2RaMERIV0ZiV05lM0VJWmJENTUtTFpMdWVZQ2pPN2MxdFZ4NEQyQVJ5dlkwd3RGN3l2bnpuTEdWaEo5Tm5sYWMxVVNkbnRzb3h2akFVcUY4aWFoQTh3V2FRckRMeE5iZlItQVQzaTRpUEZoeE1ZcDZ2cVRMdVpjZWNwMHNNNUMyYUhmZGVzWXJaM0psS0VhNlJIckxzWWUtWlFVM1NSYVlzU2Y1NzVJTXYxLXF2azc5VEJ2TUhHVzdNak0xZTl2bzE5YTZwVDhhM1VfeW1JMUpBUEdnNHFNUjNCcUxtTFJ1MUFkTlI0YkhUQnRxcjVPNEpIOEl4bmtraVZURXRiTjVkYWc4cjlXekRqWld5Zw?oc=5",
      "date": 1797287386000
+    },
+    {
+     "title": "Juventus mai così male nell'era dei tre punti? Solo in un'occasione",
+     "source": "DAZN",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVzc4WHBHYzB5bF9qTTJXLTFZVmJYblZpeDNaS0NYbXZ6QjdJNGFwOXJTQVFYcm8wbWJHQVR5NUloQzIxQjE0aDBsVUFjcUR3cXN1Y0wyTlZiTF96SmluOEFmbjFiTGk1aDU2TUxkdDJqc3RyNXpScDhfT1NoclJUODQ4aTlSV3lDc0VZMkc0c29kU1lyQ3VDUTZIRnRZcnZpZ21heWVvNXlVcEI3SXkxNUtnaVVWNXZqTnloVEEzdFBQYlZ3VTYzaFZhdw?oc=5",
+     "date": 1797287138000
     },
     {
      "title": "Classifica serie A: scatto del Monza a quota 18 punti",
@@ -228,6 +246,12 @@
      "date": 1797286476000
     },
     {
+     "title": "Serie A, oggi Juventus-Monza: orario, probabili formazioni e dove vederla in tv",
+     "source": "Touchpoint News",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVWtZZ1g0UmxXaDZwdWhHZmVKaHZndzc2WHZIZUoxZEZhMVpLbHJqNE5Ta1pOQmozb3J6RDNubHJxVlFfcW45bkhNNmIwa092RGdrbUVHYU1RMTYwbWxTc2hfTExsZDdnM1ZCa0NzRFhna1RGeF9hNncwVFhKd3l5dHE5UXNHMldPWk8xV2RGNWdtRUFxU080M1ZacmUycVFvLTllQVNVRDM1cHhtSTBnNE5rOElack0?oc=5",
+     "date": 1797286338000
+    },
+    {
      "title": "Serie A: Lazio-Roma 2-1, Napoli-Milan 1-1, Juve-Monza 1-2, biancocelesti a +5 dalle milanesi",
      "source": "RaiNews",
      "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOcEdGbERJOEthZkplTzRNc1JTMUpHSmx5d2dCZlNxUVREY0xFWjJ2ZkRST2lBS2xkdUhKcTN0MnpuRkJXbE11MmROa2JoWVlaSGszbzNVa29yZWRvcF9nUDdaWEVtV0pKUVotMWp2aFFCbmItWlVUa3Jxd001eHo2MS03TXRaaHFFdzMyREhaaU03eVJlUGtJcVhfZmtGbnpEMlU4WEl1SGZPcGJKczBDc3lST0V1NG9mM3lTck9QSXJEQmFYamR2Z2E3a1M3bnZia2Jsam1VcU96Yk1Xcy1XcjZlLWdvOU81SU9sdjljeVRWaS1FR0JzMDE0YW5uTUFTNDhsbkF2QXQtNTFPbXBBdklxRnp5Vm51M0FUS2ZQTzlQMnlIUzNtd1VHU0Z6U0FpNHhZZ2lTOVA2NWVBemFGcXo3LVV4X3pMeGhkbVlsVWxrenpWMzg40gHcAkFVX3lxTE1KMVk1V0YxX1hNUmY0TC1wektXenlaQWtTeC1JQVhNV0RpTlJjX1hIZWwxc2lIQkxTVmhSLXZRRmVVWk1rS0k3VWt0cmh4NW5TcUJLMjhfLXQ4UEJvQm53cW5heW84MHNLblY2UUs1dWE5YWpJM29GdWRLWjk5UmlDRWZwZ0VFekhmclJnZkVReGZ4Qm9ZUzJWMktXSm5Vcnp5OWZ3MGktc241cGQyWVVTNnphV3phNnZHTVFQcElXQjB1Nlo3Y0ZKS0JzdEdfR0hyYXJzLWxUX0dCUzM0TVJ6bWhQMjFvZkdNaU01WXNRclZVbnA1anlEbXg1V2RhcnFWVlRneVpYRlpwZ2ZkY2owQzVYZEM0ZFB1bUg1cHJCQ3BpU1daTE1YQ3Z4S0dSM3dHUHRpcExRbHU3ckFqTVlwSmh1R2xkaWJ2VEdFZ3RybTJwSjJISHNQb3JrRw?oc=5",
@@ -250,12 +274,6 @@
      "source": "ANSA",
      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNNFJRbkZ4ZktzWnRIX1gtTUVidTdNdVlJMGpmczB4ai1HS0FCeFJ2UHRoVXpxYjQ1WDU1SVUzX1hEUmd4TjJSYWEya2N0TnBsQThWNlB3cU5YbHNLbFIwQ3o1ZTJHNmEzN2pBeW9xMWEyajVlbTh6MHNRQ0RiWmVXbFdRSGpCWHE1Vlp1Qkg3TUl4eHBtUng2aXZPVWs3VlFoYWZqbnRlbmpxMDhXNTNKb09KU0IySVdtM1RaR3dlQW9ZU3pMY1dicm5mSFJDa092S3BMdmREREhxby03WDJVQlBGTUx1YlV2eFVVXy1aM3NxYWZuRzBBRDMyVDVMV25y?oc=5",
      "date": 1797285840000
-    },
-    {
-     "title": "Classifica Serie A Enilive 2026/27: aggiornata giornata per giornata",
-     "source": "DAZN",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb1dnNk9VWWcxNXU2QmQ5d1BPdHNmMzNscFRuVl9qUWp1UmxIUG9aOUN1ZGpKWHBZMFBvb0t6b3BucWFEMml5ZFNVM3hOZkZ0Q0VfWkNJdVR2Q1NnTmJNTUIzUUIxRmtNNEtVc3VTVmdlVG9LOGVPWkU5cm9TQkprZEVLeVdIbEVOZEQ4Q3ZVRERrS1FrNERsOEZ4Zw?oc=5",
-     "date": 1797285600000
     },
     {
      "title": "Serie A, Juventus-Monza 1-2. Video, gol e highlights",
@@ -324,6 +342,12 @@
      "date": 1797284700000
     },
     {
+     "title": "Posticipo Serie A, Juventus-Monza 1-2",
+     "source": "RaiNews",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNU56Tml3Z2N5QXk4dkNYcUhFOXZyNkpFbW5DUWJxcmMwRnNhcWhhTmlBMUdtSk5aUzNOWTJzTXNXYi00TkNpQmo5YlZybzRQQUcyVkFuSzY2dDYtQ0VrekdFeHNZMVZwY0w4MU1oTUg1emszQlNpeHdmems4UjdncXN1cTc2eFdtRzNoX09ETjVoNHNoZ2ZONUljdFUtT0F1NFZ0enVBYlI0U2tab2g5d0Fnd2ppTllYU0x30gHAAUFVX3lxTE9nN2w4XzRlQ0pneTJkbGYteVJqWlhKV0tUZ0FLdkEwUDZxNVp1UkZya25jRExfMUgwNU9uVGx1SmtZWVpubGE3NG9NUVg4bzF2anJQUk5lVXB0ZXdXQUxoRjIxNzcyOUtOemxFQzRvU25WUXNUY3VhY3VBMHJ6ZnJVcDNPZ19mLXVmNWtDbGNod1ZxZEUzRXJheWszRHh2cnRhc0IyRnVaUU5hd2NlQTJnQ195ckZlYzVRRWZleGVxWg?oc=5",
+     "date": 1797284454000
+    },
+    {
      "title": "Juventus-Monza 1-2, seconda vittoria di fila per i brianzoli",
      "source": "Lega Serie A",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWm10VFJxaHl2YlBMd2ZRNHRLTXVTYjdaWkVsMWJ1XzVOVHJ2MHZ5NUllQ3VySHE1UWRlQ1VXZ0RKbVdMeTJEcjRFR0tlZkgyY0VFY0ZrU1M2eDBGWi00LWhpZXBjamlJaDVWU3FiMFgyTEk4WVB6bnc3Y3ZDQWE5d2dPcWhHaDhkcVV0S2N0eDhWaFk?oc=5",
@@ -336,12 +360,6 @@
      "date": 1797284372000
     },
     {
-     "title": "Calciomercato Cagliari, Kofler operato: la difesa si misura senza il jolly",
-     "source": "DiariodelWeb.it",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX0tFdHQtYzlUUm5zZjI3d081Sjlnb3BtcldIWkIxQ2g0YnJJMnozelRWUG9jUUp4bms1TkhKbDJhdjcxSV9JT2NxRTRjRGlGV1pudzh0M3hMRjNZdUNqam50R1REejdoVzVyOEowNktNeG9FeXNBbklKZ2FZM3NqWEJXV1pqbmxoYUhJdTZlcFFMOW1NV21RWHJNakwxSTZJc0JUMlRoMXdWUjdo?oc=5",
-     "date": 1797284352000
-    },
-    {
      "title": "Serie A: Juventus-Monza 1-2",
      "source": "ANSA",
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTk0xamFweDcxaGFDM0ZhRUZ0a0hVZ0ppYWlNWmZYSW1UMkJ1UXBqN1lJTkFXSnBSc1prQUNCUWhyQ2hKbXZqQVpFclI3R2hQRTBDcmdNbUlOLVo0X1lyaC05T2NfVkZzZWFCN003X2VCeUpjdUJmanRUbktsOE85LTc2TkZDbzZNbFZ1YTIxSFpmdmtFZ3RsUl9DUE5XdE9Dd0lTaEFTZTM2bC1KZ0t2OE9DQ2FYSTTSAbwBQVVfeXFMUEtyUUtwTmZwUTFmVVlETEZCSGMyeURaLXpXR0s2NUdGcGRJaVg0UmlKWjc3aVZlWlZuREFNZ1hUWUtvdmYzSHdrODdrNnNSVmQ3Y2JzZkhidEpWWjFXTDRWb19sUUxhTm5BV3RMOVpNYzVRaGpGR0JSU2MtUzdCTDZpLVUySG51SHJNZGdvV0Q1YkpJLTRyRnBFUGVrRmpfVjQ0cS1Nb3FEUHktWEtlUnVSX0xUa3RKckZDUlo?oc=5",
@@ -352,24 +370,6 @@
      "source": "Lega Pallavolo Serie A",
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZTc5NFNfcHBfSko0WXlybWk1VTA3Wi1DX0hsb3FLM0o4NDEzNUNhdFJCa3VOc2NVVGFKel9MRDAwREVRenlRTjBTRFZWblhfSGVuUjZpaVQwVE42aTJYU2VXU2lJMWwzcXR3ZXlHbWtoOWhJMnBMRXFMMHRQQWdvMVF3?oc=5",
      "date": 1797283865000
-    },
-    {
-     "title": "McTominay, +3 al potere: nessuno come lui da quando è in Serie A",
-     "source": "Fantacalcio",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUlVJNzh0TWNrNFhJeGJVVFVRaFVxY2Y1aEd6TlowYjBUd09XSVY4RF9WNWE1TEFYbFNYa3FsVHpIM0hsNGR1MHhxLXN6bjcwbWU4ZHhOUnE4RS10emxQTzdqQzlMZl9xd1lzakswcmVsMTZEX1FXS2V0cWd1QldNaUVGX2JCb3IycFpCY2VTVDFmSFQ2Rk15ZVc5M0lQWEZmdl9mSy1nOW9VbUZzazkxajZGU2FRSHQ5Q3lfamRxVURTYjjSAcgBQVVfeXFMT21vYVh3Z3VoSFl1YkFHSWRTN045SDE4WjZaN2pHMmFwRklwNUJVc2lMVFBWUXFER0EwTUpCM0haZEM4MXlJcXBWS2h4ZDBtVUdaSEVOYm51RmswSjhBbEpxWVV3Nnd3N0VNTmNqZmhjZ0NIYXllYVNqZ2FJMFdLR2Z3NWQydVlqQlZZeTdtN20wUk5vdjdhRUF0TWNNT2FoNU5DQUxPcjRGSUs5T2p1VmRMOEQ2ZUZaRzZZYkgzS01mV3VFTmRGWkg?oc=5",
-     "date": 1797283800000
-    },
-    {
-     "title": "News | Coppa Italia Frecciarossa",
-     "source": "Lega Serie A",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUUFGOWVMT3pGTGdlV1o2RDM5akM1TjZPUGw4Z1ZhTE9KYzYycnlqMFFzTC1WUGZPQkg2QWpTdzZpRjJGNjdOV0N0Q0JiRkJuR1YyR1pOb0tqUjhjcVhKNlZKSjBSREpLcDFxSUZ4VDY2cUxCNVdfdmZ3QUFSLXpmT21PUldQOTh4QnFQWk1ZOWhzeER1Tzk3UXF2WTk?oc=5",
-     "date": 1797283410000
-    },
-    {
-     "title": "Daffara eroe di giornata: para il suo primo rigore in Serie A",
-     "source": "Il Biellese",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONWRuZC1xVVFPSWlodnVVcVNXME5MY3BaMXczT1hST25rSWoxM3Y2cTZrN1N6SW1VbGl6MC1UWG5zY2kzcDBfR1BTMnRNNkZtMkVOeF9LWFBlMllmU1RBb3pWY01aUF9zczZHVW1SbVVTT3k4VkxicUdkcTRIQWpER1JYM1B3d2ZabHJhYmtxZ3FIYVZ4Qno1T0xpcWNxY2JjWTYtc0hvU1ltaDBaMDZVY3pPekUyR2JyMkdMdw?oc=5",
-     "date": 1797282207000
     }
    ]
   },
@@ -548,6 +548,12 @@
      "date": 1797233460000
     },
     {
+     "title": "Serie A, il Parma vince e abbandona l’ultimo posto",
+     "source": "Zerosette free press",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQT1MtTWE3SDBIMnJXdjZmbXVqRWlvZWdmbERtcHZFQ0FxNDA4OThsLU5SYXlXTDgwOHE0V3FNOGlrLTZsaEFjVS1EUnJtMXVmYXllUFFzSjg4QURfNWQzQ05sb01vaWM5aWRVbzVxalZIbTRONl9UcDl1azhkMm5hR0cyY09PUUgtVVE?oc=5",
+     "date": 1797229800000
+    },
+    {
      "title": "CALCIO SERIE A – Parma-Fiorentina 1-0. Le foto",
      "source": "FirenzeViolaSuperSport Live",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOUlmckJmQUc2LXZuWVY1c2NPSFp2UjJHNVFRbk1uRjlpRjJKcjF4c3JGVmpfT29kT3N2VkViR2dnYzJWOGpEM1hmZTRsbXFwQkh0VUpQWngyTDlhMk1zRXduZFQ5LWZKUnB2TEl5R0tSWV83c3U2ZWUyYlFkVEtTZTh0cklWa214V1FWNGFJSG1fUmJjX3g3ZE1lYk5yZGR0eDFtSnBaSGtmOFhCaUNJR0Z4bw?oc=5",
@@ -590,12 +596,6 @@
      "date": 1797192995000
     },
     {
-     "title": "Serie A, il Parma batte la Fiorentina di misura: Mastantuono fallisce un rigore",
-     "source": "Lottomatica.Sport",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZXk2dV82MWFtclBDY1djUklNamRrTmhHa3RFUmIwcDJzOVpiTHFFMVNRZ1M1QnNwWDFabktCY1RhbWE0aHhyTFBuM0Z1dVVmYlN5UzZyVzhZa3YwX2hGTGkxXzRLZUlIRWhpVUhhb0p5dm5uU09xVTRpbG9LckFGSERGaVIta1lFZHRVMk1rcU8tekR4UW02cGNlckZmQ00yX1ZwS3RWc1RsUV9YYk9wZ2h2VXl4aG96VHZrUQ?oc=5",
-     "date": 1797191981000
-    },
-    {
      "title": "Serie A, Parma-Fiorentina 1-0: a Gilardino basta Elphege, Mastantuono sbaglia un rigore",
      "source": "Sportmediaset",
      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNaXNQR08tYWpGOEVXcHNNTWF2MHVUVWlmRXJMN1VleXctbjMtSDlHTkFZTDVCTHdQbFRCMjF1ckJ6OEkydWt6OHVUVm85R0ZHcHBNUHR1bVpFVWVoa0I2cWRLUnVvM1BieE5VWGQzUVNBUDlKNW5IVm1JRjRxRDJvQzNDSWhKazh2T1cxOFEyYWNZWnhCbFFaRlRTMVA0RzN1Zjk0TnZsWTBIOXpNeTVna0xkeVpQNWlqVmY4YzlLR0c2WTFmalhFY2VRLUtFQ0dScHVvTndoQjFaSmI1X19LU1J1eGQ0eTQ1TzRkcENvQ1NDUdIBeEFVX3lxTE1CdEtYc2VfcnhhTGdjQnlwSk1pZTJoRE50RWkwalh1M1VlMU9hWEhveXU3TkVyUU9BLUlKNUxySTR5aXdyN0dQR0JwUU9DV2ljbGRGNFd5NEF1U2p0RTBTOWcxYkRKTkJuWlIwazgwX1FKWFo2SVJIeg?oc=5",
@@ -618,12 +618,6 @@
      "source": "Sky TG24",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ2Rxc0lDMV9tUGFTbHl5UFVfU3lvT0R5OU5yM1RaYnN0OThOSzFpZmo3dEx3WTlwSHZvVXRGYktGRHFmc2dqaUxNaDJ0VFowRVhoSFpvbldvNWtfT0V0blVIWmcxd3NqenJ1WXExekV4YWxUTHhDS3hYNzZSVkl5dnBheUNGckFyR1VuN2h2dm5tSmRUMnFidzJqdUw?oc=5",
      "date": 1797189329000
-    },
-    {
-     "title": "Serie A femminile. Como 1907-Parma Women 1-1: Distefano risponde a Wullaert, un punto a testa nella 9ª giornata",
-     "source": "Tuttocampo",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSEtZMnREd0I3Tk8zUnB2ek5GcldNcWFGbmFLbU5iWUdnckhQRTFRSzZOVXAwRmVkU2d3UWZPazVmZ1FMRkpCT1J0NlJwcnV5M0txTEt5OU9GSW1QcjVmaDBFTHdUQ3pzNWNZSU4ycldMVkJuVFg5TEphZDh4YjNoMTRjakJ4T1dUbDFxdF83M3EzZ1ZpQVN0Tk9oa2s2RXY1VjhOckxGTWcwUlhVZmNNVm1Qczg3NHNXZDVrQkw1c3gwX0tydGJycVhESVlLWWFPUXkwTEZsT2FOWmVReTg2NmN6TDdNanNlOGfSAe4BQVVfeXFMTUI0XzhmWkdoeGFDalljckZyX0NHZnBsWV9sSHFuTGdaRENqWjZHa25QMTFHYTZRNm04VDFpWXdYb3FXcEpvT2xRUkg1U3hpczBYamhKUFczZ2paX1hrOThFZFo4MzM5Q2F0VkpuLVdWS19QbHoyWmstR0NWakFmaVQ4T1Bycnp0TW5TR3F1N3BZbHhPNHJIY2g5azlHdGhqWmh5LVZxU1VqcDVHZXNUX2lXNGR0TWt6Vjl2dkNqUGNoU2VHQWNFLW9LcDFocGxfV1l4SUZfR1ljODBaNmpTcC1TeWxOZk5ENTRsN1k4QQ?oc=5",
-     "date": 1797189300000
     },
     {
      "title": "Parma-Fiorentina 1-0: gol e highlights",
@@ -716,12 +710,6 @@
      "date": 1797166800000
     },
     {
-     "title": "Serie A. Verso Parma-Fiorentina: le probabili formazioni",
-     "source": "Tuttocampo",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS3pnd3BaREJVekJNYzNCZUxGUUlfRkVIQ082Z3c1MkRxWHN6QXVmZXcyV3FBQlZuaHpLMnJPYmNqMF9hRVRWUE5zWUtCOHZUenJveWE5WlJwZHVOYTUwTGVVR2xLcF9Xcjd0QUhRX1ZrSE0ydnBIQlg0bzRyc2RwaXRTVGxBQm4yOUtodTg4ZTdfdmU4QzNrZXREQnN6Qy1OSWfSAaYBQVVfeXFMTVRRYXVRUXQ2YWY0LUlRWmdod2h0ejNuV3RXQjVGSHo5aFJwaUJ1STFpZFdXcE93cHI1cmZxek5nelQzcWVUU0xjbWpaVUlGeEk4YThIMXNicUN5SVlqY29ub1c0cS1kMWxHX0dXTHFCd3JFRzRIMXZ0UU11UkhxWU1lNGk0Qm1tUUNsTTNCbG9uM013M3RXcElvUndFV3NZWTI5dG9sQQ?oc=5",
-     "date": 1797163200000
-    },
-    {
      "title": "Live Parma - Fiorentina - Serie A: Punteggi & Highlights Calcio - 13/12/2026",
      "source": "Eurosport.it",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZTVBQkVFX3ZRUmRGX094aTFEd0tHZ25EZy1KOE5NMVdGZFBCeTNsN2xMT04wNk5pcmdjOG9pdDlkS0htc1hjT0lIVzQtUU1Pc1dLdHVMU1BrWFJnLXRWdmxHYTczZ2RqSURCR0ZsUnpkME9GbGh6WVhYX1lGVnA0c0VYMXJSYjU5VkFfUEp6bnVUZjA?oc=5",
@@ -744,6 +732,18 @@
      "source": "www.nove.firenze.it",
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9vOGZDNkYzTDJqRXl1NmxybzlwMllMeGhHak0zWWZrUTVYOFA3RENtdmVwMXVGWE1JZ0tSSDZPWldocHJGMXlncVAyanJXSWZEdzZmMjJVUU9yMU5EOEMxWEluQ0dXZHA3eDR4SldlSVNkZjBpRkM2VVln0gF_QVVfeXFMTmI2X2xOLXgtamZFazVQdFBBYml0YlU1M0dlQTlHc2dndDBOTWM4MlJwN2tHMzJuYkU1d1RsSDE2UUhscGtNQjNPUzlJdVg2d3M5OGE1TTZMbmV1Z000Y3REYktVbjducTFhb3dBZFVMRGZlSnNONVVrUW1hdnRBRQ?oc=5",
      "date": 1797098580000
+    },
+    {
+     "title": "SERIE A WOMEN, COMO 1907-PARMA: 23 CONVOCATE",
+     "source": "Parma Calcio 1913",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbTlPdkF1TGlIeHhuMnBxdlZlRk9sTlctSndoZjc2dlZ0dXhGY3Iyd0ZqZHZGQjQ0N2ZtU0RHN3J0aVNiSVQ1XzBrRHh0akF3RkJzMnJPbG91R3RoYUZoYlJxWEdqVXlGeVdETV9ULXl3dHRsVWxhRUx6V3BZN29qUkFwZ3ZhQQ?oc=5",
+     "date": 1797088674000
+    },
+    {
+     "title": "Pronostico Parma-Fiorentina quote della 15ª giornata di Serie A",
+     "source": "La Gazzetta dello Sport",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNLU5PbThHbkdwWkJmMnotNmp1ZTlsUWgyQ2ltZlJ6OTdublFDMWRIdjQ0RkVhdVlzTEhFVXpCdmp0SkVHNkUweVdFOWRtN0g3a1NOQnltVjluN2NXVG1QMTkxcWwtN240VldxbUk4cXlJOTNIYVNVOW9aVGR5bVNjQjdwc213MVFSSFc1X3hUUVNjMURGQVcwdWFvcWlwdXd6TzU1Nm1mMjFIZFVQbk0tWi1idWo0VUdPZ1ZndUp4RG1PMzJlV2xHV0pnRF9NQ2VPa3c?oc=5",
+     "date": 1797082327000
     }
    ]
   },
@@ -1057,13 +1057,12 @@
   "citta": {
    "name": "Parma & Industria",
    "ok": [
+    "Google News",
     "ParmaToday",
     "ParmaLive",
     "ANSA Emilia-Romagna"
    ],
-   "failed": [
-    "Google News"
-   ],
+   "failed": [],
    "items": [
     {
      "title": "Gli highlights di oggi - Le analisi post Parma-Fiorentina. Lesione per Diego Carlos",
@@ -1312,10 +1311,64 @@
      "date": 1797256398000
     },
     {
+     "title": "Mastantuono sbaglia, Elphege no: il Parma vince 1-0 contro la Fiorentina",
+     "source": "Fantacalcio",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOHlITzlxWTFmZWJfYUN5M25JVGlPUGJkenp5OUZjSTFhak1wSnF3clVtZlhwendGMUxOLWdEUE1iRU8ydTF4OWVsa0NSUnJyLXNUUjJXSFl1NDdwU2g4dDlDR1FydkVXSXd2LU1XemZGa1Rrd2pycnQ0UjRjZzlxSG1DUnlkTmpneE1wY0l5Zk50WGUzVFNaNHpqeFFVaHVhQTJUcHpGcWlfSjNjOWJkRWtmZlRqejZrWnJrNnkxRGdDTXJmRVo1RDhIVFgzYUljUjZ5ZFoxc24wWlBjei0tc9IB5gFBVV95cUxQVHBOYkpHVWVXZElEUENMNW1GOXdwYUxaaDAzcDB3MFVfVkgtWmYzaGxOZ2ZnTWh1VUxzWTIwZVZvM3M2WlNXU3l4OEsyUTJySXFHOExsS05sN1VBa0FQaUt5ajVWTDRCcVU2S1JNODd1cHhMalYtR1JTeEtFVzRDVnljQXVsTjI3Sy1ZYlNMTUlDNE5TMncwdFVraEl6YmxIS25LeW1ZV0NwaXhXVXY1STBOT1BVZE00WlRQaktnYTRiV2xPVmNrdnNRQ1p2dnA0RGZIV0V3SUlwaGJwS09TUGFNTEV2QQ?oc=5",
+     "date": 1797187980000
+    },
+    {
+     "title": "Parma-Fiorentina, diretta e cronaca di Serie A",
+     "source": "ACF Fiorentina",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWWI2RlpOSmRBdFFfQkNVSU5XcklweU43RmItcC1mbXRqOFl0TGUzZVR5UE9vYXhfRFN0dk42N2ViX1ctaXBLYXR5c3pEMWNzbU5Ra3I5OVRUOE1wLU11R254by1LN3pMVUhrZW9ZTkY0RWx5UEpGZXVOcWpoNWRpVw?oc=5",
+     "date": 1797182460000
+    },
+    {
+     "title": "Parma-Fiorentina, diretta e cronaca di Serie A",
+     "source": "ACF Fiorentina",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS2duUEFGempwNG1DWGNKd1hGWDJyOFd0a3NUMWpOcnVFWTh0czNwelQ4Rk5pSzEzMnJEa016bTRiU2ptYURBVzJ4czBvbkZyNmcxdXVfejZCUHNPQnctanZSLWV5RkpDOERHY3N1TUkzRGZ0aFFQOVhrN3hYWENQUGhoQzY?oc=5",
+     "date": 1797182460000
+    },
+    {
+     "title": "Centinaia di utenze al freddo a Parma: guasto al sistema di teleriscaldamento",
+     "source": "Gazzetta di Parma",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa0xVRmVTbkppeWRMX3dyRHNtcUtOaGNfcHE0T0tod3RiaDl5VlhjLW5aM0hybllvR2NmdHNUa29aRXNDSUVUZkRxNlh3LUdqejg5ZEtqT3g1eXJoQmdBVFN4S3JvV0FDWmRvYXpYb2w2ZU8zMTJ6ZzcyaHNFR0tteFBWVlNLM3BXbHVnVVZXckhPQlU0eDRDUG9Na2xraFBIODNXQloxYzVNaVFGaVhNdUZnelRhNkhZbHNmbW9sTWZXZHNGS2pGWl9zdnNFYkJIb0hOenVTVQ?oc=5",
+     "date": 1797103140000
+    },
+    {
      "title": "Guasto al teleriscaldamento, migliaia di utenze al freddo a Parma",
      "source": "ANSA Emilia-Romagna",
      "link": "https://www.ansa.it/emiliaromagna/notizie/2026/12/12/guasto-al-teleriscaldamento-migliaia-di-utenze-al-freddo-a-parma_acb0725f-102c-4142-9e3d-3fba4401cbc1.html",
      "date": 1797102698000
+    },
+    {
+     "title": "I giocatori del Parma portano regali ai piccoli pazienti dell'Ospedale dei Bambini - Video Foto",
+     "source": "Gazzetta di Parma",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbVJiaEFDdURqOWVodE43cWMxWTQtUU1aa084bE9LbVRPekNnd01KTjdSVmpIYWVVcFN5UlNqMDBveVphZVNhblctS2RtdDY5VFRkaGlSVDY5REpONmkwbUtxRkJ4RmdzX1drampHRnVpRlV5ZUNUNFdwNHVJUTdfU3dLTVJ3bFU1NllyamxXRXM2dnVYWXRlN2NsWjNfT2kyNFJIZVd0R2pxcHRqSkNuREVTaVc2VnVFc1NfdGdaNENFcWpIVG0wNkVBc1NDekZSWktqTWkwVmNqeGdsMmlLdGNxZU5FaTd3ckc0V3ln?oc=5",
+     "date": 1796936359000
+    },
+    {
+     "title": "Parma Contributi fondo perduto 90% fino a 10.000 euro a sostegno dell'imprenditoria giovanile e femminile",
+     "source": "Bandi Contributi Regione",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcjBNeDhVWTVzb0NhU3lNMDFvTm1mSmlscTItdlNkRHhIV1NId0JEbVk5OHBtbVNTRHBxTzA4Q1RhalBRUEZFNDN0TUI4N1BMOW05SnBQRVV0MUhfUGhsem9VMzE5R3J5eGlCNEQ1cWhiM0dBbVVnUHJUdHpUOFhycXFxTnBWcThwY3VIMWxXY00zUF9WSHU3eGtRSjZoc2xQSGM4cDNHcFhyN2F5R1hnR2dIU3Brai05RTV5SlQ1RWo1U2xmekRZWXhGd3dXUjlCUkxaRVpKdnEteVJvZUxnczlZRk1XV1V1SVE?oc=5",
+     "date": 1796889600000
+    },
+    {
+     "title": "Top Imprese: l'economia di Parma raccontata dai protagonisti. Il nostro territorio cresce nonostante il periodo difficile",
+     "source": "Gazzetta di Parma",
+     "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOVk8xSS1VbWs4Y09CQ0hiSzEtUld4MHowRDNBZFpkdHV5WGR2SVA4YUZ0Ui0wT1h3YkQ3STdNdmRvVjd3S2xlZmpLUDdoc3ltU3N3RDgtaDFBcUw4cEJYRnNqRDg2OXF5OWxXRHR2Sk5RVDVKQlFJZDdYaXpoUXVNa1Z1ZXZTdS13NDlqaXN4MDllcVdFRGh0OFdrNUxNZ3RBUlhTWDB2cXMzc2swbFJ5eXRBRTZEeTRCUzh1cFV5VUt6RHF2WWxjdzN5MUVKWDFJNXg2TFJqUllXandJTGc3RWxBVGZya2N5cGdpMkJUTTltck9QbU9Cb2ZGVVhFMVp5eFBZX1Z0VlRwOHRrRDhQNDJB?oc=5",
+     "date": 1796825415000
+    },
+    {
+     "title": "A Parma contributi fino a 10.000 euro per le imprese di giovani e donne",
+     "source": "24Emilia",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNjJ3QzhWR3k0RUhWMEZ4eWFTYWRXeTZmYjNQV09sdVNNNzVCUk9CbHBzOTNaVUYtR2pZb25SNHNrVWVLMlgySFBGTVUzU2ZTdDNJU1lxZnlNeG5HT2NuczdoR3p6ek1RZ3U1dVdvVk5RemlISHE0ZkJrOHo0amJtWnVqbmFwY1k?oc=5",
+     "date": 1796802190000
+    },
+    {
+     "title": "Garlasco, bufera sul Ris di Parma: Alberto Marino trasferito a Bologna",
+     "source": "BolognaToday",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZS14NmF0RnNFWmpza0dvTjBoQ3lfa0ZhX19MaW1HalVMWnFYRE5TTGdXTXlvbWdRWHBVdXJnRjNKdHNCd2NiYjRtaWY5VF9DZncwdVlRZno5UjBYc20wWW9udWdEMFYzTWF6NDFZMHRwWmdrSGxoWWdDZWhaVTgwNWlISWNvZ25aS3FEdUJtOHlXaXBQSVJLTnM2c0o?oc=5",
+     "date": 1796742592000
     }
    ]
   },
@@ -1342,12 +1395,6 @@
      "source": "MarketScreener Italia",
      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQc2FlXy1pMHZnQk9KZ3hvaTFCTW9IbTIwd3o0M25sbnlmN0p6TDlqbTVUS3hlTlNDTkhEU0VXUG5nNWNEOXVtdGt5c1g0V0JkZmRFZEllQllKVFZDbzRXUFUtSGpkNXhqVnV5NkZma0dFeW5QTTJENFZtbTVOZjZnYnBtM0toN3VjLTdzVXp1bkV2ZEQtY2czSEdxWWhZRmo1dEx4c1JmZ2JIR0ZSdm53aUYwSW0xQjY2VVpSc3RmTWVwMXJ6SmNjUW9qU2pFRHB3VkdkRXJ3NTdNNThwTm1UMm0yZzJ3eWwt?oc=5",
      "date": 1797297495000
-    },
-    {
-     "title": "Macquarie Technology firma un contratto a lungo termine con Anthropic per il data centre IC3 Super West, il cui costo complessivo di costruzione è di circa 1,1 Mrd AUD",
-     "source": "MarketScreener Italia",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcmo5TGNYdGJKQ2lVYUNfUXBKVkxOZmZrMlVFdzd6MDlyYlhfYzR5WnQ3bDRWWUhVbWZab0lRc3BLRlJQSXJId25WdlZteUVQLVVKNW1VSHRFcUxRUWZwX1dhaGxqNDZqZE9YN1B6angyM1Z6bzRiWS1sQzQyeG51cW1UYlpPZUp0eENLUWgzQko3QV9NSjFoOGZ3STVqd0dXOXg0UlZaeFZtYThNdnpuc1Y4OFRaWmlQRnlOd3B0Q3ExdV9hY2tZejZwVHctaVZLMnN1LU1CMnRwM0p1MmNsMFppUjhxcEJLd0Fj?oc=5",
-     "date": 1797297483000
     },
     {
      "title": "L'australiana Macquarie Technology firma contratto di locazione con Anthropic per data center da 709,5 mln dlr",
@@ -1378,12 +1425,6 @@
      "source": "MarketScreener Italia",
      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQazN6TmZjUWlsZHlLQ1VQU3h5YzFOY3dNcE1kRDJoQ29GNjFwdDhxZmZtcmtVSEg1NzRWaEkyVGNILU9FejVmRXl1NkRpd3YtSmFPTnVCQmg3ZGJYdG1jNTJjQ3ZES2NJcWg3dnp0WFk5LU1JcFR0UUJsMW5ZM0pxVi1ZRzZxb2RNV3pUaFdsN2h5cGd0VENfNU1YUk91Qmk0czY5WEw1U3lmcDJKYkhSV3lkS3lIdFd6eHUteElMOVhaSGwtTExybXVvLXpOdC1wbVBtWFhNN3dxMTBTR2pCVVAzVVRTU3JKQThN?oc=5",
      "date": 1797288078000
-    },
-    {
-     "title": "Apple rinvia alcune funzionalità di intelligenza artificiale sugli smartwatch per timori legati alla privacy, riferisce Bloomberg News",
-     "source": "MarketScreener Italia",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZUdmaG41UWVYX0NBWnR6czJCcnBfUzJDVTJJZFhDM3RpRnBScFhwcmhRd3FRNXdrcVZpTGlNbGhCSE84dEd0SnJlYUpoamREdXlaSzBJNHpTUXNLQkVIeVE3NW5xYTR5Q3RYT0dEUFVQTHpyYzNSWlFkSW9fQXFSSVJlb0NiYjJ0ZnNrN3RQbW5nR0treThaX19vS2hWZkVwTnhfY216SnlBd0VFdWItMTZCWGtrX2VfUzVxZFVvSWNGZThBcy0wOWYzU0RsaVRJcWhRRERzSWN3NzJSQ0dwUk4zbWdxdE1BcjNJ?oc=5",
-     "date": 1797286215000
     },
     {
      "title": "Trading Day: si infittiscono i timori sull'intelligenza artificiale",
@@ -1440,6 +1481,12 @@
      "date": 1797277122000
     },
     {
+     "title": "\"Ex Machina\", il rapporto tra intelligenza artificiale e creatività nel convegno promosso da Abana",
+     "source": "Arti e Spettacolo",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ2JfU1JpampRbERSOC1DUHBNTFh6SGpjMncyejZRR25oUWUxZUFKOEtMMG96RE1EWmF4dHpES2Q1ZkU5bFRJWWNVTmxOamZnbm9NdE8wb0RMakdsM0FYeGN3T2hhLVRBM282ZnA3WExaMjJ1Nzg0X2FLdmNvWmVsajNQYkw1WEExSkQtMFF2V3RnU2s3aXU1TkpQMGczSmowTmMxdWJQVFZfSkU1UGVlWHM3ZFJaT21TUHJyNXEySnRBbFFCWUE?oc=5",
+     "date": 1797275949000
+    },
+    {
      "title": "“Sesto potere”: a Pesaro Emanuele Frontoni racconta l’intelligenza artificiale nella società odierna",
      "source": "Marcheinfinite",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSVk4ZFlCTHFmdURpNDE5U3NHWUJkYkdtR0xxRkwtZ2s4VVNTc2J6bUhhLUV0VUpfa3pHaVZZNmVwSmFOMnBDaWR1X2Q1QVhiMzRQRnExMUpoUkI2MkpJc1drQ05xeU5VN3VUc0d6aVdtRXVLaXM2RWNlOGUyTkhtXzVJbkdlaVhEYjg4ZkpLTHZDc256ek0tQ3NEbXVoZC1sV05v?oc=5",
@@ -1464,6 +1511,12 @@
      "date": 1797274312000
     },
     {
+     "title": "Comprendere l’Intelligenza Artificiale, incontro al Manzoni",
+     "source": "Ondaweb TV",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMmprYWhSejhlZTFjRVZxcGx1SUxCbzdSQ19FaC1tcWpqaEJsWHBEXzFPdmFNZkNZZEc1VjlfN2w2NHZfTU5KeXExTTVyZER4VklKSy1fbW1nUFF5WlhFT3g1cU1qMm9SVlIwMm90ZzlSdHkxTHNYZ3o1aWxqNzFTZGEtUE56WHY0Y3dj?oc=5",
+     "date": 1797274018000
+    },
+    {
      "title": "Anthropic beneficerà dell'impatto dell'intelligenza artificiale di frontiera sull'umanità, secondo Deutsche",
      "source": "MarketScreener Italia",
      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcW8yaml6Wk52b0lsRUlyNWZnMnFhLWtkcHQ4Y0lfLTJzelJyV09yZ1NDYW5XeE9qWkNhTUpNVEQ5c1JZN19DR1YzSGNWT0hrX0ItSTdpR0pPVHlWQlFXcWFHbG9wcHJqV3pCV0h2QlhnV0dFR2w4NTJiMVc2WDlCZlRoaFJ4VkRyWldIem1ZbURqS2RidFQzalBEOFJYQzdhTm1MTjZrMDdnMEJBREVpcjc3X3BNR0w5WHcxZnZsa1NMSzJSNGJjQ2lRTDUtY2hKU016YWN6ZlZoV2Fjd3RCTHBKWWhNTG5tb2c?oc=5",
@@ -1474,12 +1527,6 @@
      "source": "Unite.AI",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRTE5RTBISkgtR3lUUjUxM19IeS1HakVYSS1LVkE4WDdLSXFkampxLXM2emxkRVpfbHpYRXZlMHo0ZjJKeTZSNV9xZGVqTTlBQzRsN3h6ckJuWWFGRG1zZ3VQYS1GM1VqS281QUd5SjFqbndPa2tMNVJyVmQ5S0xvRmZrZ3J1b2NYY3lnOA?oc=5",
      "date": 1797272827000
-    },
-    {
-     "title": "Tetris è così bello che persino l’Intelligenza Artificiale si dimentica di lavorare per mettersi a giocare!",
-     "source": "Italia Top Games",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY2syVGQ2ZWNRR09oV0pjM0RkSzdsWUM2RVhBNVhfTkxtaElLRXhkZkliUHJOQlRNUnFrbUo0RE5zb1RBekM1U2xzM3RXTzJtU09uQmNTYV9vVE91Y04yZWNiWkN1a2NjckRlb2R6RkNNelJCMWJwcXZNTXptcDdYcFNaYzlPbFFRMU1Ga3diTS1hZEFqSFZHTTd4THlLVGZ1YV9F?oc=5",
-     "date": 1797272309000
     },
     {
      "title": "Giustizia all'ingrosso con l'intelligenza artificiale",
@@ -1566,12 +1613,6 @@
      "date": 1797266280000
     },
     {
-     "title": "Intelligenza artificiale, terza conferenza de Il Tempo: IA e Medicina",
-     "source": "Il Tempo",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ0Z5c29tcmJtNGw3QjNLXzQtWHFrQWF6TkV3TUc1SkVXc3E4WVIzdnFXTGQtdllFVy11MkdfRzJWTzdlVkNmUDBkcDQ1RV94c1ZXRnFBa2xEZlFDcHZQOHN6V2FHNWxiS2Fmbmw4cTFMbGE5Tnl2MjZmd0RfMlg0eElYYjQ3SjdyN0JLUGtFTlcyQXQ0RE9QWHdQblBrWnVyNVZCaS1SUmRiZw?oc=5",
-     "date": 1797265246000
-    },
-    {
      "title": "Anthropic, Dario Amodei spiega perché l’AI è imprevedibile",
      "source": "HDblog.it",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdllyX3VJOWJVdHQydUczejlhWlZUWHdxUGd6OERUcDFFUG1GSGl6T2xGQ2cydV9hTE5uZmtvMnZCaVVqU0o3ODBWT1Y4RnpTajJwV2tvTkJsNjY0T1FEQ21sWlczMndzRE9KQ1lpcnZ0SVF5dVZUbGR2ZmZSVjVTNk5lb1pfU255YW1FT3dmbkN2RlU?oc=5",
@@ -1614,16 +1655,16 @@
      "date": 1797262075000
     },
     {
+     "title": "Intelligenza artificiale in trattoria e nei B&B: la scommessa di una start up pescarese",
+     "source": "Abruzzo Speciale",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeENNQnR4TzZ0YjkxaHJsNHN1VG1BbUlWUkhLNVlrMEZYTDcyUHdWalVtMmVkSzN1MVVrbHI2d0l2ZDJrNkEwY1hHT0FneFptblBfX21wd1VxX3l0bE5fbXF4VC1jMTYxMkFXU2h0Ukt5cXE5TkRpRTB4VVRDT2lpbjZvYjdYdnJyaGZKb3BndnNoX1hqWlVZWkpSZDBCY3hDWVY0NWk1UmNRQkROc0JxOWoyTGJPT0M3R3lCRnVsQkw3aHB2ZEsw?oc=5",
+     "date": 1797261695000
+    },
+    {
      "title": "Intelligenza artificiale e manipolazione: il report UE",
      "source": "Data Manager Online",
      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5LTUFfUzktSHNwd3NUakRDXzg2TUo1VnF2cVc5b1I4ZlVIa192c2x3NDM1U0I1dXBiUkNkRjdhRXQtQUNKQWp3SnJWR0E?oc=5",
      "date": 1797261603000
-    },
-    {
-     "title": "Liceo Olivelli, docenti e studenti a lezione di intelligenza artificiale «con giudizio ed etica»",
-     "source": "La Provincia Pavese",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNzFJSlNFRDJfN1JLTjRPLWJJUFAzMTdWQmtaQUlVZ0l2NkNRTVk3RlBBMkx0dmhmUndNWmFHT200YmNpdW1iaXowekZRSFJkSmV0cmwtbFZuTXE0Y1YzY1FCaUwzWkVVbjZHY1hVamZFSXdia21ocDVyT1VRYXprR0RGd0ROVWFqSDVFSEFONEpOZW9neHVGRGQ2SVlnZFpLeVp4T0xEcFNXMkZCU1ZaY1pLc0JhTkpSbWtwWHVkckxhSDh3VS1aSVlfSE1hVmEtZ2U2NmNad2JpR1ZSOW1OZU5kUQ?oc=5",
-     "date": 1797261285000
     },
     {
      "title": "Rapporto ONU, i dieci rischi dell’intelligenza artificiale per i minori",
@@ -1668,6 +1709,12 @@
      "date": 1797256260000
     },
     {
+     "title": "Claude Duet, l’AI di Anthropic è ora disponibile in oltre 150 Paesi",
+     "source": "DigiTech.News",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONkNWMTNjQ0N5MEVHODJyTmpQV0ZiYzAtY2hST0lJd2NkRFBXWEIxZGJzVXN2eW04ZGJrcVhKbUJVeWsxcVhORTdGeThMTnhkZUotQWota2ZFTzhCdEhlSFRydWhkNUgzbXdPR09EWHEwOEJBdHlmSm5fLS10VEMxWjNqb1NheEhBNDFWSUNOOVpnUHM?oc=5",
+     "date": 1797255900000
+    },
+    {
      "title": "Anthropic diventa la top pick di Morgan Stanley Da OraFinanza - Investing.com",
      "source": "Investing.com - Quotazioni, Borsa, Economia e Finanza",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ3NqSkx1UDVXTlAtUVpWd3FRc0dIZFBHMWxYS3hKS2JFNVZlSF81dE14Z05iOHpjbFlOdWFVdUxpZU1kT3JBTndhYS1UcUEzUUxyZUJJT2ZHdFd5bnp2NlprdnpueXRnMEdGUnRoa2V5dHMyT3llNEpNbG5DMjJEWS1RajRjOVZBQkNrclFNczBGdkdYdDZDc0R0OFNHRkJ0ZzB1eFB3?oc=5",
@@ -1690,6 +1737,12 @@
      "source": "Agenda Digitale",
      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWFRydHVaQmpSV2c4WDFXOXVBUzRwOG5WdDU0NW5na0ZBZWdEZlk5Rld0QUY1Mi01bkFmQmJvZTFSXzc0NmIxVWV1cjhvVU1uMlA0VUVQYkxLcktrZUlNaFZhNVlzaHZoOGE3V2tZTnVOMDhHR0RQN3RXS1BLV3NJY2xHeWp6cGNwQVZkdTV3Nm5XWVJQSnpNTU9QdmdIZjBWa2xibDRjbGg4TEtvaXNyMkF4cmFQcDFpX2U0MGZjMEtOdw?oc=5",
      "date": 1797255206000
+    },
+    {
+     "title": "Hera: nuova Control Room a Granarolo con intelligenza artificiale per l’ambiente",
+     "source": "èTV Rete 7",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRF9ncnpldVVpSFJVYzVDVGZrU25RTEtaNE4yOTJMZmkxSXUzQWxfbVpmWEpmX192ZU9JOTduTmo1ODBzNF9KX1dFQ2tfRWVvbXFtcGNiZkY3OEpMelFDMUpWU3ZZUkExVTZjZGxXUXpVYlV2aE9ZVHNyWWVFMm0tVXozUXU4Ti0xTVZjZDlnSXNaZUcwcDNxUVFHNzFkRVRGRmo1YW1n?oc=5",
+     "date": 1797254221000
     }
    ]
   }
