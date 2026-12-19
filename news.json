@@ -1,16 +1,35 @@
 {
- "updated": "2026-12-19T15:20:46.394Z",
+ "updated": "2026-12-19T15:30:57.249Z",
  "categories": {
   "calcio": {
    "name": "Calcio generale",
    "ok": [
-    "Google News",
     "TuttoMercatoWeb",
     "ANSA Sport",
     "Gazzetta dello Sport"
    ],
-   "failed": [],
+   "failed": [
+    "Google News"
+   ],
    "items": [
+    {
+     "title": "Corvino torna sul mancato arrivo a Firenze di Vidic: \"Dalla Fiesole uno striscione fenomenale\"",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/corvino-torna-mancato-arrivo-firenze-vidic-dalla-fiesole-striscione-fenomenale-2305310",
+     "date": 1797693780000
+    },
+    {
+     "title": "Cesena, l'unico tifoso all'Euganeo: \"Il mio caso merita un paragrafo nella mia tesi\"",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-b/cesena-unico-tifoso-euganeo-il-merita-paragrafo-tesi-2305359",
+     "date": 1797693557000
+    },
+    {
+     "title": "Torino, Abate: \"Sappiamo quanto Vlasic sia importante e quanto ci serva la sua miglior versione\"",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/torino-abate-sappiamo-vlasic-importante-serva-miglior-versione-2305350",
+     "date": 1797693309000
+    },
     {
      "title": "LaLiga, il Siviglia cala il poker contro il Racing Santander: Natale in zona Europa",
      "source": "TuttoMercatoWeb",
@@ -24,12 +43,6 @@
      "date": 1797692929000
     },
     {
-     "title": "Match Preview | Atalanta-Napoli",
-     "source": "SSC Napoli",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRRG1NY21YWjgySGx6TXM2TGJ4eXlodExHazNkUEY3Wk5NMXlwejZrTWZzZ2g1UmwxRWdjZkdqeWRKUzZJeDJwMTBEZHcwd3NsYV9tSEJVcVdJUmRHaldtbUxGVGFNdw?oc=5",
-     "date": 1797692843000
-    },
-    {
      "title": "Cremonese, la strana scelta su De Luca titolare. Potrebbe essere una mossa in vista di gennaio",
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/serie-b/cremonese-strana-scelta-de-luca-titolare-mossa-vista-gennaio-2305351",
@@ -40,12 +53,6 @@
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/editoriale/inter-lavoro-difensore-provstgaard-resta-sogno-opzioni-napoli-andre-arrivo-de-bruyne-psv-porta-c-e-p-2305140",
      "date": 1797692400000
-    },
-    {
-     "title": "L'ennesimo capolavoro di una Lazio da record",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM0VwcnBfWEV4S05uY3E4Ni13TTZ6V1Q1S3BQWm1QWHRjN3JOOE5rRzlTZmdMRVZkVU4yaHNLVkpnTlEtbjJIemZRWVpMR1pjeTAyYW1wel96em1mTDdmN3ZzRWk2S3B3bGpsSUFJX2g4U1phX3dzNmVQUGVPaGU1QlRmbklFTHFabnVR?oc=5",
-     "date": 1797692216000
     },
     {
      "title": "Barcellona, due recuperi per Flick: Pedri e Xavi Espart convocati per la Real Sociedad",
@@ -84,12 +91,6 @@
      "date": 1797691122000
     },
     {
-     "title": "Serie A Elite, VII giornata: le formazioni del posticipo Petrarca-Fiamme Oro",
-     "source": "On Rugby",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUDRaZ21YVlMwM01rX3ZBdC1oX0wzUjVfc19ZWE1vNUdNUHA4cDlfMVJkN2dxV0xJeXJObjRUc0ExV2liVU1penRkdUVfR0FXamhQeFBQcC0xRXBZWlZ6eVg5QXVLTFBEdmhSRUp3TTdiZm9EV09EZ19kMVR2TUNrSkxScThzdVpQNjItZ3MtZ1VPNWkwLVo5R3MtOUlwWTBpdlJEM3p5UmswOTUyaXc?oc=5",
-     "date": 1797690865000
-    },
-    {
      "title": "Avellino, Missori operato al ginocchio a Villa Stuart: tornerà nella prossima stagione",
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/serie-b/avellino-missori-operato-ginocchio-villa-stuart-tornera-prossima-stagione-2305346",
@@ -108,46 +109,16 @@
      "date": 1797690386000
     },
     {
-     "title": "Serie A, oggi Milan-Como: orario, probabili formazioni e dove vederla in tv",
-     "source": "Adnkronos",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTmhJYllzNWtWREpxQ21mYnl4Z1gyQ0ZBWEpTOUlxN0hYTllsSEZfazNBbkhjTGFrdEhRZEpoODRMajNiVmFTRUs3WGxyTENscUhSU3VvSE5oZ2pEb3lPcDlFWmx2ZURvT3B3REM3SG42X2R2d25JbzZuR1M2N1NjNVk4X3N6R3RPd1hFT190OHRFRXM4NlVPelllOXBRSFRRZGRMeVU5b1lsak1j?oc=5",
-     "date": 1797690244000
-    },
-    {
-     "title": "Torino-Cagliari, le probabili formazioni della partita di serie A",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTy1SLUlUY2IteG1zZWZDbVJpYzV2eG1nQjNkR2RGVkJneWRxNlZLLWpOTXVsRVY2U1hFMWlxUkc0aG1Tbk5ZZDF4SS1Oc2dwSEpxS2JGdV9zTkJnOUJGa2hIbTNqZ1Jia0x5NUhESmZ3SXdHMkxuQ0xaMUlkb2p3R1RpWVlPTDVYb2E5ckdWcTNQb21NNzZaOW1Ldw?oc=5",
-     "date": 1797690199000
-    },
-    {
      "title": "Monza, Juric: \"Abbiamo bisogno di giocatori capaci di spezzare le partite, felice di Zeballos\"",
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/serie-a/monza-juric-como-juventus-sembravano-portata-invece-2305337",
      "date": 1797690189000
     },
     {
-     "title": "Calciomercato Cagliari, Kevin Carlos verso l’addio a gennaio: Lucca nuovo nome per l’attacco rossoblù",
-     "source": "CagliariToday",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNTgxRXJPeUdZS2x2bC1OZldQZGJkeEowNDAyS0lsbURpZTlyeHZuVE5QR1hlNjhyenZqbmtJRzdtbkRJUnF1Z2dzOVRicmRMZnVyZGVwS2dsN1ZtRFBPa0g0N1pTRXhjRFR6N0lFTmRBa2tLblhPVDRKRmJqUzZGS0lrZTYxeWlaaXkxb2QtWFhsZWZmSW1wRVBVYkllS1pDdHExeFItRGE5RllNVkprbE11ZTEyUmtjZTRROHVuZ1hKaUVCZkxtMUd5NlRNUTJ0MmRUX2hVT0JEUkZIZE5R?oc=5",
-     "date": 1797690063000
-    },
-    {
      "title": "Abodi sul Barbera: \"La convenzione sarà firmata. Tutto procede per il verso giusto\"",
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/serie-b/abodi-barbera-la-convenzione-firmata-procede-giusto-2305341",
      "date": 1797689976000
-    },
-    {
-     "title": "Serie A Elite femminile: il Valsugana in trasferta con il Benetton. Il programma della VI giornata",
-     "source": "On Rugby",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQS3FwdDk0cHozd2x2RHI1QllVa040bncyU01NNnNTR1pFMWJUQTFtenktWXlVaDRNcGlnZllyZ1F3V3lxTnphcE9xWHdTR2J5WEFJQlhzRXYzS0tkcmNBQ25GNy1hLVM2ZW9ObEhqYURxT092Q21lV0tkNGhoU1FsRnVVM2J5U3RiX3k0dkR1dTQySUxCX0VFRWVLR29paEhYbHk0VzNmd2s2SlpSclVWcDZSMDlGS0V0b3lJUEhoaWRDSmVDV1c0bmdrSQ?oc=5",
-     "date": 1797689820000
-    },
-    {
-     "title": "Dove vedere Cantù-Trento di Serie A stasera: orario e streaming su LBA TV",
-     "source": "CronacaPop",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb2Y2V1hwX3JDQmJ3VlhWT1pBalpXcDlNNWFySkdKU1duRndIOVFCTE42YVhucE5qUkItYlZiZ1VNLWExRV9ORG9peTU4Y290aE5wdXZxOGN2WHJUS2pMM3I1MDBGSUZBRU4wOEFvTlptcUhYazJ0R3Y0blVLQ2xtZXpIZjBvcWJnQjhEb0V0cVI0WGRMbjV4OTc4cjA?oc=5",
-     "date": 1797689781000
     },
     {
      "title": "Fiorentina-Bologna, i convocati di Palladino: confermati i recuperi di Bernardeschi e Miranda",
@@ -162,178 +133,10 @@
      "date": 1797689485000
     },
     {
-     "title": "Milan-Como, due punti di distacco: Fabregas sfida Amorim",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLV85NFV2NHVDOUh6SVlFclBpTlFEbU9aMDEtdWNZYUFCQ19zYkhiQjA0aWp0RW5tUHZVTUgwc0U2RXQyVjE1LVBHc3VpQ2JDdi1ITDZOQTlCZjgxa19abEZ3SHExeWUtb2RwWFBxcmQ3TFhvelFoTzNhbk1yU0JaYzlGWXdOdmF5X3EyX2Q0Z19iYTRFVnNhbG12ekd2Zw?oc=5",
-     "date": 1797689413000
-    },
-    {
-     "title": "Torino, Abate: \"Il pari con l'Inter ci lascia inc....Stiamo gettando basi per un futuro migliore\"",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/torino-abate-presenta-partita-cagliari-2305068",
-     "date": 1797689400000
-    },
-    {
-     "title": "Cagliari, Pisacane sul mercato è netto: \"Accardi sa cosa serve, qualcosa va corretto\"",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/cagliari-pisacane-mercato-netto-accardi-sa-serve-corretto-2305336",
-     "date": 1797689307000
-    },
-    {
-     "title": "Real Madrid, Mourinho: \"La cosa peggiore del 2026? Le 48 conferenze. Manderei Khedira\"",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/calcio-estero/real-madrid-mourinho-la-peggiore-2026-48-conferenze-manderei-khedira-2305327",
-     "date": 1797689064000
-    },
-    {
-     "title": "Torino-Cagliari dove vederla: canale TV, diretta streaming e orario",
-     "source": "Calciomercato",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOUloRm5Ud2ExazJES2ZYdDJBMUpIX0VQa0hOOXc3NzdYTWRDWGV5a2RsM2hRQVNLbVVFYWphSG1acVljWDhLbnVhNmZjYnZkRE1QckxoT21YcVZkOEN5OUtrZzZVdkNTUVFpZTgtTnE4UzczcnNtSXJ0REUyanEzeDZHY19LM2FkNG4zTFpMRG9Bb3V3Nl9oYkU2dEdPUHQxM050Y29PZl9kV1RscVE?oc=5",
-     "date": 1797688800000
-    },
-    {
-     "title": "Genoa-Udinese: tre punti per un Natale sereno. Le scelte di De Rossi",
-     "source": "GenovaToday",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSDZvbTlIRVRzZVBHMDNLRDZvQnhfcm5pRVBUWElTY2pRS05KR1dKM3NhZFdlTE9tLW0taElLQ3pRZE9tZU5WQ0RGNm1GUlh6bXp2a1B5QjJLSHptWHRvaGVvTmw3bDBMZ0s3UGVOYU53MUxYOGFlcVRxclozT2dIVlZEOUtUZw?oc=5",
-     "date": 1797688317000
-    },
-    {
-     "title": "Serie A Enilive | Sassuolo-Parma live",
-     "source": "U.S. Sassuolo Calcio",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ2F2ek1pR0FDXzN2d0dZVFhkaXJpRVpURHJ1SXU4N3dXR3gydU9QS2Nfd3ZpU1Y4X3FuS2duSkJVWUxLMlJUeEVybXNfcHpEWk01S0pYR2p3andCLVBWVjBrWlptTjljV1dQZWc3c2VGeFZmMno5bUdOajg3YkZMd0ZxYTRjcHhPbTY1UDU5WkIwTFlHb3hN?oc=5",
-     "date": 1797688182000
-    },
-    {
-     "title": "Venezia-Monza, le probabili formazioni della partita di serie A",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOT1BjbEY1N2NpUk9qbVM1cDBZdVBXSWFWV1BzTjlBcFRXRS1pazBCbndxaHlocVFDbFF2NG45SVNvSHViZ0pzMDItbHNnbV9Jb0VRNDd2b3lNUVBOcHN5eE9fZWlkelJxUTdwR3Zpdk9uWVFuem9FcE1zcFRTdjJiTVB6dy11Z0VsY3ZXbG55OHRFd1c0b3kzZA?oc=5",
-     "date": 1797687786000
-    },
-    {
-     "title": "Rivera incontra Cardinale e fa pace col Milan: \"Con questo presidente tornerò allo stadio\"",
-     "source": "Eurosport.it",
-     "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPREk0WXFlNFJFZ1Frc2JIUzdjZ0FyYlozcG5lUDB1QUV6bUlqWVRjVG41Q25FT01YUFM3MHk2MjFZaUhOQ3NISHJZckNnLVpVcFhDRkhWWG9mWnBEUTJmU2RNbGw2RG1WcERpMV8yYlBvZkcxVGxnVXl2bmJBc24yblpQVUNOdEVPMVRJNTBLb0tNSW4xY0pTY3FPMk5UZk5lYkRXRUI2aEo1NHJieGZKSU91cENteTJaZV92VTAzZXI3NEFQeGUwY3ZnQnBUVEFRdnhOY0t3c2ZWbE5SaGRSZTE3bUNjTlJWSm9xU0EySy0xREtaNTItcWZxVl9rQjBXNGNYX0xYT29KMzdnZnlwMUxGSVNDMGt6dHI2R2d0R2FnWGo2RVowVTFZQ0FhS01VdHZKQ25ZWml6dEV6Sm51X3lWYw?oc=5",
-     "date": 1797687718000
-    },
-    {
-     "title": "Endrick-Milan, chi può sostituirlo al Real Madrid",
-     "source": "Calciomercato",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbmo0d0hMMUhBaW1qSTZocVpMblJQbnhEdHN0X2tGaUNzMkFzQTR1Q284S2xPMmp2N3Uwb0NDQVpncHd2NkNKSG5KM1RYdWZBSHJvZWxYRGdpWjZ4amw1UEFFc1g5bWpmU3V4RU56MXY1c3FycldrUjdpWk1VbDgyamlLQkRtTGNiYUR0OWY4UmtLTnRyRXQtY2pXN21HZEZ2ODFKd3BjWS0zUQ?oc=5",
-     "date": 1797687466000
-    },
-    {
-     "title": "Milan-Como LIVE, le ultime sulle formazioni",
-     "source": "Calciomercato",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ISHJoR1hJMGhnVEhNQ21jNWhFN3o5LTlpck9mbVB3N0g2OUp6UW5LNk1VVzBJbWk3REhzMTFiRDlqLTFIWlFlbF9TQWtCR3pidVVqTTNINGlPMTA2aU9tNnI0V3JONnhHYkU0dTV1ZmJTVktXNndHb1FFa0w0Zw?oc=5",
-     "date": 1797686664000
-    },
-    {
-     "title": "Scamacca alla Juve? Il punto a Fantacalcio Night | DAZN News Italia",
-     "source": "DAZN",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPR0tvcXlMcGNwMnVJQW5ObDE3anVvODhnMXdERmZyWWM5eU1wdW5OaTVYUEFIYlEtbkVDVUNMSWdCOXpZeFhrRlRYQlVEUXpkRTh2aG9PVlhnc1Bzb2c3ZW9nZHRMWFllYTRaS1lhNy1pYlR3dXVWM2VZNUVEVVFvVmNyazdXeWI5NFVsM2tpWHYzOHdzZXRkYlprZWsxbDBSSlQyd21CbjdhWG1uNk1tOHhvT1owVnNsZkdWakRHMk1pU21WbUdhRXdyM3M?oc=5",
-     "date": 1797686595000
-    },
-    {
-     "title": "Le formazioni ufficiali di Sassuolo-Parma",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRlRrUThKVGpmRWkxT3gzMlhRYVNQbHVZNE8xWXh2MW10R0NtYU9QeGY4UUFSQVpzcERnQUNJcjZUOU5fZF9Id2xUS3J1OEVIdWVNT1BtM0Exb0VNLW9MTVM1UHo2MkxkQXdJaXF2ZXhSakQySEx2V29TQVQxX01rbkVQVDhFX0NpYlpoMkZRdUd2aDRoeWZBaTdYNS0?oc=5",
-     "date": 1797686541000
-    },
-    {
-     "title": "Calciomercato, il Matera ha chiuso per un nuovo giovane difensore! Il comunicato",
-     "source": "Tuttocampo",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY3Y5Y0UxemtjNkhmTnJwRUFTYzdkdTRlRW5tZE5rMURxZS1FMFpLV3hfMXRhbXliN3FCUXJTYkpCYWJZSFNEcHk0dVQtZXp6YWhMNmVicVdFQy1nS2Q3LURSWWNteFZFOTZmdFBZR0ZKRXFrODdLY1hJRjkzdDd2eTZIcW9ldFlaTFdCYVZmRUh2MG9PMnhkNnZsaDBBU1h4bTJzNW01YmNZZWFCZ3BMV0dna0M3QmR1NGNvUFlvWXJEVWN4eGFZ0gHLAUFVX3lxTFBqd0JuMmpyUnZPMExfb3FoUlJlcnpxVDl5SG55TVFFdDExcVBrNFZTczMyME54UDZidlllcnRKcGZCYlltQ0xyX2NDZmMxODk3RHdjTENLU0xTVFNqd3JBYnNySmRKajJHUWFzNzF4ektPbmFaT1dCLUY3N1NXOTZIQW9hMXNwOFB1a3FNakJwY1p5ODJXT1RDWXN1SzRQUlBDaThfTEpQZmNNd3hlVzZNREZpMGYwSEktLTVjcEhYLXVpNERiLUxjWl9r?oc=5",
-     "date": 1797686520000
-    },
-    {
-     "title": "Mourinho attacca il Milan: \"Parla di Endrick ogni giorno, non è etico. La porta è ancora più chiusa, non c'è alcun caso\"",
-     "source": "Eurosport.it",
-     "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPLXQ2RW12RDQzWFVCNlJFT08wZFNVeFBQMVhtOWh1OTBPZEtUR1hGZkZWaXhJOTBQUXZfeVkxbGdhbm50TDN5d1FiMTdYeTdUdjhUc1o5Q1RkUU4wc1pVSU1ENXZ6SUYtRGRIUGJWNmQxZHhIR0NHcmdmdGdTLUdOQ21FZ2p4Zlh6Mjk3X1ltbVhlU0ZQeU00Z1Fvb1dVVlcxcWVkNkd1MW4xTjlTVENnZlR3OE1JZDVyYlVPc0dtaWZwRUkzM0t6SFJpRlBPRWlXREd0ci1FdGMzbndGMy0tQTM2eDFVMzZwM1RXYnktTGlWYlRpOVRlLThOOXVDc3hvamhIQjBNRXMzYTgxLWlXUUFYN0dhQVNyRG5XUTFlNA?oc=5",
-     "date": 1797686328000
-    },
-    {
-     "title": "Lecce, Eusebio Di Francesco si dimette: Le news",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZnFVQ1plNVNEMklFTnN3a2t5ZDJQMkV4b2tIMEsyNU44YVpoOW1uUmM3Y0VaR05pc0NfdWJ4OUR1NGtWS2VNOTRCcmxQYlJZSGE2VjZNNjFSTmZERElXQTl3bVd2Nkc4T2NqM2I1Yl9uQmlnQms1cm9VUnJiTUtlTThJUnlybFo4ckk4UEtBb3RsRnA5NnMyM0cxWkhnWGFIWXc?oc=5",
-     "date": 1797685802000
-    },
-    {
-     "title": "Serie A, le Formazioni Ufficiali di Sassuolo-Parma",
-     "source": "SportPress24",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX3EwZVo0TU5uUWNYLU9ZMmZWZlN5Y1YwUlV1dXhfVnFTRWhZM0ZUbXdwSW5mVFpkaXFGVmQ0dTN6N21razZYbjYwcHJ5dWZQb2V6dEFXVU9uUzhqSlJaWTh6NUdRZVVscDNUN08xUzFxRmlRY3dhOWZOc0ZfTGd1TERwQ0EwRXJmdUM4VFdkanF0RS13?oc=5",
-     "date": 1797685680000
-    },
-    {
-     "title": "Sassuolo - Parma Serie A 2026",
-     "source": "la Repubblica",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMmNDbUNtVnBsWGx0NmVBUVpCUEM0UmtKZWx4M3JHTkNjcUM1OGdaNjNmY052OVBwbnk3S3BWM3duOHY2TG5CLWhLYUFucFFCZzJOZ21oanlXTDBMU1FzVkNYdUpyLWw0VEh4OThNRDN0cHEtUE1uMVI2Ry1XdXRpeVJSb2lzRmc4SUdDVm5oa1RfYjIxeHNz?oc=5",
-     "date": 1797685273000
-    },
-    {
-     "title": "Milan Como in tv e streaming: dove vedere la partita",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLVRWOHNSQ3pBSGtyMHJhR3dtVHhYZE5BNS1JMlp5dnhTcklyRmxWYTRlY1VYa29JYmU1VjdrVy1qSkdyaE9VY1F5TDkyYXpIQlk2RHBvWGFLWjNQa092TGo3M0JOdW9RNENkamxCNTgybE9RSkFULUlEbzN0UXh6WUJGWTZYajRLakE?oc=5",
-     "date": 1797685201000
-    },
-    {
      "title": "Cagliari a Torino con il nuovo presidente, Pisacane guarda al mercato",
      "source": "ANSA Sport",
      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/cagliari-a-torino-con-il-nuovo-presidente-pisacane-guarda-al-mercato_61a88dc7-7143-4787-b7f2-b6e1a44d3886.html",
      "date": 1797685174000
-    },
-    {
-     "title": "Calciomercato Virtus Binasco: nuovo ingresso giovane per i rossoblu. Il nome",
-     "source": "Tuttocampo",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbUlPSjN6SjhEaVlQYTFkZzFRdE13QTlNLThiVlpqMW1LXzNBUjFxaTR6Qk9pQ2lNdnlqVnJfV1ktR3VHRlhZaTFnaU50TGJERnl0R0I3dnJ5ZGo2VWhxZW5hMVRfY1ZfaXhHd3UtdVFZRGRnZV9oenh1RFZCUm8ycUs0YVlYN2lxX19hR1JtUVBJZnc5NE56YXhuQ1lCRWpQaHhERGRIN1ZybWRERDF5dHo4Wk00aGctSlZKaTlGMEFEaDZS0gHIAUFVX3lxTE53c1pUUzdpU3U4OWkzQjdIbDNvbVR5NW9TY2RhaDdfYkt6LVppS2ljV0xYWDdNMWFwQ0ZtRnFvT0dDNWwtNHBHWXY2MWJEamJPbEl1RXhjbXVxVWJ0dFo5ZHRadjQtQXNsVnFMSW5UWGZVQ2xfd21FWDlIbHlYSWNKcU0tbXVZby0yZTZhTnM2SUwxdWR2UzRxMC16N3RXenRzR1BQSHFqT3RQY05uS0F3b21RTm5VRC01c3h0S2tEQTMxRW96a2t4?oc=5",
-     "date": 1797685020000
-    },
-    {
-     "title": "Serie A. Lecce, Eusebio Di Francesco si dimette: finisce l'avventura in giallorosso",
-     "source": "Tuttocampo",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdTdXSHMxdVVyWlB5UURFYkk1SVhSeWdTcWx4RllkQjJUSTlhNGxIRDlxU3U1RnhNZVZ6M0E1YzRGUm9RX21lb3hCc1B1eW1OZU5qemo3QUM1TTJ6SkdvblE4T0h4ejdFN1h4T1RESTRSQTFFR1hzSjMxUDBWN1FDcmZwUl9mYURhcGFLQzloaEViWGpxSE9oTTZxOENHazU2RDVRdjBKWkFVcktaRmlXQldjTTJsblR6bTVqMEgwNGJzbGd10gHIAUFVX3lxTE1GTERDWFczRU1NQkluVU9SMDRWd3VXMWE3QlhkanJ6aE16T1R3ajhPNXhMdnpMTE4wZFBKN3B2dGdDcmVnOWxQQ3FmZDNQckpnNlBnMTZNWUNteWZuV3J1bmN0aEZoMTJFLVo2aGlzZk5rcVoxaF9WNlJBd09yNE82Y3dHZEtwTGIyeENSdUp1dUNaLVhFWlNFaEQtVHpwdXNLTWE1enR5MWJyYnlFVHUzLTdsZndPbndnR0dfM0E4d180SHZnZVFj?oc=5",
-     "date": 1797684360000
-    },
-    {
-     "title": "Quote - Roma - Juventus - Serie A",
-     "source": "La Gazzetta dello Sport",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdmNnaDRGUFhra0VXNk5XN2M1T0U3NjhNMFBOWU1FanBKNUI5OXhmaUY5eHpDSEloUHhPNV9EOEJzcmQ2cWcyWmthNDRWSXQyTE9KWG1JVTdFbWYwTFNWVVJWUlplaE5WSmdyVFpzRXd2Q21pbEs4OXdRbjBkMWlOTA?oc=5",
-     "date": 1797684240000
-    },
-    {
-     "title": "Biglietti Atalanta 2026/27: prossime partite, prezzi per la Serie A, informazioni sulla New Balance Arena e altro",
-     "source": "Goal.com",
-     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOb1g4T2xvQ2JfS3JQMm5sa0JTeVhaeEgxOThIX2g3X0tHTE1HckU0bVBqRXlEcXR5RDRqeVhlVHZpSHBxR0J2T19kSlZtSGY3ZVBRYW8wVXRCWmw3bm13RVB1emV4X19jR29TYk1JVk9CQklOdmNqVkh5V0d0VFBQXzA4aWZHSG1iTEZKcV9wUTlJWnltMWlaM2x0NW44a2lJaC1JLVE1NXNwd0VIQ2VhRkpsT2s2SC1WNXlWQkItZGJGNUNSdXVpSEs3ZHJzRGZpb1JlNFJuVXVxdDVOa0RDaUQ5RGZvODQwZGVINF8xbmFRblltTHYzWVo2bHdYeHdIcl84Ni00TzB1czV6MXc?oc=5",
-     "date": 1797683709000
-    },
-    {
-     "title": "Roma-Juventus, le probabili formazioni della partita di Serie A",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOEg1NFhZNkc2ZjE1UGtLZTFhZndWLWhyemhqUVRjb2RpOGJJeDBzZERYUkdxQXR6LWVWVDF0V0d0QWVTcXJjWHpZdy1NTGZBcWdiMHNBd3djOTdfZHhwa3k3elN3Y2NubFFSQmlJQmgzanVkWTl6Q3BpdjQ0QjBKTnJTTGVZS1ZVSnVVdWJCYzdSNjlRV1Jkbw?oc=5",
-     "date": 1797683435000
-    },
-    {
-     "title": "Calciomercato Guinzano: esperienza in casa blucerchiata. Il nome",
-     "source": "Tuttocampo",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaWV5WWxxbzRhaVQwVG9rY043YjlXZFJ2eVh1LXZsLXRFMVlfczhYYkdBUVR0eUhWemFVRVVSWjMzYlYwMjNnM3dFV3hHTHgzRFJuRUlpaUV3UDFScmJGZmNTaTVMVEJVRUFpZXZyQzdzVExKaFcyN1ZlWDRUMWtybGpqSjVxQjdXNms1bkVXOUFGN01TSENPZ25ZSm1hNTBZaGN1YjVFbmdlMEdDYlRxSGViYnDSAbgBQVVfeXFMTW9VZ3o1eGlkaTNuUkE0QkhCTENWWWdJS3c0X3ZMS3JQVXVCSElJTU43OHNqZG9Gc1FaM2tIaS0zZVd0ZnBPWnZDekFoZjZXN09rM1htZE0yaEQ5bl9aSVg2RmtOdnozU0k3SkY1UEFiMXBwYU9qOFpHS1BHRHVZbzBFbVhhLVhDZDc0NGpMbFBTSXY4aDlJQTBoTnMtLXMyNF9vNnNfWGZJRVB2amZwU0JpYzd4Sl9sLQ?oc=5",
-     "date": 1797682980000
-    },
-    {
-     "title": "Lecce, Di Francesco si è dimesso: Liverani al suo posto",
-     "source": "Calciomercato",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSDg1MUtTSWY0OGo2WVVvencweUZPY0UyUUNPazdZYUFERm5OQXFYQ2hCSkhfNThJTXplak9BZURLY0Zob2Q0M1c1dDU4dmtndU9ROTQyOUIwVDAtdGFwcE5FZUdpQlRDWWtNQ2RmdDU0S0ZpdmxqMUU4X1ZyNldqRUtKNFo1YXFoc3RHRERmZUt5WXBUT0taTWdrOGtaNFhUaldlUzJVQkxTcWwxLUUxZQ?oc=5",
-     "date": 1797682913000
-    },
-    {
-     "title": "Cisse: \"Mi ispiro a Pogba, mi piace giocare a sinistra\"",
-     "source": "Calciomercato",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNE1EQU85NVJQeFRKOWpaWUlPUERzd2toSHR2Z29ueTNBcTdtclY2Smh3eTczeU5VTGpsUE94QVJMTjV0SnNtS3JWNUVSYUtwWm4tY2NCeGJuTHJ4amFrTVdkdUE4UnBwQ3dYRm1KZGw0UWppZERKUzhDNTUwZGc4RENYa09SRkJYZ0VhbkgwWVRLT21JaEQxcHdOci1jaE5QRlo2X0JpUk5Vb0I1QUE?oc=5",
-     "date": 1797682717000
-    },
-    {
-     "title": "Reggina: mister Marchionni sulla coesione del gruppo e il calciomercato. La partita che avrebbe cambiato",
-     "source": "CityNow",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uUkR5elFLcjBTd0tqR1kxYWo0VkREZ21LVHNpN056bDhTcmVVSzg5VUY1alc2aEhMYWllaGc3ZlV3MjZDcFdLRWs3TEIxa0phcUZYUndtVEozXzFXT2pfX1hscVo5amNPdUNac2d0SDI?oc=5",
-     "date": 1797682558000
     },
     {
      "title": "Accordo con la federcalcio, gli arbitri spagnoli i più pagati d'Europa",
@@ -342,78 +145,78 @@
      "date": 1797682400000
     },
     {
-     "title": "Calciomercato Ac Pavia - ingresso giovane in casa biancazzurra. Il nome",
-     "source": "Tuttocampo",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLVBWZ1daU00yWTdTRTlIam13eVJ2aVdOdXZjeWVDN3FJX1g5T0MxeEtFaU5YZHpnZEl5dGhBSnZqbnQwTmJfMXVtNlRra3lYTm92VHhYTnVMX3ZrbzRQNWtlS2c0SVZLUVlEdnM1YmNIM2w4MWZHMmYxM1lqcWg0ZkxkLWtoeFFiVmxuQ1JLV2pJQ0VYTWJvbklLMGlTNzZWamZQbFNhVTdveEF0dWJYOEl5OGxtcWFLQ3pDStIBwAFBVV95cUxOSmtNTmlZV0FnWUlBaVhFYlFVQnF2dmM4MjN4eUZJeVVPVkFZekRiN2cwek56UHVYUVRXbkxnYzBXUExLT1dlZzFwREdoR01DbzR5NlJaQk1kc3NjaVhYNGhCcmpldXZucGZwbFdzQ2swSXZvZzdkZmx6UjVoME9FY3F2Z1hmWXlWZTY5NVNNQU1Xa0d1WTN0S3V4ZG0wQmtxZmk3YkdDWnJ1cGVOY2U2N1QzejZoVEE5Qk1EYzh0RDM?oc=5",
-     "date": 1797682320000
+     "title": "A Frosinone una Lazio da scudetto, l'Inter risponde. Attesa per Milan-Como",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/a-frosinone-una-lazio-da-scudetto-linter-risponde.-attesa-per-milan-como_a8a6d264-51f3-4d9c-970f-aa702f477687.html",
+     "date": 1797632194000
     },
     {
-     "title": "Milan-Como LIVE oggi in diretta alle 18 su DAZN, dove vedere e probabili formazioni | DAZN News Italia",
-     "source": "DAZN",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQajFzNk1HR2RORHhGN05uZ053XzNrWHNzbFlkSHZ6d2Y4c1dQRFRocEo5MFVpbklNTnEwSXFfRlM4UEpGWDR1VlZMNVotbTVfVTQxWVh5aUZUbFplVWdEWlBWejZRVUZXa3hIYnAtOFh5RUtMMm5pV0otVUcwM0QwQ2xva3lRUmR4N0FHbDN1RnI3Mlc2eXJqRkdVc2ZOb2xaYncyU3VBcnF4Z19nN1hMZUZsU2Nnc251djhWZjNEMThidVdmVGczcTVwbmgzZ2tkWGhQQw?oc=5",
-     "date": 1797681015000
+     "title": "Lazio travolgente: a Frosinone la capolista della Serie A vince 6-2",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/lazio-travolgente-a-frosinone-la-capolista-della-serie-a-vince-6-2_51ac078f-e149-4515-b57a-3828e8254ac8.html",
+     "date": 1797622418000
     },
     {
-     "title": "Roma-Juventus oggi in diretta alle 20:45 su DAZN: Dybala in panchina? Le formazioni senza Yildiz | DAZN News Italia",
-     "source": "DAZN",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdWxKd0tMaXhZM0FrTlVRcTFUaThld3dINTFIUXVUdEZ4VHByYnM3bHI3QjJQTnQ0SnotSlhmVVhnWFBmbFMzc3ByeGxDS2ptZkdpS2N2Und0bWN6eHdXR0Rabk5YaFZLYXM2OTZ1cjBqRVQ5NnA1aDhYMGp5VFQ4bElFLVlSYjlYR2ZfNGpnVU5WTVRsTGpnRGpLR1FtOUVaanI5bjZCb2tCQmRXZHdBNVFQRFZOM2ZSdVRyRjRTVkVfaHpFVkg3aHhKYWxOTHNtZHVJ?oc=5",
-     "date": 1797680831000
+     "title": "Champions donne: Juve pesca Paris Fc ai play-off, 'avversario di valore'",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/champions-donne-juve-pesca-paris-fc-ai-play-off-avversario-di-valore_ca2566a5-35d2-444f-a3fb-ef668e5dbf05.html",
+     "date": 1797613663000
     },
     {
-     "title": "Quanto rischia Spalletti? Romano fa il punto prima di Roma-Juventus",
-     "source": "DAZN",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcmsxektvNDJoZFdnZ2RiUUEtRnFyNGdxMUt6aElpTFRzSHYxSjVlcEVyZjBFOVFqdkZwYzFYU1lyclFJYjRTMzlMaUtTVmN3WTVrTGV2QlNJbHc5ak5VSkFwdnpLcGp6RERWY0MwZVZCaG12bWtWbjB6NHJQdjhQeW9qRWNLcTg0TDIzRDhfYUpWUExEaWFha3NFR3BWVWxpUnNnQm1fazZ6STcxQlFDZkFqcTBNdzVlRThEaC1QNUk4WEZVWnJKMm5kOUk?oc=5",
-     "date": 1797680076000
+     "title": "Serie A: Atalanta-Napoli in campo domenica alle 20.45 DIRETTA",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/serie-a-atalanta-napoli-in-campo-domenica-alle-20.45-diretta_1160cd80-ce72-40e5-bcdd-6fa9430b726a.html",
+     "date": 1797612649000
     },
     {
-     "title": "Roma, Hermoso verso la convocazione contro la Juventus",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRkMzeGRoMDhhRkxrNnotMUJiZzlfUnJVa240NDBJRUhCbXg1RURCRkltUVFSX0ZySEVrRy1wNWo1Y3RLelFaTzhnSVU2S3hrVUNtWWszWmEtVFFpWGFDRmtuSlJUSUhxOXJldkFSd2t5MndWYldqZXBUMHctVzdmZ0tDSGdBbG9ZbE1GMm5OZmZUQjJBNTVwSQ?oc=5",
-     "date": 1797679986000
+     "title": "La Serie A chiude l'anno col clou Milan-Como, posta elevata per Allegri e Spalletti",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/18/la-serie-a-chiude-lanno-col-clou-milan-como-posta-elevata-per_868e2711-108d-4e1e-bc92-084a03ccb95e.html",
+     "date": 1797612383000
+    },
+    {
+     "title": "Serie A: Torino-Cagliari in campo domenica alle 15 DIRETTA",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/serie-a-torino-cagliari-in-campo-domenica-alle-15-diretta_a391c17f-edc3-409c-8b05-20ba85d7c932.html",
+     "date": 1797612110000
+    },
+    {
+     "title": "Serie A: Milan-Como in campo sabato alle 18 DIRETTA",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/serie-a-milan-como-in-campo-sabato-alle-18-diretta-_08b61a46-105f-4a1a-9368-77eb08d1bbb8.html",
+     "date": 1797611934000
+    },
+    {
+     "title": "Serie A: Venezia-Monza in campo domenica alle 15 DIRETTA",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/serie-a-venezia-monza-in-campo-domenica-alle-15-diretta_697f357f-c2c0-4bb3-b8fa-df253d5344fd.html",
+     "date": 1797609988000
+    },
+    {
+     "title": "Serie A: Bologna-Fiorentina in campo domenica alle 12.30 DIRETTA",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/serie-a-bologna-fiorentina-in-campo-domenica-alle-12.30-diretta_9bda0cbb-6002-42c1-bd67-a9b14c851ed9.html",
+     "date": 1797608942000
     }
    ]
   },
   "parma": {
    "name": "Parma Calcio",
    "ok": [
-    "Google News",
     "ParmaLive",
     "ParmaLive Mercato"
    ],
    "failed": [
+    "Google News",
     "TuttoMercatoWeb",
     "ANSA Sport"
    ],
    "items": [
     {
-     "title": "LIVE! Sassuolo-Parma 0-1: triplo cambio, entrano Sierro, Ordonez e Touré",
+     "title": "LIVE! Sassuolo-Parma 1-1: Valeri concede il rigore, Esposito lo trasforma",
      "source": "ParmaLive",
      "link": "https://www.parmalive.com/primo-piano/live-sassuolo-parma-257955",
-     "date": 1797693420000
-    },
-    {
-     "title": "Formazioni ufficiali Sassuolo-Parma: le ultime sulla partita e dove vederla in tv e streaming",
-     "source": "Goal.com",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSXF4NHpYUFZIMHlXMHdBVU9IZWM5eWNEY0QzT19qOXhNWndJUGxLNmU5b09qVG9aakNTNFZ6YVoxVWFvY0hWaVZZNE5ZMW16aVR6TWpjei1qdmZ2N2RIYkJPR2xmWHRqVzZ3b2xxYVhpVklsTG1PYXZqeV8zUDJiZTJVVFV6TUpLaDBfby1TTGlDanpBbTRHbVR2cHM5dENUdXNoRG1rUnB6QzBRSkNlckJBUVRJeElIcHNNOGY4dXJ6OVJoa0l2ODBRUHBLeWs?oc=5",
-     "date": 1797690745000
-    },
-    {
-     "title": "Serie A, le formazioni ufficiali di Sassuolo-Parma",
-     "source": "SpazioCalcio.it",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZzlvU3diTnJkdGI3dm9zY21HenRzSFBna1o1VmtGeFhyaVpvX3Jwd0M3cU5kWmhwamp6WDdKaktPX2JGUUZUVFBoZHJwRFVxbENzT05qTW1Mbk9DQkNUeWhRaWVTOGFaMGE1anlnZHBuUTlyZGVmazBvTVVzZWRJNS0tNGhtV1ZlTF9feDRpOTVTYVZLS2lqMDVGUmdFMXRPdDlBa0kyNA?oc=5",
-     "date": 1797689048000
-    },
-    {
-     "title": "Serie A LIVE: Sassuolo-Parma in diretta - www.football-magazine.it",
-     "source": "www.football-magazine.it",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9WcER4VkM2ZnJDVkRYZ0NqMjU0aFk5ajFMVUtHQzdRbFlaLTNTNlFoWXh0SUxWY3hFcmpRVkFhZmdRLS1RVE0zMmhrcjJmWWRjWXdNc3M5MFhRaTlfRE0xOFM0YThjSkNERHk2YnUwcHZXc2lsSjVvaklZSnc?oc=5",
-     "date": 1797688259000
-    },
-    {
-     "title": "Serie A Enilive | Sassuolo-Parma live",
-     "source": "U.S. Sassuolo Calcio",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ2F2ek1pR0FDXzN2d0dZVFhkaXJpRVpURHJ1SXU4N3dXR3gydU9QS2Nfd3ZpU1Y4X3FuS2duSkJVWUxLMlJUeEVybXNfcHpEWk01S0pYR2p3andCLVBWVjBrWlptTjljV1dQZWc3c2VGeFZmMno5bUdOajg3YkZMd0ZxYTRjcHhPbTY1UDU5WkIwTFlHb3hN?oc=5",
-     "date": 1797688182000
+     "date": 1797693900000
     },
     {
      "title": "Minotti: \"Lontani è una sorpresa assoluta, dà sempre effervescenza alla manovra offensiva\"",
@@ -422,34 +225,10 @@
      "date": 1797686391000
     },
     {
-     "title": "Serie A, le Formazioni Ufficiali di Sassuolo-Parma",
-     "source": "SportPress24",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX3EwZVo0TU5uUWNYLU9ZMmZWZlN5Y1YwUlV1dXhfVnFTRWhZM0ZUbXdwSW5mVFpkaXFGVmQ0dTN6N21razZYbjYwcHJ5dWZQb2V6dEFXVU9uUzhqSlJaWTh6NUdRZVVscDNUN08xUzFxRmlRY3dhOWZOc0ZfTGd1TERwQ0EwRXJmdUM4VFdkanF0RS13?oc=5",
-     "date": 1797685680000
-    },
-    {
-     "title": "Serie A, il tabellino live di Sassuolo-Parma: formazioni ufficiali",
-     "source": "Canale Sassuolo",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON3ZRTFY5aEJsN0N3WUNBMzdzVW1QS0J5OXNEM1lDSjJvVXNWcWFkU004YzhGS21MQ19qOFI1VGJ5cDBaUHdFVWcxYmNTUEk4Unh6WHYteE1Sc3lXVW4tWEItbFhKazBwWEpMRGh5WG9jSnlJOWN1OG02R3c4Ml9pUERxYm5HZjBNN1JpeA?oc=5",
-     "date": 1797685661000
-    },
-    {
-     "title": "Sassuolo-Parma, le formazioni ufficiali: D'Aversa con Esposito, Gilardino lancia Lontani dal 1'",
-     "source": "La Gazzetta dello Sport",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTXFpLW4wdFk4Tjdvek5pUG02MEtkQ2c1TXdWSnpodUhhTGFwMUxZY1Q1UEpFM2lwc0U4aHhfSzlDTWowVm1aR01NTlpodWtkdkJiWjVZeEdka3VDQzVkWW1zdzdqOEFHSnBjN3otUzVjaUZUQ1FwXzNGemEyQjRyaG5EQTBVY1dNbmhoTEZRelhOUUV4dE4xLWQ0SDhud1NBR0hOaNIBqgFBVV95cUxNbWZyMThweVlrYmxOcHd0YTBzc3BFaF80VU92N195clZESFlxUTBGb2FmME03WWNZdUJOcUU4UGNfQWR5MTRRbXFQYUNDZjJkSFNBYnZLVEpjQmNhaHA4elQzY2daMmdjcngwa19ISG1GVEplQTJ1WHNoU0tpMl9NbS1LNEVUMm9RVXZqX2VfcVJlel9VQ3dRRGRXa1ZtUXlZaXVxMVg4eVAtdw?oc=5",
-     "date": 1797685609000
-    },
-    {
      "title": "Sassuolo-Parma, le formazioni ufficiali: Lontani parte titolare, confermato Almqvist",
      "source": "ParmaLive",
      "link": "https://www.parmalive.com/primo-piano/sassuolo-parma-formazioni-ufficiali-lontani-titolare-confermato-almqvist-257958",
      "date": 1797685440000
-    },
-    {
-     "title": "Sassuolo - Parma Serie A 2026",
-     "source": "la Repubblica",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMmNDbUNtVnBsWGx0NmVBUVpCUEM0UmtKZWx4M3JHTkNjcUM1OGdaNjNmY052OVBwbnk3S3BWM3duOHY2TG5CLWhLYUFucFFCZzJOZ21oanlXTDBMU1FzVkNYdUpyLWw0VEh4OThNRDN0cHEtUE1uMVI2Ry1XdXRpeVJSb2lzRmc4SUdDVm5oa1RfYjIxeHNz?oc=5",
-     "date": 1797685273000
     },
     {
      "title": "L’ultima dell’anno sempre fortunata dal 2021: 4 vittorie e 1 pareggio nelle ultime 5",
@@ -494,28 +273,10 @@
      "date": 1797676800000
     },
     {
-     "title": "Milan - Parma: 1-0 | Serie A - Risultati | Corriere della Sera",
-     "source": "Corriere della Sera",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc0xReWt0TlBidk1jY1FQb2pkWnFWX3JQSGZVcTZHVDF0c2dTeTRMV3hvMnRqVXFYclZPOHRVVUx0b1Ezb3BsVTVKSnNLb3lOOHN6N0p2em5jemVhOExuQW5PSWltWm5obVBXcW9MVTBscURWb3lFazQ1bWdTZmZrRS1oQVRsV180?oc=5",
-     "date": 1797675716000
-    },
-    {
-     "title": "Serie A, Sassuolo – Parma: pronostico e probabili formazioni",
-     "source": "SNAI sportnews",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ2ZueHpBSWhjNHdaakZob1pfWHV6N0tncHJwTGMtSlA1Z3otejA0Q3RKNmFyUEtZeHpJM21nTXNZSG1jUmpJQlBvbUpNNHVRN29BUU55bkJjTEpreS12cGliSEhmTzVvLTc3aXZiNG0xclNiYmdiNjNYY0pvUjl0NFloTk0yWFJmdXd1YVppN0U2ZGc?oc=5",
-     "date": 1797675328000
-    },
-    {
      "title": "Concordi per 10 undicesimi, in tre per il posto di fianco a Elphege: le probabili di siti e quotidiani",
      "source": "ParmaLive",
      "link": "https://www.parmalive.com/news/concordi-10-undicesimi-fianco-elphege-probabili-siti-quotidiani-257945",
      "date": 1797675120000
-    },
-    {
-     "title": "Sassuolo-Parma, dove vedere la partita in tv: gli orari",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb2NHdnJNZ1YzRHBweXNIcUNKdW9HMW1fZDFVeXo5dVhULUNmbnpqd3hWdnNlWk50S1ZBTi1zTVRlSVlWR1VqLVhLVGgtMExtNVlhMmxWYkh0cDZBUUp2RE54VF9LSTNvNVZtbk51blVhbTN1a29aTkhYZk1sSnQteVRuTU9sQzNDb19teDc2Yw?oc=5",
-     "date": 1797674400000
     },
     {
      "title": "Secondo tentativo per Lontani: dopo gli 0 minuti di Frosinone lo staff della Nazionale a Sassuolo per visionarlo",
@@ -560,24 +321,6 @@
      "date": 1797663600000
     },
     {
-     "title": "Sassuolo-Parma Calcio 1913: le ultime notizie sulle formazioni e gli indisponibili",
-     "source": "Goal.com",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORTM1UjlDMXp2S3JnbzVKdllETXl5TjBoS1ItMmduWkFCbTJySmpxdFlqV2VwVkRaaHhPdmFRQ2hSckduTWtVaHpldGdILXU2Y1UwWEF4WDgyQnlJMW1UdTlZWW8tYXBNUDVaVFN4VGU3NVNEOWRINDRvMlhFOEZqX0hTaWU4dXdwY0FLVlJZWV9NdzI2MW1MMWR3?oc=5",
-     "date": 1797652800000
-    },
-    {
-     "title": "Pronostico Sassuolo - Parma con quote del match di Serie A del 19-12-26",
-     "source": "Superscommesse",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWDlNYWN5MnlMNnE0aVhTaURqMHhLWnFveHhUUU1mWk9DWkNERkhOWGROd0V6R2Jpek0tM2kzVy1YZnAxMnUzelpSZlgzR1YxS0ZxVTJtX1NvTnlnOWZfMFlGWVBXSEJ0dkdCY0xjZmIzYmRDVkt4c01fQ1VCTTR6SnRsWDdqU2FmTFJuOG5obnROZFNJN2RZXzdhM0F3UQ?oc=5",
-     "date": 1797637271000
-    },
-    {
-     "title": "Parma-Venezia, come acquistare i biglietti: prezzi, informazioni sulla partita e vendite last minute",
-     "source": "Goal.com",
-     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQS2dNZlBidmZuU3hiaE9JMlVxTzBMbC1GOHdVTEU0cmRPbVlmOFJQSmYtSzlvRlF5YUVTWXUtd092a2VoQ1Q5Vl90YWd4SExyOElGOVk4UTZRSTJLdVlmSHVSLTRBbDJ0MF85RVBsallHUFN6dE5SaHZ1Z1VaaTRyVENYZ0dERkE3dzJXR0FsVWtESTJTaXFuczR2SXVJQWY3dUx3VmRlTzBwTzFKSGtSVFFNT3c3N004S1ZpSnJzZXpfbURjS21OM2t2ekozWUwxUERPU2lxaVYtemZDYkZqWWNNTHBUbDBMREllVUJBOUdidDNIa3pUcnNiLUY?oc=5",
-     "date": 1797633111000
-    },
-    {
      "title": "Gli highlights di oggi - Vigilia di Parma-Sassuolo: i convocati e le parole di Gilardino",
      "source": "ParmaLive",
      "link": "https://www.parmalive.com/news/gli-highlights-vigilia-parma-sassuolo-convocati-parole-gilardino-257935",
@@ -588,60 +331,6 @@
      "source": "ParmaLive",
      "link": "https://www.parmalive.com/news/serie-a-inter-passeggia-lecce-risponde-lazio-via-mare-5-1-257934",
      "date": 1797631200000
-    },
-    {
-     "title": "SERIE A ENILIVE | I CONVOCATI PER SASSUOLO-PARMA",
-     "source": "Parma Calcio 1913",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbVBqMzZtWkdtTVp6TF9wanVIQnlWTnd1MlNqdTRBcWd3NVhNYkhKdWRualZyRmplUUlhNlk2TVpPdDE1WWhzbHlWdDVEc2lnVkg2VkRoTVowenRDT21hanZQeUdUQmo4MnlOZUdoUFhScks5dW5oMHNGU2tJd04zYlNqMXNBbWxPcEVr?oc=5",
-     "date": 1797614855000
-    },
-    {
-     "title": "Pronostico Sassuolo-Parma quote della 16ª giornata di Serie A",
-     "source": "La Gazzetta dello Sport",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQb0h3Z09hT1pqUnB1ZHpWUkxqT3JwS1Fwb1VRNnBKZWhvaTBQeTBkMXhuQ2tmYTRQV0h2d2ZUeVpOcldGdFZWV1cyZEJRNldBclF4bkxrQWd5TmxhSGIxWGhpcDZTcVV0QjdUajVfLWx3c29pTEFRYTg0d2t0Skcwa3FhdUpFWGZaVWxQdVFnTzQyamNZZGIwUWg5WVdTNzJwY0MzUXZBU0hRcmFnMHZuNjBjUWJGX2NubmxoUmNVNERtTlBiXzM2ekpwQ1B1aVE?oc=5",
-     "date": 1797606978000
-    },
-    {
-     "title": "Serie A Gold 2027, Aluffi alla guida di Rovigo, nazionali spagnoli per Parma e San Marino",
-     "source": "FIBS (Federazione Italiana Baseball Softball)",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeS1vcF9ZYWFhZkdKNE1vVHo4ZGE5QUViRE9jNjVhT2Q2eVAzUElNZzJBcGJzOXVBdGdqTUdWUkxkXzZKQTAyVzNMYkc3X0o2MUNMUjhCLW1wdEwwWWRKQU9sYUNwM05TNER5eDhCbnNmM2JmYnpIOExncDY4Skx5YjQtRkprRWlFMnJpUjVTR2hZVndVXzc4Y0d3VlFIYVkxWU5vY3JoZGVGT1VXeENRREgxVVlqQQ?oc=5",
-     "date": 1797605336000
-    },
-    {
-     "title": "Sassuolo-Parma, le probabili formazioni della partita di Serie A",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVDV6MVhVWUZUcmFDWWRJOU1FNUFpSzJjWTBNcWpvZmNXd1FuR0hiWGI3aE1rXzdVTk9tMmJzRVpIS1ZqV2hCVjh5Q1JzLUpLdkszWkhZMmp6RkpoUDA1eHJfNUIxSFlzY1dMc3RjbDY2SnRETWdJUDlPMkZZQ0liX3M2NmxWTmZXaDZzbUpNa0lDN1NBdzVMS0Vn?oc=5",
-     "date": 1797595676000
-    },
-    {
-     "title": "SERIE A ENILIVE | PARMA-NAPOLI: INFO PREVENDITA BIGLIETTI",
-     "source": "Parma Calcio 1913",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcVJBS2tJODNrN044emVBWnFDZXZ0dkdsRy0wb2stN1RGcmU4Y01EbGFXeWpCS3BHeTYzazA4UU8wUmx0OGhRVmdCQS1EVXVzNVJlZGxueWR3Y3V3Ylp4c3A5RERVX3B3djdCYVhkMWVtNmRyV1ZqQTJ3Q1JmZmNOZlJrbWhHV3dZZ3F1ei0wN3BFSllyeTNKNg?oc=5",
-     "date": 1797587857000
-    },
-    {
-     "title": "Live Sassuolo - Parma - Serie A: Punteggi & Highlights Calcio - 19/12/2026",
-     "source": "eurosport.it",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSTM2MGNsbTlUazRIZlkxajV6OTFPcDhwemNGUGFHeEJFc0dpak9YcjhMWHRsOERLZzlPYUFtLUlyNFBhQXZXSWFhbGlydmxCWmpvZkhVMVlfRDZ6bkpNTGlwZEtwMFZiUVVCWTZWcUs3U0ViRHJlREluTk9TTUE1NlBobk9DbXNWR1UyUFpTSlQ?oc=5",
-     "date": 1797563867000
-    },
-    {
-     "title": "Serie A: Sassuolo-Parma in campo sabato alle 15 DIRETTA",
-     "source": "ANSA",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQLUJuNV9TaHR1RnVoLUZWN1RsQWdFRW9ReDVFa1Z1dzNaWGhMdVhYQUZHMlM1OEhTdThtRExtWU1GMlo5WTlMNUdwNE56R3QwdU5TWUxrYkdMNXU3RnlzWE5ldUhPc1ROcE1fNC02ZFhfMkY4cUdHbDR3NUw2OUc1TXJPUW9rRF9PNVlyQW9WQ3B4TWF3MExRTlZLMS1lNENYaVVzTmxqRzVyc2NxR2E1TzBPS2x5N2J6V0xTWk1PYkJWLWxHbldpZEhBTlhzcG1BdlhhVk5md213dU5IU3RfbmUxNWxOcVQz?oc=5",
-     "date": 1797525540000
-    },
-    {
-     "title": "Serie A 2026-27: preview Sassuolo-Parma",
-     "source": "GoldBetlive",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeG51NDJzM2hSQ0dfWGtCOGw0LThuNHBJTllSRnhnUVZDY3ZTeTAyWjRUYjRKTTdwUnMwWVd1UE9KVnlQaHFoTTFZZ2xqLUFQdlY0OHVxbE5FQ3oxVktPTTdOTGdNNVVJN1g2eFNVUGJUY0tUdEZzVW4tdG5IRkpBcW1rWWdTUQ?oc=5",
-     "date": 1797520634000
-    },
-    {
-     "title": "Serie A Enilive | Sassuolo-Parma: statistiche e curiosità",
-     "source": "U.S. Sassuolo Calcio",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRk8tODlQZ3JmZXFGQi03cTZUNjZfRUc2ZWdIT0ZGRkxPZDByOWdYODBpYTN4ZHNubjZDYnYwVDR5eGJUTldBbU43ek8wQ0tENWw0a25UMkQ2MTNtd0g0WmNHZ2RWMmtsbnlTN1RZcllxOGlWQUliX2ZCT2hicFF6MHZqZlRoeks5Mms4aXBfYU9xbmplaVJicFIxcFFnWnhZ?oc=5",
-     "date": 1797519766000
     },
     {
      "title": "L'Inter bussa alla porta del Parma per Mariano Troilo: l'argentino molto difficilmente lascerà l'Emilia a gennaio",
@@ -660,60 +349,6 @@
      "source": "ParmaLive Mercato",
      "link": "https://www.parmalive.com/mercato/moretto-in-settimane-parma-attenzionato-gallera-chiedendo-informazioni-mondiale-257809",
      "date": 1797337620000
-    },
-    {
-     "title": "Serie A Gold 2027, nuovo manager e pitcher straniero per Macerata, rinforzi per Parma e Reggio Emilia",
-     "source": "FIBS (Federazione Italiana Baseball Softball)",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSG5RVmF3SWJBOGE2NTl0UFA4cVJQZm9GenZNWkRabUtROURkemNWanJ6Q0JnLTVRRUNtZUg0cHUzSXY3ajBxY3Q3TDgwMUlsMnVZemlWbS1HMjg5OHBZTE1JUU90eTRZbGNSZWtBb1YtYXBKbTgtNVpyMXhQWVVlMlpsN3plb0swZG1CYU5UQ0Z3VWljRTMtTHF1b2NqREUwRlMw?oc=5",
-     "date": 1797287478000
-    },
-    {
-     "title": "Parma-Fiorentina 1-0, le pagelle della partita di Serie A",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tbTFqR0hkTXI0QnBWMEg3Uy1XQlBqSUxJRWphTERIaGhSVlQzV1AtWXRtSXdURmQxal9ZUWw3WnpSRTM4YUI5TkUtYWJkRTRkWlR2UVBudHVEaXM3cDBkNmVfWjJ3MmlLV2FsWVdGVWRFRDgxODhEVmt0NA?oc=5",
-     "date": 1797189808000
-    },
-    {
-     "title": "Serie A: Elphege affonda la Fiorentina, il Parma torna a vincere",
-     "source": "ANSA",
-     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQOTl0QlVLTUdVY09GUWFFNFE5VDA4QktJMHhhVmttYmEyYmJBUHVVUUpsanFxbjBxR212eHI0TWxKb185bk1iSFhDRHFTMW5DVExHclNhUzZRRG5JakFPM1NkSWpzMm5TN1ZnbnN4eGFmQUpZRGtfLUhOQ0NxM1YwZ2s4OTdkS2VydnlIUkFBX0I0bXg2bjlleTQ0LXJ4V1J5N3VJSF8yWFpBaUF2dHhZalplbVhmUEpEY3VaX1ZSRHBSSm8zVmZDcVFzZ3drNVFGc3ZIb3E4aFk1aDJsZ2NPSHNMN3h4MlhRdnhFVzBhRFdoWDg?oc=5",
-     "date": 1797189480000
-    },
-    {
-     "title": "Serie A, Parma-Fiorentina 1-0: gol e highlights",
-     "source": "Sky TG24",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ2Rxc0lDMV9tUGFTbHl5UFVfU3lvT0R5OU5yM1RaYnN0OThOSzFpZmo3dEx3WTlwSHZvVXRGYktGRHFmc2dqaUxNaDJ0VFowRVhoSFpvbldvNWtfT0V0blVIWmcxd3NqenJ1WXExekV4YWxUTHhDS3hYNzZSVkl5dnBheUNGckFyR1VuN2h2dm5tSmRUMnFidzJqdUw?oc=5",
-     "date": 1797189329000
-    },
-    {
-     "title": "Parma-Fiorentina 1-0: gol e highlights",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOHkybWlZX3F1YU52ZjE5d1VpX3JkODNlWUJNM0RlZ1k1NllRXzYxSlRFamFKVDJfWHdoWFFPUzJURnpvTFU4dmQwWFEtbU04T1Z4b0hkeFMyZFBRbEtYaUhvVFFlNUZlTlBPNzFRVFB3QXQ5QjBId1BMcDZvN09qQnJEMkZsQkNRenQ5cDVXbkZSTm5zYjZV?oc=5",
-     "date": 1797188925000
-    },
-    {
-     "title": "Parma-Fiorentina, diretta e cronaca di Serie A",
-     "source": "ACF Fiorentina",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWWI2RlpOSmRBdFFfQkNVSU5XcklweU43RmItcC1mbXRqOFl0TGUzZVR5UE9vYXhfRFN0dk42N2ViX1ctaXBLYXR5c3pEMWNzbU5Ra3I5OVRUOE1wLU11R254by1LN3pMVUhrZW9ZTkY0RWx5UEpGZXVOcWpoNWRpVw?oc=5",
-     "date": 1797182460000
-    },
-    {
-     "title": "Como 1907-Parma 1-1 | Match Report Serie A Women",
-     "source": "Como 1907 Sito Ufficiale",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1uV3ZoZmxxaTJrWUVkYmhxZzVJNnU0RlY5UENCQjYxUk1TN1NYTTY1RHhvcVNqR0p0a0pBNkYzVmItNktfdV9zNjh2QU9HTzNFNEc1b0lTbGdBQy1NbHZvTUxNUnJIOVU3ZnpQeTY3ZnF2TTdTVlVWUzBZUTI?oc=5",
-     "date": 1797180671000
-    },
-    {
-     "title": "Calcio femminile, solo pareggi nella domenica di Serie A. Il Parma ferma il Como 1907",
-     "source": "OA Sport",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMWhHMkdRcXEtNHRTdC0tWnJ5MXRHRm9UbldvbkxMMlRuOGYwSWJmQmZQTFJhMjVuckM5LXA5SEdaOE1pM28tYXgtVmNmdEJwMkZWbEhOa1dwR3plVDA0RTdmM2t1bGVFQjRPT2xmM2UzN19tc0pGUWJhd2ZTQ0hWam5vR1MtU0lBcVJ4YjV2Z3pOXzh4UU1vTzRHTVhDSzVCTXlXU21Vb2c0eHBSOW51ZnBQN0ItZ9IBuwFBVV95cUxPa1B4ZklEeW5fX2RRTVZvTWNsMFJBeW1QVHhUQ2xHY0dHUjNiQ1piUC0xZ3lFenNRNzBlOEt4Q3hUTDR5c0l3a0xCSlpfemVaU0x1YUN4NDdtSUlmOGFBVXlYalBjYVViQThHQUxhTF9vaFkwc0YtYVFMMlVDeGFSaER5alNVRUgyaU15QlhjV1pXNXptcHZ3dVhGVGlRTS0tNjFHeG9pLTdtRWNCZDJkNHNXdDJLVHlaLXR3?oc=5",
-     "date": 1797177743000
-    },
-    {
-     "title": "Serie A 2026/27 - Parma - Fiorentina 1-0 - Video",
-     "source": "RaiPlay",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ21DVGxBQkhMYmRxWGhDZVJGNnlGREVyM2FESlEyemZvTzR4RHB0TXhZRWl5NDhoZ1dvNGsyUmwwXzVaLVRGaVRpVGFzR245ZS03dnVMQmo1MVN2aG5MSFdoMThoNzFBWERGOHV4enkzdjFibGdGYUQxZFk2bmZoTWFwZWJiTWducFkwQ21ZbXhiYUVHdUNmakk5WmdadklTc3RMWWpMdXRVVENVa1puNHZwVm1IZ3JP?oc=5",
-     "date": 1797120000000
     }
    ]
   },
@@ -1095,10 +730,10 @@
    "failed": [],
    "items": [
     {
-     "title": "LIVE! Sassuolo-Parma 0-1: triplo cambio, entrano Sierro, Ordonez e Touré",
+     "title": "LIVE! Sassuolo-Parma 1-1: Valeri concede il rigore, Esposito lo trasforma",
      "source": "ParmaLive",
      "link": "https://www.parmalive.com/primo-piano/live-sassuolo-parma-257955",
-     "date": 1797693420000
+     "date": 1797693900000
     },
     {
      "title": "La Doppia Elica sostiene la Breast Unit: un nuovo contributo per rafforzare il percorso di cur",
@@ -1107,7 +742,7 @@
      "date": 1797690671000
     },
     {
-     "title": "Sassuolo-Parma 0-1 | Valeri porta in vantaggio i crociati",
+     "title": "Sassuolo-Parma 0-1 | Super Daffara dice no a Thorstvedt",
      "source": "ParmaToday",
      "link": "https://www.parmatoday.it/diretta/sassuolo-parma-0-1-cronaca-tabellino.html",
      "date": 1797686640000
@@ -1433,6 +1068,12 @@
      "date": 1797693061000
     },
     {
+     "title": "«L'intelligenza artificiale sta andando troppo veloce», capo ricercatore di Google si dimette: «Ecco perché rischiamo una Chernobyl»",
+     "source": "Open",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUV9ESlNIYUdVVW1XXzZCbHZRbkVDN2dGMl9JV0NsSWpOT0tnZGU5bnU0akR4alNidTVHY3Zfdnc4QTVMX1NGUlZTNDZiY0J6VW5tTWtpOGpCaHNoTzN1eFF3Rm1KUWxONW1JcEs0LVF2bG1BTUNaanBDNFh1Q2xxNEVWSUJUbVQ0UnNlRVNjR3ZTLVlfWEZaY0pmX0RIeFhURl9fRFB6WnJwVWtub1RwMTN3UVE4TGZPNkpfbkE5dUk4Zw?oc=5",
+     "date": 1797692819000
+    },
+    {
      "title": "“Intelligenza Artificiale: opportunità, sfide e prospettive per il nostro futuro”",
      "source": "Settimanale LAncora",
      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZk9uT0FCbEMzcVZHbV95M3VRRnpaSm1uc24tR3dCUlZTTVoya1d5SmJJVFRHQXFuYno0NTlKbThsRDdOX0ZnNk15UGFiUUpFekZiTS1tOXdyNTlYbUp0REdTM1k5VGJudkxKa0lkQS0xU1FzNUZDdXpQRGFsZ21kaVpHVExqODZ5b2RndDZaZmVTdkxrLWpPekZpUEJkUjZiZXdjUURiMDE2SW1QOFl6VXMzODh2NWlibWlXUExybDY?oc=5",
@@ -1523,12 +1164,6 @@
      "date": 1797681600000
     },
     {
-     "title": "Perché il titolo Anthropic è in forte rialzo oggi?",
-     "source": "Investing.com",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObHo1dUh4VG9zNkNDZHlOaUU4YWxKNTdSMGpxc0Iwc1NYRm1HZjRzQ1F6RXlLS3pDQ0F3dGZmLVNpRExBLVUyS0VHdUxiR1M5R3o1SEw1WEE4ZHk2QTRuSEZHeGF2Q2ZyUW13LVgyUm9fTEpwSWN4cDFuYWdBR1Z5VkpmNFp5NjJNZWcxejBGSWI2bWx3NnlrOEtNdzVTb0F4OHk5Zk5Zdlo3TkxaQVl3?oc=5",
-     "date": 1797680714000
-    },
-    {
      "title": "ingv: intelligenza artificiale e calcolo ad alte prestazioni al centro della strategia futura dell’istituto - Aise.it",
      "source": "Aise.it - Agenzia Internazionale Stampa Estero",
      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdnhoWW1TU1hqS2NzaUd2RW53R3Y2cTdBeFIxTEZSRmYzX3F1Q0ZjVWRiVXlaVnQ3Nl9xWS00WUN0dEdlUFNWbnlXNk5tSkQtTUVyaGQ4bXJ5OGdfWE9TNkxpWDc4MlpDOXN5N0EydFphNFdjbTJrTnNXeDFPRHdScE5BbjBhZ1pjQlBFQ0w1Z2hReDhVaURTYzI3ZmNmWWZjMUxIQXhRai00cnhJeGxPbjU0dlMzMTF3WmlOa2NpRGc1Umhsb3ZkOUotNGVLQmExbkMyV2hn?oc=5",
@@ -1611,12 +1246,6 @@
      "source": "Tecnica della Scuola",
      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZ0lkd0Q1RjFwOGFMdldmbG5nd01LbUY3NXRGc0h6X3psMnVVTnFtVll4QU8wcTNYVEI2RTlaNUlfZkc5MmF0R0NtY2xWOUZSVFZ4Y1VvQ3RrRFFwZXc0UXhJTFV2OWY4YXJmcFFUSm9NRldFUTh6NW9wV1Q2LVg2UkFBSVg0QVdJOE5oaU5uVEhhYUg3U21EejZkdHVSVHBvVk1wMlNma1h6NmRhUEZHQUVVYlBCSUxWM0dwNEI5SV93dHZGUUwzaFZmblVxcm9UWE1uU1pyRjVpaVNNT0hvSUstVFc?oc=5",
      "date": 1797672682000
-    },
-    {
-     "title": "Intelligenza artificiale, la Liguria è ultima nel Nord: la usa il 24,2% delle imprese",
-     "source": "AlbengaCorsara",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQempEbkJjc1o5c0Y5aWZlYk5lUHhuSy1vN0xsa3o2R2NqZnQyX053aWpzdjJSX3JSYXRSSEIzVy02MGxEMjgwdDFrLWltb0hXMXhtLXc0NndtZVZ1VFF4VWpBd2dvU2JRUngtNERwbHU5ODNsV1Y4VDFrOHVQbTR2WjVGd25MOGFlVmJWRGE3cDRSTDRZSjJ5X1kwS3N4Nk1aaGNvWVV6d0tqcGVISGc?oc=5",
-     "date": 1797672226000
     },
     {
      "title": "Anthropic, 100 milioni per verificare le ipotesi scientifiche di Claude",
@@ -1779,6 +1408,12 @@
      "source": "Vietnam.vn",
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQVBPQUYxV2l2Vnk3SzE2Szl2cm9MUXRZQUZVWi14QTdvblJfREpacG5fOTk3UGFRTFliSERlZ3hFdDNhYWdDSmhIaElySjBjbEx4NmNEcUMzdHROTG1FYzJ2eEp6ME5lTmQ1eEkxYjF2WU1XZXpNcDNyelV1NC12d2Nmbmc0WjZLY2R3c0tkRQ?oc=5",
      "date": 1797637412000
+    },
+    {
+     "title": "Perché il titolo Anthropic è in forte rialzo oggi?",
+     "source": "Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObHo1dUh4VG9zNkNDZHlOaUU4YWxKNTdSMGpxc0Iwc1NYRm1HZjRzQ1F6RXlLS3pDQ0F3dGZmLVNpRExBLVUyS0VHdUxiR1M5R3o1SEw1WEE4ZHk2QTRuSEZHeGF2Q2ZyUW13LVgyUm9fTEpwSWN4cDFuYWdBR1Z5VkpmNFp5NjJNZWcxejBGSWI2bWx3NnlrOEtNdzVTb0F4OHk5Zk5Zdlo3TkxaQVl3?oc=5",
+     "date": 1797636329000
     },
     {
      "title": "L’ABC del contratto. Intelligenza artificiale: cosa prevede il CCNL?",
