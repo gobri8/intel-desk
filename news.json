@@ -1,17 +1,34 @@
 {
- "updated": "2026-12-20T05:01:08.901Z",
+ "updated": "2026-12-20T05:30:51.726Z",
  "categories": {
   "calcio": {
    "name": "Calcio generale",
    "ok": [
+    "Google News",
     "TuttoMercatoWeb",
     "ANSA Sport",
     "Gazzetta dello Sport"
    ],
-   "failed": [
-    "Google News"
-   ],
+   "failed": [],
    "items": [
+    {
+     "title": "Serie B, Palermo-Virtus Entella: Inzaghi per riconquistare la vetta, liguri in emergenza",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-b/serie-b-palermo-virtus-entella-inzaghi-riconquistare-vetta-liguri-emergenza-2305563",
+     "date": 1797743520000
+    },
+    {
+     "title": "Serie B, Catanzaro-Arezzo: partita chiave per la zona play-out",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-b/serie-b-catanzaro-arezzo-partita-chiave-zona-play-out-2305441",
+     "date": 1797743160000
+    },
+    {
+     "title": "APU Old Wild West Udine - BC Roma | Highlights Serie A SisalClub 2026/27",
+     "source": "Corriere dello Sport",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeTZYbk5GaGtwTzNMS0JGTmtIMGdmYndHSk1Cd3JlLTk2ZFJoa29IV2VyOGJzdXNSOUhzWHpzNm5ZRUFkVWtub21tSTRqVExqTHU0YXZTMVBYQ0l6SC1yMVljM1ZkdVZtMDZUMmlnaWlBTmp1WF9mNHZyV1pTeVdZWF8ycV9YTTFQSG9DdGVFc3VrVnp4R0xuVFU5dnM2R1Zpb0ZhdUhVaGEwc1lMRlltRmh0dFh6ZkNHcjYwY1c5LTl3elU4bTdYT0hNZjJhWE93bWd6ZXI0VHEtMEhxTzlr?oc=5",
+     "date": 1797742916000
+    },
     {
      "title": "Oggi in TV, da Fiorentina-Bologna ad Atalanta-Napoli: dove vedere le partite",
      "source": "TuttoMercatoWeb",
@@ -29,6 +46,18 @@
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/altre-notizie/i-le-partite-oggi-i-programma-domenica-20-dicembre-2305554",
      "date": 1797737405000
+    },
+    {
+     "title": "Roma vs Juventus | Serie A Enilive",
+     "source": "Lega Serie A",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNERLaHZjLWh5cHBDT1hZTGM1U1ROMDd3TmlqSHQtRU5sRjZMYlhHeXF5WUNKSkRVRmhsd01uV0QxR3IzSmxJV0loZTdRMXl0QVdSYzJqY1VPb3hhOXkySFF5OG9XRjhTZlVjdGRWQ0J5Q2o5aHJYejBXeEFMT0tSYUJmLVZtQVVOT2M3SkgzTzNNZzQ?oc=5",
+     "date": 1797731828000
+    },
+    {
+     "title": "Calcio, in serie A salta un’altra panchina: è divorzio tra l’abruzzese Di Francesco e il Lecce",
+     "source": "Abruzzo Popolare",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMUVTT1EtZ1R0Rm1GZUdEZFdRRTlMV3N4MzdIakZFXzF0LTVidmQzSWlRYXFVWVY5RU5Fd3hwLTRPSDJRbTZmbkhjczZBd2pUcUc4QUx2eGROb0V3VDY4ek9pZ0hCbGlZZUVwaXBMcmlIWlRTTjRlVlk3OWJuVnBYVEZleFY3S1FfUFYwV0IwSVo5Q29CSW5uZVBWSFM0Y2Y0ME9TNXppLVhoYUIyVDJlZQ?oc=5",
+     "date": 1797730277000
     },
     {
      "title": "La Roma è sparita. Gasp tradito da Dybala. Woltemade alla Totti fa la differenza. Tiago Gabriel per sostituire Gila poi Endrick. Gattuso è il Chinaglia della Lazio di Maestrelli",
@@ -103,6 +132,12 @@
      "date": 1797723001000
     },
     {
+     "title": "Calciomercato Napoli, dai convocati per Bergamo arrivano importanti indizi su possibili addii",
+     "source": "NapoliToday",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNN0FRWkFNMy1jdmIyYVJVUnlDTG02X2JDSmdxTXk3d1BpaVlQSDlNM1UyblVpWTMwbmtOcHZBMGtaaWdJWW5ueXRCa1VucldaT0U5dnEyT1dOdlZSTkx3SnhkYUd5dlhTOWdZUlBjeWExT29OZnlISXp4M0VVdEhlaEJCRk9Ed0d0amFtc2NNYTZrLTBUN2c?oc=5",
+     "date": 1797723000000
+    },
+    {
      "title": "Siviglia, Garcia Plaza: \"Obiettivi? La squadra ha ambizione, procediamo step by step\"",
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/calcio-estero/siviglia-garcia-plaza-obiettivi-squadra-ambizione-procediamo-step-by-step-2305417",
@@ -115,22 +150,88 @@
      "date": 1797722700000
     },
     {
+     "title": "Serie A, Milan - Como 1-1. La sintesi della partita",
+     "source": "RaiNews",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcjZsUDliY0c5T1hBN2hoZlBpb0kwaF9iVlNwS2dJT2N4c0NueFhBMU9Ma1YxYmpjTDQ1Z2pwY0JMd1JSSFJ1R09Mc3Z1X0lobDNtSTRMS2h1OThmb21SUVl1MjR0TDFtVTM5VzRnVGlxVlAzTmQ0STAyek1kSDRvUHFjOVJ3cGFrYzFXdDVlZUE2aGQ2bnRtSFlza05UZGU5SllCUDNXV0xrcmV0OWhlUEJTMmNUYklPcGZwNHJPMy1xS1Bk0gHKAUFVX3lxTE9VQWI5WWxMN2cwQ2V4MWZvTE5FVHlaZHp2YmduR29ldWxtQ1JqdVYxUmRzZGFkeVpTTTJ3ZnFrcGJXUVJraVRPZTJmT2tadENERVlfdnJBRUJWcmtjMnNwS1cycHJJNFFRM2tTZV9waHBQZUF3bmN4eV9vbGp6cGZPOEtMQnZCblIxQy1OYkhaZWY5WEw1TnBxUkF3R19WaGJwYmV2ZENWUlZXeUdYbUpmbzRhb2FOUE50b3lPX2lfeF9XWnF6WW9zbEE?oc=5",
+     "date": 1797722580000
+    },
+    {
      "title": "Carmine Gautieri: “Roma, sconfitta che pesa… Lecce, Liverani scelta intelligente. Napoli, oggi ti giochi tanto”",
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/a-tu-per-tu/carmine-gautieri-roma-sconfitta-pesa-lecce-liverani-scelta-intelligente-napoli-giochi-tanto-2305556",
      "date": 1797722538000
     },
     {
-     "title": "Trevisani attacca: \"Allegri da esonero, ma De Laurentiis ha fatto la peggior scelta degli ultimi 20 anni\"",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/trevisani-attacca-allegri-esonero-de-laurentiis-peggior-scelta-ultimi-20-anni-2305496",
-     "date": 1797722461000
+     "title": "Serie A, Lecce - Inter 1-5 La sintesi della partita",
+     "source": "RaiNews",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNM1ByS2NmU29zME1BNjN0dGVnUEpQdk5CdWVBemIzT0dYbzh1LW94VVpxWFJlR0RtMjhLamhKUjJBbVBxOWNaRkxTNmx1VTNfYnZzZkRxZWRwMzFvbjkxZlpuUDBIelh4WENHYnB5UEgxSDJVNkVPcW1KcWdWV0Y3blhVUlNld0xFVWVxdC1vU2IxZ3VSZUxXU0JYTE55bWNvY29DN2poVTkzdlRhT2F5ZWRMa1k1dlB1cFNhUWRZT09pRGxZ0gHKAUFVX3lxTFAtd0NOMFpqYmM4Q291eFAzbkNVQlBIb1J4THBpdmF1UUhOVlEyVnhoa0E1S3QzQWI5d3FlcGRsbUk1THdfcEZkUVRBZ01iY2VoU3lkcHh4cjdkZjlKa0ZWM0pjb01Rc09VanNpWEJXZTludnpxN3k4clA5em5zMk5zclpxS2Z2aWEtT3ZlTGtLU2ZLclR6d0Vzb2t4MHoxcWZDNTJyR0JFejJlSTk1ckJWajFkaDRsNGNaUU81aVloU3p3bl9selZ2b2c?oc=5",
+     "date": 1797721440000
     },
     {
-     "title": "Serie C, il Trento mette pressione a Brescia e Cittadella: chi sarà il campione d'inverno?",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-c/serie-c-trento-mette-pressione-brescia-cittadella-campione-inverno-2305367",
-     "date": 1797722340000
+     "title": "Tortona-Scafati 93-91: highlights Serie A",
+     "source": "Sky Sport",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZkpCQ2tIWGg4QW5uNVAzblBjQlRENzFpT2wtbUZZdXhtcnRZU3RHRjJhWm9ldXdfMFpBX0lRZUUxekdNYm5nYnllREEtakx3VlB3OUMtcy1KTk5SWURhMkdSNjNDZC1CQi12emRacEo1cWFMUDNzUXNsZXl2YVBkY3p4SWtZamgxN0RERU8xRkt3WnhST2c?oc=5",
+     "date": 1797721312000
+    },
+    {
+     "title": "Napoli: non convocati De Bruyne, Rrahmani e Lucca. Tutti via a gennaio?",
+     "source": "Eurosport.it",
+     "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQenhnSURkam5WdWRCTDVUeUFNcGY1dnBUNUpMck1GRWhuUF9tMlFKc0VvNldfZzhnT0o5RDlVMzIzVVUtT3prR2VOVWJQRkZVTF9TdHh2aTdiT0hUUmJoako4c3ZvejJwenAxZ19MYk94bWhNa240eTFrUG5oa0k5eUVvenkzOGlZTERmdC1TMzBYWmlxRkhreHhRWnlSVEVZR2R1NGt5bWFmel95VDI1REVaSG5Cclc4TUswQWI3TGwya2VJLU51RHVaSGFSUHUwRmU3TU9NNVI2a1VpR1UwMTduWndyT19DLW9GekNFSDNJbzBmNENIUFlYMmRlSkZmYnAzbmVmcE16TU9HNFhMRUdxZ05NaHNH?oc=5",
+     "date": 1797720647000
+    },
+    {
+     "title": "Dybala, che succede? La Joya non segna da quasi un anno, il dato dei tiri senza gol è impressionante",
+     "source": "DAZN",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUnVSRmFnUDZiMXdqQVRWRmJ5bTV6Q0Jtc2l4cGkyT0VZTnMxTUxkc2MyXzVvZURlOVltSTlLOUZtSHJPdEpSbHQxZDNVeXI2aXFjcy03TkhPdXQydmQ2N3VjbWk3MHh3TXZqU09Vd1dSRVE2UV9VRUxhMjRaZ3FUV2cxNDJLc0h3R2VYVE1YV1VjTWE3RWtMLUFhenNTakJ6bDRZazhPVkI4M2ZZVWxLU0s4eV9rRk1XRUtNcFA5TkVvdlVm?oc=5",
+     "date": 1797720583000
+    },
+    {
+     "title": "Video",
+     "source": "Lega Serie A",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIS05ZVlg3Vk9DRklpa2hTd2hCdjJYTTByaGVzTms3RjhLSDhFTzFwck5uQVY5alRaSTVwWDdMbVh4WUt5ZWY0QkgzMjBpZXNGVnY0aFFZdTdHLWlvalh2WFBoblpFZVhobFBwYmF4UDJPWTNqVHktQUFDaHA?oc=5",
+     "date": 1797720350000
+    },
+    {
+     "title": "Svilar: \"Sui rigori mi prendo la colpa ma gira tutto male\"",
+     "source": "Sky Sport",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX1owN2UxMHdHbkFlUEtaN1NTUmFyY1ZHSjRnZnNZcGlVd0xuZl93Q09LTmZSZ3p2bDZwQmxJVVA5MkNDYkFKY3hOSDJfSFZYRGRiUlZuanFtV3Z4bzllbzA1d0VIbUNxc1VzNER0MWZHektnQXN0T2NlVm4xN2VBdTNnR1lKNmljZkZlYV9wSTQ1N05YZlhES0E4N2dpcnM?oc=5",
+     "date": 1797720304000
+    },
+    {
+     "title": "Udine-BC Roma 84-80: highlights Serie A",
+     "source": "Sky Sport",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd2tqYVhfMmhNOWQ0QWtRdVVrS0hpNHJiNGJuZ0hvT1BUakVia01ESTdvMXJfR19BdFR4by1IcEFydmZSR0R2RmliRzNyb2cydUZWUzhEWEllOTRHMDB3aVhrYV9veUJmdk4wTlFkM2thcThrVWlmLVNTclhPd0tGMkItU2ZJSGJnQmd6c0Uta3RVVEU?oc=5",
+     "date": 1797720223000
+    },
+    {
+     "title": "Video - Acqua S.Bernardo Cantù - Dolomiti Energia Trentino | Highlights Serie A SisalClub 2026/27",
+     "source": "Lega Basket Serie A",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbmN2S1l6NVFoNE41SUJOd01QZ09wVFdqcXRyNXdERGxEaWJ2c2RvM1FOR3JMbmVSYmJPb0hOZDM3QVdtaURjbXhDMEw4cDJJTW1VOFo2a2xadmw0Ti02T1VUV21uZEx1bFZ4Q1duTTZyemp3WmNUc1hrNzNpcm5qUDNrdHJzbnhXQnpua3dwNElLQlFkcDEzYXlxV0J3SmtLNkVRNXNOd0NxUEl0QjBYWWcxOUlYUnNhcGVZODlaZE5Jd29nLWFEVg?oc=5",
+     "date": 1797720060000
+    },
+    {
+     "title": "Highlights Roma-Juventus 0-3: Spalletti espugna l'Olimpico con Kolo Muani, Woltemade e Conceição. Rivedi i gol su DAZN",
+     "source": "DAZN",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPenotYVZRY055YjlsOFMxMXhDSEdBRmhlSnBEMDhOR0w1RDdEb0FWdWRMREQzdGEzN3VzN0hBYUdFSkRMM0pXc1h1a1AzTU5wSUhoTkg4LUVhMkt1OUlhcmRSQXQyQXA4UnJLczNWbmV4dzJiZERXajQ0ZHdqYTBKY3Y2bkhjZWZaYXkxT1hEdjRoRndyXzNiUzV4UW0yMWR1dHJsVEhDM3hIMXM5VHJwR3JpQ01uU3E0S09XbTdHckhrQ0JkSmR5dldn?oc=5",
+     "date": 1797720056000
+    },
+    {
+     "title": "Serie A, Frosinone-Lazio 2-6: la sintesi della partita",
+     "source": "RaiNews",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSGtVYjUzbW16WkN3RDMwdGNKcnNWUkVtYUpMUzZ1eF90S2pNZVFjY0lTOXY1NXBwQms2MjZ0OWtuV3gwYXFvbV92OHFrOUN5ZENVRnRqLVhNNGh3V3hEYjFEbGU0amJGc0dnc3VmMm1HX3h5Y2NtYjRYLWwxMFJyVGt4S3g2WjgxVnIxLXgtX3JUYlNKMDlCTGs4RkJNUngzS0hIeWE1b0x3N0JvYTJMWHJxWENmVGpxTXFnUVBPTkswN1VqYmVlaklqMTZfcVRtVmdVYW4wSzFpS28tcDg1SzNycXliVC14OG9iZ3BWMNIB9AFBVV95cUxPZk5QNVJkQXduanNzNmxYZHJxcTRwRmdQeUU3b3hPUVY4RF9NenMzdU9ockdHdVdxUVZ2WnB0MHJVWWNubG5hMjFpSmdrSGRtYjNXQXJTVUpTSFZLYjFaSVEyRDdNNEc3SDZPWFBwNjZrakNyWXUxOEh0cWx1eWxkLWFFTzR2c2wzeU16YXVmVWw5TUxQby1IYWRsZGctdWZRM0trVTBodWJlUHoxVmNVcXZ6aXgtWWJmQkltdjB0dlpuZzNXR0RDNWpjck1lNFlRaE1LeHdGc2xzUi1qMzR6M0JoNks0TU5BLVVyNzlzaHJrWm9w?oc=5",
+     "date": 1797719940000
+    },
+    {
+     "title": "Serie A | Roma-Juventus | Le interviste",
+     "source": "Juventus.com",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTjJaZ3J4dDFpakhFUVhKbTVhM1R3OUxhcGNFak9XWDVrWDE3cHJQN3dCWEVFbkZ2M1F5eHFFaTktenRuZXltT0JPQ05EdmY0LTBnemVOaXA0QURXcGw3dzVqOER4M09XNzN5LUdsdVVyMjc4RFFLVy1rU3N2akZYT2ltSQ?oc=5",
+     "date": 1797719485000
+    },
+    {
+     "title": "Gritti: \"Non dimentichiamoci cosa ha fatto questa Roma\"",
+     "source": "Sky Sport",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZTlwcnlvNUpwOGhkS0FiOHY2QWlPSXUzMkdOS1FJMV9vaXNfTExPTE84SzktQ1BGMlFmZExLWU40SmZCSTN2bEtHQWM3aUtiVFVPR0dLMW42bGRPNjEzZTBuTjBSbi1Pd0o2dUJmeF9ENWtlOTVlb0VUR0FaVVNRZjFHaTNPVE0ybEZXQTVhSmJSbXZsYVViVnlIX1RmVHM?oc=5",
+     "date": 1797719470000
     },
     {
      "title": "Calcio: Gritti, '15 giorni non buoni non cancellano quanto fatto finora dalla Roma'",
@@ -139,10 +240,82 @@
      "date": 1797719406000
     },
     {
+     "title": "Serie A, Roma-Juventus 0-3: i giallorossi affondano a -9 dalla Lazio",
+     "source": "RaiNews",
+     "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOazBNMWFSWk5SYXoyVEdMWUdweVRuNjBGTjM2eENOWFdYbnY3NTB1eUFvWjczbXN0dE4zamZ6ajN6eTZuUTlrLXgxVFhmTzNrc1UwNGhmak04bVRoWG9qYklWODhlb1FuVjlvcGpfQ2E3dVVjZHVMU2dkN09BcDdIQ2pTMDZnR3hSNmZsTHZITkp3djAxU3k2eWlFM3ZnRVdDMzVqbmpEdWplQWZ0QXBNSnlsb3dZejJNR3dxbG5XanIzek14d0REbFZRMHNOdGxpYWc1MXppX1VLa0ZULVl6ajNJWC1JdE0wVHpsTnlaQjYxMVVON2daaGlqN3NIUml3czRhV0Fwc2Z0S2Iwb3BCY0trZ3lEajJfcE16X1QzcWJyWFVyUUxlU0JoYzI5NmdGNVlFUHdXR1dqSEc2VUhESS1iWjF5cktyR1JfaDRHWlc4ZEhSendGUklMOHlFZ9IB4wJBVV95cUxPeWFJd1lvSHdwS0ZodERuUXMyZTVGa2JtZTFQZFV0T013OERhZXg4TDkwYkdpNFVHNTFOcnZBenExMGxkazhUX1kwWlBnMXNnZU45Y2ZreFo0ZEdQSmJ2SjlsX28yTWpyV3BjaEhVVEhpajFBZWhIcjA3UFN6Z0VUM1dwNWNUWWdwcTlhOGg5ZGctTDRNTHIxdXptTWM1Sks0ZkUtOWFaQVlScE54ZnlqRWdDUTdoVEZhQ29zOXFpTXJRUWhwbWFqLVFMd3JQdnRhY3VIakRwWFo0dDVzcEFxM2hRVE5qUUF5OHY3eDU4S3hGWjJFaWE4dWNvXzhqOEhBVEh1dXh4TG93SVZrUGJPWlpHZ2dvQTFvd0RBQ2pjWVh5bUFqa05RV1dFRDROSmNKYncyNXFzZm1qeWhfS3V6ZV9JcUVRc3Y0eEs2T2RYdGhOR0FFVjM3RUptOUk4ejkxUkpZ?oc=5",
+     "date": 1797719040000
+    },
+    {
+     "title": "Fiorentina-Bologna, le probabili formazioni della partita di Serie A",
+     "source": "Sky Sport",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ293WW04TE5kaEsxdVR3dzRlR2wwVHZ4QzkwbE1HS0V1ZVh4MjZhNHVSMkJIa0F2Q1RkYkhGNE1tN2dRemFBVmNSWkJQQ2dGZXNKd2tFdDI1OW42Z3VrRXluTnlPQnJtZWV4OWN4LXlWSUpKUHFKbGZCQ3RQN3dic0JHc0pPM0MtSWFOTEVsbWN6Z3BsRlk0ZFQ1RlFKNXc?oc=5",
+     "date": 1797718833000
+    },
+    {
+     "title": "Serie A. Juventus, colpo grosso all'Olimpico: Roma travolta 3-0, Spalletti rilancia i bianconeri",
+     "source": "Tuttocampo",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeWQ3d09Id28wUXZUNlRtQlVESGlGRHJQWjV3QU5TenZTY2RjclVnYnNoR1JrWW5nZC1DS0Z4MVBzSHhkVU5NMlNlUXpPUkhIdzBRZlRGREhhXzdQZG5uMF9IV3dnN0xBdTJoMVpfWWJPR29EV2FEMzdWZzVpOUtETmZNVDNUanFvdzRoc1ByeExDMmhacFdOc1Z6VXI4bDdhRzZ5Tzh6eGNuYVVJNnJGOTlBdlNJT09zdVBubGRuQTFGYUthZVFXaWNpc1p1ZmxDcjBSNdIB2AFBVV95cUxQSXEzeUJCNzNEby1kSlN4TDVjblhCYm4tT2dJOVI3ekctNjdmRWh5QUtsb1lMb3Jud005T00wdHhJRnp6YzRsN2dmbExPajYta0NmcnhoRDc4Z0dsV29PNzNYUVNBOGp4X1BBbnh4YmZiWEVQZGlmeUswakpWM1BSaDBJYTdIeUJDSU55TXlMNlZFM3hnbV9xRWw1T1lzSWNyUG91TVpZSWRsVzlFNWhlLWlMR1NwWE5YWXQ4RjdoMFJGUG5GZXE5UGxuYUJDTDdiX3JoWUZNbHI?oc=5",
+     "date": 1797718560000
+    },
+    {
+     "title": "Serie A, Roma-Juventus 0-3. La sintesi della partita",
+     "source": "RaiNews",
+     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNW4wWnRSbGljV2poWTFGQ3kwTGxsZzJKcEFaT1JzSDBreVFjcEN2dWd1cGREQXZfcXRmcUlOY1hTSU1XZF9fcC0tSWtQckJjRHowM3NPNlg4X20xY3M5dVEwUUk0eDJjVjV4MDdmX2gtVEZnZE9ubW9icWs0RjZfOHhXLWtCREs5bjY2NFV2RU1XRGRDRmxyVnBNc1pCN3dJcjA4dE9QM2N2Wl83M0dIbC1pZ3FTQUtGZWVWeTVQbEc3QXFkd3JHZGJMUTN0ZTktay1Xc0hpYWNmOThORm91bEtnRDNOOUtOTDIxRWpWLTBva3ZCVS1FRdIB_gFBVV95cUxNRVVONEpwSzRzYXMxZmVMX1dZNm1RYW9oT0JyU0RNSnhOYlZNWThrLVZSOTlVZTh1LUVGRElOODgtdEplalV1S2hSbXVSYVJIVzltLUstcEx6MHlEdklkaXc0Rjl0TnN3bU1zQXc2amY0eEZMbkU0cDh5R19iQjR1WWNpOHZBdVV1cURVQy1NZGZVTE84ZnBHelNqZHJWa2Z1TGtRZ2JuaDhEZG9YMnNHVjJWRmtHXzZCTndHa2pyX0M2Nm1walcxTzZLa2F3QU1nMTdmdGZ5UGpzMzJfRmdFM3hoZ2xQMW1ZQld4TVlYR3VLX0lQX0x3QmFydDhDZw?oc=5",
+     "date": 1797718440000
+    },
+    {
+     "title": "Serie A Silver: Eppan e Teramo chiudono il 2026 in testa ai due gironi della regular season",
+     "source": "FIGH: Federazione Italiana Giuoco Handball",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVHIwbWRJUlhkX0U3ejdmUXVFNFJNN3RXSWpHclVxaXZFNFhuMDVLRmp1bmdxRzIwdVlfUUwwRWlfYUhtOTRveW1qSldyeEhURXp6VmlHM2Y0RWZSOVRYVmh5U25rcml3Wk50OXg4blBjN0ZpdVo0YTNWMVpITFJ1cFM0czRHQzFlM2lTc09zWWZWdEYwY2FfVzRTVHVFcktCQzctakItcGVuaHgzcUtqTFJrSUlWaFR5c2tEXw?oc=5",
+     "date": 1797718400000
+    },
+    {
+     "title": "Bremer: \"Mostrato di essere vivi, la Juve va risollevata\"",
+     "source": "Sky Sport",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVEFoOVR6OHFSZHRpd3FneHB4TVNSaTNXWDlKV2tLcXI3clRSd0pHejI5OXltdDUwcXE5UzB4U25sRWsxQWo5X0FtRGl5Y1RDZnlUZGdlNnR5V21ZdHJBVnhFSGVudnZWTXFPeHBsdTFoTEdkUHdiQUNQVXYwcEhIVkFzQmVxcW00M2lTd0dycF85WW9xZHk1RU11WkxxY3M?oc=5",
+     "date": 1797718369000
+    },
+    {
+     "title": "Serie A, la Juventus annienta la Roma, solo pari tra Milan e Como, bene il Sassuolo",
+     "source": "Radio RTL 102.5",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSnc1NF96dXdTOERZZXlJTkRSaFdSbFhPdmxqcnB5aXJnU3BfcG5UXzdqU1NmYnpFUWVBT0dvanlKTGdETVZCT2FmNXZMLUpkakFlMXp6d1M5SW1zclZBYWxJczItRkFMYl9WVjFtY1hWRU9JM2I1T2t2ZDRtYmJLYjlzejNUcFl1bVpWdXFCX25TLURtMFdKallva2RsMC1Qa0ZpZTFQc201R1hEZllfanFVMGg2SldQVlV2Wg?oc=5",
+     "date": 1797718300000
+    },
+    {
+     "title": "Serie A, Roma-Juventus 0-3: video, gol e highlights",
+     "source": "Sky TG24",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObkZGZVNwWVl2RVpGc2tCY2xERXh2dFBya2o4MVkwQl9rRzhXdkR3RUhJSWdsOWVINm1JdFF4d1lySjkxVzhxTUNzbjZiZG0xbDRqUllFOW9QWjB3RFoxTFIzbnpIbHVxRUF5MW53Q01NM1VoYUxGdmhkaHlrQk9hWUY1TDJHdlNLcF91LWNpY1RXZGZobUZXdkVzNTRlNEtB?oc=5",
+     "date": 1797717975000
+    },
+    {
      "title": "Calcio: Roma fischiata all'Olimpico dopo la terza sconfitta consecutiva",
      "source": "ANSA Sport",
      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/calcio-roma-fischiata-allolimpico-dopo-la-terza-sconfitta-consecutiva_b88fcf22-3c50-436d-87fd-ddaee5ac2ea6.html",
      "date": 1797717059000
+    },
+    {
+     "title": "Serie A | Roma-Juventus | Il tabellino",
+     "source": "Juventus.com",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaWY1WFNoWHJDUlhDNHpXcGRBM3d2ME5SbzRPNUlNOGZSYUdXa0cxa3BIWnJ1MUhaUE56TlpUN2xQdHloeHEwSng1d0E1dGQ2VGhVSVZzSEJ0SWV2ODNpQ09ONndFZVQxcUpUQ1BVVkFwbTg5bUNRVWowZWh6dTNoTVBzRXZZbVd4MEE?oc=5",
+     "date": 1797716787000
+    },
+    {
+     "title": "Gallery | Serie A | Roma-Juventus",
+     "source": "Juventus.com",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOUdQS2lEbk9hVVpicHJiVzgwejRncVZZR0Vva3FpWVNiT3VkMkNNZldsOGsyUDZnTWlONUFubDBxa2RpdW1RZTdFVEpEanNpRTcwV1NULVBpVjFhX2ExWUo2MFBYaGZxQ0lzbnRCUDBSWWhiM0VYM2NxU2hHem16QVVR?oc=5",
+     "date": 1797716783000
+    },
+    {
+     "title": "Roma-Juventus 0-3, pagelle: Kolo Muani e Woltemade giganteggiano",
+     "source": "Eurosport.it",
+     "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQd2lVNnhqRHd6bmdoR2RMTDBXNGVRQVhWYmEyWnNLZkhXbHBNakN0eEtJYjhoaVh6NXBGdlhvcFlQY3BnWVotcE5lSXhYeEl6UjQxZ3ZTV09YSEI4c2hMY2tfN3JhNXNEZUVYMU1qQzRybGYzOHppSF9oM2V1X05xTzZhLTRLYTJVQ25QWHJHM21pVG1KZ2dpbWs3TDVCdDZZS3V6bV9MZ2VUZWx1UkxTVkEya2tGTzZ6cW9jRnZ0UjFHdGU0ank1aFBaMkxPN0RYVmQ5QXhvNmFMbG1ZNkt4X1JoWHpZQ2tqMVotaHNwczZNb1psUFN2ZGkxbnhMR0Z4V3FQMF9WSGY4ZXpoRjJHLUkzODUxUGZvb1dIN3pyZHhpekM3dkw2T3dhbzBSaG9sdjQ3TA?oc=5",
+     "date": 1797716733000
+    },
+    {
+     "title": "Serie A | Roma-Juventus | La partita",
+     "source": "Juventus.com",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByZGhMNXlTcVJUN0tYMGxtcFFHek04SGd0S1FNVzVXY2pseVFQWmR6Y2R1Rm1VYmJPZGl3WHo1OERsSmhiSERrX3JjSlpzd3NuQ013TW5uNlNsb19ZMFlxX01WdjNjVUI2WFNiSGtLSk53Qnd3Y3BtSVVjcEdmMEU?oc=5",
+     "date": 1797716546000
     },
     {
      "title": "Serie A: Roma-Juventus 0-3",
@@ -151,28 +324,52 @@
      "date": 1797716462000
     },
     {
-     "title": "Calcio: Fabregas 'bella partita, mando un abbraccio a Gila'",
-     "source": "ANSA Sport",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/calcio-fabregas-bella-partita-mando-un-abbraccio-a-gila_27ab1e6c-f4ae-40e7-acb6-7d817b219453.html",
-     "date": 1797710485000
+     "title": "Serie A, Roma-Juventus",
+     "source": "Calciomercato",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUTdrenJOVmpKeEJhaEh6VGI2dnpFNVM2ZktKWmNDWFdORERKb1Q1Qm9jNk82bTV4bWY0Vl8tZ09YbWctRnRlaTN0MVVoWXRPWjVqUnpzcXZ6UzRtMVZBUWpVeEluU2lWQUNNS3BjOGNDMXFnakwybzVZTHhrempSU2hOd2JPZw?oc=5",
+     "date": 1797716411000
     },
     {
-     "title": "Serie A: Milan-Como 1-1",
-     "source": "ANSA Sport",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/serie-a-milan-como-1-1_2e957133-9504-4397-885e-add4eac5b60e.html",
-     "date": 1797706965000
+     "title": "Serie A: Roma-Juventus 0-3",
+     "source": "ANSA",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdS1GSU1tNWRjTmpRbXFIbHRrTEFzOTJvaEJfMDA4V01McGdyT0lnVUpLQzJNV3gyb2tQMk0tQVBIYU1DOFUzRS03VEp5c0FvMms1cFRTb2VJVWQxZ2Y0ZjgyLUd2eDRvcUZDYzJsV2hycmVlTkdXM0NSMW12SzhvU2tqemI2X1h0WlppdV95ZDMzTHFNSlpYVUx2dldVMm5jUjF0a2wwVERuRFJPMFR5MzZUU0ZHbjFWTWVPS3U5YlNkZ9IBxwFBVV95cUxPUFM1SXZNOFRvWU50UlZNaHVqa194OXY2TGhmRDQ1YzRoQ0MyRFBrTm04aGNFYWZJblJWODh3TnZXalRyQ2pVWFlocE9EMXk2d29xTzA3c2VBUW1rb2taTWNqWld2WTdHdm9KN0g4bHQwU2NKWnZDSV9mV0I4bnAtQV9Uel9qM0IxT2UxcTdZZHJtN2J0WVJOQjI2TjVKUVBIT21jcnZFb09TbkdyMG8zdW15WTdQSG03dFd0bERQM19EZGgxcHdF?oc=5",
+     "date": 1797716340000
     },
     {
-     "title": "A Torino con il nuovo presidente, Pisacane guarda al mercato",
-     "source": "ANSA Sport",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/cagliari-a-torino-con-il-nuovo-presidente-pisacane-guarda-al-mercato_61a88dc7-7143-4787-b7f2-b6e1a44d3886.html",
-     "date": 1797702534000
+     "title": "Roma-Juventus 0-3, rilancio bianconero",
+     "source": "Lega Serie A",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQjRaelFSN1RiSmhBbWFsX2JnQnowSE9FaDJfRElScmNhVW9wXy02c19yQWZ6dXpWbVliVTREV0todWFyTXQ5V2ZWdThoWXlUNHpkanoyajVwMnBfcGxucHRJT0VzRTM4TXlPZjFmTGFrNTNCZHd3NFhLMzhzZXoxcERmOWtqZGV0bXgyVGJBek5DQQ?oc=5",
+     "date": 1797716336000
     },
     {
-     "title": "Accordo con la federcalcio, gli arbitri spagnoli i più pagati d'Europa",
-     "source": "ANSA Sport",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/accordo-con-la-federcalcio-gli-arbitri-spagnoli-i-piu-pagati-deuropa_85dc9388-ff87-47a2-bdd1-88e28acaf74c.html",
-     "date": 1797682400000
+     "title": "Frosinone vs Lazio | Serie A Enilive",
+     "source": "Lega Serie A",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU08wOTlscXFfRUZ2U201Sm8ySXVuaHB1dEp6c3ltRjNDOVQ4S1RqT3h4ZDd6WEk5X0syc1A0ZlJoWUhqcmJSbl9WeU5OcFphd0tsWWVsVF9QQ1hYSzFhZkdqQURDRVZvZWxBMXpwcTF3U21fbzFreFljaE9ESnNGSnZ1cGM0YXhpT3pSVEgyaXhZRjhfMHc?oc=5",
+     "date": 1797716032000
+    },
+    {
+     "title": "Milan-Como 1907 1-1 | Match Report Serie A Enilive",
+     "source": "Como 1907 Sito Ufficiale",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12U1JFV0szOVp6ZEFVMFlESU0yMV9lU1JOd24tWHhEVkx2Nk5EQUFpTGZ2LXEyX1U2STc0Wk9YZ1gwX3ZJeGxrbXh4NnRORExMWGEwUTc4VE5DNzBtLUw2SHRidnMtbXd3QlhPVS0tVVBTRFo4T0R5Ul9yZFRMWDQ?oc=5",
+     "date": 1797715772000
+    },
+    {
+     "title": "Serie A: Roma-Juventus 0-3 CRONACA e FOTO",
+     "source": "ANSA",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNR1BzdThQUmZZOGFkMEk1VldVS2hnSVBpN3IzM29ybFd1Y3dsOGVrLXJLdmJNNlFUckc5S1R0U0Q3akhIR1hjdkhWelFONFAxOUNUMVZkajNuSXhIeFBON3hQT21TNWl2QXF3a1dBZFY3Tm55YjFmYXBFTWhsVUJvVWJab252THdISmJSdFdWZ19kSGlmdDZsUjhacEFCV0lCYklLSHJqdWJIai1obG81WmhTY0pUQ0YwamhwUDRSV3hnQlV1VjhlR2xIRV9mWHdValFiM1hR?oc=5",
+     "date": 1797715671000
+    },
+    {
+     "title": "Video - APU Old Wild West Udine - BC Roma | Highlights Serie A SisalClub 2026/27",
+     "source": "Lega Basket Serie A",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQejZJSnlHUlF2WWNFSkNMd0RRdjhyTnRkeWdmc1Q1OWF0VE9tbUlfZ1Z5TlAwXzNDZklmVU1MV3oxdVhCSnhFaUp2Ni1pWVpoTjFDVDRVWjJtektwcWR0OEVadkMwYmI5cWxmLVM5Z003aC1GT2h3Qlo1YVJISnR5WEJGR3c4aXd1WTZ3M2ZLSVBKTktsT3pDZERadGtTazhhWXhidVpvaHBGZFJjTnREenB4Yw?oc=5",
+     "date": 1797715440000
+    },
+    {
+     "title": "La Serie A Gold saluta il 2026: Cassano Magnago e Bolzano a +4 dal quinto posto, exploit di Fasano e Chiaravalle",
+     "source": "FIGH: Federazione Italiana Giuoco Handball",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcDRTOWc0XzEtcXpicUZuM2xlaWlfdXlCM1RLQzVwMTZyMktSUFc0T18ta0kzQU5CUkxvY3QyYW9Ub2xqbVUycFN1aUtsalNINVNXZG1CM2h6ZGNhNklqaWwwNldZYUxLTmlPMDh3Z0ZQdWIycEFiSFM1NWkzT0ZvU201V0VYMkhNRnMtZjFqMVlMaDJNSGQwUVg4dzQ3c3RKYkdaTEVsenlaaFUyd1otLWpId0VZYXgtWVJKVmdpR1NsSGRvVkE?oc=5",
+     "date": 1797715067000
     }
    ]
   },
@@ -192,12 +389,6 @@
      "source": "Goal.com",
      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSXF4NHpYUFZIMHlXMHdBVU9IZWM5eWNEY0QzT19qOXhNWndJUGxLNmU5b09qVG9aakNTNFZ6YVoxVWFvY0hWaVZZNE5ZMW16aVR6TWpjei1qdmZ2N2RIYkJPR2xmWHRqVzZ3b2xxYVhpVklsTG1PYXZqeV8zUDJiZTJVVFV6TUpLaDBfby1TTGlDanpBbTRHbVR2cHM5dENUdXNoRG1rUnB6QzBRSkNlckJBUVRJeElIcHNNOGY4dXJ6OVJoa0l2ODBRUHBLeWs?oc=5",
      "date": 1797739353000
-    },
-    {
-     "title": "Milan - Parma: 1-0 | Serie A - Risultati | Corriere della Sera",
-     "source": "Corriere della Sera",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc0xReWt0TlBidk1jY1FQb2pkWnFWX3JQSGZVcTZHVDF0c2dTeTRMV3hvMnRqVXFYclZPOHRVVUx0b1Ezb3BsVTVKSnNLb3lOOHN6N0p2em5jemVhOExuQW5PSWltWm5obVBXcW9MVTBscURWb3lFazQ1bWdTZmZrRS1oQVRsV180?oc=5",
-     "date": 1797738514000
     },
     {
      "title": "Il Parma crolla, gode il Sassuolo: 3 punti importantissimi, la cura D'Aversa funziona",
@@ -533,7 +724,7 @@
      "title": "Pronostico Sassuolo-Parma quote della 16ª giornata di Serie A",
      "source": "La Gazzetta dello Sport",
      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQb0h3Z09hT1pqUnB1ZHpWUkxqT3JwS1Fwb1VRNnBKZWhvaTBQeTBkMXhuQ2tmYTRQV0h2d2ZUeVpOcldGdFZWV1cyZEJRNldBclF4bkxrQWd5TmxhSGIxWGhpcDZTcVV0QjdUajVfLWx3c29pTEFRYTg0d2t0Skcwa3FhdUpFWGZaVWxQdVFnTzQyamNZZGIwUWg5WVdTNzJwY0MzUXZBU0hRcmFnMHZuNjBjUWJGX2NubmxoUmNVNERtTlBiXzM2ekpwQ1B1aVE?oc=5",
-     "date": 1797606978000
+     "date": 1797606785000
     },
     {
      "title": "Serie A Gold 2027, Aluffi alla guida di Rovigo, nazionali spagnoli per Parma e San Marino",
@@ -546,6 +737,12 @@
      "source": "Sky Sport",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVDV6MVhVWUZUcmFDWWRJOU1FNUFpSzJjWTBNcWpvZmNXd1FuR0hiWGI3aE1rXzdVTk9tMmJzRVpIS1ZqV2hCVjh5Q1JzLUpLdkszWkhZMmp6RkpoUDA1eHJfNUIxSFlzY1dMc3RjbDY2SnRETWdJUDlPMkZZQ0liX3M2NmxWTmZXaDZzbUpNa0lDN1NBdzVMS0Vn?oc=5",
      "date": 1797595676000
+    },
+    {
+     "title": "SERIE A ENILIVE | PARMA-NAPOLI: INFO PREVENDITA BIGLIETTI",
+     "source": "Parma Calcio 1913",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcVJBS2tJODNrN044emVBWnFDZXZ0dkdsRy0wb2stN1RGcmU4Y01EbGFXeWpCS3BHeTYzazA4UU8wUmx0OGhRVmdCQS1EVXVzNVJlZGxueWR3Y3V3Ylp4c3A5RERVX3B3djdCYVhkMWVtNmRyV1ZqQTJ3Q1JmZmNOZlJrbWhHV3dZZ3F1ei0wN3BFSllyeTNKNg?oc=5",
+     "date": 1797587857000
     }
    ]
   },
@@ -600,25 +797,20 @@
   "banche": {
    "name": "Banche & CA",
    "ok": [
-    "Google News",
     "BCE",
     "Banca d'Italia",
     "ANSA Economia",
     "Il Sole 24 Ore Finanza"
    ],
-   "failed": [],
+   "failed": [
+    "Google News"
+   ],
    "items": [
     {
      "title": "Manovra, ok della commissione allo stop allo spalma-crediti del Superbonus",
      "source": "ANSA Economia",
      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/19/manovra-ok-della-commissione-allo-stop-allo-spalma-crediti-del-superbonus_8f0d840e-f595-42f0-a534-46f7ed917510.html",
      "date": 1797694866000
-    },
-    {
-     "title": "Roccalumera, colpo nella notte alla filiale Crédit Agricole Italia di via Umberto I: sradicato il bancomat con un escavatore",
-     "source": "https://notiziesicilia.it/",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNk1yUzlFekVGR2ZTUkxzNkJrbkwxeHVwTnRmR1FFOV9qcUV6cUcxMzlRY0tsWnZ0QU41X2hLbUpDSHdfdDRtUG44cGdnM1pQVTdCNXVQeVFzS2NwZnF4aVljX0J3VGRFaEpVRzNxaTd4RGoyb19yamExSkRjSGpaWjBtOUNILW5uNnJrR2ZnMUYyRkR1c2FFQllMclgwd2FNcnBmdkpIb1ZpYnlrdzRvNVJSOV9aMmRiQ0ZPV2gtUU1pOURQSXdudUlzeW02eWkxR0VjYzBJTEhVLUxDQlRSMm1EUQ?oc=5",
-     "date": 1797664121000
     },
     {
      "title": "Proiezioni macroeconomiche per l'Italia",
@@ -639,24 +831,6 @@
      "date": 1797602400000
     },
     {
-     "title": "Grandi banche italiane spingono l’M&A, cresce timore di restare esclusi Da Reuters",
-     "source": "Investing.com",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeW5Idi0yOU42WG01MXIxZ0hDb3haTFM2cHdkQUhWSU9TbFNNTnZQc29lRGp2b0hnazZ1YVc1bU43RkZKRVpycUN4SzlKc1pndGJwVHpGQm40Q08xOU5CRmw1cmpieUtyY1cyWU9UZXUyNjRjZTdqY0pqb25vbXFvR1JibUJzZ1BLaExhRlZvQVhwcG1xLXdmNzBRdTBUalcyTkJGNEt5aUJ1UVlaYjdTSFFteS1mSFpqMGpNTDhGd1ZxZw?oc=5",
-     "date": 1797589620000
-    },
-    {
-     "title": "Grandi banche italiane spingono l'M&A, cresce timore di restare esclusi",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1tR2tHRnlkR0c1eVhUdS1DUjRJdklDVUNWVVRLSkFaczk2ODNSbnc4RWZzUGpHU0pQd3B0MnhCN3BuUF9Qc3Etd0QxdTg5NWtUcWRKSFBVcHJUaHMtMVVyM1pWVkQwTEgyYnBwSGtYbmNoR0VqOFdz?oc=5",
-     "date": 1797589449000
-    },
-    {
-     "title": "Vigilanza macroprudenziale, Banca d’Italia esenta le banche italiane dalla sSyRB al 7% sull’immobiliare danese - SimplyBiz",
-     "source": "SimplyBiz - Dedicato a chi opera nel mondo del credito",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQU2xBMHFRck1nQUdjWWJpczI5OWxJa0o1TzNEZjU4bnZDd282Z0s1TmhjTDJ0MkItc21hbmQwSjJGQkU3clZaQ1R0RHN0czdfTmo2Z21hdzNseURqQlFlYnlhaWVOTGdkakZWN0pTTzlDYXZVRzVjaWZzZjdBVUdLQlVnZw?oc=5",
-     "date": 1797588900000
-    },
-    {
      "title": "Note di Stabilità finanziaria e vigilanza n. 53",
      "source": "Banca d'Italia",
      "link": "https://www.bancaditalia.it/media/notizia/note-di-stabilit-finanziaria-e-vigilanza-n-53?com.dotmarketing.htmlpage.language=102",
@@ -667,12 +841,6 @@
      "source": "BCE",
      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
      "date": 1797584400000
-    },
-    {
-     "title": "Bce, mutui e prestiti sotto pressione dopo il rialzo",
-     "source": "Business People",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaGNLZ2hLMXlaRkFTbGZkSkNhMzF2UkhpbEpOQ2ZOX3hRczhTTmg3bjNYX3hpamF2ekxMcnJOYVAzMUlLZTVFNTF3VWx4UWkxNDVVYXc2WE5KZDBqR1YwMHZOUU1HY0lQRFpkLWR1SmZXVTQ1R0xmaGRVMW1lZWJsVXV4YUpWclRjUDRmUDgzZFVhX2hFTXhIS3lueGdqaDA?oc=5",
-     "date": 1797583964000
     },
     {
      "title": "Pablo Hernández de Cos alla Presidenza della BCE: il messaggio del Governatore Panetta",
@@ -687,52 +855,10 @@
      "date": 1797575400000
     },
     {
-     "title": "BCE, TASSI AUMENTATI DI 25 PUNTI BASE",
-     "source": "SoldiOnline.it",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTGxMVk1NWkt6dUZqSEZjNEhzdDJkSlUtQUdBWENhRlVIOUxMeTNsOVlCQ3ducHNoaTEyckFZV0tobWc2SkNjb0pMaVdSbzJ5YkJ2Tm1GbnJEWEJ2M25USU41LTQ0MWdJVS1DU0FnaFNXVTNldXFvZ3dRQVo3bUtmZXppN0pobmtJTE9valdaNHczTlBHSnVEMVluQQ?oc=5",
-     "date": 1797524460000
-    },
-    {
      "title": "7 nuovi numeri di \"Questioni di economia e finanza\"",
      "source": "17 dicembre 2026",
      "link": "https://www.bancaditalia.it/media/notizia/7-nuovi-numeri-di-questioni-di-economia-e-finanza-17-dicembre-2026?com.dotmarketing.htmlpage.language=102",
      "date": 1797523200000
-    },
-    {
-     "title": "Bce: tassi più alti di un quarto di punto, al 2,75%. Mutui e prestiti più cari",
-     "source": "Firenze Post",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOelduZlZtTl9iU0lWZjc4Wlc0clFzTUx2YmhjWkRERFpNdEoyTkNSSTlLcDBOOFRjdEZpWEFMZTlmYWYwc2cyMkgwdk9SNkhrbG9pS0pMbTZDcS15c19xZ3QzSDFtSm5hZWx5VFdtQzJWX0NTQ2FnZ3Z2SXVMOFFuQjhvUWFBY2tadmVQT1g3ZzI1bjJONDhMUEhWaEVCMjMya1o1QzE5Mk9JQlA5Sk9NUTVR?oc=5",
-     "date": 1797520851000
-    },
-    {
-     "title": "Bce: tassi su di 25 punti base, depositi al 2,75% dal 23 dicembre. Mutui variabili, rata fino a +73 euro a inizio 2027 - SimplyBiz",
-     "source": "SimplyBiz - Dedicato a chi opera nel mondo del credito",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQUdQU050UVVZTW1EMFpkcHRNeVJCUmZkWC01OE92VGo2ejBGUFBHU1daUTZ4VlI3Slcyc0FjUTZRVldKaWdldkxjSl9rMlJvbFJTWHpjamlfQnhzT3dCYV9iczd5R1NCTFFXcC1SdWJIc09GYXpwdVVraGNkODVSQTQ3SEVndw?oc=5",
-     "date": 1797520369000
-    },
-    {
-     "title": "BCE, tassi al 2,75% e inflazione 2027 rivista al 3,1%: cosa cambia per mutui, BTP e banche (17 dicembre 2026)",
-     "source": "Finanza Report",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQ0d1OGFXNE1YcElKMTdnMVpoaV9MVnAxaUQ2dTBleS1ZMjFnZVFyd3U1U19OYzc3cEZMd1B6aU13SUExZFpsaDFQd3MzS0Q0YzNmWC0ySFFwZmp4d05EMktCWG41TEFBb1BXUDFlYWNnR1pQaENkMDdKWDZobldKYU9ubFdXRUVHQi1lMV9rT0hYaEVPZDJMYUZrbw?oc=5",
-     "date": 1797519054000
-    },
-    {
-     "title": "BCE, TASSI IN RIALZO: FINO A 32MILA EURO IN MENO PER COMPRARE CASA",
-     "source": "FABI – Federazione Autonoma Bancari Italiani",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMkxZWXhoNDFPYzFwbU9yc0Jfa2hSSFg4a3VoRVNtZFY3RThzMF9DTktsb3BMU1gzWkxxbThrZXNkUm5OaDVKdFFOWWl6WkpXYklmM19tZnVUaVB5dUd1WlpGN21HN2RFaEZ5R0s0dXA0X3dJUVd0aWdERFE0TGwzdU5SNUpaVVJEOEJON1FlaGVVZWttWVIyT2JPUi0?oc=5",
-     "date": 1797517718000
-    },
-    {
-     "title": "Bce, tassi: altro rialzo, Codacons: peserà sui mutui a tasso variabile",
-     "source": "The Watcher Post",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR2pScHVRVTRzWFc3cW9MdkNNYk9BVDhTMUR5eHlWR2JXUk1RTDhCRWc3MmJPeVAtdjZsemJYZjYzRGdrNkRGSnpmRktCeXpoamxXZGJJblpRd2hLYy1pNkJJTjdtNHZMR1FWXzBTaVhLdFZMNzlhWk0wRUg0RmRkM3VjSXpxNkZNdnF5Y2R6WmRKU0NmTm1NMVlkMFkzdzFDanpvemFkQlp3UQ?oc=5",
-     "date": 1797517670000
-    },
-    {
-     "title": "BCE, tassi di interesse su di altri 25 pb: se ne riparla a febbraio 2027",
-     "source": "PLTV.it",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWk5md0RPWVU4Mm1jdDdwcW80Zm5jVkVmZFR0NEotS2xfSjdZdWZxTkR1eWFSYkZXQS0tTkhtNl9mNkFZZ0NhaEUyVXFmTmtOLTVwYkJxdl91bGtkZlZuWG1YTWVUREttUVA3WW1ZTlpZU29YYUpjS1Bxb1V5M2c2bThxR1ZPU2tQZ0xEekFoM09ycVRTd2hr?oc=5",
-     "date": 1797517040000
     },
     {
      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
@@ -753,30 +879,6 @@
      "date": 1797501600000
     },
     {
-     "title": "BCE pronta a portare i tassi al 2,75%: l’impatto su mutui, credito alle imprese e debito italiano",
-     "source": "Benzinga Italia",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcU9Lb3poMi14dy1iNVZlREs5RExNaG1CbmlqQ1I1cTFkSWdSZ2lXOXZPd3RVU2VHcS1qSkI4QXoycHg5cW5ULUcyMkdzaHRlXzJHLTBpSF9FcU5JTkJnMEROWXhvVVZGYzROdGwwN2xwOWx0TXc3SF9CcjZpZlpZR2IycUQ2T0tXcENvYWc3dHk0dHQ4bVJZLTM1bVBxWk94OE1xREpR?oc=5",
-     "date": 1797495906000
-    },
-    {
-     "title": "Tassi BCE, le banche italiane guardano alla curva dei BTP. Cosa può succedere nel 2027?",
-     "source": "Money.it",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTTdONlEzV2gxd0ZKclZFdzFtREZseE5uQzVYejhzbnd5cnlBVE9zQnI0ZS1nUFRsazl3SzU0c3phbUZlNHNDOEU5LWl0MXBNSUVRNmF0VHpfbk9xV1JCSGpWYlJlM2xyQ3lfMlFXS1htT1o1ZUhDM0s1R2JVaEhCVXppbi1BY0FxcXhUQ1ZmRWc4dkR3ZlRfX3Z3TV9mbGFLSmlGeDBDWGw?oc=5",
-     "date": 1797430980000
-    },
-    {
-     "title": "Banche italiane, chi ha guadagnato di più nel 2026 e chi può correre ancora nel 2027: spunta un jolly",
-     "source": "Milano Finanza",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZTl3anc2OTUyR0Z5aGxZT2oyOFl4OWhXb3RDRENPQVpaZXBPaVQ4ZW1JVS1WdkhWaTFQQ3ZwMV8tR3lFOURVdm41ZTJlNXltY2xFQnNsSTRCeXBrX1Z6VUtTQVJWNVI4S0RQeWI2bTFNM2czWjNXWVZtTXFvSnlpaS1OTHNkNEVhdDJWMWpVRzJ4TnNGdklIT3RIMHRtYVdMbVhyeUdqZkE3SGdCMjFWWElKSUhjNFhIRHJ2SUxSWEpkMkU5SmJQajl1UDhBZk11TDdEWEhFZkMyVHowOTFQRC16TV9WWHc?oc=5",
-     "date": 1797422400000
-    },
-    {
-     "title": "REG - Credit Agricole S.A. Intertek Group Plc - Form 8.3 - Intertek Group plc",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTjFDckx2bElZaGRCSmt3eElrRWZJQVBsV2hsMlEzdmp4NzFpUkE0YUlkc1ZaVjFlMHZRM2R3UkswZlpPZHM3ZjN6M2ZCVmpaanEzRnpKMko0cl85aUduOTNUQm52cHBSdU9PNUNNZElBZlVIQ3Z1c3REaG1nMGhFMDdZRGZBLXpZQ3lySnBOclNGbWRHV0ozOVFVT28xVk5XcVYzelFVWHhyb1JnWlE5NUhfSllKaUNGdVREbmhBUnhZLWVHN2gzZERxLTFUVU13NUt2S3BVQjQwM3lKMjVRRFRTNGVzTmIwT1JBTHU4bkx5RUR0aUVV?oc=5",
-     "date": 1797420781000
-    },
-    {
      "title": "Bilancia dei pagamenti della tecnologia",
      "source": "2025",
      "link": "https://www.bancaditalia.it/media/notizia/bilancia-dei-pagamenti-della-tecnologia-2025?com.dotmarketing.htmlpage.language=102",
@@ -789,28 +891,16 @@
      "date": 1797408000000
     },
     {
-     "title": "AllianzGI: Bce, il 17 dicembre atteso rialzo dei tassi al 2,75%. A marzo 2027 l’ultima stretta, poi stabilità al 3% - SimplyBiz",
-     "source": "SimplyBiz - Dedicato a chi opera nel mondo del credito",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBtNllyODdURndYSVNHcUhuMXI5SEp3SWRXblMwTUFxMUd3dF9JY3lNZjJjTlQxOWFLYTZSZUFwckxHSlo2SmVGbzFZSXZzTXdvN0VNNUpZdUoyb0VIREt6d3NTUEpWTzlxR3dhVE9WN0pnU2t4d1FmSjNEbw?oc=5",
-     "date": 1797346800000
-    },
-    {
-     "title": "Mercato finanziario, ottobre-novembre 2026",
-     "source": "Banca d'Italia",
-     "link": "https://www.bancaditalia.it/media/notizia/mercato-finanziario-ottobre-novembre-2026?com.dotmarketing.htmlpage.language=102",
-     "date": 1797327000000
-    },
-    {
      "title": "Finanza pubblica: fabbisogno e debito",
      "source": "ottobre 2026",
      "link": "https://www.bancaditalia.it/media/notizia/finanza-pubblica-fabbisogno-e-debito-ottobre-2026?com.dotmarketing.htmlpage.language=102",
      "date": 1797327000000
     },
     {
-     "title": "Euro digitale, un nuovo sistema di pagamento che sfida Satispay e le banche italiane",
-     "source": "Techpost",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOM3k5OWR6ajBfWlpuX0Q1N21LTXE2bHpzdVJlLUxWd2p6OVRJdFVMbzhnQUNGcXQycW1JSVEzUW9RbjItajVVRDhLZnlQbWViRnR3RVRPS2o0aFJtcTBNV2VIWng4YlZxQXpER1pKT00tcVVPd0xwTkNaaDBfd0xiYk5PUUgtZTllODdUUTNaR2dtcGhqcG1EYnVjTWZzUy01d3hPaEFvRU0wLWNrNEN6WlNScjAzVlg5NGQ1bmFLOXJuS0pmaXZUZ29teVlTZzQ?oc=5",
-     "date": 1797311940000
+     "title": "Mercato finanziario, ottobre-novembre 2026",
+     "source": "Banca d'Italia",
+     "link": "https://www.bancaditalia.it/media/notizia/mercato-finanziario-ottobre-novembre-2026?com.dotmarketing.htmlpage.language=102",
+     "date": 1797327000000
     },
     {
      "title": "Milano Hub: aperta la seconda finestra di candidatura per la quarta Call for Proposals",
@@ -831,40 +921,23 @@
      "date": 1797260400000
     },
     {
-     "title": "Crédit Agricole Italia, il piano di \"ottimizzazione filiali 2027\" nel dettaglio",
-     "source": "Citywire",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbEJZbEYyRlZGLThDSnh2S3dWOGRWRnZ1VF9Gbl9yU2ctb3NGejRHYXRzTWxOdlA5eFFTT1NZU3lKaHFPUFFzZmQ5Tjk0SjZGYUcwTUhONW03YkI4SFBqdml6QlVPU1BYOENfOUxSemQwOVZFcDdjbFdsVW56Ym14dXBuNXFuRno1czFubkNfSDBRQkNOX0o1cTRwaWREYnpqM0dSSUVtQ3J6RWZoY2tFdHpRbXN2cFZZaG8w?oc=5",
-     "date": 1797247165000
-    },
-    {
-     "title": "Bce, tassi verso un rialzo? Le incognite per il 2027",
-     "source": "Business People",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNEF0TXVlQm1jR0hDTUFHeGRja0wtblhfcHhCcURYNEw0eEo0aUFJVWpPMG5DcTUzSl93elNaTVVjUW1QMTl1QmFfRUhmRGV5bTFVSjJ5Y2ZDQ3pfWTF4SU5JdTRTSmpPUHFHQWNPU2g5VXFyem5BZHdaQkxXaG1vX051dkZmX183ODR6ZGdRSHhjYnlHbnR3ZFR2LTFweUl0M3dtN0xGOS1TTzVRdXhET1I0dw?oc=5",
-     "date": 1797246851000
-    },
-    {
      "title": "Digital Wallet: mercato, funzionalità e prospettive",
      "source": "Banca d'Italia",
      "link": "https://www.bancaditalia.it/media/notizia/digital-wallet-mercato-funzionalit-e-prospettive?com.dotmarketing.htmlpage.language=102",
      "date": 1797242400000
-    },
-    {
-     "title": "BCE, tassi invariati e Lagarde in uscita. Rialzo a dicembre in arrivo",
-     "source": "ING Think",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNalFGQ25mek9aRmJWamJqQ0ZqYlYwLU00blV5NDVrazFlbWxYNGRIWnhQbzAtTElKMnNSS3FiSWI4NVBYMzBpZzUySGhWMl9ibkdaaTV4cGpPaGg0ODk1MFliSFVZUEc2OGh4c09UZDM0TjNGQlJlaWFrTmZkWW5yQ205SzRHMl9iVURF?oc=5",
-     "date": 1797235200000
     }
    ]
   },
   "citta": {
    "name": "Parma & Industria",
    "ok": [
-    "Google News",
     "ParmaToday",
     "ParmaLive",
     "ANSA Emilia-Romagna"
    ],
-   "failed": [],
+   "failed": [
+    "Google News"
+   ],
    "items": [
     {
      "title": "Gila mangia il panettone, ma il brindisi natalizio va di traverso. A Reggio Emilia il Parma spegne la luce in anticipo e perde altri tre pesantissimi punti. A gennaio serviranno innesti, perché così salvarsi è dura…",
@@ -961,12 +1034,6 @@
      "source": "ParmaLive",
      "link": "https://www.parmalive.com/avversario/sassuolo-aversa-conferenza-passivo-pesante-vittoria-meritata-257971",
      "date": 1797700500000
-    },
-    {
-     "title": "Tabellino e voti Sassuolo-Parma 4-1, marcatori e cronaca partita",
-     "source": "Italpress",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVVpmaUxRS2tjSmlUT0RSWDM5aFV0WDg3QXhYX0pQNkhFR29URzRRYlFfazZXQktncllrNDBBbjZfSXVab2Q4WkVTbHB4RDhMMXFCa0dBZGFVWFdvbEVhcTZjZVVya0pyLUZWek1uakpYMVJYV2RnQnJLREVlc1FMTVJzaTJxU2dTZmZzby03SW1Hdw?oc=5",
-     "date": 1797699913000
     },
     {
      "title": "LIVE! Delprato: \"Oggi troppo leggero per essere un rigore. Ma noi dobbiamo restare in partita\"",
@@ -1149,40 +1216,10 @@
      "date": 1797626376000
     },
     {
-     "title": "Giallo a Parma, donna trovata legata al cancello di casa. “Aggredita da due incappucciati”",
-     "source": "Quotidiano Nazionale",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQazVwRHgwdjBXVlg3V3ZqQUtDQWlSWjU0d3EwVFRLOUZmbXJiVVdYbnNucnh5TG1abmxhUnNyeUVnejVnVDRweVNEczBjaDVTZ2FJalFUX295Um9VMm1GZlQtbEdSd1BZWXhHQVVMd2k3ZzhVWks3STRuMGFfcGIzZDVfaFFDcWtyRXhteWFUSnhSd3B4aUo2eEVRd3dqZzdWVmhoY0xYMWhLNllabXdJLVJfU3hENTR2aVN5X3A4MmQyUXlRYkt0X1NB?oc=5",
-     "date": 1797611221000
-    },
-    {
      "title": "Giallo a Parma, 51enne trovata legata al cancello di casa, non è grave",
      "source": "ANSA Emilia-Romagna",
      "link": "https://www.ansa.it/emiliaromagna/notizie/2026/12/18/giallo-a-parma-51enne-trovata-legata-al-cancello-di-casa-non-e-grave_c21feaee-dbfb-46da-b4f9-7cc34f66981d.html",
      "date": 1797595725000
-    },
-    {
-     "title": "Cavedagna (FdI): \"Il ritorno del Prosciutto di Parma in Giappone premia le nostre imprese e il Made in Italy\"",
-     "source": "ParmaDaily.it",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdndoQjlxNnAyckdDWjVyQUt5YlJWcU1PVkRIdW1KTWtVakJnVWJCNU1pRFlOVFZaV2ZwQlhreGNSaktJNTJQZnFUMDFfQnZ6U3cyNExfc3hjempJaUpWQldpZzQzalVSd1NCYjVnLU1pOXBIc3MtMkJTX3ZhMHNlRExjdUxSWkpNNXBjUF9RcEs3a2pYYTBSdmo5cEo3OVZqVDBwT2xZb013Z0FKaWFKUG5ZR0swLWpYc3VRWTlrZmR1VXVISU1rbmpJQQ?oc=5",
-     "date": 1797460615000
-    },
-    {
-     "title": "Top Imprese Parma, i dati e la classifica si trovano online sul sito dedicato",
-     "source": "Gazzetta di Parma",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdjExY0ZUVmpudnpCWGtlX3RCNW5LWnc3OE43RUNab3Y1dS1wdllKRXBMc2ppcjNqcG9IajdfU3d6V25MUHVvVW5tQzFkdUtZd2F2eUxha3hOaEdVTXk3TjRnSmhIdFMzVEhCNFF4NmdQRnpaNmd1WW1UM1lFSVRjSC1uVVprdnVLY01hbllhclNRNE80WE9uNDdaQVkybGVRUW9HTFV5VVREYTBRRkROR3NhOGhjQzdQZmNodXdGcy1QM093anhkdXZQTnZocVlLUy1HVWpn?oc=5",
-     "date": 1797432360000
-    },
-    {
-     "title": "A1: il Livorno Rugby perde in volata, 33-30, a Parma. Il tabellino, il commento di Guidi, la cronaca, i risultati del 6° turno e la classifica.",
-     "source": "Rugby Livorno 1931",
-     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOTUZWUFFZVE92SXBqVllXTlN2VDFyWTduNUE0ZU1heFI0b2dCSUNoZEFHNlFxd2hjM3RiZ1VzWlFTbHpqbVptcm1WanBRMXdvVkQ4ZTh3aC1ONzVKNFdtU1RSekVVZWMybTI2aGI3VmFGOG80V0pLb0hHZjdWeWRPd3FlVng5MzN6TGs4c29VQV93RzlVblk1d1Ewel9CWU5IVFpHbXpDTjdEU2ZjLW4tVlJqLUFMeTdrV1ByREZBemNnSE9YcElCSnJXaEJLQ2lxSjVteGJOUW1KVHhTNVk5QnNwbDFJa3VfWWdrZm1PdUN1ekFxVkFCdXBfMFU?oc=5",
-     "date": 1797183199000
-    },
-    {
-     "title": "Parma-Fiorentina, diretta e cronaca di Serie A",
-     "source": "ACF Fiorentina",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWWI2RlpOSmRBdFFfQkNVSU5XcklweU43RmItcC1mbXRqOFl0TGUzZVR5UE9vYXhfRFN0dk42N2ViX1ctaXBLYXR5c3pEMWNzbU5Ra3I5OVRUOE1wLU11R254by1LN3pMVUhrZW9ZTkY0RWx5UEpGZXVOcWpoNWRpVw?oc=5",
-     "date": 1797182460000
     }
    ]
   },
@@ -1198,6 +1235,12 @@
    ],
    "failed": [],
    "items": [
+    {
+     "title": "In Cina arriva il primo film quasi interamente realizzato con l’Intelligenza Artificiale",
+     "source": "2duerighe",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZlhoRGJ4ZWpOV0o2TjJ2Z3ZCRTJzUk9TbW9Nc0kzYjZrRXZKR0VreGt6cG9qSzVSb093YnJhenctMlFoam50Wkk5bkhUT1VLRzE1aERRUGR0aHUtejZHcGdlUzVjQm5IVEpPUnlhREhhYWFQNGg3RGc3d1NweWIwT0tuTy1ncXJpWkZZMEhQcHJRUXotLUViQ1gyaXFWSFZZcm5sb09aWGo3TTNiZ1JpMGFWbnVZSWJuYThheTFJdm5OSmlyQUJrb3VMV0I?oc=5",
+     "date": 1797742908000
+    },
     {
      "title": "L’intelligenza artificiale al Palazzo civico di Castel Vittorio: “Primi in Liguria”",
      "source": "La Stampa",
@@ -1391,12 +1434,6 @@
      "date": 1797693021000
     },
     {
-     "title": "«L'intelligenza artificiale sta andando troppo veloce», capo ricercatore di Google si dimette: «Ecco perché rischiamo una Chernobyl»",
-     "source": "Open",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUV9ESlNIYUdVVW1XXzZCbHZRbkVDN2dGMl9JV0NsSWpOT0tnZGU5bnU0akR4alNidTVHY3Zfdnc4QTVMX1NGUlZTNDZiY0J6VW5tTWtpOGpCaHNoTzN1eFF3Rm1KUWxONW1JcEs0LVF2bG1BTUNaanBDNFh1Q2xxNEVWSUJUbVQ0UnNlRVNjR3ZTLVlfWEZaY0pmX0RIeFhURl9fRFB6WnJwVWtub1RwMTN3UVE4TGZPNkpfbkE5dUk4Zw?oc=5",
-     "date": 1797692819000
-    },
-    {
      "title": "Il capo ricercatore che si dimette da Google: \"Rischiamo una Chernobyl dell'intelligenza artificiale\"",
      "source": "Today",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLWg0MW5pZGRTOG1vX2lUbWpGRTktZFBOSmFSak1XczNHdjdkaEFITTVNN1Y5YmxCaXgtazMtdWRjaGVhRkNpcERISWlKZGluOUc5RlRwLTVBNjlnQ3hYbDRuamt5ZmdTajNoN1owaEpaOWZTcWRqQzBDb1c3V1ZlcGM0elNUTWhvS0s2VHFWaXRVMTdJbGJac1ktTjd4UdIBngFBVV95cUxObHVfNGtGd3ZsX3BNd0c5aFpETFJmMW92YnRNc21HRDNud0R1LUtWcmd6a0wxZnJUaXFJTm1kakRDTlhUNFkwWFNYeEFGV2NEZzRBcE5md3FRY05Rd2xRMkFSZ2toNlhMaktScDZwN0U5LVg5ZkZsdUJuZ1VBaXRhdkxneGhEWWdSWUE4eFZaVEZ6YTI0TVlXU2hVR243UQ?oc=5",
@@ -1505,12 +1542,6 @@
      "date": 1797665657000
     },
     {
-     "title": "Intelligenza artificiale, microchip e biotech. Il ruolo delle reti di collaborazione",
-     "source": "La Nazione",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUE5IU3pydklJSXotS25Na2MyTlppYXM3OUNLY21BY3prVllhLXc0Y3NGX3R5UDZLWjVpRVhKNVBkTFpvZVpjWG1DR3hvWWxHbFBrNUxWSEJsVWVaaHNPYVBmOFc4UnVlc3NrTWNvbXVYMUdGRE4wdzdLcV9fOUR4YTJnMUFtX1hWRVQ4elI0dzdvZEx5V3c?oc=5",
-     "date": 1797657746000
-    },
-    {
      "title": "Potenza di calcolo | La corsa all’intelligenza artificiale si gioca anche sulla disponibilità di energia",
      "source": "Linkiesta.it",
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9iZmViRG1YZkVSWHJNUC1EeW9YWHhJdjdlNHU5cGlSRnpwU0FqaGsxT0szWlRlcDFLTkVmLWR5TzZ3dmlXNmxNNnFmNFRhVVcwS0k1NDNPbXRZdDVTTEJHR0xZNE5QSEpEa1laSTI1UVlPQ1NmWnREMTJHa0w?oc=5",
@@ -1556,6 +1587,12 @@
      "title": "I 12 professionisti per l’intelligenza artificiale nella PA",
      "source": "ForumPA",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeDhKVkdfZmRBeWhqZkhoVktjQl9iNl91UnR4TlNEcnA1ZDQ0ZEtaZ3NnR3hpemVIeHFmZm05aVBSU3MxX2tKLXROcnk1UUg4NDFvOHEwdmh5bmxxaDVSZmlIeUpfWGY3T25BTnUtcjNrS1JuS3diQ0lCbk1fZ0lKQ1FNcnhJaE5HRm9tOHplc2RqYThZRWRWclFn?oc=5",
+     "date": 1797629634000
+    },
+    {
+     "title": "L'intelligenza artificiale è entrata negli uffici. Ora deve entrare nell'organizzazione",
+     "source": "ForumPA",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSnRLSG5RVmdnRlp5M0Y0RHZaUVRNWFF3TjM1TEFac3VaYVM2U1FaaG9mWWJnZkVvVndDVld4M3BqRmNCeVlaWDRQVEVEWC1fUWJCaGt2ZHU1c1h5OGhoSUNWZXJhYko1aHVjdFREVkxnUkppSW9YSTdOVnZWS0MwbUJXS19tSUh4TWR6NjhiY1RjOGNodWJZVGdDcUhqU1ZWbWZkOGVVV2FNTHN0X0pxckNLOEJKekhHYm9J?oc=5",
      "date": 1797629634000
     }
    ]
