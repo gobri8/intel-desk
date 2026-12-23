@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:30:57.344Z",
+ "updated": "2026-12-23T03:01:10.145Z",
  "categories": {
   "calcio": {
    "name": "Calcio generale",
@@ -11,6 +11,12 @@
    ],
    "failed": [],
    "items": [
+    {
+     "title": "Preordina la maglia celebrativa della vittoria della EA Sports FC Supercup!",
+     "source": "S.S. Lazio",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUzhmM0V0U2xVbzZ1dU1KYkszb2swY2U3eExfU3BoT251a3lsbWRaRUQ5M0pMVzlVTm1HbVZoSE9NUk5OdXRTZDNlSFN1TlBRaTVDdlhIWHhJcENrVkhnQ0stRlhrZkZKOE1vR3lVbF9UNEdjQlJ6bWV5RWpGZHdFT3JPakhhN0FYSEpyNzNZck5tTlp4UDMzRFVqWWVMVEJZLUJxbTk1SE9FZ1p3SEZOTmR3?oc=5",
+     "date": 1797993294000
+    },
     {
      "title": "La Posta del Direttore: \"Conte a luglio allenerà la Juve? È un'ipotesi forte ma lascio un 10% a Spalletti\"",
      "source": "TuttoMercatoWeb",
@@ -178,12 +184,6 @@
      "source": "Sky Sport",
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbnVIWDVwV3ZxNEdNSS1EMDREZzRyR0JieFE0TW44T1lLVVd6cl9BU19qSWpHcGR6Tnhnc0xXNDRCNWxYdUlMT19wZ2E5V1JUNnZ0Y2R5MGdmeTBUV1ZqUDVqUTNwQmFHREQ1QkM3eDFlRkdNbWk3M180dHVYc0VjbUE2VzhWdXpSRXZoSnhiYUJSYnBVdERiU1JsOUlJb3ZWSF9JRXJmQXYxZw?oc=5",
      "date": 1797978314000
-    },
-    {
-     "title": "Inter, cosa non ha funzionato in Supercoppa contro la Lazio",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPR012bmxUTjIydXU4ekt6T1NYR2I5UXN1aXhaaEJ0Z3NxNERHMDFzY0NyNWhpSVV3U2RzM3lPdFFUZzdfZ1dySTVjZWdlMFl1aU1naU1Ec2dVQ25tbHNFVURiLWM5UXBpdi1oSEpBM3hTWV9FU3JXMlQzbmQzb0NQUmpRQ3hmTVpVcnZiWlpZR2JiVmt3Q0RJ?oc=5",
-     "date": 1797978142000
     },
     {
      "title": "EA Sports FC Supercup",
@@ -698,6 +698,12 @@
      "date": 1797688800000
     },
     {
+     "title": "Sassuolo-Parma, le formazioni ufficiali: D'Aversa con Esposito, Gilardino lancia Lontani dal 1'",
+     "source": "La Gazzetta dello Sport",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTXFpLW4wdFk4Tjdvek5pUG02MEtkQ2c1TXdWSnpodUhhTGFwMUxZY1Q1UEpFM2lwc0U4aHhfSzlDTWowVm1aR01NTlpodWtkdkJiWjVZeEdka3VDQzVkWW1zdzdqOEFHSnBjN3otUzVjaUZUQ1FwXzNGemEyQjRyaG5EQTBVY1dNbmhoTEZRelhOUUV4dE4xLWQ0SDhud1NBR0hOaNIBqgFBVV95cUxNbWZyMThweVlrYmxOcHd0YTBzc3BFaF80VU92N195clZESFlxUTBGb2FmME03WWNZdUJOcUU4UGNfQWR5MTRRbXFQYUNDZjJkSFNBYnZLVEpjQmNhaHA4elQzY2daMmdjcngwa19ISG1GVEplQTJ1WHNoU0tpMl9NbS1LNEVUMm9RVXZqX2VfcVJlel9VQ3dRRGRXa1ZtUXlZaXVxMVg4eVAtdw?oc=5",
+     "date": 1797685609000
+    },
+    {
      "title": "Sassuolo Parma in tv e streaming: dove vedere la partita",
      "source": "Sky Sport",
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb2NHdnJNZ1YzRHBweXNIcUNKdW9HMW1fZDFVeXo5dVhULUNmbnpqd3hWdnNlWk50S1ZBTi1zTVRlSVlWR1VqLVhLVGgtMExtNVlhMmxWYkh0cDZBUUp2RE54VF9LSTNvNVZtbk51blVhbTN1a29aTkhYZk1sSnQteVRuTU9sQzNDb19teDc2Yw?oc=5",
@@ -726,11 +732,12 @@
   "rap": {
    "name": "Rap Italia",
    "ok": [
-    "Google News",
     "Hano",
     "Rolling Stone Italia"
    ],
-   "failed": [],
+   "failed": [
+    "Google News"
+   ],
    "items": [
     {
      "title": "Hip Hop Lyrics #1 – Senza forza (La Creme)",
@@ -745,46 +752,16 @@
      "date": 1797933624000
     },
     {
-     "title": "King Stewee, Esa e Bill Murray. Cosa c'entra uno degli attori più eccentrici del cinema americano con il rap italiano?",
-     "source": "Il Rappuso",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSnd5VnhINnlLQVU0aE1WNEFCZkNkVllJUGhZMnZpdDlOaU90QWp4VTlWZXNTOVYxYURKbUU2bnYzRUI1Y0VodUZIZ09jelV0RHBuVGlGWHBtU1NjTVdKQ1lZNkRPS3VNMWM0dGxzQWVsdmhuUnhJY2RhUzN2Z3hkUjF4bjdfaElTMURVV251ZFVjVnpGSTBfaWItNUlmVmlUY2FEcXZwN01OY3FoejR2dTJ4S3VFVEQ4eDM1VzJFZ1dpajZtdm1CVlppTFVMSy10TWJJZEMzUlo?oc=5",
-     "date": 1797929490000
-    },
-    {
-     "title": "Shiva batte Mariah Carey nella classifica FIMI di dicembre",
-     "source": "ViKingSo Music",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZzJucGtpOWstVnZaQm9KZy1pWTYzY2hqNVNCZGMxeHFOaUJOb3VUa2pyNEZQeTdObWpjS19jaXhZbzlBMTd1UnpwWVFrVnBvanlsLTBoN0x6T25YeXdrYXlnTXRKczNRSHFIT0NXV29LMnl4U1VONlZhU0tGWWtrZVNKMllzVElLZFE?oc=5",
-     "date": 1797876202000
-    },
-    {
      "title": "File Toy, una vita tra writing e rap: il ritorno con Glory Hole Records e L’Asino di Buridano",
      "source": "Hano",
      "link": "https://www.hano.it/file-toy-una-vita-tra-writing-e-rap-il-ritorno-con-glory-hole-records-e-lasino-di-buridano/",
      "date": 1797766508000
     },
     {
-     "title": "Il rap italiano fa tappa a Terlizzi: Danno e Dj Craim in concerto al MAT",
-     "source": "TerlizziLive.it",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcFRub2JINkFvRXJwdm1lSXFGZVpXNjU1RXBpcFY3R1ZTb3pWdmIyNVNsbFpPMFI2VkFneFFvYlpmdWMxMzdrWlFPak9vOVZhTTRqbmJEajZwRTNyeXREejBzRUFjb3VzRTEwdmlpWGhIdW1wMFM1RGs1Z0E0aE9sc3FsampweVlhN2ZTWHpFbHBObDBaVnZfSFJWTHFsNWhsVVFseDhZWElXVDQ?oc=5",
-     "date": 1797649740000
-    },
-    {
      "title": "Nitro, DJ Fastcut, DOPE D.O.D e W.edy Wonders, “Last Action Heroes”, gli ultimi eroi del rap",
      "source": "Hano",
      "link": "https://www.hano.it/nitro-dj-fastcut-dope-d-o-d-e-w-edy-wonders-last-action-heroes-gli-ultimi-eroi-del-rap/",
      "date": 1797616515000
-    },
-    {
-     "title": "“Vorrei farlo come Molinari”: arriva il primo rap italiano dedicato al golf. Fuori a Natale",
-     "source": "notizie golf",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQm1Ga1p3VHhGcEprYTBtYlFwTnNQZk5wczJFc3RMMWUxdjFRUlBaWU5Gc0c5TzV4QktvQXJOek43MVF4QlJOb1RLU3NMOEZod0JLT1pwdnlKb0p1ZHMwdlJxSkotU3hWbWtWUVVKSGs5clB4dDl0RUhTdnBYWHVoaTFCU1Z3alNBNkZjTzUzSEpCa1llWXg3MkVOS2dVUk9EVm82TnF1MXJPdGg4ZE1HTEw2QmVmMmxYRWc?oc=5",
-     "date": 1797577790000
-    },
-    {
-     "title": "Addio a Ice One, morto a 60 anni uno dei pionieri del rap italiano e cofondatore dei Colle der Fomento",
-     "source": "Spot and Web",
-     "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPYTY3ZEcyd3FJV2ljZUJETVJsSGh4ekprT0Y1Yjd0TXhabWF3dUhLUHJZTWprYi0teUIyUXJQamZ1bDZUN21vYlFzbGFTQ1ZPYVBCWmRYR1FrU2lHNFpCWklHNWtuV1NHN0ZsZmZvXzM1TkdIbTFkVVN0SmhUaVBZbWRuaFpRMlZFVGVDSmx1QmhWbmVtZ0ZONFowVEdCWHNqTDZxRV9WakVvY1NDT0ptN2dCekZFVy1EWlZoYVpfWllzcDhwSHU4My0zZnk4VUxOM2VaRmg0N0c0WFFpYlpVd0xGS01iRVdRUkdqUnozbGdZQm1jbnNuU2ozUkNkSTVJanhnVWJ6eDduZ1hlV0Z4azJJd21IUEtrdEFfMUE5WjRzeGxyeGZIMUtxRFpodlRqakRZdkVNWXhIMmRXOHVrQWtxSjZxZFFPSVo2SHVCdTkzaVNGNFlkWXROVE11OHp4OS1FdEdzbw?oc=5",
-     "date": 1797481605000
     }
    ]
   },
@@ -1481,12 +1458,6 @@
      "date": 1797973020000
     },
     {
-     "title": "Manovra, Giorgetti: “La prossima la scriverà l’intelligenza artificiale”",
-     "source": "Agenzia Dire",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTDVjNmxqOEcxVEl6RWZaZkZEa0txci1YTHp2Z2pLTTlmcGswTkxiSkw5U1RRN2FUMmhHMU0zdE1MV0JIV2ZiY1NkN1NNaUJ1RWxZUWhtR0x4WW9wX2FaTGJMS1Nodzh1MDVjVDNVMDc5MlRCZjZIaks0MU1FS1ZRNVFwS0ktZXMwLW4zR3d5c21ZSklqd0dRN1lRM2g5bnNVd3Q4WXotd0hzVjg?oc=5",
-     "date": 1797972239000
-    },
-    {
      "title": "Le lacune di Anthropic nel controllo dell’IA segnalate da un valutatore indipendente",
      "source": "Investing.com",
      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcnJTbFcxbmMtbTYtM0w0NExXcDMwXy15V1Qyb1NwN05HMmpZekN4eVZYUXhFZkU2Z3I4dVNZMzNrc3h4ZXNxVmVOaFczQ2xDbmRBWmxBRjEzQmYzdnpJUWc2TGpGMUx4UHdBVkpfTFJZSERGQ2JtNDZaamp4X05vOXBSMmV2dTZaU0tvYUxxQ3VTQzhOd25oY185aW1MQ1FWaTN0RGRHRW1aNl8tR3A0Q0llR1VFaXctdUFWWEk5NERkUUFHVzFKb25MeXBrbnBRODJBdGhB?oc=5",
@@ -1755,6 +1726,12 @@
      "source": "Pasquale Pillitteri",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaTltRmhlaUZwa082U0xOb2FxV0tuSVFNS19OT1VGOFQzQnI1dXFKYWxmVGxRRk1MbmpyU1ZLaGNWQ2FDakxfUjhRQTRSSnJsN2lBRlJjRk1jWlpRd1JHX0hVTXZiM25iVWdRekxDb0JLYnpCeGprLVBxaGpFNUdNeVRvR2FEZ2had1A0OGtjams1NDIwT3JF?oc=5",
      "date": 1797944204000
+    },
+    {
+     "title": "Intelligenza artificiale nel 29,5% delle imprese nel 2026: la formazione accompagna l’adozione",
+     "source": "ANSA",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeHNWVUdjLTNUOUFwbHowUXNTN0hOQzJyMllKNF9ycjkzTUdIZWlNYlU0a2xyVWV6SFJXRkNMSkF3Wk9PRG9YQmN6cF9pMlY4bkcwV0FOTzBBQlVXTi1BdVNmNEpqTnItNUNGQ0JJX28yYTFJdzA5eTl1bDJwVjhSdGctM2NQNTBPSjhBM0ZWV1NhdW5UTGw0UnNGb1RwenZiZWk3dzhZdUhKNkI5a3FabHRBVTVKaW5ab2ZTMGdYaC02NkRTU05CS1l0bUptdno1Nmsw?oc=5",
+     "date": 1797943190000
     }
    ]
   }
