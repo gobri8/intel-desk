@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T00:01:11.477Z",
+ "updated": "2026-12-24T00:31:05.492Z",
  "categories": {
   "calcio": {
    "name": "Calcio generale",
@@ -11,6 +11,24 @@
    ],
    "failed": [],
    "items": [
+    {
+     "title": "Le Storie di Natale di Buffa Talks, da oggi su Sky",
+     "source": "Sky Sport",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMDJxWW92STZsSFJlb29FUVQ5aXEwY0liMVloYVV1MDZxeGxScy1ueC1PTlY5QzhuMHZ3R3BjLURhRUw2aFJ1ZVJsYTVCZ2RRdGZ5TWQ1ZThDcHNsNWhlY2N4ajBvSTE2WE1FU1JhZ3ZseGlsQ0VGWGxXMzNQYm9hOWpGOA?oc=5",
+     "date": 1798071384000
+    },
+    {
+     "title": "100 Champions League Packs öffnen, welcher Spieler ziehe ich?",
+     "source": "OneFootball",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOWhZeUxJM3pmclRVRnZKZkxOZ09DWHlrVUVYX21MZFhJcHBhNlZidVpyMmNmM0hUWVA0bHhIc1dlSzh1aEI5NXh1Mlg4MGxzOThCRlc2T2E2bW9iQXFYczMxSFF4bUpFRE1SbFcwVUpiZ05JOUg0THphT2poTENObFg3X3VkbjY3Zm8zSGpRRjFPLVo2WWllN1VDM1g4aUNJTHRQZA?oc=5",
+     "date": 1798070565000
+    },
+    {
+     "title": "Calciomercato no stop",
+     "source": "Indiscrezioni, trattative e retroscena del 23 dicembre",
+     "link": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-i-stop-indiscrezioni-trattative-retroscena-23-dicembre-2306774",
+     "date": 1798070421000
+    },
     {
      "title": "Contatto tra Fiorentina e Real: Mastantuono è scontento e può già tornare in Spagna",
      "source": "TuttoMercatoWeb",
@@ -136,12 +154,6 @@
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/serie-a/inter-juventus-real-atletico-mandas-lazio-vuole-50-euro-2306820",
      "date": 1798066792000
-    },
-    {
-     "title": "Crystal Palace, Mateta si ferma per infortunio. E Frank esclude la cessione al Man United",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/calcio-estero/crystal-palace-mateta-ferma-infortunio-frank-esclude-cessione-man-united-2306787",
-     "date": 1798066588000
     },
     {
      "title": "Calciomercato Napoli, gli azzurri cercano gol: Varela ed Esposito i nomi più caldi, le ultime",
@@ -358,29 +370,17 @@
      "source": "Calcio.com",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObEtVdnhRczhpYThHQ0duSUZpMUNab3dsaXplTVppWTd5SFNhVWhhMldzTGQ4SVcwaUQ5ekg1YVg2ZElfTDBfeE45WUc1ZnB4bnhUaHRVSzYyWjd4c0tva3pnREx1Y3l4TmdRSDhyTHhnZWV2blVBQ1NtNm80TDBOWEU1ZWRZaHhzX2N4SjBSbURZdUxaR3BGd3ZMWGZGSUJQMUdnT3pR?oc=5",
      "date": 1798047917000
-    },
-    {
-     "title": "Calciomercato Inter: quali rinforzi servono a gennaio",
-     "source": "PokerStarsNews",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZZTI3cEVHZWkybEMwYUZld1JvUHpEcjhRcTROSDJoQUZUVUNUSDNfVm9zUDNReWJ6ZWE3MEtxZWRyZVpLX0ZXbFBRcDF4NHU3SnVHNWt5VTRCcTZuNEFqa1Q3M183bzJnZWRORUg5bzdGd2tpa0FNMGJrR0k?oc=5",
-     "date": 1798043697000
-    },
-    {
-     "title": "Calciomercato Roma: le priorità per la sessione invernale",
-     "source": "PokerStarsNews",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0xTHJOdWJGTkd0SDlmdWFsVnVpUGUwZERZWDhPMGdTRUQ4U1JwTkpBeHdBaG5JMEljRElzYlpsRnNnemJzd01nQlBrS2ZXNWdjVWxVa1JNUUF3S2FrQUk5ZnVZZE5FRTdDbXJON2hMdGxnRXJkcWx4ODZ1T0JNdw?oc=5",
-     "date": 1798042496000
     }
    ]
   },
   "parma": {
    "name": "Parma Calcio",
    "ok": [
-    "Google News",
     "ParmaLive",
     "ParmaLive Mercato"
    ],
    "failed": [
+    "Google News",
     "TuttoMercatoWeb",
     "ANSA Sport"
    ],
@@ -440,12 +440,6 @@
      "date": 1798052820000
     },
     {
-     "title": "Fuori rosa al Parma, protagonista sul green: Valenti vince a golf",
-     "source": "SportParma",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZms5dU15dlRSSjVuNHB2dGpqZU9FeTRWWUp6SkhSZTJONXFWdVhKdVAyTjlkVGhiUng4SGRHcTBJcDlkdE5oR0RKdFN0R1pfV1hJbVFlbTFQSzZfb1lheXROdC1YN0dVY0pYOWxldlJYbWN0bmtqSUxxQ3lCOTZzcGVOYWRlcE1pUXRkOWhKSHJYVUZQQ0poRFptOGwxRTRMU0hXNTlsUQ?oc=5",
-     "date": 1798051526000
-    },
-    {
      "title": "Il Genoa avanza nella corsa per Lucca: Grifone in vantaggio su Parma e Cagliari",
      "source": "ParmaLive",
      "link": "https://www.parmalive.com/mercato/genoa-avanza-corsa-lucca-grifone-vantaggio-parma-cagliari-258162",
@@ -488,12 +482,6 @@
      "date": 1798040700000
     },
     {
-     "title": "Parma, valori di mercato aggiornati: un patrimonio da 160 milioni",
-     "source": "SportParma",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYkFPZFlsb3Rwa1l2QUNSTURvTlJ0bFFzcDAxTnBxeEF5cnZhOHlUbnFuQTlvb0lLMXZXTDhwYlpWNTR5YzBjN29tLWNDekc0eGVuR1JYTGQyb0ZzMDJaZEVvWUdidWNRWW5SckFNbGdFU0NKY1V5dE5oR2w3bE9TcFp3V0ZRd1lWOWF6Q29Va2dEYXd0Q3YxeFZySXE4R0poZHFMd0FSZw?oc=5",
-     "date": 1798040520000
-    },
-    {
      "title": "Numeri della lotta salvezza",
      "source": "Punti in trasferta: solo il Venezia peggio del Parma fuori casa",
      "link": "https://www.parmalive.com/ultim-ora/i-numeri-lotta-salvezza-i-punti-trasferta-venezia-parma-casa-258130",
@@ -518,52 +506,16 @@
      "date": 1798035300000
     },
     {
-     "title": "Milan - Parma: 1-0 | Serie A - Risultati | Corriere della Sera",
-     "source": "Corriere della Sera",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc0xReWt0TlBidk1jY1FQb2pkWnFWX3JQSGZVcTZHVDF0c2dTeTRMV3hvMnRqVXFYclZPOHRVVUx0b1Ezb3BsVTVKSnNLb3lOOHN6N0p2em5jemVhOExuQW5PSWltWm5obVBXcW9MVTBscURWb3lFazQ1bWdTZmZrRS1oQVRsV180?oc=5",
-     "date": 1798025161000
-    },
-    {
      "title": "Spunta anche il Parma per Lorenzo Lucca. L'ostacolo maggiore resta l'ingaggio",
      "source": "ParmaLive Mercato",
      "link": "https://www.parmalive.com/mercato/spunta-parma-lorenzo-lucca-ostacolo-maggiore-resta-ingaggio-258124",
      "date": 1798023780000
     },
     {
-     "title": "Lecce vs Parma in diretta: dove vederla in TV, streaming, orario e formazioni (Serie A)",
-     "source": "懂球帝",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sT1VFSTVCQVEyUkM5OVdyRThxNnZnbVZNU3JmNWpXZVRONnJfTEl3dUNPUmIzX1VzSnlyalhwV0F5UERVRzBmbmljQ2J5TFlTdEozRWR5Uy1rVmhRVUQyV1hNNlZSN2pvY1FHM0lKWjFBQQ?oc=5",
-     "date": 1798009325000
-    },
-    {
      "title": "A cinque giorni dal mercato: i primi nomi per il Parma, tra difesa e attacco",
      "source": "ParmaLive Mercato",
      "link": "https://www.parmalive.com/mercato/mercato-primi-nomi-parma-calcio-difesa-attacco-258112",
      "date": 1798009200000
-    },
-    {
-     "title": "Serie A, cambia il calendario della 21ª giornata: Genoa-Parma posticipata a domenica 24 gennaio",
-     "source": "ParmaPress24",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQclpxb09HRG1aNGQ2WTJDb1VXR2dpNEFHZzEwT1RTLTNUNXdFcjBHckNvdkpfU2ltODhiOEJudkdfSnhKaDdReFRXZWdZZ3lBamFMWHdWdTBZZmRSY3daTWJaNERxRGFWNzg0TnlQX0JKTTk5aVR3V1owVVJDdm1rQjJQbUNUTTdUa05Ba0hxTXJGVWhlcEw5d29XeHpjaGtQSDB0WmhBX0tUOENPMkg3NFBLbnRRMmU5Y3c?oc=5",
-     "date": 1797941077000
-    },
-    {
-     "title": "Serie A, cambiano data e orario di Genoa-Parma -Ecco il motivo",
-     "source": "Gazzetta di Parma",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdThJTDY5LVRac3dNdEE0Q0czZlpWTWVuckhBUlNEN3NjbDc5VXJ0cGVpZEE0WWZ0UEx1RS1GZXl4djFQelh6N2xlRHBNbkxldEdIdkJVc1lHaERIY0FTZ1lKTTE5QUN2cXRmRXJYc3RXUkZKNUJ0Y0pLWHFvR0FGZ003b240dDVieGtWdmhuSU9SbHpXZlZBNkRxUE5QSTY3ZlFINmlBXzVTVVdpbXdHZWJhVmM3YU42c3k2clFDVE5DVkZjSnU3cjZn?oc=5",
-     "date": 1797939840000
-    },
-    {
-     "title": "Serie A, cambiano date e orari di Fiorentina-Sassuolo e Genoa-Parma: il motivo",
-     "source": "Corriere dello Sport",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNaWNBemZaeWd6cFJNbTlJOXFrd1VnVkE5bUt0LTdqMnRwblRjTHhHYjdJaTdUOWF4TVJ5d1A0LXRaN1pETGRwaXc1STRQN25tNlQyVm9vRHZ0VTRLUDE2YllLS2t4c2hTNmJ5amgtNjJGMTcxSFdlWW9YdzUwWUR0a3Q5WG96RUpfNHpuMUV6NUsxcVg0Y2NMSnZUV09QanB6SlVCUElLOU1iVlhleUszbnhCTFFTUlNPRVBNQmpKWnE3T1NQa1BVZUdWT0w5VXpfbVRkY1U3dExDRnFCMVJ2OU9COHB0UdIB6AFBVV95cUxNbi03dDhJTnZMVmlsY05LNDRtMkFqLVZyT3JCajRHa25DRGhiMXlaZWsxWHhDM2xEc2U3YjBubUYtSGdwSVpILW5FYk9PS2ZCY010b01xU2gyaHVkcVA4VVNPSzRCanZhNGljVEQyLXZmcTVIbHNsRHFSSnd6dXhWWmgwcDYyaS00WVNUOWJRR2RmeGFldzMxUWVxUjBDeHBKQ3JhSHpQY2hLS3RSTFd4ZE5hYi1aWFJibUthOW1xcEJIM181bUdvMGdCeUFVSWpFWUJtdUdDWVRKek13VDZ2a200Wk56WFl1?oc=5",
-     "date": 1797939720000
-    },
-    {
-     "title": "Serie A | Cambiano giorno e orario di Genoa-Parma",
-     "source": "Buon Calcio a Tutti",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONWJxZlI4cnZkNjAzLUN1M0FVQ0s5dWh5cmRvbXUtMjJtOHFZNE16M3Ytc2Npbi1EeWptN05rOGtUQ0F4M1dnWGVieVhKYVhhWmNydWhtRjhrd0N6VXctamJfUW9YOTlBUGdUMUhYRV9CNTlSWWNtWWFMNWJQTVNRTHVDUml2Mkg5MGpDdnJsT0x4QlMzYXfSAZsBQVVfeXFMTmZXNHp2dGQwalVBQWp1WXZHWDBBVVh1QWhSbWFsVnJLR1FOOFowUTRwN1BpcWhNZmJISjBlNmtfcXhhYzVwV0NXT3E4ZERVZzZOY2JmODdUdDg3bjI4eTllcDQxdThkQ3ZhZ2REMGM4NjNPblotRTRScFg0M0stbkdzS1l6ejBXRWZwb2U2bUNyQTZ6cUxUVHNacG8?oc=5",
-     "date": 1797938229000
     },
     {
      "title": "Robinio Vaz altro nome per l'attacco: la Roma lo vuole spostare, ci pensano anche Pettinà e Cherubini",
@@ -584,12 +536,6 @@
      "date": 1797863460000
     },
     {
-     "title": "SERIE A ENILIVE | PARMA-VENEZIA: INFO PREVENDITA BIGLIETTI",
-     "source": "Parma Calcio 1913",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZS15X0JWN1dUR3hNQ1BkWjZZUVJwNHJiOG1pV2Z5MElra0h2cGU1WXJCMWprSHpDdnkyN08tVnBIU0FVNUl3cUFfYXVVdUFrcHJqdVRMNDlNVWUxWXVwNEJZOVl6dG9DaTlTaFV5VGxEZHY4NEdUb2I1aHY3ZldYSFZGWG9PVkphRHJhLXVaNkRaS09yZzNJ?oc=5",
-     "date": 1797861867000
-    },
-    {
      "title": "Torna l’idea Dossena per il Parma: pochissimo spazio per il difensore a Como",
      "source": "ParmaLive Mercato",
      "link": "https://www.parmalive.com/mercato/torna-l-idea-alberto-dossena-parma-calcio-spazio-difensore-como-258035",
@@ -606,90 +552,6 @@
      "source": "ParmaLive Mercato",
      "link": "https://www.parmalive.com/mercato/britschgi-almqvist-emergenza-fascia-urgono-interventi-mercato-258014",
      "date": 1797836400000
-    },
-    {
-     "title": "Parma - Como: 0-0 | Serie A - Risultati | Corriere della Sera",
-     "source": "Corriere della Sera",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNckZMQ1lLTGlkd2FRLVNEM0dSQ3FmY2tlZDgzY3J6X3dydE5MWmc4dDBQbXp5U05YeUtoRTVjMXJFUUlxTFcxRVZEa1pnbkxZd2ZldmhUSEJCWWVyMkVzdmw5TzN4Zy1lTFFwcWhTQnVNQWtmeFd5RWp6ejAyQXNwNmN3RkFQVFk?oc=5",
-     "date": 1797802408000
-    },
-    {
-     "title": "Como - Parma: 1-0 | Serie A - Risultati | Corriere della Sera",
-     "source": "Corriere della Sera",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSWJja0tEYkRwS2ZOR3pWcVFaWjBqOUNtcS1rQWNaWGJ0YUJlN2o5My1td0JnRngydTJiY2J6VmdEaDczVzF2WUJYZG5BYmJ3VWVFXy1vTWFaeHh4MzE1TWUwcnZiZk14LXJDLWRVWU4wZzc5MXBrNGFsUmhWRlR1SW0xU19EVEE?oc=5",
-     "date": 1797795037000
-    },
-    {
-     "title": "Serie A 2026/27 - Sassuolo - Parma 4-1 - Video",
-     "source": "RaiPlay",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRFVLYUV1WndRRlRDeWFPNzJsTzEwbFRlTUZJbkdOV0FLOVBVZXZTbEIxN0Nac0hCaGhUeGdyaVd6eG9WV1Z5VC1neGVrcnNCUkZ0bVNPOWRaQlpfNzlRU1J3UkcyeDRCdTBxSm0weElENDUtdzV5a0RYTTR0ZlllNTQzZ013ajBaSzhtUXFrYUN4SGRVQ1pQRENBaWlwQ0tPN2U5eDI4RWtaX0JjNWtsYVVzc3liX19qQnJLMVdXWmxZOG1p?oc=5",
-     "date": 1797722505000
-    },
-    {
-     "title": "Serie A Enilive | Le foto di Sassuolo-Parma 4-1",
-     "source": "U.S. Sassuolo Calcio",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRjNOYndCbGpMd3FKQVlxSzhYYjNNSE1WWHFqaWlGR3ZVSnN4MEVPMHNuWFlzUDdCLW4zalRmWGhQUzg0RU0wcFhkY3ZRMjVXeVQtWnhwNG1kRTJJMER4SmlEZFVmbFpHQ2l3YXNaS1pYbXI0Ti1FSExrUHI5clg1Zzh2dUhlbjlGODlwV3lmQy1hZw?oc=5",
-     "date": 1797704031000
-    },
-    {
-     "title": "SERIE A ENILIVE | SASSUOLO-PARMA 4-1",
-     "source": "Parma Calcio 1913",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80TXZITmNTeFFfWjM2QTJxajUwNDdXZzNBVFl1WmlldnJXQnVWaWpZcHNULWdEUTRPTHNacUVOLXllSFB3Smh2cmd5UUFTbW9ENzZVLWNDb3pGQVc0Nkx2dXoxam9weS04WUZEdkk4cHQzcnl5UWZnc0tSSQ?oc=5",
-     "date": 1797701372000
-    },
-    {
-     "title": "Serie A Enilive | Gli highlights di Sassuolo-Parma 4-1",
-     "source": "U.S. Sassuolo Calcio",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdVo0UkxzcVc2NE01SWhqZ3pxR1ppT2pwTUdKU3paazlNVDVZdEJNQXVyNEJqdlhxTjNVM2V2LS0xSFV6VEVhbEc3Rm1CbFkzS3RnR0JxRjdqaXJDVkVqM1kyU2lWVkZoZzZmMVF1ZVNJVzdYdVFfTHhmbVVXQmdQOHVqaWFORlIwMDk3bmJXTU1PbzBReTFkcUZjT3Z5MDNWbTdvUUVB?oc=5",
-     "date": 1797699216000
-    },
-    {
-     "title": "Serie A, il tabellino live di Sassuolo-Parma 4-1",
-     "source": "Canale Sassuolo",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON3ZRTFY5aEJsN0N3WUNBMzdzVW1QS0J5OXNEM1lDSjJvVXNWcWFkU004YzhGS21MQ19qOFI1VGJ5cDBaUHdFVWcxYmNTUEk4Unh6WHYteE1Sc3lXVW4tWEItbFhKazBwWEpMRGh5WG9jSnlJOWN1OG02R3c4Ml9pUERxYm5HZjBNN1JpeA?oc=5",
-     "date": 1797697341000
-    },
-    {
-     "title": "Sassuolo - Parma (4-1) Serie A 2026",
-     "source": "la Repubblica",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMmNDbUNtVnBsWGx0NmVBUVpCUEM0UmtKZWx4M3JHTkNjcUM1OGdaNjNmY052OVBwbnk3S3BWM3duOHY2TG5CLWhLYUFucFFCZzJOZ21oanlXTDBMU1FzVkNYdUpyLWw0VEh4OThNRDN0cHEtUE1uMVI2Ry1XdXRpeVJSb2lzRmc4SUdDVm5oa1RfYjIxeHNz?oc=5",
-     "date": 1797688800000
-    },
-    {
-     "title": "Formazioni Sassuolo - Parma: Serie A Calcio",
-     "source": "www.eurosport.it",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQnlROEtvQkRXSVgzY0trSTJyRWF4bTVOZENIX3BmQks1Q21teTFvdTVIc0w1QkgwNDFsa1cxYW9JS3BYNnhfMThiUHd5T1pvVTJWQlNRWGZaZWlwN1ljUk1FUjRQVy1VczBNTnY4TEppZkxyazlMamNaV0xTVF9qbWVqeHNSeTRGS3kwRnJUeEI5eE5CVnZ3U0pn?oc=5",
-     "date": 1797688800000
-    },
-    {
-     "title": "Sassuolo-Parma, le formazioni ufficiali: D'Aversa con Esposito, Gilardino lancia Lontani dal 1'",
-     "source": "La Gazzetta dello Sport",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTXFpLW4wdFk4Tjdvek5pUG02MEtkQ2c1TXdWSnpodUhhTGFwMUxZY1Q1UEpFM2lwc0U4aHhfSzlDTWowVm1aR01NTlpodWtkdkJiWjVZeEdka3VDQzVkWW1zdzdqOEFHSnBjN3otUzVjaUZUQ1FwXzNGemEyQjRyaG5EQTBVY1dNbmhoTEZRelhOUUV4dE4xLWQ0SDhud1NBR0hOaNIBqgFBVV95cUxNbWZyMThweVlrYmxOcHd0YTBzc3BFaF80VU92N195clZESFlxUTBGb2FmME03WWNZdUJOcUU4UGNfQWR5MTRRbXFQYUNDZjJkSFNBYnZLVEpjQmNhaHA4elQzY2daMmdjcngwa19ISG1GVEplQTJ1WHNoU0tpMl9NbS1LNEVUMm9RVXZqX2VfcVJlel9VQ3dRRGRXa1ZtUXlZaXVxMVg4eVAtdw?oc=5",
-     "date": 1797685609000
-    },
-    {
-     "title": "Sassuolo Parma in tv e streaming: dove vedere la partita",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb2NHdnJNZ1YzRHBweXNIcUNKdW9HMW1fZDFVeXo5dVhULUNmbnpqd3hWdnNlWk50S1ZBTi1zTVRlSVlWR1VqLVhLVGgtMExtNVlhMmxWYkh0cDZBUUp2RE54VF9LSTNvNVZtbk51blVhbTN1a29aTkhYZk1sSnQteVRuTU9sQzNDb19teDc2Yw?oc=5",
-     "date": 1797674400000
-    },
-    {
-     "title": "Live Sassuolo - Parma - Serie A: Punteggi & Highlights Calcio - 19/12/2026",
-     "source": "Eurosport.it",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSTM2MGNsbTlUazRIZlkxajV6OTFPcDhwemNGUGFHeEJFc0dpak9YcjhMWHRsOERLZzlPYUFtLUlyNFBhQXZXSWFhbGlydmxCWmpvZkhVMVlfRDZ6bkpNTGlwZEtwMFZiUVVCWTZWcUs3U0ViRHJlREluTk9TTUE1NlBobk9DbXNWR1UyUFpTSlQ?oc=5",
-     "date": 1797667200000
-    },
-    {
-     "title": "Sassuolo 4-1 Parma | Serie A Enilive",
-     "source": "Lega Serie A",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR3VoR2tyMGF2VWpRa3hFbkFUY0lrMkJOWXFXeHBBakFYdklMajFWbkJRMFBnQXpEYTA1c2hZclpsWVdqMWIwQzctMDdlTGVXWUJwVUZKN2RjTDF5cG9VNVV1UklUdXhHZ3QzcEY4UHB4cWdUTFV1S1IwMVFyeEdzVVZvV3hRVmpOVEd4OTRkVm9UY0d3bmd2dlJMS3N5R0dRTlhuYjZGSk5vdFgzdElLeGdLeUZtNTBhZlRJN1pRT2k0VWM?oc=5",
-     "date": 1797635570000
-    },
-    {
-     "title": "Sassuolo-Parma, le formazioni ufficiali della partita di Serie A",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVDV6MVhVWUZUcmFDWWRJOU1FNUFpSzJjWTBNcWpvZmNXd1FuR0hiWGI3aE1rXzdVTk9tMmJzRVpIS1ZqV2hCVjh5Q1JzLUpLdkszWkhZMmp6RkpoUDA1eHJfNUIxSFlzY1dMc3RjbDY2SnRETWdJUDlPMkZZQ0liX3M2NmxWTmZXaDZzbUpNa0lDN1NBdzVMS0Vn?oc=5",
-     "date": 1797595676000
     }
    ]
   },
@@ -697,22 +559,17 @@
    "name": "Rap Italia",
    "ok": [
     "Google News",
-    "Hano",
     "Rolling Stone Italia"
    ],
-   "failed": [],
+   "failed": [
+    "Hano"
+   ],
    "items": [
     {
      "title": "I 26 migliori album internazionali del 2026",
      "source": "Rolling Stone Italia",
      "link": "https://www.rollingstone.it/musica/classifiche-liste-musica/i-26-migliori-album-internazionali-del-2026/1048323/",
      "date": 1798002067000
-    },
-    {
-     "title": "Hip Hop Lyrics #1 – Senza forza (La Creme)",
-     "source": "Hano",
-     "link": "https://www.hano.it/hip-hop-lyrics-1-senza-forza-la-creme/",
-     "date": 1797963097000
     },
     {
      "title": "Premio Italiano della Comicità, doppietta per Geppi Cucciari, Emanuela Fanelli e Stefano Rapone",
@@ -727,12 +584,6 @@
      "date": 1797876202000
     },
     {
-     "title": "File Toy, una vita tra writing e rap: il ritorno con Glory Hole Records e L’Asino di Buridano",
-     "source": "Hano",
-     "link": "https://www.hano.it/file-toy-una-vita-tra-writing-e-rap-il-ritorno-con-glory-hole-records-e-lasino-di-buridano/",
-     "date": 1797766508000
-    },
-    {
      "title": "King Stewee, Esa e Bill Murray. Cosa c'entra uno degli attori più eccentrici del cinema americano con il rap italiano?",
      "source": "Il Rappuso",
      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSnd5VnhINnlLQVU0aE1WNEFCZkNkVllJUGhZMnZpdDlOaU90QWp4VTlWZXNTOVYxYURKbUU2bnYzRUI1Y0VodUZIZ09jelV0RHBuVGlGWHBtU1NjTVdKQ1lZNkRPS3VNMWM0dGxzQWVsdmhuUnhJY2RhUzN2Z3hkUjF4bjdfaElTMURVV251ZFVjVnpGSTBfaWItNUlmVmlUY2FEcXZwN01OY3FoejR2dTJ4S3VFVEQ4eDM1VzJFZ1dpajZtdm1CVlppTFVMSy10TWJJZEMzUlo?oc=5",
@@ -743,12 +594,6 @@
      "source": "TerlizziLive.it",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcFRub2JINkFvRXJwdm1lSXFGZVpXNjU1RXBpcFY3R1ZTb3pWdmIyNVNsbFpPMFI2VkFneFFvYlpmdWMxMzdrWlFPak9vOVZhTTRqbmJEajZwRTNyeXREejBzRUFjb3VzRTEwdmlpWGhIdW1wMFM1RGs1Z0E0aE9sc3FsampweVlhN2ZTWHpFbHBObDBaVnZfSFJWTHFsNWhsVVFseDhZWElXVDQ?oc=5",
      "date": 1797649740000
-    },
-    {
-     "title": "Nitro, DJ Fastcut, DOPE D.O.D e W.edy Wonders, “Last Action Heroes”, gli ultimi eroi del rap",
-     "source": "Hano",
-     "link": "https://www.hano.it/nitro-dj-fastcut-dope-d-o-d-e-w-edy-wonders-last-action-heroes-gli-ultimi-eroi-del-rap/",
-     "date": 1797616515000
     },
     {
      "title": "“Vorrei farlo come Molinari”: arriva il primo rap italiano dedicato al golf. Fuori a Natale",
@@ -767,20 +612,43 @@
   "banche": {
    "name": "Banche & CA",
    "ok": [
+    "Google News",
     "BCE",
     "Banca d'Italia",
     "ANSA Economia",
     "Il Sole 24 Ore Finanza"
    ],
-   "failed": [
-    "Google News"
-   ],
+   "failed": [],
    "items": [
+    {
+     "title": "Arpex e Crédit Agricole Italia, finanziamento da oltre 100 milioni per sviluppo impianti fotovoltaici",
+     "source": "pordenoneoggi.it",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObC1tWjZSWVAwbGdTaXI4ZHNiRkdWeFBFTDBXX0x3c0NsVjdMSHpkZzU5NjVxcU44a0ZlZTY0ZXVrLVF3WHFtMUZOLW9sMFQ3ZzFkNHRERGU5UjlOZ3laY0lfX2NZM1paQjlLQnlvVzhBRlYyTEtqMmRTWVpXY1FvVUp0eldkZDlSYUJoSVNfbWVCZlZCMHJjREtHUTlCYkMxWk9ZZzY5VzZJaHRBRXd3MWswYlZiUWYzQ25lajdFRm1jbjBqc2ItZUprVkdhUE81UWc?oc=5",
+     "date": 1798055028000
+    },
     {
      "title": "Lo spread tra Btp e Bund tedeschi chiude in rialzo a 106,2 punti",
      "source": "ANSA Economia",
      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/23/lo-spread-tra-btp-e-bund-tedeschi-chiude-in-rialzo-a-1062-punti_a620b815-ac3d-4254-b51f-e2954d787bcc.html",
      "date": 1798046807000
+    },
+    {
+     "title": "L'AI può mettere in crisi le banche italiane. I tre rischi che pochi investitori stanno considerando",
+     "source": "Money.it",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSUpzZDl6b05aZGZSNVg1LW1Hd3k2aURlR0hhQ1hnb3I1cE5IelE2YjFBTDFNaFdEZGlkZ2FISDZhNUF2WHZwUWdFOGdFbHRFTFREeGdhV1lwbjd5a3NXa1dJZDRqTTRScURmdTRFMExZYTRnTEV2NERQTWtRaC03VHZ6TDlOZ0pWVXY1c0lDSGptSzQtTEN4X0RUWExpRTlLTGEwZVJocDlBalp4bFNLNy1NeWxBRi1Oc2J1bA?oc=5",
+     "date": 1798046746000
+    },
+    {
+     "title": "Credit Agricole-Banco BPM, si tratta sul premio: nuova proposta a gennaio?",
+     "source": "PLTV.it",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaWJ1aWF2TWtCeEpqRWRMcmtpdlVkQ25zVXowTWxEajJ6a1VGR3Y4X2FfTFIyWHQzbmE2TzN0ZERIcDlYdnJiSm9tRlk1MXpVUFBlWHdZdHFCQVFUc3FUMF91MW5zenhqczZQRl8xdTZ5cmZNWGZraGJubnpTelBQMy1GTFR0N2xHVGFCa0RmbTZaWVRkdWRWdDN6MVhSYld2b2pLWTJxV29uNjNrNTlOMndpZkRVQy1JWWxGYkFpaWU?oc=5",
+     "date": 1798035143000
+    },
+    {
+     "title": "Credit Agricole, da Banco BPM ancora nessun riscontro su offerta, discussioni concrete a gennaio",
+     "source": "ANSA",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNamhKVC03S0kzWmY5eXlCNkwtRmEwSG9hLUNjZmVMYTNPalZPYWN2b243S19rMm82Z1VudU5wMHh3aVhYaGVRS05aOVdLUTBhUldkQldhTUVVLXY5RVZ5TkljTUs2NHM2alZJZVhEVmZtZjBJWjc2VjIyUUk2RlNfcWd4djBwSExPMlNEZXlRM1A4aU5qdVoxWEtlNHBQYjNoRV9zMy1rdVJzLWdaWUNZYmRNelZfVXhMaHowRjB0WVYxUk1ZakFXc2o1WFV5bHk2dWNYYW04OA?oc=5",
+     "date": 1798034340000
     },
     {
      "title": "Artigiancassa vara nuovo piano, più credito e vicinanza ad artigiani",
@@ -799,6 +667,12 @@
      "source": "ANSA Economia",
      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/23/lo-spread-btp-bund-a-1047-punti_6fde088e-ac1a-4944-8f82-b20b51f00c2a.html",
      "date": 1798014634000
+    },
+    {
+     "title": "Auguri dalla FISAC-CGIL del Gruppo Crédit Agricole",
+     "source": "FISAC CGIL NAZIONALE",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTE1hTHgzejI4U0hhMEJFRmpXVEdmR2pXSFoxb3lVTHlNSW1nSUc2Uzd2UUVLQnI5c0hBNkdRZWlwVnFKUmk5MkM0d0JkTFF5T3EwclJVUy1selJUUV9lOVQycHZTNnhfNVpEWmF4YlNXQW9rVzZGZVV1UHVBV1JrV1cydE5uaXJMUGpJ?oc=5",
+     "date": 1798009275000
     },
     {
      "title": "Banca d'Italia e Consob: sottoscritto un protocollo d'intesa per la vigilanza sulle sedi di negoziazione all'ingrosso",
@@ -823,6 +697,24 @@
      "source": "Il Sole 24 Ore Finanza",
      "link": "https://www.ilsole24ore.com/art/crediti-deteriorati-mps-assolti-viola-profumo-e-tononi-AJl3x8tC",
      "date": 1797934800000
+    },
+    {
+     "title": "Banche italiane, derivati Otc oltre 20.200 miliardi di dollari a giugno",
+     "source": "Be Bankers",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNXk0UzZvVHB3LTk3S1F2NG84MG0yQjVBZ0JSMGVfT24tN0htNFJjcGU3TW83d1l6UGFEQTdOblVsMk9UU0xZanBuYVJTbG9OUDZvN3NjOTNyMkhuNnJaSXVTT0Y1MzdwdUZUWW9fLVpRaDVraThjT0lZQ0hyak1hSzI4TmRfUUl1YVNIWVFWRUl6TW9Ncm9vdlVhRjQ?oc=5",
+     "date": 1797928180000
+    },
+    {
+     "title": "Bpm-Agricole, il patto sceglie gli advisor sul dossier Credit Agricole",
+     "source": "Milano Finanza",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMTRValR3NkFGcHlBaUVWdzJDYnhIS0paMFZabmQzOVhBLXpIdGIzdVpjekdjTnZYeFlENXZUdkpIWkdOOXBJQngxekJVcXQ3T0dRUWw1WWpEd2VZT3VEZWkwQVRoSVZJREw4OUNKLWp5NEE2OXAwVW85aWJwTmMyeGF2UWh1cENMZkJCM0dvNHRoUkFYTHZhOVdYdFgwYXEtTnZKYVFNQ01BRDFjR0FPWjhXMWs0enBrTDE5SkN3?oc=5",
+     "date": 1797908400000
+    },
+    {
+     "title": "Moulin (BCE), tassi restano molto moderati rispetto all'inflazione attesa nel 2027",
+     "source": "Teleborsa",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd0p2ZkF1QXREeDdkREJXUXM3eWcxczJUM044cW1JWVd0T1hPdHdFU19fWllLLWZ3UmtaR0JQNGRGMndaMG9PUkhCdnlZWkFsUzFWN0RVY19FUHVGcDVrMGNPWFBxS1ZHUG5WZ2prMkZWYWwzMlpDUWJnbkFtOFJxOFNuRzJqSUN3SW9BVk94dzNQeDgyNEhSbmpyM05Ya1Y5TGpmUXZlUlVMeklEc2JkUjJONVI2cEdqX0ZJV19mVDFJZ0Q5QUZyRw?oc=5",
+     "date": 1797861573000
     },
     {
      "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
@@ -855,6 +747,24 @@
      "date": 1797602400000
     },
     {
+     "title": "Azioni Banco BPM: a che punto è il dossier Credit Agricole Italia?",
+     "source": "Meteofinanza.com",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRWFYYzVaRGRON2NRdExZc21oV3BleWRUbXdJUDNRTlU0QnR3T1JCeHNpYXJYVGlHZVNsdlhQR0dRVGVyTDV2Q2t1ak1JbVQ2MFAyYnFYUGdhb1QwV2R4ZUMzVEM3OTd3M1BOOEJ1Y1pSelRqS0g2aHZLaDJ1NDJkTDhZQ2Jab0JMcDBRc3pHU3FtUDNSQy0teXNn?oc=5",
+     "date": 1797596431000
+    },
+    {
+     "title": "Grandi banche italiane spingono l’M&A, cresce timore di restare esclusi Da Reuters",
+     "source": "Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeW5Idi0yOU42WG01MXIxZ0hDb3haTFM2cHdkQUhWSU9TbFNNTnZQc29lRGp2b0hnazZ1YVc1bU43RkZKRVpycUN4SzlKc1pndGJwVHpGQm40Q08xOU5CRmw1cmpieUtyY1cyWU9UZXUyNjRjZTdqY0pqb25vbXFvR1JibUJzZ1BLaExhRlZvQVhwcG1xLXdmNzBRdTBUalcyTkJGNEt5aUJ1UVlaYjdTSFFteS1mSFpqMGpNTDhGd1ZxZw?oc=5",
+     "date": 1797589620000
+    },
+    {
+     "title": "Vigilanza macroprudenziale, Banca d’Italia esenta le banche italiane dalla sSyRB al 7% sull’immobiliare danese - SimplyBiz",
+     "source": "SimplyBiz - Dedicato a chi opera nel mondo del credito",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQU2xBMHFRck1nQUdjWWJpczI5OWxJa0o1TzNEZjU4bnZDd282Z0s1TmhjTDJ0MkItc21hbmQwSjJGQkU3clZaQ1R0RHN0czdfTmo2Z21hdzNseURqQlFlYnlhaWVOTGdkakZWN0pTTzlDYXZVRzVjaWZzZjdBVUdLQlVnZw?oc=5",
+     "date": 1797588900000
+    },
+    {
      "title": "Note di Stabilità finanziaria e vigilanza n. 53",
      "source": "Banca d'Italia",
      "link": "https://www.bancaditalia.it/media/notizia/note-di-stabilit-finanziaria-e-vigilanza-n-53?com.dotmarketing.htmlpage.language=102",
@@ -867,10 +777,52 @@
      "date": 1797584400000
     },
     {
+     "title": "Bce, mutui e prestiti sotto pressione dopo il rialzo",
+     "source": "Business People",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaGNLZ2hLMXlaRkFTbGZkSkNhMzF2UkhpbEpOQ2ZOX3hRczhTTmg3bjNYX3hpamF2ekxMcnJOYVAzMUlLZTVFNTF3VWx4UWkxNDVVYXc2WE5KZDBqR1YwMHZOUU1HY0lQRFpkLWR1SmZXVTQ1R0xmaGRVMW1lZWJsVXV4YUpWclRjUDRmUDgzZFVhX2hFTXhIS3lueGdqaDA?oc=5",
+     "date": 1797583964000
+    },
+    {
      "title": "Pablo Hernández de Cos alla Presidenza della BCE: il messaggio del Governatore Panetta",
      "source": "Banca d'Italia",
      "link": "https://www.bancaditalia.it/media/notizia/pablo-hern-ndez-de-cos-alla-presidenza-della-bce-il-messaggio-del-governatore-panetta?com.dotmarketing.htmlpage.language=102",
      "date": 1797580800000
+    },
+    {
+     "title": "Credit Agricole, la trattativa con Banco BPM slitta al 2027",
+     "source": "MarketScreener Italia",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbGhUUjZqVzJSNmV3MzBDNEZDSm1sWU9fMjFVbjJXdFB5elk0a0RXZk9ZM1BMNHpqNXJURTBqdFVZSFVmN0ROZHR0bVhzNXdrd1lrWURTRFFSQVhpUjJxVktTaW9TZm5CcWNyUlJMcW5GU1RDX0FtWXduVjN3RVVmMGd0Z000RVMxZEZGREdMX1ZRQ3JSaUdHZUVVQUFYTDI2LXNOTmgzaDFwQWx1bHJkN012Yw?oc=5",
+     "date": 1797571368000
+    },
+    {
+     "title": "BCE, TASSI AUMENTATI DI 25 PUNTI BASE",
+     "source": "SoldiOnline.it",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTGxMVk1NWkt6dUZqSEZjNEhzdDJkSlUtQUdBWENhRlVIOUxMeTNsOVlCQ3ducHNoaTEyckFZV0tobWc2SkNjb0pMaVdSbzJ5YkJ2Tm1GbnJEWEJ2M25USU41LTQ0MWdJVS1DU0FnaFNXVTNldXFvZ3dRQVo3bUtmZXppN0pobmtJTE9valdaNHczTlBHSnVEMVluQQ?oc=5",
+     "date": 1797524460000
+    },
+    {
+     "title": "BCE, tassi al 2,75% e inflazione 2027 rivista al 3,1%: cosa cambia per mutui, BTP e banche (17 dicembre 2026)",
+     "source": "Finanza Report",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQ0d1OGFXNE1YcElKMTdnMVpoaV9MVnAxaUQ2dTBleS1ZMjFnZVFyd3U1U19OYzc3cEZMd1B6aU13SUExZFpsaDFQd3MzS0Q0YzNmWC0ySFFwZmp4d05EMktCWG41TEFBb1BXUDFlYWNnR1pQaENkMDdKWDZobldKYU9ubFdXRUVHQi1lMV9rT0hYaEVPZDJMYUZrbw?oc=5",
+     "date": 1797519054000
+    },
+    {
+     "title": "BCE, TASSI IN RIALZO: FINO A 32MILA EURO IN MENO PER COMPRARE CASA",
+     "source": "FABI – Federazione Autonoma Bancari Italiani",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMkxZWXhoNDFPYzFwbU9yc0Jfa2hSSFg4a3VoRVNtZFY3RThzMF9DTktsb3BMU1gzWkxxbThrZXNkUm5OaDVKdFFOWWl6WkpXYklmM19tZnVUaVB5dUd1WlpGN21HN2RFaEZ5R0s0dXA0X3dJUVd0aWdERFE0TGwzdU5SNUpaVVJEOEJON1FlaGVVZWttWVIyT2JPUi0?oc=5",
+     "date": 1797517718000
+    },
+    {
+     "title": "Bce, tassi: altro rialzo, Codacons: peserà sui mutui a tasso variabile",
+     "source": "The Watcher Post",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR2pScHVRVTRzWFc3cW9MdkNNYk9BVDhTMUR5eHlWR2JXUk1RTDhCRWc3MmJPeVAtdjZsemJYZjYzRGdrNkRGSnpmRktCeXpoamxXZGJJblpRd2hLYy1pNkJJTjdtNHZMR1FWXzBTaVhLdFZMNzlhWk0wRUg0RmRkM3VjSXpxNkZNdnF5Y2R6WmRKU0NmTm1NMVlkMFkzdzFDanpvemFkQlp3UQ?oc=5",
+     "date": 1797517670000
+    },
+    {
+     "title": "BCE, tassi di interesse su di altri 25 pb: se ne riparla a febbraio 2027",
+     "source": "PLTV.it",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9wWGo2Smk1dFBZN0ZHd3lhcDhybEtodF9zTFVLVE1tWWUzMkJJNEFCaUdVeG4temZqR05ZbWRqczFXdXg3Qk5FLXpXNi1ZaXFPNFl1VkRsNGtPNjhOOElQTm9MeHF1TlFQMVlHN2t1X0U5c3FiX1g4M2VNbDJpQQ?oc=5",
+     "date": 1797517040000
     },
     {
      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
@@ -1247,22 +1199,16 @@
      "date": 1798049414000
     },
     {
+     "title": "Natale, l’allarme degli esperti: gli hacker possono usare l’intelligenza artificiale per colpire in poche ore, ecco come difendersi",
+     "source": "Torino Cronaca",
+     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOZmVJVTRtS3VhWVQ4Y05DVW5pYkY1V3BfeThvRWJ1dXB6eVZZUWkwdkN3SnpYNFRsNXN0cFBaNlh6UkxqbmpwZkY2MWVhUEJIUGM5b3RRd2p0R1pDWU1CS3hMRDVTVERhWjA4bkNwZ3M3Z0RsN2pxNzV1aVhSVktPTHpndDc3NmZ1bXJGWDZCajJUYWVOMDlnVTlaWDZ0X09RM1R2ZGpwWnh0NW1BakFzQjgxWC1PbG5MLVBId2hzZmhzOFc2U1NlZFBCaTF6bGo5T25Gd2EyZ0NSaUpPcW10ZXdEUnoyNjlqdUt3eUJIYzA5dzV0eXh3U3dEWkNrVEVtSHpiUEVLQmxiY21X?oc=5",
+     "date": 1798048801000
+    },
+    {
      "title": "Il test di Anthropic dimostra che la ricerca sull’IA rallenta?",
      "source": "Tom's Hardware",
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR21HbkYyU2lKcnRSWllQbndxRWxOTG1JMmxMdHNOUUFnTnNxYzN2aE82QzctU3FBWTRMYUJUU2xMcWo4cmNBelIzbzZUYlZneGlZYjNCbHZvQ294UDRPS0pvWndzd2U5TXF5X2JFRUdXWmJDNG5IWEhKSjlfRlRWVnZJZVlmMzlNYWtBdnlCblNVcDZMb1RFOEcxQlJuNnhBOFJkVXh3cnp2UQ?oc=5",
      "date": 1798048800000
-    },
-    {
-     "title": "Natale, l’allarme degli esperti: gli hacker possono usare l’intelligenza artificiale per colpire in poche ore, ecco come difendersi",
-     "source": "Torino Cronaca",
-     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOZmVJVTRtS3VhWVQ4Y05DVW5pYkY1V3BfeThvRWJ1dXB6eVZZUWkwdkN3SnpYNFRsNXN0cFBaNlh6UkxqbmpwZkY2MWVhUEJIUGM5b3RRd2p0R1pDWU1CS3hMRDVTVERhWjA4bkNwZ3M3Z0RsN2pxNzV1aVhSVktPTHpndDc3NmZ1bXJGWDZCajJUYWVOMDlnVTlaWDZ0X09RM1R2ZGpwWnh0NW1BakFzQjgxWC1PbG5MLVBId2hzZmhzOFc2U1NlZFBCaTF6bGo5T25Gd2EyZ0NSaUpPcW10ZXdEUnoyNjlqdUt3eUJIYzA5dzV0eXh3U3dEWkNrVEVtSHpiUEVLQmxiY21X?oc=5",
-     "date": 1798048800000
-    },
-    {
-     "title": "Le previsioni per il 2027 sull’intelligenza artificiale sembrano deliranti, ma vanno prese molto sul serio",
-     "source": "Le Temps",
-     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPLUk5amhydnlUdVBGVVBuWjBEWVRlUnp2T0wzNHRfOHh1c0FuZU5oZzlXa1Vvb05mZmotY3ItLWNkX0pkenZYRFdlM05kUnI1RFQ1eGREMHM2YXYyMW5QUjQxYUZLZWZrVV9Ud05oUHJ6U1Ryb3A1RHo1endUMTVkcDZsb1NDb0tLN080UHVOQ3ZhdmNCYl83YnRJZVF3cmJ0TW5kMkw5UjdpWF9YTURhWDBXUDNqTXB1RDlwbEhZVWtaN21zNk5PQ2VOZTFScmpydk9kWEVTMDBpZ29mbWx0QV9DalpYVk12R3lLRHo5SVJLXzRo?oc=5",
-     "date": 1798047719000
     },
     {
      "title": "Trenord fa la Tac ai treni con laser e intelligenza artificiale",
@@ -1275,6 +1221,12 @@
      "source": "SeiTV.it",
      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVGpGdG43SzFtSzZxSlVGQmxReDNHMlZjWjdjZndCc0ZBTGF2eHdWMjB0T3hXWm5yYmFOS3I0M0NtaFYtb2RISWo2Q3R4cEwtRGRqdHB0X2lQYXduQnhCSXJqTmpWS1IzMGpQaHg1MzQxem1xTHZKRGRPRWFPSmVrUUZGX3hvTGg2R1piTlFLR3RZNGtQVlR6dmRuZTl3YTlXaGpaU1JBS1drRXhub2hmclQ3MTZVTFFNUW1pZEhRUWdxeTQzU3lHSUQ2Y1ZURnF0Umxn?oc=5",
      "date": 1798045879000
+    },
+    {
+     "title": "Trenord fa la Tac ai treni con laser e intelligenza artificiale · Video",
+     "source": "Quotidiano Nazionale",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVHhvUnRndnlZU2JlYTlxTjJaQ0s3NkpUQnBUaE5ibjZ3QlB3cHg4S2VDczRBaDBSUG5YREs0aGJPUmdQZGF5cXpyRzE4LThjY0FVUnl6Y1pzTl9LRjNsQ0Fldi12V1hYcDNIdmRoQ1YxbDFqQzNXYmo0TUxkMGE2d0dXaGkyZ1BrV2xkZTg3TWdUWG9hbGZHbGF2MGVzTktBN2RMMFVnQkcyMXpXNDJQREttUC0?oc=5",
+     "date": 1798045744000
     },
     {
      "title": "Anthropic verso i 200 dollari? Dan Ives delinea lo scenario rialzista ma lascia il target a 120",
@@ -1394,7 +1346,7 @@
      "title": "Disarmare l’intelligenza artificiale: cybersicurezza, pace, diritto e coscienza",
      "source": "Vita Casalese",
      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeFNMdjBRSE83Q2xPOHhhZ00yN1k0bGpkaE9nSm0zWmV6VUh2dnoyOTB0TUd0bUNqSE42N1d0Q2FoVDNfaXUyMjNiQmE0cS01TVBIeWxOR0ZVNzJKZlAxNlVDSzZuekwzNTF5Y1BkR3JHbGxZem02ME9kb2xYeE5wTndCQ3dRY3VJbEt0V0xKdXV5LThaaVhvajZWTDNHdHRTbjVUcUR6MXBXMTNWSDdUVHA3YjAtUzE0aGV2by1POVREeFphbk12MA?oc=5",
-     "date": 1798037040000
+     "date": 1798037042000
     },
     {
      "title": "Ulss 2: «In arrivo quattro nuove TAC, mammografie con l'intelligenza artificiale»",
@@ -1475,6 +1427,12 @@
      "date": 1798028760000
     },
     {
+     "title": "L'intelligenza artificiale prosciuga i clic, lo dice anche Google",
+     "source": "Adnkronos",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYnA3c3BNX3F4MUN1SGlPekMxVEMyalBUS1N1eENtaS1JbVl5Ni10enVnUGZLNGVaTzU4dXRJOXVCRE9najdYeWJJS1E1bHgzT1Z6X1FFUzFjSzI5QkN1cWRGNEhQV0RCUlBWVW1UcF9YT0wzN3QzWnNScnpudWZZMXlSa2NzRTROZ181VGRfN0U0TlpZbXpuYTZLczVha0ZaZmtoQUlQMGVWUFUwZ0l1amFWZkpzMkdocV9tQW9SV0w?oc=5",
+     "date": 1798028524000
+    },
+    {
      "title": "Anthropic OSS Scanner scopre oltre 85.000 vulnerabilità",
      "source": "Punto Informatico",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWkZ0d2lSaDRyTlRuM0pIWm9uXzVXWW02a2pCZmhkMVlEb1RlYTNHM1dmM0JRdEJpSkJKVWttaHNpUkdBM2NlRy15SXlOQW1hbnFBWlhFaUN6NDZIeXM2VEhTWFFSX0t6cERNem1WdUI2ZEd6emdZa0ZYYWZCVXl0eE04dVp1Q000UFRRWE82VWg3X2c?oc=5",
@@ -1551,12 +1509,6 @@
      "source": "UNASF Conflavoro PMI",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42MThsd1FBQ1ZUcTEwdVVBMEJnRmI4TVBwT3QwNEVwVUNEOFFMblpWMnZsSy1URjkyS042ZjdzSjljcW5tclY3eGhlZHlkYVhlVlBHRzc5MWJ5dWNmZmdpNm80NlhwSkJiTDNsdmZR?oc=5",
      "date": 1798018945000
-    },
-    {
-     "title": "Intelligenza artificiale, bisogna studiare di più o imparare a fare? Un dibattito che riguarda anche la scuola superiore",
-     "source": "Tecnica della Scuola",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObGdOaEJTeWpLd3hkMGhvMWEyUHVhS3NaYXF5d0JXWDd6UnI4dE0xc0VsYk9jUXBaNWMxVFlsbXZPN3cwcWgxMkZPZlZHb21xbWZYVFpwcVBOZDRhajVmbi1fRDJmdy1ubGlqb0VjQzlMWkVWMVZYdVJLaGg0TnJRMXFKcUtjNWpNWk1icjhLcVo0enItWmZGaWFUZHBCX1NMMGctcnRteEFsempPMjVCejk2dGRCSG8xU0dCWWJtYUdJcHFkc3dZYk9wR251Y2JjN3oxcEpjS3FQYXI0UU5IVUxXNmhpYW8?oc=5",
-     "date": 1798018852000
     }
    ]
   }
