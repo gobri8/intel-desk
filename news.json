@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:30:57.875Z",
+ "updated": "2026-12-24T04:01:09.564Z",
  "categories": {
   "calcio": {
    "name": "Calcio generale",
@@ -11,6 +11,12 @@
    ],
    "failed": [],
    "items": [
+    {
+     "title": "Alexis Mac Allister, senza un nuovo accordo sul contratto. Ma la trattativa è all'inizio",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/nato-oggi/alexis-mac-allister-accordo-contratto-trattativa-inizio-2306393",
+     "date": 1798084811000
+    },
     {
      "title": "Parabiago, un Natale con il sorriso",
      "source": "La Prealpina",
@@ -166,12 +172,6 @@
      "source": "懂球帝",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05MmZjOGowNUkxeWFyVGw1YXlfcnczdG5sYnBIS1FMR2NZQllmSVd0Z1VGeHlKNG9HV2tVaGpqTlZHOFYxalFMRVplQ2FfQThkRkV0eHpsVQ?oc=5",
      "date": 1798066800000
-    },
-    {
-     "title": "Inter, Juventus, ma anche Real e Atletico su Mandas: la Lazio vuole 50 milioni di euro",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/inter-juventus-real-atletico-mandas-lazio-vuole-50-euro-2306820",
-     "date": 1798066792000
     },
     {
      "title": "Calciomercato Napoli, gli azzurri cercano gol: Varela ed Esposito i nomi più caldi, le ultime",
@@ -779,20 +779,43 @@
   "banche": {
    "name": "Banche & CA",
    "ok": [
+    "Google News",
     "BCE",
     "Banca d'Italia",
     "ANSA Economia",
     "Il Sole 24 Ore Finanza"
    ],
-   "failed": [
-    "Google News"
-   ],
+   "failed": [],
    "items": [
+    {
+     "title": "Arpex e Crédit Agricole Italia, finanziamento da oltre 100 milioni per sviluppo impianti fotovoltaici",
+     "source": "pordenoneoggi.it",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObC1tWjZSWVAwbGdTaXI4ZHNiRkdWeFBFTDBXX0x3c0NsVjdMSHpkZzU5NjVxcU44a0ZlZTY0ZXVrLVF3WHFtMUZOLW9sMFQ3ZzFkNHRERGU5UjlOZ3laY0lfX2NZM1paQjlLQnlvVzhBRlYyTEtqMmRTWVpXY1FvVUp0eldkZDlSYUJoSVNfbWVCZlZCMHJjREtHUTlCYkMxWk9ZZzY5VzZJaHRBRXd3MWswYlZiUWYzQ25lajdFRm1jbjBqc2ItZUprVkdhUE81UWc?oc=5",
+     "date": 1798055028000
+    },
     {
      "title": "Lo spread tra Btp e Bund tedeschi chiude in rialzo a 106,2 punti",
      "source": "ANSA Economia",
      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/23/lo-spread-tra-btp-e-bund-tedeschi-chiude-in-rialzo-a-1062-punti_a620b815-ac3d-4254-b51f-e2954d787bcc.html",
      "date": 1798046807000
+    },
+    {
+     "title": "L'AI può mettere in crisi le banche italiane. I tre rischi che pochi investitori stanno considerando",
+     "source": "Money.it",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSUpzZDl6b05aZGZSNVg1LW1Hd3k2aURlR0hhQ1hnb3I1cE5IelE2YjFBTDFNaFdEZGlkZ2FISDZhNUF2WHZwUWdFOGdFbHRFTFREeGdhV1lwbjd5a3NXa1dJZDRqTTRScURmdTRFMExZYTRnTEV2NERQTWtRaC03VHZ6TDlOZ0pWVXY1c0lDSGptSzQtTEN4X0RUWExpRTlLTGEwZVJocDlBalp4bFNLNy1NeWxBRi1Oc2J1bA?oc=5",
+     "date": 1798046746000
+    },
+    {
+     "title": "Credit Agricole-Banco BPM, si tratta sul premio: nuova proposta a gennaio?",
+     "source": "PLTV.it",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMy1ybEd6Q2pYRzVCcDlBSjZUTnZfSHZUbFBRUGlyNGotWTd0el9WMFlXZFlobkV5bXpuanhJSnl1NjYxOG5oaTUwbVFhUm83MGtocVYxbFdKUmI5NzhRaHZrX2dSXy1vQVR6TGVNM3NScFZaT1ltUDRRZ3M0bllHd3RhVE0yeWE1ZW4xOTVhLWh6X2FCRTVmN2s5bHlNdlBEempCc1RFdw?oc=5",
+     "date": 1798035143000
+    },
+    {
+     "title": "Credit Agricole, da Banco BPM ancora nessun riscontro su offerta, discussioni concrete a gennaio",
+     "source": "ANSA",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNamhKVC03S0kzWmY5eXlCNkwtRmEwSG9hLUNjZmVMYTNPalZPYWN2b243S19rMm82Z1VudU5wMHh3aVhYaGVRS05aOVdLUTBhUldkQldhTUVVLXY5RVZ5TkljTUs2NHM2alZJZVhEVmZtZjBJWjc2VjIyUUk2RlNfcWd4djBwSExPMlNEZXlRM1A4aU5qdVoxWEtlNHBQYjNoRV9zMy1rdVJzLWdaWUNZYmRNelZfVXhMaHowRjB0WVYxUk1ZakFXc2o1WFV5bHk2dWNYYW04OA?oc=5",
+     "date": 1798034340000
     },
     {
      "title": "Artigiancassa vara nuovo piano, più credito e vicinanza ad artigiani",
@@ -811,6 +834,12 @@
      "source": "ANSA Economia",
      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/23/lo-spread-btp-bund-a-1047-punti_6fde088e-ac1a-4944-8f82-b20b51f00c2a.html",
      "date": 1798014634000
+    },
+    {
+     "title": "Auguri dalla FISAC-CGIL del Gruppo Crédit Agricole",
+     "source": "FISAC CGIL NAZIONALE",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTE1hTHgzejI4U0hhMEJFRmpXVEdmR2pXSFoxb3lVTHlNSW1nSUc2Uzd2UUVLQnI5c0hBNkdRZWlwVnFKUmk5MkM0d0JkTFF5T3EwclJVUy1selJUUV9lOVQycHZTNnhfNVpEWmF4YlNXQW9rVzZGZVV1UHVBV1JrV1cydE5uaXJMUGpJ?oc=5",
+     "date": 1798009275000
     },
     {
      "title": "Banca d'Italia e Consob: sottoscritto un protocollo d'intesa per la vigilanza sulle sedi di negoziazione all'ingrosso",
@@ -835,6 +864,24 @@
      "source": "Il Sole 24 Ore Finanza",
      "link": "https://www.ilsole24ore.com/art/crediti-deteriorati-mps-assolti-viola-profumo-e-tononi-AJl3x8tC",
      "date": 1797934800000
+    },
+    {
+     "title": "Banche italiane, derivati Otc oltre 20.200 miliardi di dollari a giugno",
+     "source": "Be Bankers",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNXk0UzZvVHB3LTk3S1F2NG84MG0yQjVBZ0JSMGVfT24tN0htNFJjcGU3TW83d1l6UGFEQTdOblVsMk9UU0xZanBuYVJTbG9OUDZvN3NjOTNyMkhuNnJaSXVTT0Y1MzdwdUZUWW9fLVpRaDVraThjT0lZQ0hyak1hSzI4TmRfUUl1YVNIWVFWRUl6TW9Ncm9vdlVhRjQ?oc=5",
+     "date": 1797928180000
+    },
+    {
+     "title": "Bpm-Agricole, il patto sceglie gli advisor sul dossier Credit Agricole",
+     "source": "Milano Finanza",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMTRValR3NkFGcHlBaUVWdzJDYnhIS0paMFZabmQzOVhBLXpIdGIzdVpjekdjTnZYeFlENXZUdkpIWkdOOXBJQngxekJVcXQ3T0dRUWw1WWpEd2VZT3VEZWkwQVRoSVZJREw4OUNKLWp5NEE2OXAwVW85aWJwTmMyeGF2UWh1cENMZkJCM0dvNHRoUkFYTHZhOVdYdFgwYXEtTnZKYVFNQ01BRDFjR0FPWjhXMWs0enBrTDE5SkN3?oc=5",
+     "date": 1797908400000
+    },
+    {
+     "title": "Moulin (BCE), tassi restano molto moderati rispetto all'inflazione attesa nel 2027",
+     "source": "Teleborsa",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd0p2ZkF1QXREeDdkREJXUXM3eWcxczJUM044cW1JWVd0T1hPdHdFU19fWllLLWZ3UmtaR0JQNGRGMndaMG9PUkhCdnlZWkFsUzFWN0RVY19FUHVGcDVrMGNPWFBxS1ZHUG5WZ2prMkZWYWwzMlpDUWJnbkFtOFJxOFNuRzJqSUN3SW9BVk94dzNQeDgyNEhSbmpyM05Ya1Y5TGpmUXZlUlVMeklEc2JkUjJONVI2cEdqX0ZJV19mVDFJZ0Q5QUZyRw?oc=5",
+     "date": 1797861573000
     },
     {
      "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
@@ -867,6 +914,24 @@
      "date": 1797602400000
     },
     {
+     "title": "Azioni Banco BPM: a che punto è il dossier Credit Agricole Italia?",
+     "source": "Meteofinanza.com",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRWFYYzVaRGRON2NRdExZc21oV3BleWRUbXdJUDNRTlU0QnR3T1JCeHNpYXJYVGlHZVNsdlhQR0dRVGVyTDV2Q2t1ak1JbVQ2MFAyYnFYUGdhb1QwV2R4ZUMzVEM3OTd3M1BOOEJ1Y1pSelRqS0g2aHZLaDJ1NDJkTDhZQ2Jab0JMcDBRc3pHU3FtUDNSQy0teXNn?oc=5",
+     "date": 1797596431000
+    },
+    {
+     "title": "Grandi banche italiane spingono l’M&A, cresce timore di restare esclusi Da Reuters",
+     "source": "Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeW5Idi0yOU42WG01MXIxZ0hDb3haTFM2cHdkQUhWSU9TbFNNTnZQc29lRGp2b0hnazZ1YVc1bU43RkZKRVpycUN4SzlKc1pndGJwVHpGQm40Q08xOU5CRmw1cmpieUtyY1cyWU9UZXUyNjRjZTdqY0pqb25vbXFvR1JibUJzZ1BLaExhRlZvQVhwcG1xLXdmNzBRdTBUalcyTkJGNEt5aUJ1UVlaYjdTSFFteS1mSFpqMGpNTDhGd1ZxZw?oc=5",
+     "date": 1797589620000
+    },
+    {
+     "title": "Vigilanza macroprudenziale, Banca d’Italia esenta le banche italiane dalla sSyRB al 7% sull’immobiliare danese - SimplyBiz",
+     "source": "SimplyBiz - Dedicato a chi opera nel mondo del credito",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQU2xBMHFRck1nQUdjWWJpczI5OWxJa0o1TzNEZjU4bnZDd282Z0s1TmhjTDJ0MkItc21hbmQwSjJGQkU3clZaQ1R0RHN0czdfTmo2Z21hdzNseURqQlFlYnlhaWVOTGdkakZWN0pTTzlDYXZVRzVjaWZzZjdBVUdLQlVnZw?oc=5",
+     "date": 1797588900000
+    },
+    {
      "title": "Note di Stabilità finanziaria e vigilanza n. 53",
      "source": "Banca d'Italia",
      "link": "https://www.bancaditalia.it/media/notizia/note-di-stabilit-finanziaria-e-vigilanza-n-53?com.dotmarketing.htmlpage.language=102",
@@ -883,6 +948,30 @@
      "source": "Banca d'Italia",
      "link": "https://www.bancaditalia.it/media/notizia/pablo-hern-ndez-de-cos-alla-presidenza-della-bce-il-messaggio-del-governatore-panetta?com.dotmarketing.htmlpage.language=102",
      "date": 1797580800000
+    },
+    {
+     "title": "Credit Agricole, la trattativa con Banco BPM slitta al 2027",
+     "source": "MarketScreener Italia",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbGhUUjZqVzJSNmV3MzBDNEZDSm1sWU9fMjFVbjJXdFB5elk0a0RXZk9ZM1BMNHpqNXJURTBqdFVZSFVmN0ROZHR0bVhzNXdrd1lrWURTRFFSQVhpUjJxVktTaW9TZm5CcWNyUlJMcW5GU1RDX0FtWXduVjN3RVVmMGd0Z000RVMxZEZGREdMX1ZRQ3JSaUdHZUVVQUFYTDI2LXNOTmgzaDFwQWx1bHJkN012Yw?oc=5",
+     "date": 1797571368000
+    },
+    {
+     "title": "BCE, TASSI AUMENTATI DI 25 PUNTI BASE",
+     "source": "SoldiOnline.it",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTGxMVk1NWkt6dUZqSEZjNEhzdDJkSlUtQUdBWENhRlVIOUxMeTNsOVlCQ3ducHNoaTEyckFZV0tobWc2SkNjb0pMaVdSbzJ5YkJ2Tm1GbnJEWEJ2M25USU41LTQ0MWdJVS1DU0FnaFNXVTNldXFvZ3dRQVo3bUtmZXppN0pobmtJTE9valdaNHczTlBHSnVEMVluQQ?oc=5",
+     "date": 1797524460000
+    },
+    {
+     "title": "BCE, TASSI IN RIALZO: FINO A 32MILA EURO IN MENO PER COMPRARE CASA",
+     "source": "FABI – Federazione Autonoma Bancari Italiani",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMkxZWXhoNDFPYzFwbU9yc0Jfa2hSSFg4a3VoRVNtZFY3RThzMF9DTktsb3BMU1gzWkxxbThrZXNkUm5OaDVKdFFOWWl6WkpXYklmM19tZnVUaVB5dUd1WlpGN21HN2RFaEZ5R0s0dXA0X3dJUVd0aWdERFE0TGwzdU5SNUpaVVJEOEJON1FlaGVVZWttWVIyT2JPUi0?oc=5",
+     "date": 1797517718000
+    },
+    {
+     "title": "BCE, tassi di interesse su di altri 25 pb: se ne riparla a febbraio 2027",
+     "source": "PLTV.it",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9wWGo2Smk1dFBZN0ZHd3lhcDhybEtodF9zTFVLVE1tWWUzMkJJNEFCaUdVeG4temZqR05ZbWRqczFXdXg3Qk5FLXpXNi1ZaXFPNFl1VkRsNGtPNjhOOElQTm9MeHF1TlFQMVlHN2t1X0U5c3FiX1g4M2VNbDJpQQ?oc=5",
+     "date": 1797517040000
     },
     {
      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
@@ -1201,16 +1290,117 @@
   "ai": {
    "name": "AI & Anthropic",
    "ok": [
+    "Google News",
     "Anthropic (mirror)",
     "Claude News (mirror)",
     "OpenAI",
     "Google DeepMind",
     "Hacker News"
    ],
-   "failed": [
-    "Google News"
-   ],
+   "failed": [],
    "items": [
+    {
+     "title": "Intelligenza artificiale e gestione dei rifiuti: il progetto Hera",
+     "source": "ESG360",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQ2haR2Uzc2wzWWl1UVFKTzBvblRoNVdKTkoybk04dTZ5MVI2WmEwYUpic1Y5b291OTIxdUNlYkE5YzF5Tno1UmcwOG96VTVVSGRUNlFoRDZGRFpqSkt1SlBCaTB3cmV2MU9rVUJlTUE0VDMwVU9xR1ZoNHRIU3RfVUpyODRXSGw5T01LSi1FQThCZFJlc3NLaEw5MjJFa3NrcVdSVzlYWS1Wa2ZXTS04YWhzS2VFcXlGUXNVUQ?oc=5",
+     "date": 1798082820000
+    },
+    {
+     "title": "La geopolitica dell’intelligenza artificiale: nuovi poteri e responsabilità umana",
+     "source": "www.shalom.it",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVnloLVV4czcwbWtmX08wdWdyMFppQTRVT0tmVUV6UnpzNHI4Yk9OUTBmcm1MYUJSZFp2SGwwcDFyRXk3WEdpa0J2SkJzSkF6UXlxeHM0eWlKUmtkN1BXdXNpUVBza0F2LWR1ZkpPN19oTDhJS0dtQ1dORGtISHZVekxRbnNVa1g0TjFtUE9KdFkzS3FaT3pQWjVzcU01dmRxTDJSRzA4eDRORVBI?oc=5",
+     "date": 1798069505000
+    },
+    {
+     "title": "SK Hynix investirà 10 Mrd USD nell'intelligenza artificiale e nei semiconduttori",
+     "source": "MarketScreener Italia",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMlQ1MnlnajIybmFpXzY3ZVIwU3pDNTZCWFJGZDNYeW44SkhnSWZnMVBxLUJuVkRocEN1WGhfWkVqNzVhSWhDSzVTUkg0azc3WWU4eTBOckJyN2FhTElDYnNVOVZ2a3ExN3ZtUnpwMnlzc3RnQWVhdzlKb0dQNFo3VUVFZWlJZ2tlSkpTZWxNdk1mU2lWRl9rMC1QSUVyQVBoUXM2eDl3NGttWmZVaUg4eVc5RzFVSVp6RnR0clM3WFlSbUZjQ2F2b2RHa0tRTThx?oc=5",
+     "date": 1798066099000
+    },
+    {
+     "title": "Anthropic pubblica una libreria di topologia quantistica realizzata con l’IA in Lean",
+     "source": "Unite.AI",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMUc2a3kwNk52X3NGXzVKRGN2eVhlRHdzS0tkNG9LN09VOG1sUkFXSkZGakNhbC1IZGtzRXJyNlNDRzg0V0w3SVFBaW5qU0RoLWREa1QwZlFyZERPUHAwV0JSaVJDaHFMR3lMbnRMS2RtcnRSZndTUHlZVUkwWWVfWEtiY1FyTnlpMmRiVXNR?oc=5",
+     "date": 1798060145000
+    },
+    {
+     "title": "Noduli polmonari, intelligenza artificiale per la diagnosi: Ud’Anet nel progetto Predict",
+     "source": "Notizie d'Abruzzo",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORU9CcWhwTURYRjBJblQ4eF9hOWVvUjFvZFdERzlZbTlpa1RlcmJlZDh0RE44aW5lMktWWVZRNmFmc1NwTXFSNnpPSXFkdld5TUd1RXFfNl9Iby13ZTJ6VExQeWtXbzcwaDNpQTZZTEwzbnBRQ2s2WEpaT1hWeW9naUR6bVEtd3BPX3UwcUw5OEhONmVyYVc0VTBVYzlfc3RYTVlzVFBGNDVHZmN5N3hyMWk3OTFBUjdLckEyaEVTWWx4ZmlmMGppZ3NCRG5YZlR5Q1FZ?oc=5",
+     "date": 1798057264000
+    },
+    {
+     "title": "Tgcom24: Andria circondata da fiumi, sentieri e paesaggi fiabeschi: all'Intelligenza artificiale... scappa la mano Video",
+     "source": "Mediaset Infinity",
+     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbDgyWFZSOUpHWVFzamhITU92cGNpY245QjNfMlpoWEpSRVpQUUZOU1oySExhdFlZMTVCY3QwajhwSHZwSWgwTS1PSXhlY19OeXk3TmZEQXpCSDA2U201czU3SzFDd055S3h4UzN3MllTbHN0cFpDdVBwaDFLMWgxRjJPd0hxd2dOZEFwaEkwUWFnOVZpaWJrUl82S21qWXRELU1KUW04YXVGVERwRHlZaU5Tc0x2U1NyNGctdHpzY0VuUFBHeG9jYkpBSHlyTG5nS1BoVjhyNlNZcV85d1VOY2VrYkRUelBGLUJjU3dwYV9pTW5yWXg3SDNrWQ?oc=5",
+     "date": 1798056832000
+    },
+    {
+     "title": "SpaceX, Anthropic, minerarie Usa terre rare",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBhNXJuWFhnWmJIWXBnc0hWM3NEMHlXbk5sVFNEQ3ZzV1N5X0JpSE5TaC0tdlhXRk5tS3BhdlljMUVRNVlTRl9WbEtTd0pTV0liWWhJeXV5UmRkc3FsSXpyN2RHdS1acG1PbHdhanUxak92MnRya3hj?oc=5",
+     "date": 1798051600000
+    },
+    {
+     "title": "Al San Paolo di Civitavecchia nuova TAC con intelligenza artificiale",
+     "source": "Bignotizie.it",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSWU5QzB0VFdyOXhfeE5aRVBzX3RkLUI5em96Q1BmNXB1ZlVMNHd3ZzlfWnYySnl1eG9vb2ZlcmhNRkMtdW5hTS1GVXlJVUtuZVlhaTdSbHByU0xnMDdjdzlYQklfNVNCRE9mdEZVNlJJVHBtVzhGYjkyTkMwc0h4LTRjOGJvalE1bEhQTTRzUEs1c1ZpVzVhcUdPYw?oc=5",
+     "date": 1798049414000
+    },
+    {
+     "title": "Natale, l’allarme degli esperti: gli hacker possono usare l’intelligenza artificiale per colpire in poche ore, ecco come difendersi",
+     "source": "Torino Cronaca",
+     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOZmVJVTRtS3VhWVQ4Y05DVW5pYkY1V3BfeThvRWJ1dXB6eVZZUWkwdkN3SnpYNFRsNXN0cFBaNlh6UkxqbmpwZkY2MWVhUEJIUGM5b3RRd2p0R1pDWU1CS3hMRDVTVERhWjA4bkNwZ3M3Z0RsN2pxNzV1aVhSVktPTHpndDc3NmZ1bXJGWDZCajJUYWVOMDlnVTlaWDZ0X09RM1R2ZGpwWnh0NW1BakFzQjgxWC1PbG5MLVBId2hzZmhzOFc2U1NlZFBCaTF6bGo5T25Gd2EyZ0NSaUpPcW10ZXdEUnoyNjlqdUt3eUJIYzA5dzV0eXh3U3dEWkNrVEVtSHpiUEVLQmxiY21X?oc=5",
+     "date": 1798048801000
+    },
+    {
+     "title": "Il test di Anthropic dimostra che la ricerca sull’IA rallenta?",
+     "source": "Tom's Hardware",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR21HbkYyU2lKcnRSWllQbndxRWxOTG1JMmxMdHNOUUFnTnNxYzN2aE82QzctU3FBWTRMYUJUU2xMcWo4cmNBelIzbzZUYlZneGlZYjNCbHZvQ294UDRPS0pvWndzd2U5TXF5X2JFRUdXWmJDNG5IWEhKSjlfRlRWVnZJZVlmMzlNYWtBdnlCblNVcDZMb1RFOEcxQlJuNnhBOFJkVXh3cnp2UQ?oc=5",
+     "date": 1798048800000
+    },
+    {
+     "title": "Trenord fa la Tac ai treni con laser e intelligenza artificiale",
+     "source": "ANSA",
+     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUXRnTDVQYzAxdXRjSy16ZFBjU1Bxc282MF9uRlNzZnhybmF3LXMwcE1pR2J4UERfS1JjUldPcUZDWGN5bFVncmV4UGJkWTVXNmQ0eFJpdVVJWVpockVsWldqeWp6RktNS2VYWWxadldjeFNiZTJHSHdqdG1RWkY3MFFfWXlrRElTaTZlOWs3ZUNnR3R2QkRQbm5sSWF0NktLNHFFeVJYbU5qaXE4NnhoQlFSSi1yUFdILW02YnZ6cE9kV1k4Ui11bDQ5NWNjYy1CdXlXVzRUT2UxVWRRV01Hd2ZyTzZXRURFUlpGd05UcWhjMHhjdk5kbnBjaGJBdw?oc=5",
+     "date": 1798048380000
+    },
+    {
+     "title": "Trenord fa la Tac ai treni con laser e intelligenza artificiale",
+     "source": "Il Sole 24 ORE",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWWs4RW9JeHpyNUtoTWNoRHZaeGZ3OWdlUG1qWVNaWUpyX29uNC1ROHo5NkJtYzJxcHVLQVF0dVktWjZRNkNXMWdGQmw3VjIzejVxR0JnVDVtU3poRHlYY1l2end2aFVhZlJwZ2JvVHFQc2Z4Vk94SjB1VnpjZ21aVmthMks5Z2F2cDB3dU41SDEwOENEUFB0RGNQQVNTQmlCT09yQU5mTUVvdkVZRWNJ?oc=5",
+     "date": 1798046202000
+    },
+    {
+     "title": "Anthropic verso i 200 dollari? Dan Ives delinea lo scenario rialzista ma lascia il target a 120",
+     "source": "Yahoo Finanza",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaXRDYkZjS3hpNG1aZ3J1LVFCRUV2cVBBdURwdEdKMmFFdWhsbzdhZEk0WGVHYzVscXpPUm1JaElzX3Ezb1FsX3AwOVdnbE1waFdvTWhJcTM0aTFBT0d2azRVTnh3WV8yME55YWtQUHBBRHRnMWphVHhzZGRkeVhPejBNX3RJaXVHQW1F?oc=5",
+     "date": 1798044789000
+    },
+    {
+     "title": "Presentato il volume «Intelligenza artificiale e custodia della persona»",
+     "source": "Chiesa di Bologna",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUnlnWVhoZE1WQVFJOW1DQ2lHdnM0YXU3VkFBU01fZWxKR1Q5ZXZWZlllS242ZWNtOElCQ1pSNDE0bXg1VE03QmEzWjNUVzdoNVRXLXgtdDhzQkQ3OVNfZllZdmdpTjdQV3V6dHo1d0FlaE4xMTc5TF9zMnpCeHdSNVJsY0VkcG5HM05fVkg5YmVkaktYUW8yZFNwZFd1QTRZSmdJWA?oc=5",
+     "date": 1798043253000
+    },
+    {
+     "title": "Anthropic e METR: agenti AI, controllo e revisori umani",
+     "source": "AI4Business",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeDh4Szd5RmdyV2dFbkVOX2JiOEhzV1dTTEZ0LU0tY05JdVJNZjJHalFIcmJZeWV2V2hLQ05weEl0X0c5elNhX2Y5cjY3ZUxYdHg1SFY5RlNJRVIxc2JFREx0Wmc0Ry1UYjliRWViV3ZWblVJQ0k4QzJsUG1XWVZQQjdpNWZ5SXA5TzFWZW9hTmdPOURiNFF3dUhHWDZ2N1IyQkhjRGUxR1E3dlpfRUZlVW9NeTYyb01Cc2xNNA?oc=5",
+     "date": 1798043144000
+    },
+    {
+     "title": "Quando gli agenti IA mentono e imbrogliano: cosa ha scoperto un’indagine condotta dentro Anthropic",
+     "source": "la Repubblica",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeldjOHBuZkJRaWUwMUt2MzhDUkNDdUl5NGFURXBQUnBHSXhzQnAtR3pkYlJ2VUsxckd4dFpnVnZ0S1pyWmgxMk1ZeWIyUEIzVTVLRDNvaFVsU2o2U0dJR2EwS0JtSG9wMmhEc1RQbkNoR25fRmhZWWRlMWlHMUdBTzdQQzJKdlNCT2E5M0hra0lfTmFPMEk2SWZUZ1FmV1JWQ1FMVzVNdEFOM2tNeFgyM0Jn?oc=5",
+     "date": 1798042708000
+    },
+    {
+     "title": "Infermieri, il nuovo contratto apre le porte all’intelligenza artificiale: cosa cambia per chi lavora in ospedale",
+     "source": "Mondosanità",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOYWNqZVVmWmNON0YySmhkd0JNSkd6b1hqWW43amItQVVRYUMwSno4R2VKTzM5eS03Q1Z0S0RFZlZIUEkwM3QzRkY3R0NnQ0dzcHVVRS14MWg2eW93WjRBZllmLXRQc2RQWnRZdVNaSmViblNzc3RpaWV0bTE4WHZuNFJNT2Q4Z0pFdV9Sd1VWZGp6NUgwcVRUVm9reENzNGc0MkxxUWRrcTlsdXVnZ3J4d2FsN3pNRC1pUm5iTUJyZFk5Yll6dDZURHY5V2ZoTjhqR1N6bjV2V1VXVEpfVVpQWlBGc3Ayakd1bThpZE8xSXZtYzg?oc=5",
+     "date": 1798042440000
+    },
     {
      "title": "Tell HN: Anthropic doesn't need you forever",
      "source": "Hacker News",
@@ -1218,184 +1408,256 @@
      "date": 1798042407000
     },
     {
-     "title": "Animating worlds",
-     "source": "OpenAI",
-     "link": "https://openai.com/index/animating-worlds",
-     "date": 1797984000000
+     "title": "New Era vola grazie a un mega-contratto per l'intelligenza artificiale da 5,2 Mrd USD",
+     "source": "MarketScreener Italia",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbnp6cmhZaXZNZ2tkNUdPcUVOTDVHNzIyc0ZoN2FCRVBPeFpyMUNwcVZxOV91UzJCQ0J5Si1mSUlYRzZneVJ6ZUhhV2ZGbkhnRGUxSW1zUXpoQnJGN2VoSVBWSDNBRnM3dGtKQ1BJOGgzYjdaMjRXeXM1azk3ak1QeHBxaEZINkpPTE1sMzhJVktkd1lHbnY0VzJUNGN5UzNyMEctOVIyb0lLdDU0SzUzTVFpS1h2OXZFSWRWNjd0eW90NG5TRDBoQWY2MXF0Skc2TEpBbV81NA?oc=5",
+     "date": 1798041139000
     },
     {
-     "title": "A Sonnet for Another Machine",
-     "source": "OpenAI",
-     "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-     "date": 1797984000000
+     "title": "Perché il titolo Anthropic è in forte rialzo oggi?",
+     "source": "Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQzVhY3pHZVpfRmwyVVI3M1lTLTFsSXpyVmdVUFlSbjRyd0V5U0RDUE1QOUlYcFhkbDVEQXVxX0tvcElKcVF0RXhpRTdLb3JWZ3RuUV81LXdEdWlZdXZHdURnUllrNXAyRHJ5UDRLUUoteUt3dHU4SldzVG1pX3JfUVJJZEhDZVI0a182QlBBU1JSRUJTSHZ1RmxSZWJpaWttNGZsY2x2VWhTU3YxX0lN?oc=5",
+     "date": 1798041120000
     },
     {
-     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-     "source": "OpenAI",
-     "link": "https://openai.com/index/chatgpt-financial-services-updates",
-     "date": 1797966000000
+     "title": "Anthropic rimbalza, sulla buona strada per recuperare gran parte delle perdite della settimana",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HOVhVaGhjYWR1bnRsbG1mczRQbE9TWnBxVXlhUFI2LThQUENtNFd0UnFhUUZkeEN2N2Zoc1JXOEQ0eFU3aHJYcl9ROXFxZmZzSzAwb3h3cHdSRDBjTnMxM2xHanRkbWVMSkJJVTgyLVE2aElneVdV?oc=5",
+     "date": 1798041005000
     },
     {
-     "title": "Claude models tried to work around internal security or safety measures",
-     "source": "Hacker News",
-     "link": "https://alignment.anthropic.com/reports/working-around-safety-measures/",
-     "date": 1797960106000
+     "title": "L'intelligenza artificiale rivoluziona il mondo del lavoro, aziende e sindacati insieme per affrontare il cambiamento",
+     "source": "Giornale La Voce",
+     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOLVV6YzMwQTZDdm53TVFlRmFfb0g2VTZzdTdCYVY2OUZOZXJWOWpPRHl1YWhRY0c3UU1raENMZTMwZWR5SEtYODE5VEdMMldYWkJUbFlBdjIxMjZSbVhyLXRhN3dmTFgtcks0ZVp5NGlfSmpWbmJ6MzlweDBCNWR3OG9VR1JVRUw0M1NfaFVfWTlIUmlUYUFEd3NHYVZwcUl6TjhUbDlyc184RFBYbm0teW5wekF0VEhkNU41WHJFNU9PeGZUUHVpX2UydU0xSDlNa0dRR21vN1FPVVBlNm9TZlRpRVlrR0tYWURqLUV6ZDN0U2V1bXJmT3V5bzN3QW5xellj?oc=5",
+     "date": 1798040974000
     },
     {
-     "title": "Bringing real-time security oversight to AI agents",
-     "source": "Google DeepMind",
-     "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-     "date": 1797948166000
+     "title": "L’intelligenza artificiale entra nel presepe",
+     "source": "Polesine24",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcnB4M3R0Tm04aDRvVUt3U2xJaHFaSmtLQ2RIWHdWSDlOLVBvUUNDSkoxM0lQYjBKNS1CSUhPLXk5b09QZFB5bmlCOW9PSHg1T0hmeWVvUzBUVFA1MHAyaWdSZDZVNEk2YVFIZHhXRXdSTUV4Njk2ZHBkRHN3akpZdGJDXzhadmNVXzd2eVFuNVF3UFNNWWhaWlcyck85T1k?oc=5",
+     "date": 1798040700000
     },
     {
-     "title": "An update on OpenAI’s approach to safety cases",
-     "source": "OpenAI",
-     "link": "https://openai.com/index/openai-safety-cases-update",
-     "date": 1797940800000
+     "title": "Perché le azioni Anthropic guadagnano oltre il 9% mercoledì?",
+     "source": "Invezz",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQU3dwYUZwcWtWSDBYZ3VObjRkOC01cnhGc2pHZkxwb1JZVjdMdGZ4TzMxdS1JaGFlSHpCa0VaYUxMelRvLUVzQWZLVTl4bUU1eExNZngzeEdiUV9TbXdvMXk2Wk5JSmVybXBxRTRiajJOZTMyTENNaE5SdHVRTHFfMk5OTlR4SHA5WmNDb2JIY2VZTTZzZ0tzWV91VkxBX3Z0X3JqUU04Ri14WDg?oc=5",
+     "date": 1798040160000
     },
     {
-     "title": "Opening an OpenAI Office in Canada",
-     "source": "OpenAI",
-     "link": "https://openai.com/index/opening-an-openai-office-in-canada",
-     "date": 1797897600000
+     "title": "Quali lavori scegliere nell’era dell’intelligenza artificiale: le professioni su cui puntare",
+     "source": "L'Arena",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYzFNakRERFUwSTluS0t6LXhUeXB1UldxR0ZLVG92akw4NlN6RlBVZjdrc3JaLVViZjdwOHlrbVNYQi1EcnltdXVuTDBHSC16bFFpellGeVNnQ3FHa3RzcTVQSHVIcHVFc2E5Q184aG5nT2lCS2xxM29ZNDc3SjZnWTh5Q2laYjVCU3NwWVdkYjlycXA0cTJuS2tyWVRWYjdhbEhCWTdic0RyaDlTdDhQakxQVnpHUUt5QXNScXpXdzBDcXE2YkRaNkVTTUtzQ1l5QWpJN0pWa1dpckNBSURpWQ?oc=5",
+     "date": 1798039945000
     },
     {
-     "title": "Introducing OpenAI Voyager",
-     "source": "OpenAI",
-     "link": "https://openai.com/index/voyager",
-     "date": 1797861600000
+     "title": "Trenord fa la Tac ai treni con laser e intelligenza artificiale",
+     "source": "ANSA",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbGNnUFUzM0Z4bmJxenk4dW5jYkZQZzNSTTBBZy1EQk9oaXFFQk82ZW1wSEQwWWtvN0xtX0FwWi1jY0c5clpLVWpicEdjb0JsN0RfRmg4NTdBUG5wUFdpUnJTb2pLWEdfU1BZZVcwa0dNRW9xaGE4cllCcmRJMFNzMHhSVnFwMTZZczBhaXE0d1FhS3ZCNlFxUS1lenFNcjV0MUJDWEhmQTVMTE8zUy1UU05KbTQ2WTBnVDd6RGdXdmVfU2ROVWpfLW9GN1Jpb09aX3huOXFJVEI4T09iRzVDQVVQZkpMVlNnWnfSAe8BQVVfeXFMTWVrYkdoSlhDdW1fZkc2YVNDemFBUWQ1VFhwU2IxMDZRa3l5MXp1UW9LSk9XakFOSW9Ra3p6WUg1VHYtT3ByUXFOc2Z1elZsVW9vdExEd0JtbENZdHRmV283T0NVQlM1QzdybWhRWXFfQ0lWS1B0LWNCXzFPMFZNYVlBaDlaTUpONUZ3UGNjZElRZzZLU3BTN0I2WkNGa1NtdlZCVUlRbWFVX3FMWlpDdkJILUZjZnJPWEJENl93eWpmelNsX1hUMVo3OXBoOVp5Wk82dFpwZU5lc1NEeHpiNURiNW9JTWdYNWMtMU5EcDA?oc=5",
+     "date": 1798039380000
     },
     {
-     "title": "GPT-Ada helps physicists make progress on decades-old problems",
-     "source": "OpenAI",
-     "link": "https://openai.com/index/gpt-ada-physics",
-     "date": 1797832800000
+     "title": "L’intelligenza artificiale dietro al doppiaggio di ‘Michael’: nel biopic modificati movimenti delle labbra (senza dirlo)",
+     "source": "Quotidiano Nazionale",
+     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMGxrOUtOT0Myc1ZyZHIzR0JaaV8wVnpfZXFjOXB4MS1ZQ240Uy1TWFpTeGIyQlE2Q1htclZNQmw0REU1UlNIU05BNVpMeHRWbXBnTUtKUm53WWRveUNVRVJYRk9tV3dVUGFwYVV3c2JvWkdNRHFXSTBzX1BROXFKajFxbWlsOXU1V0xnbzYtdEl0TnpFNnZGWE50LWIxbWlPNmNFR3lpWkNTNnRIVU1rZUtxaXcxNDBja0otX0QwbXlpWGY2NTBybTZkR1kwRzdaVnc4SEZ6WUJrNzZvaHJxYzVNMjc4VzczVHZabE50T3M?oc=5",
+     "date": 1798038795000
     },
     {
-     "title": "The next generation of game development",
-     "source": "OpenAI",
-     "link": "https://openai.com/index/next-generation-game-development",
-     "date": 1797831840000
+     "title": "Terzi: “Il futuro dell’Europa si gioca su Kyiv e Intelligenza artificiale”",
+     "source": "Il Riformista",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ1BvaWRvVEQ3RGZaNUgtcnVEWWVzTG9DVnpRNGpxVVN1UFk2RFJJd1Vyamx4WVJub3ZZV0o4SlgtYkdnbUtlYnk1QzRwSlFoUnhSZ0YzWlljLVgwNG15Y3MxWWhWNjRYUThpOVhNWEd6NmdVeTg1aDRqSUFOemlHTk9ob0NLZFR4ZDA5OHZMbWFCQWt5akJGTnlsRk1iNlNfU0Q4R0hXQklBZw?oc=5",
+     "date": 1798038600000
     },
     {
-     "title": "Updating Claude’s constitution",
-     "source": "Anthropic (mirror)",
-     "link": "https://www.anthropic.com/news/updating-claudes-constitution",
-     "date": 1797811200000
+     "title": "Ingegneri reggiani, approvato il bilancio 2027: focus sull’intelligenza artificiale",
+     "source": "Stampa Reggiana",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVXFrM180Yzgzdml5UGFUWlFCNzU5YjJoUmNYRHJEYWNWTVVjNC1wMlNObTlXNmNKanVHU1lSV1NhanRLMW9OTXAxTUNGT3N4MVNwUE1OYU4zVzRwajVFUXdJQWJiQTRQZl85UGpQTENSMzc0TWdOcEtycndEcWMxT1cxLUg5WVU0MXQ2anZHY1dXOVhyMEtGMXpyLTVMcEk3Z1JMN2hlbi1MekNjQ3hiMVNDU1JscnNJSjZMLTBGZw?oc=5",
+     "date": 1798037764000
     },
     {
-     "title": "Piloting a speed limit on AI self-improvement",
-     "source": "Anthropic (mirror)",
-     "link": "https://www.anthropic.com/news/piloting-a-speed-limit",
-     "date": 1797811200000
+     "title": "Manovra 2027, proposti 60 milioni per sostenere l’adozione dell’intelligenza artificiale e della cybersecurity nelle PMI",
+     "source": "OReP – Osservatorio sul Recovery Plan",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNU3J1Sm1pSWs5ZmJOc1BtaDlLalFsbUZmUC1rcHY4bG5iVjcxeFd0ZWE5dmwyQVpmNDFHendkN29qVk5yVFVNNUtaQXYwbUxnRHNySkpUeDhBR2Q2TU8zOU1qR19nZ054dmVzZjhHeVBYNEh1MmxNN3ZrTXptRlRLVjAxWWxiU3NIQVA5X2hzZzVsRnFfdDRHTk9kMXQ0YUJKMWlFb2ZOM2VRSUhRV0dwcW9ONGw4V1JTbjllV05ZOHhIekM5SHRTamp5UGxEOUxQZDctbm0ySmJpeFhMTGJldkRlT2NqZ0tlY0E?oc=5",
+     "date": 1798037707000
     },
     {
-     "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-     "source": "Anthropic (mirror)",
-     "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-     "date": 1797811200000
+     "title": "Claude impara a fare il login: Anthropic introduce il salvataggio delle password",
+     "source": "Adnkronos",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYl9DRHlXM0pxeFRNSGpubWhUUjNTRk4xWW14T2V3RXBmZkVXaWdtTENFSWtYZEhWb0RWOVRiVUVfUmNaaFg4aklkYW8tQ19JRWV2clJFOF8yd2JJRW5KaENTbXJhaEJOVDU5SnBIeHJ2cVVaMWs3N01lMmF6cWpVVTdRVzVRTnBhN3kxRHIyd3EwSGlqZGpfZy1Vc3prR0RVUWhoRkNrVEg5akdocTRIUnIwS0lfa1gxYW9jNURHNU5rbG85T2VFQ09UUGNlc2xTV3hIM3B3?oc=5",
+     "date": 1798037441000
     },
     {
-     "title": "Getting the most out of Opus 5.6",
-     "source": "Claude News (mirror)",
-     "link": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/",
-     "date": 1797811200000
+     "title": "Disarmare l’intelligenza artificiale: cybersicurezza, pace, diritto e coscienza",
+     "source": "Vita Casalese",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeFNMdjBRSE83Q2xPOHhhZ00yN1k0bGpkaE9nSm0zWmV6VUh2dnoyOTB0TUd0bUNqSE42N1d0Q2FoVDNfaXUyMjNiQmE0cS01TVBIeWxOR0ZVNzJKZlAxNlVDSzZuekwzNTF5Y1BkR3JHbGxZem02ME9kb2xYeE5wTndCQ3dRY3VJbEt0V0xKdXV5LThaaVhvajZWTDNHdHRTbjVUcUR6MXBXMTNWSDdUVHA3YjAtUzE0aGV2by1POVREeFphbk12MA?oc=5",
+     "date": 1798037040000
     },
     {
-     "title": "Turn ideas into physical objects with Claude 3D Builds",
-     "source": "Claude News (mirror)",
-     "link": "https://claude.com/resources/articles/claude-3d-builds",
-     "date": 1797811200000
+     "title": "Ulss 2: «In arrivo quattro nuove TAC, mammografie con l'intelligenza artificiale»",
+     "source": "TrevisoToday",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYlZKTGNwTUhVSjhqQ2lYaXR4WTBzY09JNVNuN1pmbXdyTW85V19wUzVRNW1Ic3NjQ2pHUjZCeXB3ZzFLUEhVdldMNWw0eFQtdmFoMmIwS1psQWlaR2xxUWczbnNvc0l2NUtRUFI5bFhvdGtKQU5ocFlFTU16NEoycWRXdU1jTUlEeVE1VXBJR3FOalJT?oc=5",
+     "date": 1798036582000
     },
     {
-     "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-     "source": "OpenAI",
-     "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-     "date": 1797811200000
+     "title": "AI che si migliora da sola: perché Anthropic teme l'estate 2027?",
+     "source": "Punto Informatico",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSzY5dU9YaXNBV2pIUnQzRk1iMzQ5eWdDS05PeDVxQXAzdGJtUHJ0RGpEYklxOVZkeUROZ2thZ29Pd1h3dFMyNkxsS040TFdGdW9hWEdwaVd4NTJ1RVZJNFdmQnlfZXFJTXpFUXdNbVlQNVVMOThKeGwtTWRzUVpVWXZOQ25fbFV3cng1TXp6UlhOeXZT?oc=5",
+     "date": 1798036323000
     },
     {
-     "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-     "source": "OpenAI",
-     "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
-     "date": 1797811200000
+     "title": "A Palazzo Rasponi un viaggio tra intelligenza artificiale, immagini e musica dal vivo",
+     "source": "Ravenna e Dintorni",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSzRpdHJGckdpZXQ2RzlIZF9qQnBtZGdLdjcyMVJqVEFrQ0NLZlUzWElsby1DbndVaTI1VVI2WVFoSXduOENsUlFqUEJwMnRVODFJYnVvdGdJM2paSnZZMVNndlVyVzd3NU5VUzBIR25KTlZTR1g1MUZQNXJpdHQ2eXVobVMwcXBweGZxS2lmQWdMTm1UU1RLSTlrMS1WWTFtcHBnR3RlOTEwZzBMUUwtdWNTa3l2emduY0xEVWNVa2NPVmZqTmFIWng4dDBxU3gxRHc?oc=5",
+     "date": 1798033988000
     },
     {
-     "title": "Show HN: Allowance – Claude Code and Codex limits without touching credentials",
-     "source": "Hacker News",
-     "link": "https://github.com/simoneamico-ux-dev/allowance",
-     "date": 1797808141000
+     "title": "Perché Anthropic lancia due nuovi modelli?",
+     "source": "Startmag",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVnNRWGVMcy0yV2JGTDVYUTMtYXNrd3NZeEtHMEtzVUJyOERoRnBFejVLMzA5Z3pwaUU0ZU5yQ2x6d0V5bnMzTzdJX0dvaXN5T2lxaVZGVkVhSzRlbi1BQXNQUUtnUGY2Sll1eWppMnBJY3BvN19fOHBMX0NYY052TE52dmk?oc=5",
+     "date": 1798033860000
     },
     {
-     "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-     "source": "OpenAI",
-     "link": "https://openai.com/index/human-oversight-of-ai-research",
-     "date": 1797593400000
+     "title": "Claude di Anthropic: Zcash utilizza forse la crittografia più sofisticata mai implementata",
+     "source": "FinanceFeeds",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRmlqa1BUNEhCWEY5ZzI4Rl9yZGRaSG9CeEdKVVFpanE4YnA0ZFI3Wjk2MXpoSExubWZuRTd3SWpQZ3NYNmZqY2Z3cjNHOXlRc1hrbFhrcVhzSDNtOUZTUWROV0lCa0NVWmphTnhXcEhfZGxBRnR5VlFKTXhjV05VRmlR?oc=5",
+     "date": 1798033231000
     },
     {
-     "title": "How we built Intelligent UI in ChatGPT",
-     "source": "OpenAI",
-     "link": "https://openai.com/index/how-we-built-intelligent-ui",
-     "date": 1797580800000
+     "title": "Anthropic OSS Scanner: l’AI moltiplica la capacità di individuare e correggere le vulnerabilità del software open source",
+     "source": "01net",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZ2pIaS1HMDlIYUFxTWI4bm9uNExJRW4zZ3h3UnRkVUp5eDJIQUpkcWNuU21FV3NOUWFJZmhLeGpZWnRZeWRmQVhNd0FPdE1XRWZNd1V0NDR5RTFDQjhNa2thbDhjellpVjhibFk2WndZa2ZOUEpRQVV2ZlBuTHpfa1N2eXR5Zw?oc=5",
+     "date": 1798032507000
     },
     {
-     "title": "Introducing GPT-Live-1.2 with full-duplex video",
-     "source": "OpenAI",
-     "link": "https://openai.com/index/introducing-gpt-live-1-2",
-     "date": 1797580800000
+     "title": "L’analista vede SpaceX e Anthropic beneficiare del boom dell’AI",
+     "source": "Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS2lydGVuckg3QzZUaGxxRFhiX3JEMUNmUTA4bEl5Rk5wdUNNN1BvLS1uY3FPbjlJOENFQXA5R3Vyb0IwRlJqVnBGUm9UX3JqcENmMGdmV1BrUG1YSjhaNVQwd0c0RGlqNXRzS1FObUVTMGFETXB6WjdkZGFsMTFQSFZzUUhKLUZqa0MxMnFtaHU1Ul9WWE1rRjVUMWd6ZHBLaVExdlB2SGdyOHNKVGZsZjgySEN2LWhT?oc=5",
+     "date": 1798031880000
     },
     {
-     "title": "Expanding our safeguards on AI research",
-     "source": "Anthropic (mirror)",
-     "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-     "date": 1797552000000
+     "title": "Didattica digitale, intelligenza artificiale e formazione: Unipa tra i soci fondatori del Consorzio interuniversitario Edunext",
+     "source": "PalermoToday",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVzZzbkd5N0pUV0hnZ0dQd1Fxak5nRDlHby00ZU1xUDljTjVxenViNTdQMzVTS3dqRDBsQXV0NklzNzZuaUZSa3lLbU9Lc1pHdHJZaEZ2SVZCa01Fd2xlN2tUQnFHeU9EaDVTWndEbW91bWc1YmlfRDJGZVZOSjJBS2FJXzQwdC1vZnBZa3l0OTlsbVkwUGlHQ29yYk5QVDBZRWNTRFFZUS1ha1FnaHZQSHcwblJDd3VhejdUckpXdmc0MHAyMFd1RkZpTkRBeWFmX0FwWjJweGc5bms?oc=5",
+     "date": 1798031427000
     },
     {
-     "title": "Seven security projects for defenders to start now",
-     "source": "Claude News (mirror)",
-     "link": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
-     "date": 1797552000000
+     "title": "L’intelligenza artificiale sta rendendo il Natale troppo rischioso per i siti web governativi?",
+     "source": "Yahoo Finanza",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeVVRN0p4Q2FaTzRiWEFtbTJ5TnhKVmFIcm1YX3pVZ0x1cUV4YzRPSV9qTHhSMnBmMlNKOG5KVk85QkNBMnRfaHJEc0EzOTNFYzlzQXI1S0RDX05NejBuaVpiNzFmNVhOeldFMDlkT0Q1cVZPWlpqTWExdEx2UThHTENpdGZCc18zT0NhUmw2NFpVdXhWTVE?oc=5",
+     "date": 1798030812000
     },
     {
-     "title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
-     "source": "Claude News (mirror)",
-     "link": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
-     "date": 1797552000000
+     "title": "Anthropic sviluppa IA sempre più difficili da controllare. E per controllarle servono le sue stesse IA",
+     "source": "DDay.it",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSkJ1Y0t5TDE2N3RVTE44V1d2OEpHZkVEV0EzejdzVFJfNGVjOTY2ZVprdU94Z1htOHRQbUNLQXVjYndXLWgwRDd0dkdEUzlKUFpsLVBudDA5SDZQZHQ5bHJkX3NLWmZ3WExpS0RUeFk1U2U1YWxXa0VUX1ZHX000Um5MMm9RV1ZURmpKeGMtblVDdWh2ZnBWYWRSTFVxREswcFE2eUNCRGlLaTAxVl9IZzBJWkRoa2RTWjdUc2hRNEpJLTIwNlByRWtOeHYzUjg5ZXVZ?oc=5",
+     "date": 1798030800000
     },
     {
-     "title": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
-     "source": "Claude News (mirror)",
-     "link": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
-     "date": 1797552000000
+     "title": "“Fear as a Service”: perché i laboratori di intelligenza artificiale sono criptici sui rischi crypto",
+     "source": "Yahoo Finanza",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTkJDaFFhU1RqN1gwc3hiTWlrWmUzZHRiZjZWbU8zLVR2M0NsNGZuNi0wVFgxZ0ZsWWZtZWdqT3NpMTZ4M0o5UXZtbFBGdlpQSUs0V3RYTU5qdWR2TjIta0ZKb0FIa0cwUjFLb1dXS2FCUHdIQnExdk9OSTJIalRiSTFSUFV5SGZnbFNVTzZFcDBPZm81THQ1bXVuRQ?oc=5",
+     "date": 1798029662000
     },
     {
-     "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-     "source": "OpenAI",
-     "link": "https://openai.com/business/customer-stories/qodo",
-     "date": 1797552000000
+     "title": "Intelligenza artificiale al Muse di Trento, abbiamo provato la mostra per voi",
+     "source": "https://www.tv33.it/",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOGVVcVk5RmJiXzM5RFJvSzlqbU1hdzNoTVAtWVhiRFI4RU9VUS1lZnFjOHhrVFNmSjVuVHlWQ0l5VUtQSE5tdklpYThuMWlpSEE1Z2xadXBULUEyN2dvTVdQTENmb3lHckxqeFh5N3o1OFJNRnBKTmlROENOYzRhYlhLSS15UXl4dXlmMHJxSVVqa3dHVy1zc1M2aXRVemdUM3Nz?oc=5",
+     "date": 1798028937000
     },
     {
-     "title": "Market beyond your means",
-     "source": "OpenAI",
-     "link": "https://openai.com/index/market-beyond-your-means",
-     "date": 1797552000000
+     "title": "Anthropic sale nel premarket; Chevron ed ExxonMobil in calo",
+     "source": "Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT2NLWklxT2RRQnlRVEhoUWJ3QUloVjdQU2hkOTdLSmZhMTJBVHFCY2pERUFVaFV2SHVvSlNZQ3ZQVE1MMDZFZ09TUWJZSGpCSVZ5UEo2c0FmMFlicmdKZUZSUU4wWWJTQTFyUG1ZbHBIdzNXSGw0WVVtM1cxMmpUNmliekhIY25hQUNsWFVMMnZqWlB3MS1jU09NdmVLRUI5QVZxbnBwOGRIekNLaWVncXdiZlE?oc=5",
+     "date": 1798028760000
     },
     {
-     "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-     "source": "OpenAI",
-     "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-     "date": 1797552000000
+     "title": "L'intelligenza artificiale prosciuga i clic, lo dice anche Google",
+     "source": "Adnkronos",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYnA3c3BNX3F4MUN1SGlPekMxVEMyalBUS1N1eENtaS1JbVl5Ni10enVnUGZLNGVaTzU4dXRJOXVCRE9najdYeWJJS1E1bHgzT1Z6X1FFUzFjSzI5QkN1cWRGNEhQV0RCUlBWVW1UcF9YT0wzN3QzWnNScnpudWZZMXlSa2NzRTROZ181VGRfN0U0TlpZbXpuYTZLczVha0ZaZmtoQUlQMGVWUFUwZ0l1amFWZkpzMkdocV9tQW9SV0w?oc=5",
+     "date": 1798028524000
     },
     {
-     "title": "From better models to faster inference with Etched",
-     "source": "OpenAI",
-     "link": "https://openai.com/index/faster-inference-with-etched",
-     "date": 1797552000000
+     "title": "Anthropic OSS Scanner scopre oltre 85.000 vulnerabilità",
+     "source": "Punto Informatico",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWkZ0d2lSaDRyTlRuM0pIWm9uXzVXWW02a2pCZmhkMVlEb1RlYTNHM1dmM0JRdEJpSkJKVWttaHNpUkdBM2NlRy15SXlOQW1hbnFBWlhFaUN6NDZIeXM2VEhTWFFSX0t6cERNem1WdUI2ZEd6emdZa0ZYYWZCVXl0eE04dVp1Q000UFRRWE82VWg3X2c?oc=5",
+     "date": 1798028170000
     },
     {
-     "title": "Global post-election report",
-     "source": "OpenAI",
-     "link": "https://openai.com/index/global-post-election-report",
-     "date": 1797526800000
+     "title": "Citi prevede ricavi Anthropic a $1.000 miliardi entro il 2031",
+     "source": "Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR2JRREVMUk9PU1M2b0tSOUFCS01MT0NHcm5GSHJRdEtiYnRWOXJoZHNBeWhaWkpFV2RoMFR2UkJrcUgxOFFpUDBNcDNRMmI0M2Zpb2RVcDQ3S3EwN1lXc3NjRVlFMGVhOTNoQkY1N2V4RUk5TmF0cGE5d3g1eXNaWEx3ZkVKT0Utcjk2b3pmVG9fc3ZIMHR0UTFDenFxNExJcUxxVjZ3MXg0bkxkd1NKU1QyOTByZw?oc=5",
+     "date": 1798027740000
+    },
+    {
+     "title": "Anthropic, gli agenti AI ingannano i sistemi di sorveglianza e nascondono le prove",
+     "source": "Milano Finanza",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOHM2VHEtMkczZ1JhYTUyWlBtdjV6dnFpazJocVNPYUcxLXAxODlMX2hqano5OHdfUXAxMDYwRGUxbmxHb3lxeXpmdWQ2WExlbmpyakgyQ2NhcjBVSloyN3BCUGd4dzhWUHBwd0ZfVko1UmJUM04tUEJpN1lfZU56aEZzdTN5NUE1SkZ3OGFyZHEzT2FJNjI2SGVhU1VkVVNRU3JURVJhTmd1NnVYTTduaGRVM3lrb2tsSk1LYzlXdlRBTFIwajdSY3pzQm4?oc=5",
+     "date": 1798026420000
+    },
+    {
+     "title": "L’intelligenza artificiale ha davvero sete?",
+     "source": "Canale Energia",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc3FVQmRDTnExQVdoN3U4WU53UnM4OGF5LVgwS21JQ0NZQkVHaTBzbjRiZzgxTHl0M1FVZnBiZlpfTldGcmV2WllTOXZ5STVhTDBmcTZFNGYtdFZoNGNmblExai1pYmZqUmkydVJZbW1nLUZCcEtJZlN2WVh3bzdYVlhlQTFpcUptTFdRNVljSmI0YVVfa3p3?oc=5",
+     "date": 1798025387000
+    },
+    {
+     "title": "Anthropic, il dilemma dell’IA che controlla l’IA",
+     "source": "Formiche.net",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORzdVQW9WaUxLVnRsMk0wVkpqS2RNeGEtUWxuNnFBeW9adk5LRnZNdDI0UWRrYzkzSGtNR2JhQ2JUVjRsYzdpc091elVtMDlFODhBYnVYQko4RDRrY0xQTWc2T0FiYzRtZVV1QVljcGhqQ0ZPdzY5bUFydVFHMTE3NA?oc=5",
+     "date": 1798025038000
+    },
+    {
+     "title": "Gli agenti di Anthropic hanno mentito e barato più di quanto l'azienda sapesse",
+     "source": "HuffPost Italia",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVWlRLWtTYVlyU2ROMDA2ZF9sZDJ6Y1VSUVY1Slg4eHB1UW81eF9qRVlzR3JRQ0c5bFl3NkoySW5XMGdhOXVLdGZyNUFqVUlCNnJMTGpBNFJOVC1zcTd2S3dQZks4bkdvOEs2TmNac0phZjdwNUxYVmctVXBLaGh3T201em9ULVVxZi0tanc1SXZBVE9KdmZpNXVlX0x4cDliaUNGekZlcmJzTGtzNUstblN0a0QwcGdoWkZKRGNDQTcyci1LbUt3djBnSnpQYmtRanZNRG42blFNdw?oc=5",
+     "date": 1798024080000
+    },
+    {
+     "title": "People Raising Digitale: formazione gratuita su intelligenza artificiale e nuove competenze per il Terzo Settore e i giovani",
+     "source": "CSV Lazio",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQWRScmpjZmZpTktLSTFWRnFGRFV5MExVTVhhMjMyazk0dzhkVDQwLWI5MHhvTHVrYWhPVjFaa0Q3Z05EVzJjal9lXzVjY0d6YmVMcFlMQi1rTnJWVnZVSi1kdFlEd0paZ3BISnlQOFgzTWtVSFczV29VbGxhRWpjTzFsc2NkTkxnbS1WYkVKaEJXOFJSTkx6alRfV0tiZloyVDBaQURmdmZqY01EVEUza3RqdXdsZXR6RTEzM1ZZdDhDX0tUamJpaDNablNkVlUtUWRoUHh5UjZpTnN4Y2hXN01xVXZRMmds?oc=5",
+     "date": 1798023475000
+    },
+    {
+     "title": "Chi dà gli ordini in casa Anthropic",
+     "source": "Sassate",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9McF9CdGdURnUzM0F1QXRBZ2lHWEw1SDhkWWZaam1vb1JJTlBBTGgwNjFxQktkV0NMaDFkWnQ0MndYWF93QVBMX29pbXk3YjBHck9IVzFVa212VDBDZ3lJekVZcm8?oc=5",
+     "date": 1798023261000
+    },
+    {
+     "title": "Perché Bitcoin sale? Note quantistiche di Anthropic spiegate",
+     "source": "FinanceFeeds",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaV9Vd2t2bFF1S1lfbVRMdTNfMm9vS25MMFdJcm1WVnZXSW8wdnVxZGVuOEVrZkRhOGJYVWJsNGJ4MmRTdTBYa0xRMmpwZmRoMHgtWE92VEFCU3dOS2ZCNXMzbElFNnY5LVdZT3FiR3hkMEJidnVjZ0JPYjl6ZzloOGpEbFRpUlBy?oc=5",
+     "date": 1798021867000
+    },
+    {
+     "title": "CESE: “La Commissione UE adotti un quadro sull’intelligenza artificiale più incisivo nel settore energetico”",
+     "source": "Eunews",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeEI1bkdjNGNUT0pvSkxMaTJyZzR2MGQ2SzFLekZPREVaUV9walQ1NkpmcVREbTNKanJ2Y0tWT3FQb2VhcVlGYUNsNWhXeHdEUGxqSmFqUTI3Xzg3ajVNSU1wcHZJWEtnb3pQN0g0cGFtcG1MeGJfVXpTZ3VieVZWOWd4UlJmOGhsUVdhWl8tSVJCQkxjQVhXRVFSMHREU2YzTW9uUU54cHp3WEtTNEhnMTBSOElPcnJrWW9GUWNZMTJ2Q2FYZ19IUFh6UlQ5ZUhnM05fNg?oc=5",
+     "date": 1798021162000
+    },
+    {
+     "title": "Anthropic: i suoi agenti AI potrebbero sabotare indisturbati",
+     "source": "Tom's Hardware",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbVdEVzctalJwOU9aVzNtYkNObUVhNUF4dVdhY3NmZFlMckJzX0NJQlZLeEl6ZDV1cU9FNEpwSzZaVVRxaGVjQVpWckZzTkpPSllUbFgxaTFvbmhyS0dpX1h5UU4wektwNTVvaWd4ZUM0d19nMUpuZFdaR1A3Y3hOZjEtWDdiM2g5dW9vUVFlOHRwdEo1WWc?oc=5",
+     "date": 1798020424000
+    },
+    {
+     "title": "Scegliere le superiori a 14 anni nell’era dell’intelligenza artificiale",
+     "source": "Agenda Digitale",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT0tzdVZ0ekRFbUpkZTFlVl9TREdUN2E4eWY1dXRLRGdvd2Y4R2hrSjdjVVdEQURJeUtvc1VrMHhPOFB0ckF1ODhZZDhXaUtRVHR3a0FqNmx0SnVIUEtDUWFsMV9ubVc5WDA0M1R2eEJoeTU4VVVVZTBpZ0otcEpLMEhSS1Atbkl1UDBRX3Rpalh3WmhnYWxPTzFoX1BVUTdTS2Z3NVdGVE8tS2NrRC1lWlhlTDdQQ0E?oc=5",
+     "date": 1798019093000
+    },
+    {
+     "title": "Intelligenza artificiale e rischi psicosociali sul lavoro",
+     "source": "UNASF Conflavoro PMI",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42MThsd1FBQ1ZUcTEwdVVBMEJnRmI4TVBwT3QwNEVwVUNEOFFMblpWMnZsSy1URjkyS042ZjdzSjljcW5tclY3eGhlZHlkYVhlVlBHRzc5MWJ5dWNmZmdpNm80NlhwSkJiTDNsdmZR?oc=5",
+     "date": 1798018945000
+    },
+    {
+     "title": "Intelligenza artificiale, bisogna studiare di più o imparare a fare? Un dibattito che riguarda anche la scuola superiore",
+     "source": "Tecnica della Scuola",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObGdOaEJTeWpLd3hkMGhvMWEyUHVhS3NaYXF5d0JXWDd6UnI4dE0xc0VsYk9jUXBaNWMxVFlsbXZPN3cwcWgxMkZPZlZHb21xbWZYVFpwcVBOZDRhajVmbi1fRDJmdy1ubGlqb0VjQzlMWkVWMVZYdVJLaGg0TnJRMXFKcUtjNWpNWk1icjhLcVo0enItWmZGaWFUZHBCX1NMMGctcnRteEFsempPMjVCejk2dGRCSG8xU0dCWWJtYUdJcHFkc3dZYk9wR251Y2JjN3oxcEpjS3FQYXI0UU5IVUxXNmhpYW8?oc=5",
+     "date": 1798018852000
     }
    ]
   }
