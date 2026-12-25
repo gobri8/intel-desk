@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:01:17.472Z",
+ "updated": "2026-12-25T02:31:10.172Z",
  "categories": {
   "calcio": {
    "name": "Calcio generale",
@@ -172,12 +172,6 @@
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/serie-a/normand-inter-big-cambiaghi-dorgu-roma-top-news-22-2307099",
      "date": 1798146000000
-    },
-    {
-     "title": "Calciomercato Como, Liberali e Addai: la scelta tra minuti e continuità",
-     "source": "DiariodelWeb.it",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMjRuV094aDRjWFVaYnUxZEwyUGdrZ2cyMU1MbndCNXFaS0tVdnZ6NWRyU3RhLUlLMFRMOGQ0X0x0NlJUTTBadS0tSHVnTE5ienNWamJwYU90cWVPdHlNQVBtSnZjb0hXYkQxODAtT0tqbjlBYUw4SHllNjdMRVdEMjk0UW1YeGFla0RMZTZ0VEczRW4yc3JxX29NYnNjdTh4Wjlib0dn?oc=5",
-     "date": 1798142855000
     },
     {
      "title": "Calciomercato Milan, Rrahmani: perché la scadenza del contratto non basta",
@@ -370,6 +364,12 @@
      "source": "Eurosport.it",
      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPQi1kWFpJMjg5ZzNSQWI1bERZbXVKSnJ0N2dUbDE1eGRLVVNhQklxZGtWVXF2YW1LUHQyRWVXdGwwRWIyTjl4Y3p4X20zbkF4emVfejBlZ3dYODR1ajlDZkNMdnRZTnl6cF9ieW4tTE54NldhVFNGczB6SjRCSUlsRXV4M1BKQUsyelhPNVFWY2UyX1cwMWNmaXFmT0FQNmQtODBTbjMwRDl0WDQxdURwa1cxSlJVNlBHeVBfeERWclF2b1VRQ1psVURsVHJBZGxqb1FPbVYyX2xqd2lEN2g5SHVtQzBnaHJ3dVlHdFNPLUlUTG1ycWdIaHlSdThPdDhaN2h0TUlVMzY3VDU2VjNnaUdrOWk3MDB0a3VMbTQ0OWtyZ3V0bW9ZN0x6cHhEeUltUVA4?oc=5",
      "date": 1798128769000
+    },
+    {
+     "title": "Serie A, le rivelazioni della prima parte di stagione: dalla Lazio al Frosinone",
+     "source": "DAZN",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNR1pjYkppMzdlaUJvNllKVE1WYnRfa0l1MkU1T0VEX1pZaDdWNTZiMUdqSWpFRUJscWNWUzJhekNoWThlV2RLWmdpQUlzanA1dmdLOUZCNHZEeHpERzlhbTRKb2VSbUdpMklKSmtzb2lXckxtcEpBeFMyME15UDVqSmwwUFNzN3hhd3dsLTdTQm5xU0Fud3pCQlJKSTVKTWg4Z0ktVGNtODZZSERQY0oxZm5nR3YycUZ4SnhiaWRON1lMTTg1WmJkMWwzOXJKMFBCYVJBbWRvRC1SVFE?oc=5",
+     "date": 1798126917000
     }
    ]
   },
@@ -710,6 +710,12 @@
      "date": 1797667200000
     },
     {
+     "title": "Sassuolo 4-1 Parma | Serie A Enilive",
+     "source": "Lega Serie A",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR3VoR2tyMGF2VWpRa3hFbkFUY0lrMkJOWXFXeHBBakFYdklMajFWbkJRMFBnQXpEYTA1c2hZclpsWVdqMWIwQzctMDdlTGVXWUJwVUZKN2RjTDF5cG9VNVV1UklUdXhHZ3QzcEY4UHB4cWdUTFV1S1IwMVFyeEdzVVZvV3hRVmpOVEd4OTRkVm9UY0d3bmd2dlJMS3N5R0dRTlhuYjZGSk5vdFgzdElLeGdLeUZtNTBhZlRJN1pRT2k0VWM?oc=5",
+     "date": 1797635570000
+    },
+    {
      "title": "Sassuolo-Parma, le formazioni ufficiali della partita di Serie A",
      "source": "Sky Sport",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVDV6MVhVWUZUcmFDWWRJOU1FNUFpSzJjWTBNcWpvZmNXd1FuR0hiWGI3aE1rXzdVTk9tMmJzRVpIS1ZqV2hCVjh5Q1JzLUpLdkszWkhZMmp6RkpoUDA1eHJfNUIxSFlzY1dMc3RjbDY2SnRETWdJUDlPMkZZQ0liX3M2NmxWTmZXaDZzbUpNa0lDN1NBdzVMS0Vn?oc=5",
@@ -720,10 +726,10 @@
   "rap": {
    "name": "Rap Italia",
    "ok": [
-    "Google News",
     "Rolling Stone Italia"
    ],
    "failed": [
+    "Google News",
     "Hano"
    ],
    "items": [
@@ -744,30 +750,6 @@
      "source": "Rolling Stone Italia",
      "link": "https://www.rollingstone.it/cinema-tv/news-cinema-tv/premio-italiano-della-comicita-doppietta-per-geppi-cucciari-emanuela-fanelli-e-stefano-rapone/1048278/",
      "date": 1797933624000
-    },
-    {
-     "title": "Shiva batte Mariah Carey nella classifica FIMI di dicembre",
-     "source": "ViKingSo Music",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZzJucGtpOWstVnZaQm9KZy1pWTYzY2hqNVNCZGMxeHFOaUJOb3VUa2pyNEZQeTdObWpjS19jaXhZbzlBMTd1UnpwWVFrVnBvanlsLTBoN0x6T25YeXdrYXlnTXRKczNRSHFIT0NXV29LMnl4U1VONlZhU0tGWWtrZVNKMllzVElLZFE?oc=5",
-     "date": 1797876202000
-    },
-    {
-     "title": "King Stewee, Esa e Bill Murray. Cosa c'entra uno degli attori più eccentrici del cinema americano con il rap italiano?",
-     "source": "Il Rappuso",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSnd5VnhINnlLQVU0aE1WNEFCZkNkVllJUGhZMnZpdDlOaU90QWp4VTlWZXNTOVYxYURKbUU2bnYzRUI1Y0VodUZIZ09jelV0RHBuVGlGWHBtU1NjTVdKQ1lZNkRPS3VNMWM0dGxzQWVsdmhuUnhJY2RhUzN2Z3hkUjF4bjdfaElTMURVV251ZFVjVnpGSTBfaWItNUlmVmlUY2FEcXZwN01OY3FoejR2dTJ4S3VFVEQ4eDM1VzJFZ1dpajZtdm1CVlppTFVMSy10TWJJZEMzUlo?oc=5",
-     "date": 1797757015000
-    },
-    {
-     "title": "Il rap italiano fa tappa a Terlizzi: Danno e Dj Craim in concerto al MAT",
-     "source": "TerlizziLive.it",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcFRub2JINkFvRXJwdm1lSXFGZVpXNjU1RXBpcFY3R1ZTb3pWdmIyNVNsbFpPMFI2VkFneFFvYlpmdWMxMzdrWlFPak9vOVZhTTRqbmJEajZwRTNyeXREejBzRUFjb3VzRTEwdmlpWGhIdW1wMFM1RGs1Z0E0aE9sc3FsampweVlhN2ZTWHpFbHBObDBaVnZfSFJWTHFsNWhsVVFseDhZWElXVDQ?oc=5",
-     "date": 1797649740000
-    },
-    {
-     "title": "“Vorrei farlo come Molinari”: arriva il primo rap italiano dedicato al golf. Fuori a Natale",
-     "source": "notizie golf",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQm1Ga1p3VHhGcEprYTBtYlFwTnNQZk5wczJFc3RMMWUxdjFRUlBaWU5Gc0c5TzV4QktvQXJOek43MVF4QlJOb1RLU3NMOEZod0JLT1pwdnlKb0p1ZHMwdlJxSkotU3hWbWtWUVVKSGs5clB4dDl0RUhTdnBYWHVoaTFCU1Z3alNBNkZjTzUzSEpCa1llWXg3MkVOS2dVUk9EVm82TnF1MXJPdGg4ZE1HTEw2QmVmMmxYRWc?oc=5",
-     "date": 1797577790000
     }
    ]
   },
@@ -1524,12 +1506,6 @@
      "date": 1798106945000
     },
     {
-     "title": "Anthropic incalzata dalla SEC a usare il termine preferito dalla Casa Bianca, \"super intelligence\", nel prospetto per l'IPO",
-     "source": "MarketScreener Italia",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSFdBRVNtcWk1Yl9rdzEzbTZTN2Vyc0dxUTlJOGg2ZFpmWEVWQ3lCaEs3a1FQYlZmb3pXM3VMVUZnUGJkbkZQdWlRYW9CZUZMeVducDE2SHJFMl9TSEw4NVJHeElzTVlsVmNoWER5VXJUUnFOR3ZuYXZ4TS1rRmI5TGNMelItYnU2cmtXamxwcUZCYm9wOFIxVlhvdmNsa3lJdHo5U2dXUExUZk9WTUgyUXI4bDlqOEdSZnhTZjRJZ09OTE02amtDUEExS0k0eFBaZTB1YzY3a2d4MnhwcU9hS0ZMcExFZw?oc=5",
-     "date": 1798106590000
-    },
-    {
      "title": "Con Skydive, Claude Quick Write e Muse gli agenti AI lavorano con la voce",
      "source": "Fastweb",
      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNS3lIZUJvUExPdGpHS01IcnF4UDV0TUlzMXRmT0VjRVVLaFhORFBIN0ptbUxkdXV4enl4NkgtTnBDZ3ZMYUhGTWxGLTAzbnhuWUZCMXhwcUNUUE1NR0xodEdnaVFubzJwRHBlOEc4Yk1TbFVyZDctQ2M1RXFZX2N5TWpDcGFyLXJhV0VScndNcXJBcW91d2xJN00xYUIxc0M5Um9aNm8tNUZFeDIzRW5tdEIyc090RzlfckhCNGlSUGp2WTZ2R2FNbVFSR21NWTA?oc=5",
@@ -1606,6 +1582,12 @@
      "source": "Yahoo Finanza",
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaXRDYkZjS3hpNG1aZ3J1LVFCRUV2cVBBdURwdEdKMmFFdWhsbzdhZEk0WGVHYzVscXpPUm1JaElzX3Ezb1FsX3AwOVdnbE1waFdvTWhJcTM0aTFBT0d2azRVTnh3WV8yME55YWtQUHBBRHRnMWphVHhzZGRkeVhPejBNX3RJaXVHQW1F?oc=5",
      "date": 1798044789000
+    },
+    {
+     "title": "Presentato il volume «Intelligenza artificiale e custodia della persona»",
+     "source": "Chiesa di Bologna",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUnlnWVhoZE1WQVFJOW1DQ2lHdnM0YXU3VkFBU01fZWxKR1Q5ZXZWZlllS242ZWNtOElCQ1pSNDE0bXg1VE03QmEzWjNUVzdoNVRXLXgtdDhzQkQ3OVNfZllZdmdpTjdQV3V6dHo1d0FlaE4xMTc5TF9zMnpCeHdSNVJsY0VkcG5HM05fVkg5YmVkaktYUW8yZFNwZFd1QTRZSmdJWA?oc=5",
+     "date": 1798043253000
     }
    ]
   }
