@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:28:11.816Z",
+ "updated": "2026-12-26T10:30:59.287Z",
  "categories": {
   "calcio": {
    "name": "Calcio generale",
@@ -633,12 +633,6 @@
      "date": 1797722505000
     },
     {
-     "title": "Sassuolo-show in rimonta: 4-1 rifilato al Parma di Gilardino",
-     "source": "Eurosport.it",
-     "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPaXdncVdBeGczUGRNdHFWSHJKdmVCaVI4Mld0eHVTYWxFQjN4T0h5U05KTEtpUjFHSDVWNFpHcjAzLV9BQXJEdExvRGF6SEdMeEY2TFlLSVFJY0JERU9ZYkRLS1J5cGt1WFd2OGpJc2ZYV2NsUm4xckZsSl9ONnBNNDBzRFctdEkzZm0wQ3BnVE5OOUJueXk0S3kwRk0xU21vNEQ2bjBOV0oxaDJnQ0NTcndqclRvVUk3VGdVSDFMZGx3LTAtRmhQN1M5aV81bF9BM1pGOWlpS1lzUWg3VHUzLXBNRG1Tcy1HaU9yRE5SM3BRNEJXM1JNV1RFZkhrM3lXMW9MM0h5R0ZjZVBmdGlqNVBPQmZROEJST1pnMFY0UWphZGpwM2xneW5UVnd4MGs?oc=5",
-     "date": 1797707104000
-    },
-    {
      "title": "Serie A Enilive | Le foto di Sassuolo-Parma 4-1",
      "source": "U.S. Sassuolo Calcio",
      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRjNOYndCbGpMd3FKQVlxSzhYYjNNSE1WWHFqaWlGR3ZVSnN4MEVPMHNuWFlzUDdCLW4zalRmWGhQUzg0RU0wcFhkY3ZRMjVXeVQtWnhwNG1kRTJJMER4SmlEZFVmbFpHQ2l3YXNaS1pYbXI0Ti1FSExrUHI5clg1Zzh2dUhlbjlGODlwV3lmQy1hZw?oc=5",
@@ -865,13 +859,20 @@
   "citta": {
    "name": "Parma & Industria",
    "ok": [
-    "Google News",
     "ParmaToday",
     "ParmaLive",
     "ANSA Emilia-Romagna"
    ],
-   "failed": [],
+   "failed": [
+    "Google News"
+   ],
    "items": [
+    {
+     "title": "Natale in stazione a Parma, una trentina di persone accolte e assistite dai volontari: \"Nessuno deve restare solo\"",
+     "source": "ParmaToday",
+     "link": "https://www.parmatoday.it/attualita/natale-in-stazione-a-parma-una-trentina-di-persone-accolte-e-assistite-dai-volontari-nessuno-deve-restare-solo.html",
+     "date": 1798278937000
+    },
     {
      "title": "L’aria olandese funziona: Ondrejka dà segnali di vita, così può tornare per restare",
      "source": "ParmaLive",
@@ -1029,22 +1030,10 @@
      "date": 1798214624000
     },
     {
-     "title": "Parma, donna in stato di choc davanti a ospedale soccorsa da passante",
-     "source": "Sky TG24",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aaTczMGFYaC15ckRPc0h4XzR0dUlzRk5wRnlzNkRWcXlfeEh2eDZhVEtVT0ltLUlicDVIR2JUNjc4bnR3Y3VnNHpOQWtNRzlUMjU0UmFlbEdIdnZvSUNVLTYyTmxwcnZ2b0R0RElYWnRoZw?oc=5",
-     "date": 1798214404000
-    },
-    {
      "title": "Orsi a PL: “Gilardino non ha cambiato trend, ma mi fido di lui. Che lavori sull’aspetto mentale”",
      "source": "ParmaLive",
      "link": "https://www.parmalive.com/interviste/orsi-i-pl-i-gilardino-cambiato-trend-fido-lui-lavori-sull-aspetto-mentale-258179",
      "date": 1798212120000
-    },
-    {
-     "title": "Donna completamente nuda gettata fuori da un'auto davanti all'Ospedale di Parma",
-     "source": "ANSA",
-     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOOEhlRmgweV9DVWpzUjRiN2FPTlcxQ3JQNndfeW9iSV9Uc2ZWa25GcU9ubVFqOTVWVy01RXFDM3kwWkhnYzVKd05jU05RaVNZcVI1eXNPM3RiUDU4Z0pyeHpHcEt2eEVJWUE5MzJ1UEM4YndUdkJLYUFleVNLSjRVSzVubFJpU204ajZ0LUtscDV5VGpxZklJTWtrNWdmZlJiN0dSdnhGcGQyeUJhNEFDcnlQQU92SHVudV8tbGs5NGMwMmpaYnVRdWNlQjBFdzBhUndzTWszbUNEdzkwMnNNcXdtX2s2NjhZb1NVZnd1Q3Z4Z1BrdWZhTzlCT1dIYU130gGGAkFVX3lxTE1DZ3N3V2s3SFRXX2NSZEJnUHdNOVQtWndsZ3k4UUdIYUxpT2Uza0RGS3RwUV9iWHpkaVpxakZ5QmNEVXlUMWVnWnViTzFRd1Y2X3lDWHl5RE55YzczWFNwVEtwbUZ5dXdHbkN3UXBpZlF5bG9XRWNPbFpwS3JkWVRiTzVpTlN5U1JMSVBGTUQteUhqR1lCQzdEaGtrQWN4cThuVkxXWnRDeTlOVzQ0MklsUFhTMm4tczBJSGZIT1didk9tRE1LelZ2SktSMmpfZV9zam5oaVhZRlJ1aEt2MFBlSHJhZndpaWk0S24zUWlIekhMTjJHSlFRQkYyOUZDc1BFcndhZ1E?oc=5",
-     "date": 1798211580000
     },
     {
      "title": "Gila vuole il 9 fisico: si interverrà per regalargli un’altra punta?",
@@ -1165,12 +1154,6 @@
      "source": "ParmaToday",
      "link": "https://www.parmatoday.it/sport/parma-il-monza-ci-prova-per-el-bilal-toure.html",
      "date": 1798119000000
-    },
-    {
-     "title": "La polizia passa al setaccio la città, in quattro giorni identificate più di 1.400 persone: 15 denunce",
-     "source": "ParmaToday",
-     "link": "https://www.parmatoday.it/attualita/polizia-quattro-giorni-identificate-1400-persone.html",
-     "date": 1798116160000
     }
    ]
   },
@@ -1178,13 +1161,14 @@
    "name": "AI & Anthropic",
    "ok": [
     "Google News",
-    "Anthropic (mirror)",
-    "Claude News (mirror)",
     "OpenAI",
     "Google DeepMind",
     "Hacker News"
    ],
-   "failed": [],
+   "failed": [
+    "Anthropic (mirror)",
+    "Claude News (mirror)"
+   ],
    "items": [
     {
      "title": "Così l’intelligenza artificiale può aiutare a scoprire i tumori ovarici: la ricerca nata a Torino",
