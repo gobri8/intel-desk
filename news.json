@@ -1,33 +1,34 @@
 {
- "updated": "2026-12-30T08:01:08.672Z",
+ "updated": "2026-12-30T08:15:59.205Z",
  "categories": {
   "calcio": {
    "name": "Calcio generale",
    "ok": [
-    "Google News",
     "TuttoMercatoWeb",
     "ANSA Sport",
     "Gazzetta dello Sport"
    ],
-   "failed": [],
+   "failed": [
+    "Google News"
+   ],
    "items": [
     {
-     "title": "I dieci talenti esplosi in Serie A nel 2026",
-     "source": "PokerStarsNews",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBsRlRHcHBVZG9oNGtaaWhqdG9ibTN3bHR5X1BsWjZJLVdlQXRhdGdhZlNpY3EyZEQ2TkhBQUpWMEVSTkJhYTFPbk0wS0hsbU9FTTl4MFhFYkhLNGdGYlJySmtLcEJHdlp1SUhZMjRNcEV6bFlUX1U1WXpRTQ?oc=5",
-     "date": 1798617464000
+     "title": "Occhio a Vitinha: Cagliari in vantaggio ma attenzione all'inserimento del Parma",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/occhio-vitinha-cagliari-vantaggio-attenzione-inserimento-parma-2308257",
+     "date": 1798617875000
+    },
+    {
+     "title": "Milan, Gonçalo Ramos ricorda: \"Rui Costa mi fu d'aiuto in un momento di difficoltà\"",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/milan-goncalo-ramos-ricorda-rui-costa-aiuto-difficolta-2308250",
+     "date": 1798617607000
     },
     {
      "title": "Diogenes disperso in mare, trovato il corpo del figlio di 11 mesi. Morte anche madre e babysitter",
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/calcio-estero/diogenes-disperso-mare-corpo-figlio-11-mesi-morte-madre-babysitter-2308254",
      "date": 1798617396000
-    },
-    {
-     "title": "Calciomercato LIVE, tutte le notizie di oggi 30 dicembre: trattative, acquisti e cessioni",
-     "source": "DAZN",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNHMxLTBhbWRFcjl6b1owQ2dyQUxvZnZGQm9EMzNZdFpGcERqbUFkQk5NOV9EWmJDU1lFTmhMRmRjZndIRGJqa2Z4ZGJycUwxdjZYeEZpeWhvRUE1Y3d2UW83eTc0Q056R1FpaWVMMUhKUUFRajZOZnExSnIxd1pyWWRYUTljSG5wM3R1YlBMZHBIT0Y4R1Zjcmk1Rkloak83RlViMXlKd3RVdHVMb2tacE9nWGdXQ1BuWXNMaVFDSm41R1lIOUphRUdxeUxXcTZDQVJj?oc=5",
-     "date": 1798617188000
     },
     {
      "title": "Per Lang il Napoli valuta lo scambio con il Galatasaray: da Singo a Sara e Yilmaz",
@@ -54,12 +55,6 @@
      "date": 1798616327000
     },
     {
-     "title": "Calciomercato Inter, spunta il difensore esperto: proposto Yerry Mina, la strategia per gennaio",
-     "source": "Il Messaggero",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdnFJUWE3LWxteEVOVHVGZjhvRUQ1QzVoNXlpOTF0YzhQOWdndXJPSkZJVmdwMFk2UUhsVXYzMGZubmpKdHZtVERSUVFVRTloNTVQMlFrQzd2SzlIMEQwNlZTdmVZWmpGNmgwbkdPU1F5ZXdycGJMSGFHNE5Uci1oSFdTOWk2d0VHcEdjYzVLOEdxMTRicTF4V3RFelpYOWFOVlHSAZ8BQVVfeXFMTzdLaGY0MTJWNjJBaDRGS24yUTJFZ2RjMWY4Rkl5dTZwSWVGUWJyY2U4VWdzc3VlSlAyV05PRDRDRlJFc01uckI2YnVZWG40elBKMXEyX3RZQnJoS1k5WGw0RnA4dmxQS25fZXFibzBNODdQcDFwSE0tZnB1NHJ1YWpRTG5Qd0x6MUQ4b0NrRGkwQUY2VHc5QTJqYzJocjRn?oc=5",
-     "date": 1798616225000
-    },
-    {
      "title": "Nuova avventura in vista per Chiosa. Sull'ex capitano dell'Arezzo due squadre di C",
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/serie-c/nuova-avventura-vista-chiosa-capitano-arezzo-squadre-2308249",
@@ -70,12 +65,6 @@
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/serie-a/milan-goncalo-ramos-endrick-giocatore-arrivera-aiutera-molto-2308246",
      "date": 1798615800000
-    },
-    {
-     "title": "Catanzaro, Cosenza e Crotone, il calciomercato è caldo: tutte le trattative delle calabresi · LaC News24",
-     "source": "LaC News24",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONnZZcW5mdExGbHl6Q1IzVG9JNDluVmVtV2xJSk9HZXVuUnJpcXd4TVF4bXVPeUxEd0d0TlhGdTJWSDRlRVRoZGw1VHBqeFVXQTNrVTQxaDN0LXRxTzNzQVRCWS1hTF8wdXlBc3NfZGo4NEtXWWVVSWZ0OGd1bWZwZjhnVjh2WkZNSE45Y00xMHZacVlHV01WTDZ0UDdYTm5fbVV6anRnck9malNkYWFqaXJKbnM2U3VfWHpoVFpQcTlYS29ManJj0gHMAUFVX3lxTE11TjM1OHNjcWl5QVRPcUU1TWlQMWlBUzZzeGJITVFFS0tzVE1Nb3N0cTVGekJNWWtrZElWZWFra2RjN0N6ZndlbGVDcWxZbzhCSjV6eHh1SE1kUTBxMnFYVzdLX0xvWC1IOVdMTnFwRHl5RjZpb1F4VEI2TW1TMnp6cTJQYUxQY3pGbkRWdldxYmJBRHNKSkgyc2VsdW8zQjQ5SHJ6dEw2WTI3emlPOWxET0FLSTlCTzR1Ui1GZ1Vqblg1VEJ5ODJMVzdFLQ?oc=5",
-     "date": 1798615794000
     },
     {
      "title": "Inter, Calhanoglu alle firme per il rinnovo: i dettagli. Poi tocca a Thuram e Dimarco",
@@ -100,12 +89,6 @@
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/fantacalcio/fantacalcio-5-attaccanti-scambiare-dybala-ramos-2307923",
      "date": 1798614924000
-    },
-    {
-     "title": "Calciomercato, il potere dei procuratori vale 1,33 miliardi",
-     "source": "Italia Informa",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeGU5MTQzMUxCd05ETl9VRUJPZFhHTldRYjhOdHpoV2pUMjI3T2dCNWRTMm1SbHdhWU5LNlo2NXhtSVd1a2liUE9XMnR1RkJuRi0zd1d3dzhSYk1kWnItYkhDWHl3djd4TzZ3SzRHV1ozbzlxVGd4MnI1bGlvMmE2dnprOE54a0I5?oc=5",
-     "date": 1798614849000
     },
     {
      "title": "Roma, riaccendere il motore. Adesso non sono ammessi errori",
@@ -150,226 +133,34 @@
      "date": 1798614000000
     },
     {
-     "title": "Lukaku ai saluti con il Fenerbahce: Emre lo scarica, il Celta Vigo valuta il prestito",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/calcio-estero/lukaku-saluti-fenerbahce-emre-scarica-celta-vigo-valuta-prestito-2308238",
-     "date": 1798613844000
-    },
-    {
-     "title": "Lucca costerebbe al Genoa il doppio del centravanti più costoso mai acquistato",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/lucca-costerebbe-genoa-centravanti-costoso-acquistato-2308129",
-     "date": 1798613628000
-    },
-    {
-     "title": "Yildiz-Psg ci siamo: attesa l'offerta ufficiale. La Juve riflette",
-     "source": "La Gazzetta dello Sport",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQVFSMW92QjBRTWZaZ083MzVUX0JsQV9sR1pwcTNHbUxRWDlROHRYWGFRVmVQOWZIcHhOV01VQnZmR1ZxZk8wY3lwcXZqWEtHdmVzdFllYlIyVk5VcVZsbVRoaFV1aWZtb1FpVTRxM015b3laVEVkSGVDa3I0SjNhWGg0eUliS3hoVGVsMjF1WUktQlNaZnZWVVBsVXdhYzQzbkdlOXRYbUtmX1It0gGyAUFVX3lxTFBzaDk5aU5nT3J3aThldGMwTFA4bE5JdTNzeFRpSDhWTnJMUnlWUmFtdERGelB3RVpQRUwyZW1ELV9DVDNoUnFza1drVVZxMWRHeExVYmRRNHlIR3dfdThtQ05jTVd4emdOME9MQ3d2SmtmMG5EM0U2VDdPTHF3Y0dnRlMyMFlKTzhXNk9hcFljN0UyUzFHRTNVd2NNekpvamFKd0pmZkUtNlB6ZFVlWFVTeWc?oc=5",
-     "date": 1798613479000
-    },
-    {
-     "title": "Milan, la squadra aspetta Endrick. Ma il prezzo sale a 70 milioni",
-     "source": "La Gazzetta dello Sport",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZHlVNzIzOVpiYldzc0MtZmp1ZmFsMlJKNFdXUTMzd0t3V0g2cHpRcXJPM1F4Q1JXcU90aUxuaUFUNGZhWWU3UngyVDhTZ1l5Q1NNMXJGc3ZUdXFxOENyVExRaVlwUVFrdUpacDFDSWNiSjQwaWhveHgxVW4xWnMxeVNhYU5sdXI4cVRGcXBDRnk5Q0QyUHlqa0kzeEpJN194Wkh5QVRQbVhndkJUc3JLa2lB0gG3AUFVX3lxTE1nVEtKbjNEakdLc2ZfU2RwdkVUZXRYQkF2NzBOb2FWTEpneVNSR19rc1hvNFpQTmNyWEE0THI1N2ZtUXlYR2ZwZ3I0cUxDeWJtVE9HV1BwaWZsaEd4MzlQcXY4a0UySUJmWWkzeGlseHAxRVNwY3p0N3pwZ1p6SHZKWlFvNEh6UGtYOWVma0R4RVJzNm14SkFTV0RKbXhHT1pRRi1nUFBIRlRjQkMwVjFKWUhXZXZycw?oc=5",
-     "date": 1798613407000
-    },
-    {
-     "title": "Serie A, gli arbitri della diciassettesima giornata: scelta azzardata per Inter e Lazio, Maresca per Bologna-Juventus",
-     "source": "Virgilio",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd2RhNlNzNnA4bWRXZk42em1aOUVjajEtQ3hjMWJpWFFXb2JuY2FvNkdKQzg3cGQwMlNUNk81N0VtQlFEaGU0em0wVjZNZFc1c2MzY1VEZXVlYlhERFVjTWUtN2RUMUliQVFxX1hlNGJYaUFSWUlwMjA4NXh2MlhnMVVwbzIyelJTSmRucVRxdDVXVmfSAZoBQVVfeXFMUE94VnVRcFJRWGZlbWlYSXVZdDZ1ZlVWbGMtb3V1cmNCVl9laWx3aXQ0OVBsMXVlRTBpWUdXQldyU2hTaVdfUFAyOTFzdDBsSTYtQmE4dlZpcGpOeWZPM05pSVdtX0lkdFNMcXY0ZTdzcnF0X05XVXBBRHU0V2RjVHdfRExjSmM2N2NyOThEdXA2N1BjRy1kTkRLdw?oc=5",
-     "date": 1798613160000
-    },
-    {
-     "title": "Calendario Champions League 2027, chi passa e chi no: cosa serve alle italiane per qualificarsi",
-     "source": "Moveo by Telepass",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcllFLV9rZWFuQzJSd3VMcW5CZ254NGpvdW5Tbzk3eVIwYzc0U1NzTmdVX1hleGdrY2t6ZTBFNTgyUnhZQTN2S1hYckNVZDk1bVEteHdtWnkwSlMxWVdqOGtaOVJQcUhMT2xFY0NCVVR1UE5ueF8zMUFZaEFlYVpuc29rUDFrMEJ0M2FzMQ?oc=5",
-     "date": 1798612226000
-    },
-    {
-     "title": "Pagelle serie A 2026: il miracolo Como (7,5). Milan, l'anno scorso una ferita aperta (6). Conte salva Allegri, la Juve è la peggiore",
-     "source": "Corriere della Sera",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZHZicHFKM0pEZXc0RnlLYXR5eUdGSG53RGplTUZnbWVoNVRUMUZ0WjZvVGFhTmM3elBhc0lYUmNkV2draTV3QmxtclJpMnc1OU9GNnVBcFhIalUyYTNJRk9EbDc2enNYMFNXUDlZbnNobTdIcFRzU0Nfa3JncThzb0ZITkdHZ1E0dGlTeC1Zci1uS1FxSGg0N1JaT2RxUklnOXfSAacBQVVfeXFMTlp2bFluU2xtNHU1X3o1cHBlMldwTC02UFBPeVJvd295dy1jYnlvbUhmTGpYRDZpWkJCUFNwbFhZdmxDdzJCcHRJaDlVZVJ6UFZfOXQ1TkxmbnJmWHJnRnRqZFVVTlhHVV9KSkQwdFRwSGQySjdEa2RydHA5MFdiUDhSRzRzRTlTQkpMUzdOZ1NqRWI5ckYyR0hqbVhoUkJCX2ZIanpOTW8?oc=5",
-     "date": 1798611207000
-    },
-    {
-     "title": "Calciomercato Udinese, spunta l’idea Bobcek come centravanti",
-     "source": "Messaggero Veneto",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOFBrdl9uYmVScFh5Zmg1OFVPUmN6aEFLS3JyU1JpMGt1RDJ6Y3YzT0RTUzZqYzZaZGZLMGJsRU84TjJVWUZMVkE3YlBxN2xrQmd0bW1hV3Q3elg5ZE92eTF5T1NDX1JDLXRWR1NycXhBbmdDZUJRYjBMSlhzVHNEQnF1c2wyMElEVVVROEpKczBoMEZLai1QU0c1WXdBYngzNkdoR1VWOA?oc=5",
-     "date": 1798610400000
-    },
-    {
-     "title": "Serie A, le rose più preziose: Inter prima, il Como supera la Juventus",
-     "source": "Fantacalcio",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONDh5RlVxcTVhSmdRZTZhbzB4ZEtOZTJydHljX25rSVp1OFJxQ2IyUUpMQTA5Sm1kX3NBYlFrVHlyajVoTGswbVRPQmdZRzRoQ2FZTmNTWWR4Y21hRkdIODUtTGg1NUF3czNGakFYY19jNlZpTkV4S29pMzlIdGRsV3k4YWVNRG5ZN0xXb0tKLUpheFVBUTN4UnEwSG1KMjFDMU4xWHNOakFySm0xOV9zbDRoZDh0WDBHdlNnX29lVUFpbEpqWGhNVUZlVdIB0AFBVV95cUxOVmxETWdNTVgtZnBkcUVCa1UyZjRYdUd1UmV2TzlVX0ZWSk9PZ2xqa1lyQU9fVFJNNVZGMjlZWlV4bGxCOFNuOC1WUDR2YVh5V2xkeHpWeFlJWGp5dDE3TFp3QXl1NkUxQzJYOXZnb2RONTVsUnZQRG45VU1HcFR0UnNOOERULVkzNGtiQlloWVhhMDY4OFpGLUpEVnNPTVBlYkl2eHFZcHAxNTk2YV9JenRIdXBsbUtIZVNuWWg2dnBYZFpHb2I1clgySms4TGFY?oc=5",
-     "date": 1798610280000
-    },
-    {
-     "title": "Calciomercato Lazio 2026/2027: acquisti, cessioni e trattative della sessione invernale",
-     "source": "RomaToday",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORUFmMkE2c2toMHVXUTVBeE1MeTh4MU5xWjZkbXhYdFFWM2JVTGNralFjNUlwbnU2MGVKX3JrZkYxYjNBVm5SaW9jY3Iwdzl0bWEtUHVPeFBZUW5QUDVwdnhUSnFscnNGekljenhtOHltMXoyaTk4dGNKc2Vxc3AwTkdOUWY2WlRmQTdvU210S2V0TnpsUDZwdnhtcjBrSl8yTWtNMjg4dzlHd04xR1g0VA?oc=5",
-     "date": 1798606691000
-    },
-    {
-     "title": "Calciomercato LIVE: tutte le trattative da Lucca a Rüdiger",
-     "source": "Sportitalia",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTVMzUDRfenZLMjRuVTk0aDVNSGp5LV9tUEVzS3lkaFFJOHlFZTdiallGRF9KcEZHanczeGJqRWM1NFM3S3dKd0kzMnZjNndzQ1Rrb3kwSmFpZXhRTGNrVVJQXzBHZm9oMWRIZHM0aGpJSXlqWGlkM2wtVHlJVE5uUTJhNFNQSzRSZVBwN2pGdDRWeHFlei1hTFRyUHNEb1lK?oc=5",
-     "date": 1798596606000
-    },
-    {
-     "title": "Le designazioni della 17ª giornata",
-     "source": "Lega Serie A",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fOXhIdlJELW8yLXhCS01MR2NqQW8xd213c09scUItVXJYN3JnY0EtV0ZLb0xwRDhiV1doVFZPa1NiQjkzaTIwakJEcnBUcUZtV2MwTTRmYWFad3RjUExTVFZ2RllZQ2tQZUx2NFdsUnB6ZnBVWE44X2tZcUtIQQ?oc=5",
-     "date": 1798590602000
-    },
-    {
-     "title": "Calciomercato Napoli, il Besiktas vaglia alternative a Rrahmani e Politano: le ultime dalla Turchia",
-     "source": "NapoliToday",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdTlzemtjMXBLMTU0UnFYU0JHdnRVLTVEZjFIdlExcGZLeDk1WTRmQURhQUgzOWthM0FDTDA1bl9fVElsbEFIbmtkWl84UGVoaUMzVDdpcmtaZHhUaTdwN3RnUDR1QTNubUQxblBTM2dPS3pnbG9EcDBXWnBXRXM3Zzh4ZGdoRlVVaFc3d1JjVjZQYS1oV2pXSnJfMjgxSkVacC1FTXFPOWVJdTlO?oc=5",
-     "date": 1798585200000
-    },
-    {
-     "title": "Calciomercato estero, le trattative di oggi 29 dicembre: il Real Madrid cede Pitarch, il Manchester United alza il budget. Novità Olise e Balde",
-     "source": "Calciomercato",
-     "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPSElFcFM2UHpxZ3dtTXluTTB4ZkV3Y3ZYaUk3aktzNHpiODhvM2Q4N3o1MkR6YTdBYUh3MEZzM29OUnd0MGFDbUlENURUbld2Z0FtNDRjU3E1bDkxLTh3RDdCVE9BSHZ1RURtNjhkRWVibktyc3g3Tlg4MFFDQ0Y3R1JIMFpVUjZaOEtZSjBPcWhQVmNDNWVJaG5QbFg5U0dKQW91eHRsV3YwbC1HUG13TWZPRXE0SGoyVHJRcTNpcmRtMF9IZ2w0ZjlURTU0cEJrdl9qSDdwOFo1MnlqRmI2Z0RDbzhMZnB0UTlxRk1zQkJfeE5lSWEyRW1XOW1Zc0NOTldSbmxob2pEUTRCdDM2WGFIWkhhUFprdld0SUxNb1N5bU0?oc=5",
-     "date": 1798585036000
-    },
-    {
-     "title": "Calciomercato Napoli, De Bruyne vuole solo il Psv: i dettagli",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM2VsNzVPeTM0Wkg4VVNBU0dCUzZYZktoS1o4cU1JSDRPUmV1WmNpR05oVHVzSDRETmdnOGE2V3RZdlZCa2ZXMkJGaUNHdS1CS3BtX0hGVW1SQ0hLRnRBTFFqTHRWRWN4UmNSS2FRM0xHTGEtUk5nc09yNENZMG1fS1hEUHZIWENWU0xSakh3?oc=5",
-     "date": 1798584865000
-    },
-    {
-     "title": "Calciomercato 2027, tutti gli acquisti ufficiali all'estero",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcnBBbzhLS2tJRzRoYXJNSk5GXzBFbktKWHpsV1FvcXhEaFZwNWpkNEtINzlpWEQtSlp0RmxvaTVFSHdFSXF0cThhVGVILXlJSkxwVmFaakRrRGxLc1E4Tld1SXl6ek1fRnhEaFFJY3h1QW1XbUtTYVcxVVlJc1huV3RVcXBrZw?oc=5",
-     "date": 1798584545000
-    },
-    {
-     "title": "VIDEO. Calciomercato Napoli, De Bruyne vuole solo il Psv",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQS1tSk1DMXZ6TXhjOU0wbDZXQnNRRlQ4QnFCZFJPSnl6Q3Qyc3gxWlBpUFo2Qm5qcjBxbjBxMDFpcktRQVQtR3lNd0YyMnF6YnhvY3NPdEI2TzVvQkFJaWhXeWQ4VzBDQlRLY25qRFdVUTJIT1k0UUlXR0ZtaGk2ODlReGlSS1gwMmVTbHlYQTVqWVlmX0ZiYW5JVHFfY1da?oc=5",
-     "date": 1798584049000
-    },
-    {
-     "title": "Calciomercato: l’Inter fiuta l’affare Mina, via in 5 dalla Juve, sviluppi clamorosi su De Bruyne. Varela gela tutti",
-     "source": "Virgilio",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZmN2a0lXV1dnWEtNSXdJUmR4YUtqTnk0Vm9MRUZ5NXB3Qm52eEd3b1VrR20wajNnX3pDYXI0TDhPNVl0YXF0UG8yVEFsVkZheTFFN3lWRUQ1dHBOcmpvRjBJM09UZ0tSbm1icUtDMS1RX083UWRsOXJwWWE4a0NKckJycWlHX2ZMQlR3eXpmX05NQW9PbGVTQXQtREtLd215UXhkTHFQSklwcldkc2JxZFZmN0dQc1RKSGMxWV96a2xUSC1zNGxZblJVeHpscmxQdG9zdTRYNEdJanpNb2fSAeQBQVVfeXFMUGpORlV3V3dBMFo1d1h3RXN2SkVBbmF4U2NEWWJlQTRZWU55aDBPUFRURHF1MnAtdkozSGV5Z1VTRkwtMGJQSGlKVU1SYTJibVo5ZDhQdGM2QmZrSHNHcnhBOEtSMHRvV2xXa002MnNTdGRVaWhQTk13X09vbVRDSEtBeXY4SjE3bkR5SElWSW5TZGR6LWVRUXV0UzZySmRlbU9jNnlWUHptbFZRZDlzNlBmaWtjcUppMFlDQUlKTE85OUR0alJxM3hmSTdLSDdUS2V2NjBZV0ctaXJWTklGc2laM3Ff?oc=5",
-     "date": 1798583400000
-    },
-    {
-     "title": "Calciomercato Napoli, le ultime notizie: Andrè arriva, Lucca va. Pista francese per De Bruyne?",
-     "source": "NapoliToday",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRFMySENNaHZKU1gyQjVDR3BlR3RwZ2tGUVZkSkEwaHRqeWlKbUdkUDE2MTZqM0hyT2NQUUV6S0RTdDN1R3IxYnUwaWI1OHp0eDhrRkRZTkhDWkpOWXcwZFVuU2h0ZnpnOHhlTWZjSm5lNDUtRURXU2Z3aXI3LTZYRzlWamRXb3dJSWs4STEzVGxSV3I2Ulow?oc=5",
-     "date": 1798583400000
-    },
-    {
-     "title": "Juventus: Yildiz non chiede la cessione, ma il fax del PSG è in arrivo",
-     "source": "Calciomercato",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbGMzWEM4QXJoT2JEZ3hKdWx6cm9uaXp3cExTUS1YbGJHSGkyaEQ4RkZja2NlSWkzWDE5c1BtU0FpVnhuRzFsU1ZCcW9WT2JpeURnZkRVeDM3RzZSYUY2dUFkQWRtQnRBQXBFTHludG95ekFYZHJpMzNzVnRYeXlGbGZZTUdMdmY1QWxVSVEtbkxDOXFpaGVMdTJfSHY0VUV3YXAzdUxacnhUYUdQN1RkWEpPaUJkdmFjR1Mxd29aQTdhcUwweFNwQVZGWl9DM1liLW1KSkNIUQ?oc=5",
-     "date": 1798583300000
-    },
-    {
-     "title": "Mercato, le trattative di oggi 29 dicembre in Italia: Napoli, c'è André, Lucca al Genoa. Rivoluzione Cagliari, Abraham-Frosinone",
-     "source": "Calciomercato",
-     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQYkpFcHNFMGdtbWtYZERLT3dYeV9YaXpCbFlWaXRLYy1hSXI1bXhIMW1hRmo0MF9aLWcxSjV5Um1RaklYMzBiZGw0OEZBRlo0VFZZYXZWYno3ZmRYaU5xZEhsQjE4MllHOW93bzZwZ05GdjhXRzJDSVRnUi1CbEdvaENkNDNIWTFvM3ZxX2RBcnc3VGtaWWJsTGpqb1VlTGxqQVlSb3BIRmxCTEdJTkpZTnBBRXhmQ21JbjFNNW1XRlp5MHVaTEJaUmVselNseEpOdGQ4ZWZPLThFSHEwUWVid3JvdEVjZ2xZMmZjci14UXV1ellTTFFaeUJxUFVwc0NvZzloY0ZMT3dLRnBa?oc=5",
-     "date": 1798582719000
-    },
-    {
-     "title": "Manchester City, Maresca esclude Donnarumma: in panchina contro l'Everton. L'Inter osserva",
-     "source": "Calciomercato",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZmx4U25hX2tWN0k0dHNseEM5eU5ENmZ3Qjl6XzJhNkRWWExxOWVzMmFWYWxkaVItRWhDa2lpUGJIOVZMVDBXbHRJZVhqNDlBZlJfZ2ZkUmZNRDFjNFlWT0FscW16V0Z2QVhKUFotWHVpQ3drSlJqQW1rVmNpN09sUG5scXYzNzRHbFFCUkFvTUtVdVM2UHNRTzZlQWlxYk9CcjJKSXhxems5MHdMYVhhd01OTThNcXU1VU0wT19Ob0JrcEFPT1gwWFlXQi14V0NNTmlJM3VheGVsM2dGSmc?oc=5",
-     "date": 1798582215000
-    },
-    {
-     "title": "Gazzetta - Inter, c'è anche Coppola per la difesa: ipotesi Luis Henrique nell'affare con il Paris FC",
-     "source": "Calciomercato",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMTZaeFVQOHhMbzh1UXlpbDA0TEdUaVVNRXV3bmpQUTc4UGFERHlpcUVSd2Z4OTd3ODZIUks3N1BwWl9nRl93VEo4cHdMa184WW90VXVLc0hwbkhDbUFIZTZfZlk4ejVMNEM3bFJXQVdWSm9WVHJRNENkSU9TOVp3YzF3NDdHQmxCMG5NUHotUHlIMzFoX0ZPUy1oNFBlWFhKSnlxX3Q0TmJHOHZ1d25mTUlkNF9yYW9qTFZzNkZVdEQxQ2w5bU9wVjFabEpmZkVsTVhQWjRXc0ZVRmZsUWc?oc=5",
-     "date": 1798579989000
-    },
-    {
-     "title": "Calciomercato pazzo a gennaio: girandola di attaccanti, da Lucca a Raimondo, passando per Chiesa",
-     "source": "Sportface.it",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVkNnLVBFeWx6d2ZiV0NpbmN3emxjeGg3UTBaMDl5MGRrazNzei1HMmo4bWh6Q0tVajkxbGRmY3NOV1N4dFpiaXlTSDV2cC1tWHpCSDdPZF9RQUlGREFaRU1JczNWVUZLSkRpWGF4cndlbGxVWHJfanduXy0tRFNsaFM5cnFHSDI1Ulh3WkFUX3pDNHRNS1E5Q3RwY3dwdFlxRHBsWDZkemwzTlVsXzZUTTQ2RXBUZ1RxazNYUjVvYXctQUtaZmsyNXRxRmJtMzg?oc=5",
-     "date": 1798578946000
-    },
-    {
-     "title": "Juventus, su Kelly ci sono anche Crystal Palace e Sunderland",
-     "source": "Calciomercato",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ0UxMmRiOTFCZkJnZGVqeTdZeGE4cVEyendrR0ItR1BLb0JOd2V2WVZfV0txcEtMZUViRlNoUThfcEZjQWRMYWE3Y1lnNmlEcmJ3RlhqOVNJc2daekR3QkozNmg2SUFWYlhRUllOS1paWE1sZmUyOEZsNWMxUlE3bHlnREFPLVlQVU5ETERRN05sR18xZ1ZRRWlaelJSM1Zla2NFNmxaWXZsRU5QZU1TVGtONDB6Nm5w?oc=5",
-     "date": 1798578684000
-    },
-    {
-     "title": "Calciomercato Napoli, per l'attacco spunta un bomber da oltre 100 gol in carriera",
-     "source": "NapoliToday",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPR3l5RGt5TFNCYXNJUUlfc2dFVzVJNUFpNVNhc043R2dOMTRBeHd2Z0dreUtLbEFuQzdPMklRcDQyYWdDSWFFUm1vaHcwY1JCX05Tc0tzNnQydFB4UXcxaDlSbXZXZ2NjQ1hXMGxxTWJVZk1TakkwcW5DMERsa3Q1c2VzUTdKemlqSEx3Z0tHT19zUzg?oc=5",
-     "date": 1798576200000
-    },
-    {
-     "title": "Calciomercato LIVE, tutte le notizie dal 28 dicembre al 3 gennaio",
-     "source": "Calciomercato",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeEJKbmo3eGhpRU02QlpTZURNemxWaWhkMzZDcmhkZ1VvMFJOejFjRGtuVUFveEd5UmszMzRZX1pRelBUMVotVF9JMDhhcG42RjEtdTVIOFhWcUMwQkFfaVNpYWgwWV9Cc1pfY1VWUS1zcld4Z0RSdWx4SGlBejY4bEdvcEVWVTJUcW13c2toaGZvY2pVazNPS0VOS1RPQzFWV3NvTHVaOE05dFFqV3drbEYtaVJfX1N6SjNuNS03UQ?oc=5",
-     "date": 1798575117000
-    },
-    {
-     "title": "CLASSIFICA. Musiala, Leao e non solo: i giocatori che hanno perso più valore nel 2026",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPalJteUotb2JoS19XanlpSV92alBDYnhxM2FrSzVLb1N3RG9uSjE5N0p5b0w2VlVvSmZybFlZbVVqZThYcEFEaUhzZ1RUQ0ZfdHNud0hhQU5STGQxc0ZyRFNSMzNEZzJydDZub3dSUFpJY3VBRHBxMWRWNFIzYXNwN1hialJLSVdqcmJsWGp1dEFhMDFhSy14U1llQQ?oc=5",
-     "date": 1798572471000
-    },
-    {
-     "title": "Calciomercato Serie D - Piacenza: non si sblocca l'affare Moscati, più vicino il giovane Puccio",
-     "source": "SportPiacenza",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZkhvNnFmaEg0YUVUd3p2S2N4SzlocHFkMlBOUVNPdGxURWRYX2dtem8tOGtMbnNPZFhSSHRucjIxMnNZNkRwTEo1ckVYdXZ0bnBacEJtTXpIRnExYThGT2lWcHdkUHZfaWlPdkZ3UExNR1gzOFZvMk12TzlXa0Z2Vm1tWnVrOUdGenpldlRMc3AtbVQ4Unh5NWZNRy1GdkFHMHBjZ3FXSGhkZk1nbUdvRFdRSzlhNEtCc3dBcXB6SWJRMkFyMEF0VW9aVG9wZU03ZGZQWExDWlVpYjdiODRDMnZn?oc=5",
-     "date": 1798572266000
-    },
-    {
-     "title": "Mina fuori rosa al Cagliari, l’agente: “Modalità che non condivido”",
-     "source": "Calciomercato",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVjFmZUs0YUtlcm1rY0hjb1hqYUV4LW9TVVNjaFNCMHR6dmNNTjFNNmVmNFItNm11NkNjT2ZVY1ZHTXhNcF9PQUdvOG83QVoxRE5CSlR3UWhPbFZaTml6U3N2YlZ0WjBYdWl4Wk9HX19LY0NHUjRpb19LcjljMXIxQ3JfRUstU3FoTHd3bFpDTEZxbExyOTBHaXpfSlVVbGV2UnVjc0Y2Y2NZUnVjYjFQalRrZUV5eUlMM0w0Q0R3?oc=5",
-     "date": 1798570838000
-    },
-    {
-     "title": "Da Lucca a Garnacho e Kelly: le 5 trattative che vi siete persi oggi (29/12)",
-     "source": "Eurosport.it",
-     "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPVkNxbkJjVXRJcDRhWlZ4Ul9faTF6QmhwMWw0alJ4Ym5QRFZWaERLTWp3WHUtNDJPbTJJUWRRTmdWTVJBZ1o3ZU1YcmdtMEFiTzQ3cXBDSnFObXBqZVhVYVBhcjhRemIxbVVGX1BwV2diZWgtazh6b3dWRk9MdkJPLWdmU2Ria2ZvcmNsanRscmZhOUhLNUowVTlxU0dHNlJ3dF9sQWNUV19tVnlRN2RuM3BxS1RZck1lekdpUUVYaFZaSnpsUTFMbThJdWxUNjZqQmg4OXNveHZkYTh4TVhpU1AtbXdZb21QbU5raXdGcEFkcGJkT2xkbF9GZ2lEclJwVlZqVVB0Q0ZDZzlmQ1VXNlFXVTR1REJsbWNDbHZoTTBEWmpPRjlhWVdpeW44MDE2ZXFv?oc=5",
-     "date": 1798570397000
-    },
-    {
-     "title": "L'idea Le Normand, l'intreccio con il Paris e il dubbio Stones: Inter, tutti gli scenari in difesa",
-     "source": "La Gazzetta dello Sport",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSWVEZDJFMlhVanJydURBUGNpRldSa3V0eXh0ZDRwdEhqcjMtVjRtZG9SVkdVRm53V202OVdwcGhRMDVnTUdXSjdqNG9fSXlhTlBvZHM0M0JTWU5VSTloLWxFOUFBUk8wV0pFY0p4RjNiSTBUT2tyQldEWHZqSlZod0JiX0JLVjRUVUYxemFOZ3FlanM5UFRoWTc4dmR6TTJwbzcxTlJ6RUJnN0xmWEh1a0tPWDhOTXo5Ym1UbF9rSWx3Zm4yNWJPbzNFNXZONDVJRjVoTUphcDd0djVpaGg2X1NyNm1XZFRB0gHuAUFVX3lxTE1FRktvZjE2aElsbUdpb01LcDRMU2QtdllzMS02aUJmY1R4NXA0czAwYkFkYVMzLUttUFM1WGxHVEZOV3pDN1N6Y2tjLVVLcElIcmhydHlJVFQxQV9ma0h3Yk9CNGpGdjJuS0tza0NHQjAtUkI1RGt6R0Q1VGZnWXhuSktDdnZrX1BmUl9FLVp5b04yU1hoUjNfdWRKMDNYYkptMUU3OWdBUVNPUWROSXpEeFhuclQ2bTJlaTJkOEdSVlVHV3g2dEpIaUlVNUk3MnhlbU4zcUtsV3FheEQzTnYwV0RucGNEMklqVDFmelE?oc=5",
-     "date": 1798569797000
-    },
-    {
      "title": "Serie A: Messias si ferma per un problema al polpaccio, salta Cagliari",
      "source": "ANSA Sport",
      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/29/serie-a-messias-si-ferma-per-un-problema-al-polpaccio-salta-cagliari_3381c44b-c416-41dc-890b-fe66e28986d6.html",
      "date": 1798569468000
     },
     {
-     "title": "Serie A: Messias si ferma per un problema al polpaccio, salta Cagliari",
-     "source": "ANSA",
-     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNmNydTJBbm1rUUJnQmdYbGlMTjVldDRrWDloY25lYW1SUEdFSzFfTFcyMktOMFBHNklCNDc1ajc3cVhlbUN5Zm54cWxsWGhMVDRHWWs2SzV3b1R6X3lDWTNIeFhYbWtzNkgzQTBaQl9KU2ctc2hleXlVU3p1bmlBbEZIZ3k2dm9KdEsybmQwa0ZnelR6Z3I1Z0R6bE81ZW0tQzhDdHRKQzUtZTJ5b0tIRjlIZzJKQkRNUjZOa0VEenJWTllsR21rWldMQkI3T2Q1UGJhNUdsTXNmYjdfcnk5Q001aC11S0hXZGZUZmR4c21LTE9GM19hcUx4a9IBgAJBVV95cUxPa1ozZVJwRkhaQzJvNVYwVE9kQmF1RS1oMGx5aHNFVk44bzlWUUpHVXhBVmVMY3VjZUJ4ckZpU2JhWlFGS2pCZzhEVGkwOE9XSmRnanlRblNtQXdWZmxuaW9ET2ktWUFFZWJ5RmVDS2NsSmVjekZ4allxNWl4UEZGUXhHT2RJaDFHbWtwY1ZvdFFnbmVJQzNyX3lyNWN3eVplaXJ2NVRBWk9JSl9lX2RGblRIN29Eejk5ZUcwV1FxdHhaZ1Brd3F2YkxFaGxtZFI4MUhGY0JyNXRDRExrdXMxalVSXzJaS0N6dEI4MWMzZC1KTTlod2VWdGxUR1h5dUli?oc=5",
-     "date": 1798569360000
+     "title": "Calcio, De La Fuente e la fede nella vittoria: 'Mai creduto nella parola fortuna'",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/29/calcio-de-la-fuente-e-la-fede-nella-vittoria-mai-creduto-nella-parola-fortuna_2faf2535-deaa-4c63-ad3b-fa6ddcaaad76.html",
+     "date": 1798562842000
     },
     {
-     "title": "Calciomercato Juventus, Kelly interessa in Premier League: le ultime news",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcGJLT2V2N3FoWTAxSTJja3FKRkJvb2JyU2dNR2l3SkNmbTg2SVdBbElxdGZRbTRlTi1hOV95N2VLT2tTTlNXZ0lmNHl2QWlZcWROOWYxNUEzdDh0YmZiRlBiUEhoQVcyby1UQ1pJTFRlNTdjMEtmd0xOZkJkS2xKWEFfVU4yZw?oc=5",
-     "date": 1798568777000
+     "title": "Serie A: a Pairetto Fiorentina-Lazio, Fabbri arbitra Roma-Frosinone",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/29/serie-a-a-pairetto-fiorentina-lazio-fabbri-arbitra-roma-frosinone_ac2710f5-e53e-4e7a-9109-0ec5bfdc46cd.html",
+     "date": 1798554185000
     },
     {
-     "title": "Milan, tutto su Endrick: in stand-by gli altri obiettivi, il punto della situazione",
-     "source": "Calciomercato",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMmNTaTRQOHdsNkFGRE9NWnhaZzdBUEhMeTBVSkpkcXprWVJnbTlNUFRTX09TT3FBaVdmcEZZQnl5RW4ydlNpUXpudXRKcmlIMG1sRTR0M2tiOXRKMkZ5cmVPQW5oajU1YWxFMWZobFU5WE1WdV9JZjhWRDNoU2VydjZiLWRrQ1FWS0NmcTFvRkwwS25XcXV1QzUxTzd1Ny1OM3RTOWIwY2l4VFlnNjQyb0ZxTXg1N2NsZUtKWFQ5MGRldw?oc=5",
-     "date": 1798568606000
+     "title": "Calcio: offese a Inzaghi e Palermo, procura Figc apre indagine su Izzo",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/29/calcio-offese-a-inzaghi-e-palermo-procura-fic-apre-indagine-su-izzo_489a8459-9a18-4089-9a58-e121616cedd2.html",
+     "date": 1798550760000
     },
     {
-     "title": "Lo scudetto col Napoli nel 2023, due titoli turchi col Galatasaray e la maschera diventata simbolo: il bomber fa 28 anni",
-     "source": "DAZN",
-     "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPQXZ5bUVWMjJKdnR2eklhdm9hWXZsS0Nkb1p6dWtERzZRWHk1LTB6UlBQbFdvU21HaFlZVWJtWTlBRlBlLVlDRUYzS0RZZjNIUXp1b2Jwc3hhSnVjLXZteUZ0ejRwN1RHN0dWOHJFUlRlVUNPU0dCN1dPSGJXVGp6TzJSYmZDcDFqVU9NWW13dFphUlZkLUxBcTFPVlJ3V3ZIZHVHM1huMi1RekU2Tk1DRy0tT1R3bVlrVDNYckdOZk9VQTNPRXNHcWRtWVRPRWhUb1U4eGtWdlltS0hBZVZhZWtxRWZ6ZU9HMjlINWo5d1pLc2VfZ2doeHFlN2x4RncyYXFnalBSeUVMdFZDYTkxU3pR?oc=5",
-     "date": 1798567967000
+     "title": "Serie A: rivoluzione Cagliari, subito via Mina, Nzola e Kevin Carlos",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/29/calcio-rivoluzione-cagliari-subito-via-mina-nzola-e-kevin-carlos_b059d26b-b33a-45e9-ac33-8d638496369c.html",
+     "date": 1798545877000
     }
    ]
   },
@@ -378,13 +169,25 @@
    "ok": [
     "Google News",
     "ParmaLive",
-    "ParmaLive Mercato"
+    "ParmaLive Mercato",
+    "TuttoMercatoWeb"
    ],
    "failed": [
-    "TuttoMercatoWeb",
     "ANSA Sport"
    ],
    "items": [
+    {
+     "title": "Occhio a Vitinha: Cagliari in vantaggio ma attenzione all'inserimento del Parma",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/occhio-vitinha-cagliari-vantaggio-attenzione-inserimento-parma-2308257",
+     "date": 1798617875000
+    },
+    {
+     "title": "Vitinha entra nella rosa di candidati per l'attacco. Ma il Cagliari resta avanti",
+     "source": "ParmaLive",
+     "link": "https://www.parmalive.com/primo-piano/vitinha-entra-rosa-candidati-attacco-cagliari-resta-258349",
+     "date": 1798617448000
+    },
     {
      "title": "Primavera, tra le stelle più luminose del Parma c'è Andrija Burcar: il croato incanta tra gol, assist e duttilità",
      "source": "ParmaLive",
@@ -518,12 +321,6 @@
      "date": 1798556915000
     },
     {
-     "title": "113 anni di Parma, le maglie celebrative in vendita per sostenere Solisalus",
-     "source": "ParmaLive",
-     "link": "https://www.parmalive.com/news/113-parma-maglie-celebrative-vendita-sostenere-solisalus-258307",
-     "date": 1798556823000
-    },
-    {
      "title": "Parma-Napoli, arbitra La Penna: crociati una volta ko, proprio con gli azzurri",
      "source": "SportParma",
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU3VnYnpjYmFJX0FzZDMxWXA3TGI5UXZkaTJRRWVwLXZqVC1keW05VTUtZDhFQ1VPYkpsMFVhQUNwQWw4NW55YUJsbmp1OEFhZ1MzT1pDVmhmRU9KbVJocllvRkVFTGlKZmQxMGMtZGZSSllTX0pOT0c4UE10YXNnRzV2eld2YWw1QXZsMHRyZ05uVDBNTDNuWVpEZ0tTVXhuRVFjZlQ4RXNCdFMyZURuZ2g4Sm9MMGM?oc=5",
@@ -600,18 +397,13 @@
   "rap": {
    "name": "Rap Italia",
    "ok": [
-    "Google News",
     "Hano",
     "Rolling Stone Italia"
    ],
-   "failed": [],
+   "failed": [
+    "Google News"
+   ],
    "items": [
-    {
-     "title": "I migliori dischi di rap italiano del 2026",
-     "source": "Rockit",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zN1F5S1lnTWFrU2c5SXZEajdjYUZ3UTFzQ29qZnEtYjN6RlBNSktEY2NWdldhQS1pQ2JxVGpVRS05RmFXRGcycHhzNllydjdIc2ZFWlVuWWR4QVhEbXF0NDA0RS1SaWxZaVZDaTFjb3Itdw?oc=5",
-     "date": 1798542000000
-    },
     {
      "title": "Sono almeno 21 i morti al concerto del rapper francese Tiakola",
      "source": "Rolling Stone Italia",
@@ -623,12 +415,6 @@
      "source": "Rolling Stone Italia",
      "link": "https://www.rollingstone.it/musica/news-musica/a-che-punto-siamo-con-il-nuovo-album-di-lana-del-rey/1048571/",
      "date": 1798363582000
-    },
-    {
-     "title": "Night Skinny - Silk Road: Un album di figurine del rap italiano :: Le Recensioni di OndaRock",
-     "source": "OndaRock",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQTjlHOGxFcHFSLXB5bmR5MkpkdDRpQzZ1NnlXdGJBSWdEY0I2dHZhVmd3OTBFYmJPSXk1clJPZXhGZ051MUo1bFhYZEZGWXFHOWJDcXVtbVZFZUQwWUlTOTcyN2EtWDhHOVFlT18xU0E?oc=5",
-     "date": 1798192553000
     },
     {
      "title": "Nesli presenta il nuovo singolo “Dicembre” e annuncia il tour per il 2027",
@@ -727,14 +513,20 @@
   "citta": {
    "name": "Parma & Industria",
    "ok": [
-    "Google News",
     "ParmaToday",
     "ParmaLive"
    ],
    "failed": [
+    "Google News",
     "ANSA Emilia-Romagna"
    ],
    "items": [
+    {
+     "title": "Vitinha entra nella rosa di candidati per l'attacco. Ma il Cagliari resta avanti",
+     "source": "ParmaLive",
+     "link": "https://www.parmalive.com/primo-piano/vitinha-entra-rosa-candidati-attacco-cagliari-resta-258349",
+     "date": 1798617448000
+    },
     {
      "title": "Primavera, tra le stelle più luminose del Parma c'è Andrija Burcar: il croato incanta tra gol, assist e duttilità",
      "source": "ParmaLive",
@@ -928,12 +720,6 @@
      "date": 1798557793000
     },
     {
-     "title": "113 anni di Parma, le maglie celebrative in vendita per sostenere Solisalus",
-     "source": "ParmaLive",
-     "link": "https://www.parmalive.com/news/113-parma-maglie-celebrative-vendita-sostenere-solisalus-258307",
-     "date": 1798556823000
-    },
-    {
      "title": "Derby tra Leoni e Zebre, la replica del Gruppo Est 155 di Parma: \"Respingiamo l’accostamento alle degenerazioni del tifo calcistico\"",
      "source": "ParmaToday",
      "link": "https://www.parmatoday.it/attualita/rugby-derby-leoni-zebre-replica.html",
@@ -1004,18 +790,6 @@
      "source": "ParmaToday",
      "link": "https://www.parmatoday.it/cronaca/patente-falsa-atto-falso-documento-denuncia-polizia-incidente-fornovo-carabinieri.html",
      "date": 1798544169000
-    },
-    {
-     "title": "Microcar si schianta contro un muro, 16enne in prognosi riservata a Parma",
-     "source": "Gazzetta di Parma",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNckhYUHlBRVRBTjR5S2RxNUtMSUdOclRDbzlsVE43UVdxaGl0SDFZSnllcnpYbnNydm9vOVVzMk1xV3NEcUNOVTFmUGVSQTAwc1ZMVWZsSUUxOTlfSmkzSmtSTGZZdXBMaEkwc1RIZWctVVkweFZub3ZMTWl3a1NWbWZLM19oVjcyLTF1Q2hrLTNJc1BlY0RDUXpmMnM1cnFMbXFoOF90UGZlc05mc05uOVJOY2M0SlNHdkNYMGltcTVMWVhad2IzNExyQVA2NlE2dWJiMW8ycw?oc=5",
-     "date": 1798469520000
-    },
-    {
-     "title": "Parma, donna in stato di choc davanti a ospedale soccorsa da passante",
-     "source": "Sky TG24",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aaTczMGFYaC15ckRPc0h4XzR0dUlzRk5wRnlzNkRWcXlfeEh2eDZhVEtVT0ltLUlicDVIR2JUNjc4bnR3Y3VnNHpOQWtNRzlUMjU0UmFlbEdIdnZvSUNVLTYyTmxwcnZ2b0R0RElYWnRoZw?oc=5",
-     "date": 1798214404000
     }
    ]
   },
@@ -1031,6 +805,24 @@
    ],
    "failed": [],
    "items": [
+    {
+     "title": "Edilizia, dalla riqualificazione energetica all'intelligenza artificiale: le opportunità della Legge di Bilancio 2027 per le imprese",
+     "source": "www.buildnews.it",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQUHdSaUYyb2xPOTRKRlpuc0l5aHNlLTNGZjZoRVpDcEFTV2lnTVFiQ19yWTg5U0ktRFJPV3QxTXF3ZFpLRGdVRUlONFFiVjlIVlh2ekZnbFJhZjFUNzdLa1N2SlF3a0R2VjNyX0dKYlFiWFpXU0Vfbzd3ZWFKYTlGcG5hc3RSem90UXB2ei1ESHItM3d3cE4yR3p3YUd6cXZZYVpuTVRUak1oVUVsZjdNQ2hYTjBtak91M1NEX1QwSFdCWkpWOUFiQzNKb1gwbHQxOGtrRGlJSlRjcjZDQVNOU0ZnNDRwYk1LOG5NY0ZuOU9oWEtkWXc?oc=5",
+     "date": 1798618200000
+    },
+    {
+     "title": "Claude, l’ispezione dei computer degli utenti e il potere incontrollato dei fornitori di AI",
+     "source": "01net",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1yd2RnZVhtX05YNnlrd0I3WGZLOVRoanM0bkRVb0JiMTFKYVlKX1ZYNzZBZTJQLTkwUEpwdERZLUdaS1dBWExwM1ZBWVRTZ2cwRXNvUkJDNFRmUGN2M2otMHBlODhLeERsZzdnODBLRlYtQWs0ajRfdFJncHljdw?oc=5",
+     "date": 1798617618000
+    },
+    {
+     "title": "Da Trump alla voce di Fidel Castro, passando per i vaccini e l’intelligenza artificiale: le storie e le stranezze da conoscere",
+     "source": "Torino Cronaca",
+     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOOGR3enRfcVd4QUlwYm5weXdXeVpyTWNDUkRvRENPZGZMV19BZEtjQkVvRjYtbFI1bTcySldQSnJKdnBlbUc4N1BKSTN5bnFmeGhxUU1KZld6WjVmZzA4RDlFcnpvbGVXeG9BZllmaHNQeG5VaUx5Znp1SWJVR0EyU045THQ2YU85NWpWV2p4TWgxMlNEcURFOWhSZkVScmlGTXJQY3o2U3d0UTZzV3lkVWRNRE5QdUlVeENBbkx6YjlON05IYjV2cFhjVnF2ZU9lcFptbU5yQzRXTkpfQTI3bUVGV01fd05zLTdrN09zTzJ1LTlzTC1QODE0Qnp4Y05feTdaTndwSTB5Zw?oc=5",
+     "date": 1798616675000
+    },
     {
      "title": "Google ha detto che un hacker ha rubato i codici di due suoi modelli di intelligenza artificiale molto avanzati",
      "source": "Il Post",
@@ -1372,24 +1164,6 @@
      "source": "macitynet.it",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVk1OX1JzWTYxaU50SDdnbi1DclRXRDlDUmtPbHdULS1JR0pCLVJsUWx0cFFDZC1VX1ktRjZCMV9lUktwLUZuLVpqMmhrbTh1dUN5bkZlM2hDbGdnbXdLZTBkWXBnTlJ5VnpvN2cxNWF1YWRIaUZWOXlHT2s0Z3lpRGxJbUlwRTl5YVJzYU9vQ09yRzg?oc=5",
      "date": 1798549338000
-    },
-    {
-     "title": "Hollywood e l'intelligenza artificiale: nel 2027 potrebbe cambiare l'industria",
-     "source": "Euronews.com",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUHlqLTJjeDRCdko1YTFKaVVlMmMwaV9QSFk2VVgwUFYzcVBvYWxFbVJQRXZPQl9vaWFoc3dwQzd3WFdiQmpUQzhzelpGdEk2aWprVjl6RGRhVXF2V3BaaEpOMEkwUjJwWGVYT1R1UFVKRmR3RUtKVG4wVHYyaGtYYXNTV2JVMmJzbEw1cElMTE9rWDNjSHpURG1xcmRaSmxuTVVwRkNDMUVKbk80Wlgw?oc=5",
-     "date": 1798548129000
-    },
-    {
-     "title": "NASCE IL PRIMO COMITATO PARITETICO SULL’INTELLIGENZA ARTIFICIALE NEL SETTORE ASSICURATIVO ITALIANO: L’INIZIATIVA E’ DI REALE GROUP",
-     "source": "TuttoIntermediari",
-     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNNWdEOEhqQjBPYzVvMm9mbnl3MWwzTFFMbE5Oa2hHOGhKeG5NRjJOeVpxN1NIZko1RzVjeVNZTG1fYi02aFdVT3E2QXZheWRWeVU1YUpjeUs0OTltN04xSnpVcUswZjJ6UWdOZU93Q0JEWjM3YmplaFptTUhIUmtpMVRwVUdfd1BaMlE1OW56T0l3VlNwcm9ZQXlLMFE4TGhCalFRZmhBandudDJkV0ZUOGVxMnhvV1JfRUljaUdvbFEwMWtiRjdUeUNWbUMxTXpEckFLSHVRdjBMSFhncjhaREJkNEJVWlNwTEU1NVFsS0cwdw?oc=5",
-     "date": 1798547755000
-    },
-    {
-     "title": "Intelligenza artificiale: l'Unione Europea vieta l'uso di sistemi che generano o manipolano immagini intime senza consenso",
-     "source": "Tecnica della Scuola",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQzhpVlRuVDhCUnVLMExmQ3hOR09pTDB1SjR0NE1oLXV3RFpCSm85VW1fUzhBdXBUR1hDUTNhSkQwVzBHVlo2OUNlekFYdVZXbUw2bFFpSHdYSTV3S2NhX280RmRpc0dQd2w1OHVSNWVOaTVONnJHZGVpWjV2MjkwYW9GeWJNTmlpZERRNXVMS3EtV1N6bVY4YVFTVklKc1kwemExRTQzR3djRk9UdFRoUk5keEdRdkROdmsyM0c3cVpxUmVZcmFtdk1lZFQ2SE5Mbi1fV2RHdWVweE9PNmd5WEN5WjNPSENx?oc=5",
-     "date": 1798547088000
     }
    ]
   }
