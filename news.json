@@ -1,27 +1,100 @@
 {
- "updated": "2026-12-30T19:01:09.067Z",
+ "updated": "2026-12-30T19:31:07.001Z",
  "categories": {
   "calcio": {
    "name": "Calcio generale",
    "ok": [
-    "Google News",
     "TuttoMercatoWeb",
     "ANSA Sport",
     "Gazzetta dello Sport"
    ],
-   "failed": [],
+   "failed": [
+    "Google News"
+   ],
    "items": [
     {
-     "title": "Calciomercato Juventus, perché un nuovo terzino a gennaio può giocare col Cagliari ma non in Europa League",
-     "source": "DiariodelWeb.it",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSjZGQy05dHhuRjFOMjExNlNqd3JWRlpMZXZHWW1ILVJTdUJaeEk3c1FVeFktLUZlNG9lRlNjeUVlSHJVZDBXd3JZUGxKdUFabHFtM0p6S0dkRjdwY0dpX29kTXdJSEEzSjVHSmdVVmRlSF9pWjhMNFQ5T3ctbDhhV2FKWGhMdkZkMHdZdV93OHVxdHY5MzdUd1BhdG1faUE?oc=5",
-     "date": 1798657050000
+     "title": "Bologna, la ricerca del centrocampista continua: spuntano anche i nomi di Payero e Mukau",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/bologna-ricerca-centrocampista-continua-spuntano-nomi-payero-mukau-2308416",
+     "date": 1798658764000
+    },
+    {
+     "title": "Fuori Ruggeri, Alonso stupisce: Aston Villa-Liverpool e Ipswich-Chelsea, le formazioni ufficiali",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/calcio-estero/ruggeri-alonso-stupisce-attacco-aston-villa-liverpool-ipswich-chelsea-formazioni-ufficiali-2308474",
+     "date": 1798658589000
+    },
+    {
+     "title": "Serie A: Fiorentina-Lazio in campo il 2 gennaio alle 15 DIRETTA",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/30/serie-a-fiorentina-lazio-in-campo-il-2-gennaio-alle-15-diretta_ed461db2-a7ca-40cc-a74e-e4567fd5e46d.html",
+     "date": 1798658410000
+    },
+    {
+     "title": "Pisa, Mbambi saluta: il centrocampista si trasferisce al Sint-Truiden a titolo definitivo",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-b/pisa-mbambi-saluta-centrocampista-trasferisce-sint-truiden-definitivo-2308462",
+     "date": 1798658293000
+    },
+    {
+     "title": "Kevin Carlos impalpabile a Cagliari. Dalla Francia sicuri: a gennaio tornerà al Nizza",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/kevin-carlos-impalpabile-cagliari-francia-sicuri-gennaio-tornera-nizza-2308437",
+     "date": 1798658140000
+    },
+    {
+     "title": "Calcio: 'Giocare 10 contro 10'. Provocazione di Del Piero fa discutere",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/30/calcio-giocare-10-contro-10.-provocazione-di-del-piero-fa-discutere_1ae39d35-69d8-488e-b54d-aeac0a1ef398.html",
+     "date": 1798658097000
+    },
+    {
+     "title": "Calciomercato: Andrè raggiunge il Napoli, Roma idea Chiesa",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/2026/12/30/calciomercato-andre-raggiunge-il-napoli-roma-idea-chiesa_4095df78-654e-4694-9d26-23569e15a108.html",
+     "date": 1798657927000
+    },
+    {
+     "title": "Como e Napoli, visto Zirkzee? Terza panchina di fila al Manchester United, futuro criptico",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/calcio-estero/como-napoli-zirkzee-terza-panchina-fila-manchester-united-criptico-2308464",
+     "date": 1798657860000
+    },
+    {
+     "title": "Come cambia il Genoa con Lucca: De Rossi lancia già il tandem. Può coesistere con Osmajic?",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/cambia-genoa-lucca-de-rossi-lancia-tandem-coesistere-osmajic-2308360",
+     "date": 1798657681000
+    },
+    {
+     "title": "Serie A: Inter-Sassuolo in campo il 3 gennaio alle 12.30 DIRETTA",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/30/serie-a-inter-sassuolo-in-campo-il-3-gennaio-alle-12.30-diretta_8e2178fb-7ad4-466b-9584-9ff4fb438458.html",
+     "date": 1798657505000
+    },
+    {
+     "title": "Serie B 2026/2027, il punto sulle panchine. Il Vicenza ha già esonerato Dionigi, al suo posto Liverani",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-b/serie-b-2026-2027-punto-panchine-empoli-affida-malfatti-tonelli-vice-2307771",
+     "date": 1798657440000
+    },
+    {
+     "title": "Milan, tutte le ipotesi per la difesa. Lucca riparte dal Genoa",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/milan-ipotesi-difesa-lucca-riparte-genoa-2308400",
+     "date": 1798657233000
     },
     {
      "title": "Carpi, rinforzo tra i pali: preso il portiere svizzero Abdullah Laidani",
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/serie-c/carpi-rinforzo-pali-preso-portiere-svizzero-abdullah-laidani-2308463",
      "date": 1798656963000
+    },
+    {
+     "title": "Genoa, ecco Lucca: l'attaccante arriva in prestito con opzione dal Napoli. La nota",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/genoa-lucca-attaccante-arriva-prestito-opzione-napoli-nota-2308465",
+     "date": 1798656797000
     },
     {
      "title": "Un Puma per il Prato, Ivan Varone è un nuovo giocatore biancazzurro",
@@ -48,34 +121,16 @@
      "date": 1798655902000
     },
     {
-     "title": "Calciomercato: Laidani in prestito al Carpi",
-     "source": "Modena FC",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBSTG1HU2Y0ZW5Qc2VXYjZ0LXJ3LVc0YS1FTDFMdWdOaGRCRTdqbURmVU0wM2VPU1pjQnZ6T3N1N3RRMXMtYnFzeWhiQVo5T1p2OWF4RkNqeXJwVUlsM0xldG5VT2EzNDd0VU1Na3Rad3dSZFA3am5B?oc=5",
-     "date": 1798655630000
-    },
-    {
      "title": "Out Calafiori e Zirkzee, Kayode dal 1': da Arsenal a Man United e Brentford, le formazioni ufficiali",
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/calcio-estero/out-calafiori-zirkzee-kayode-1-arsenal-manchester-united-brentford-formazioni-2308457",
      "date": 1798655620000
     },
     {
-     "title": "Lucca al Genoa, De Rossi: \"Tanta gente di calcio mi ha scritto dicendomi che abbiamo fatto un'operazione importante. Può giocare con Osmajic\"",
-     "source": "Calciomercato",
-     "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQWVJEZkk5cUFJS3J3ZWNKUHhDRDczd2JyMDZ4VGdfTmc0VXFlaDVsbGdMdTFDVlRRSDZlT2FFSkVBVnVwTWhDVGU0VktOZUJJQmdRZ2wyeVVhWnhqcmN3aTA1RTNvOFhoNkQ3VTNKbUM2V1RBaENqaWE4bUF3ZUFuRUlHck1kdWlRTEIzeXdET3pwQ0tLaTVQdl9CcUFaMHFjMGQ5azNTV1Y0eTB2MDZOdExYUThQUU5JMENLVVhLM3h0eGdSaGNkSG95TVJyLVNKcnU0emNCc2lxcmFsNnhXV0JiNkJyQl9qLUJYLXRXcXlLT0lURVZKemZlWWJxTFlxREE5T0tXN3pFNXN1dDVGTE5WX2pHVHRHbjJiUE1Tdw?oc=5",
-     "date": 1798655564000
-    },
-    {
      "title": "Lucci racconta la trattativa che ha portato Palestra al Chelsea: \"All'inizio neanche lo conoscevano\"",
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/serie-a/lucci-racconta-trattativa-portato-palestra-chelsea-all-inizio-neanche-conoscevano-2308456",
      "date": 1798655325000
-    },
-    {
-     "title": "Inter-Donnarumma, come stanno le cose a oggi",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWkVoOHZXcl9JNWd5YnpfQlNJTDNjV1JycW94RVRVcGVUTDNDclg4eWoyNlduQ0VxYjNuV0RNR3V2QXhCYVB2UTZCZ0owMzN3Y0VCeHJfTXFnRzZ2OHpPSFdpcHlEd0huNkhtRDNvU1ltNDlERkhicjJaZVNMMk1UXzZpaE42Q2RnYmpJVGMwVQ?oc=5",
-     "date": 1798655248000
     },
     {
      "title": "Parma, occhi sul talento giapponese Ishiwatari: il Sint-Truiden chiede 12-15 milioni",
@@ -90,12 +145,6 @@
      "date": 1798654793000
     },
     {
-     "title": "Cosa cambia nel calciomercato dal 2027: i punti chiave spiegati dalla Fifa",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTWxIZXNpVVRoWVNXN2lDQi0xOVJ4TFdkZ3hsdlpnclk1THh2aHd4Z0lLZkJRWnduUTVna0tZWTAyM2E0NVVYb04wRkJUZW9xYVJ2bVctWGhfcDA5bVNNWEVBNXZUeWNaZVEyanBJVUxTVlNxdHhMdGI1ZnFwUDktNlB6YVY4WGE2aVE?oc=5",
-     "date": 1798654652000
-    },
-    {
      "title": "Fiorentina, Goncalves resta in dubbio per la Lazio: il portoghese si allena ancora a parte",
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/serie-a/fiorentina-goncalves-resta-dubbio-lazio-portoghese-allena-2308453",
@@ -108,178 +157,10 @@
      "date": 1798654360000
     },
     {
-     "title": "Calciomercato Roma, Hermoso ha rinnovato il contratto: firma fino al 2028 più opzione",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUno1cTdIdnRNSjdPSkk5TWRDM09yVTZqWjNJX1ZsTDZYNW8zTU5NZ2x3TVlGT1VGRkdVOGV0RFYtLW9WX3gxNHJvYkJjY1hMbUpqa3liNG5RVGpGcTJ3U2lGOXlJZXJqSmlLb3VKeW1IeVlhMksydHV3VTNUUU1YT0Z1QV95THJUeXBCWjdYUXRVV0t6aklocS1iTQ?oc=5",
-     "date": 1798654090000
-    },
-    {
-     "title": "Alisson Santos e l'eredità di Kvaratskhelia: \"Cerco di imparare dai migliori\"",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/alisson-santos-eredita-kvaratskhelia-cerco-imparare-migliori-2308427",
-     "date": 1798654080000
-    },
-    {
-     "title": "Serie C, tutto è pronto per la ripresa del campionato: la classifica marcatori",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-c/serie-c-pronto-ripresa-campionato-classifica-marcatori-2308447",
-     "date": 1798653851000
-    },
-    {
-     "title": "Serie A. Roma, Dovbyk pronto a tornare in Spagna? Il punto",
-     "source": "Tuttocampo",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUV9IM2E5MFl6dm5uX19wUUNSMWd0WUZrczhIdW04b1g2dlBMc2Qxel90eV9oSHd0Y0o4OUtfekU2WjI3WUd3d29tLXAwcVowRkd2Z1E0RFNidW0welVaOWt3U2tYUzhUMTdiMnAyNFB5TjJtaXRjaTN5QkNKVkVPR3prWHVtYmtKcnpzVnE1bWVfV2NkME9na3B3eTYwcDYtX3Jv0gGnAUFVX3lxTE8wR3FMcV9WQ2ZaMkFCRGdacDJIblotVzJvTGtGZnNoUjcwTlB2c01zMDNaaWJ5ajlVU2VLejJmS2FRY3NxZmE1M2pGNU5NTVpEYkNaR0J0NVd2T0pFVXZMSGhXQnp2Q2s0NXJpbmM1S3htenUxV3NYeDBSTGpwU0NrdjN4QWJyMHJWT08xSjJJWkJZVTFtY2VVeXF6UzZBRy1vdmMxalVN?oc=5",
-     "date": 1798653660000
-    },
-    {
-     "title": "Non solo Tiago Pinto: Freedman lascia l'Arabia, si candida per la dirigenza del Man United",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/calcio-estero/tiago-pinto-freedman-lascia-arabia-candida-dirigenza-man-united-2308450",
-     "date": 1798653608000
-    },
-    {
-     "title": "Dejan Stankovic ha detto sì al Pisa, Di Marzio: \"Club al lavoro per definire i dettagli burocratici\"",
-     "source": "Calciomercato",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOS0ViUFZ4WlNIVkxzRVVMMHZ3cmE5ZlMwX1lrSUVNNjZYSGk4cG5YYUtvUzJINVExUkRiajZmcEloVWFsNDZXa2hnWF9LQzdUdjVqYXNKUFVoNmxMVVNkR19JaXVOZTdsd29FeVZXS2NRZkI0T0lCaTFUUTBRWVVMN1BjTFliejMtdFZrc1ZSbWtlQmc1RWd0MW9sVW9nT2JOcTdzOWJvcnh2RHk5SkIyc215YjZCZGFBNEtiMllOczFoemg3bnNFV2lHdno3NkJ4TGxBU09id1lFamY2NUhCSWN5UEpqZHVXRWc?oc=5",
-     "date": 1798653590000
-    },
-    {
-     "title": "Serie A: Roma-Frosinone in campo il 2 gennaio alle 18 DIRETTA",
-     "source": "ANSA",
-     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNT0tXQ1VZV1pfYmJwUXVuTG9wWXVyTVVsTGhlbS1QeUNWXzhMSXUzLXpWalBVUjZEa3RPc2E3WUhQZTR3dWllbDRGN3NoMUhhMmVDdk5HRVBHQVdpbmdqdzA5RVlSaU5xMHUydGlGVHZwUXo1MFRHdThxZllyQllSaFhvTm5BNFNUczBnWTVNaVNDd0dKSnU4MDhja0J1VjdzMzhDaHVOR0huUklmVHVBZjI3a2NBb0dFNDdxSnR1dW9GT01pVUt0Y1haQTN6YndIbnNKY0VWaFBOQVhsYU5QeGFXbXcwZnpuYzZKckdPUmM?oc=5",
-     "date": 1798653540000
-    },
-    {
-     "title": "Genoa, c'è la richiesta per Frendrup: 18 milioni. Paris FC in pole, ma offre meno",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/genoa-richiesta-frendrup-18-milioni-paris-fc-pole-offre-2308348",
-     "date": 1798653365000
-    },
-    {
-     "title": "Allenatori, il pagellone del 2026: Alvini tra i top, Gattuso la sorpresa",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/allenatori-pagellone-2026-alvini-top-gattuso-sorpresa-2308445",
-     "date": 1798653179000
-    },
-    {
-     "title": "Probabili formazioni Serie A, giornata 17 - Wesley e Di Lorenzo recuperati, Rabiot ancora out, Dybala e Cisse verso una maglia da titolare, Yildiz in panchina",
-     "source": "Goal.com",
-     "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNSWhXTzZHRXk0RW9kRnNQYUx0aW94bEtRLXRGd0JiZzhOb1BiRWJ4YzlvbU5qdXpBcHZMMzREdmFkZzVmN3pFU2d3N2N2ZUw2TWlsakZ4N1AtbjB5WG1wQ0RvRUJZNXpYcjBLZlIydG95V09ja3JsRC1ES0o4M0xqZVF0aUhsdUhaZVBGYVVnRFZFMm56bE5aM3pHLUE1RFMyU3l1RXozWTZHbi04OENuY2ZySHhYV3N4UjFHUVNVTVdWTkJpRjV2ZVBQZWk0Ni1uWDZNWXU1cU96NHdsSWs1dndIU0Uwank1Y0xtSGQ2LXBGWlhSRkJBNHl5dnJhcGhvaXVUbWQwbWh3NnF4M0xnM2RaaFJPWkw0MUZmMmFReFh6bEVzYi1IZS16THE?oc=5",
-     "date": 1798653051000
-    },
-    {
-     "title": "Empoli, senti Ledesma: \"Ragazzi come Biondini vanno valorizzati. È già giocatore\"",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-b/empoli-senti-ledesma-ragazzi-biondini-vanno-valorizzati-giocatore-2308431",
-     "date": 1798652987000
-    },
-    {
-     "title": "Gregucci applaude la mossa della Fiorentina: \"Antonello professionista di grande livello\"",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/gregucci-applaude-mossa-fiorentina-antonello-professionista-livello-2308434",
-     "date": 1798652700000
-    },
-    {
-     "title": "U15 Serie A/B. Le classifiche marcatori al termine dei gironi d'andata: il figlio di un ex Serie A stupisce da sotto età!",
-     "source": "Tuttocampo",
-     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQck5nUDQzSTVaczgzUmNFYWtKa2k4RW5BTzhPbWV0cC1ZTHpmYTZzUU1JTkpUdHNyNUExbmVmYzFYQ2ptaHdKY0d5QnFyNGhtMVByYmlNdWRUTkRMQjQ3RC1nYWhKazZQWF9Fa0NyZzEwZzB3MllPZWludG5vUG9DM0NTNFJMVVRKOHcwejFqSTFYZjM0WTRyUjM2UVFWbEJvclh3UzhNRk9GUldTZnlRelR0QnlNbHJJUW9UY2RGSUlxVkxpUlpVRWxtSFpCUkY0YlVGWFgwWFdwejh2S0tZTDdWc3VaRllTcE9SckhFYlg2SDRNQkRj0gH7AUFVX3lxTE5SRzlicHlpLXVXejZWUEZWTnl6cHdtS1VCNDkxdDlIaS1DQ3kzTDYyNmdoN1NvT3FjdWhjbEIyVmQ0M3FsQngzNWR3R2FuZXRrZEcxUnBucnlGaHBiODNxRnJaYUpGSnJzTUF4WlZUSXp1amxOVXY2MkpUWUxpVTh5b3RUYjRnSVdTcExDSHRqRk4tSnR0ZWZEMy1FWENjdjdzMElKdmszc1BaZkxCVkhUc0RRX2VIcUZocjFIRUlTWkpVeXBpcGczNFA5V25acHdFcmYtOFIxclJqWDk5aURYZGhTWmJab3VOZ09vc0RYMUFqUGRwd3YxZEVz?oc=5",
-     "date": 1798652520000
-    },
-    {
-     "title": "\"A Mourinho dispiaceva che me ne andassi\": Pitarch via dal Real, in prestito al Racing",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/calcio-estero/a-mourinho-dispiaceva-andassi-pitarch-via-real-prestito-racing-2308446",
-     "date": 1798652520000
-    },
-    {
-     "title": "Altro che 'Er Moscio': Hermoso che si riprende Roma è l'ennesima Gasperinata",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/er-moscio-hermoso-riprende-roma-ennesima-gasperinata-2308440",
-     "date": 1798652301000
-    },
-    {
-     "title": "Roma, ufficiale il rinnovo di Hermoso: i dettagli",
-     "source": "Calciomercato",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc3lUSHFvZzZBTlNDWEZqMEktRzlSWVBKbXQwYnNELUFmZVhWZUNPUkFuVGd4RTdreHZBQ0hPZWlUU09Obzl4SXBaMks0Qjc4OThtUjEwSGNuSjJxSXBBNVl2ekdxdmF4UkhndElCZE9qc1l3ei1TSFJpb0FaaVNnSmFwQ1hDaHQwYWV1SXY4cFRQM3M3R2U5dDNLSERCczF5ZHNRTnJwLUM?oc=5",
-     "date": 1798651625000
-    },
-    {
-     "title": "Champions League femminile: PSG-Arsenal al Parc des Princes, biglietti a partire da 5 €",
-     "source": "Sortir à Paris",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVndYT0VpRGhoeTA1bkRvNFNPcGVxTGpJX0I2TWQyZTFicndtbWdKeHVqZUs4U2xEOWJwYjFSZlA0WmViS2xUWDk4elBFNndkR196cV9iTWw1eGt0OE9QWGVWTkFyME5CS2ExTzRqZzRpUUctX251R2VvREZyRk1namdUOFM1UC1YRVQzQTVDdWVreGNYcW5XRWtTdnAyVFhxNWkxTmhXLW9NUUtvMVFnSHVHWG5Za2JRbnBxdTd2YjhDUXJBQVB3Z0tOdzF0SUZQZFdhNkFkMk90eTg?oc=5",
-     "date": 1798650480000
-    },
-    {
-     "title": "Caso Mastantuono, il messaggio di Vanoli: “Nessuno è al di sopra della Fiorentina”. E il Napoli osserva",
-     "source": "DAZN",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdUVzZXVBTmVabjc0TjFTNE5ZT2UzdmJqQ2ZfcVVCRXd0cWxXTEJ5TXpFT0R3X3RUNjQyMk5Lemg0OEkwdTZnZjgtdUpYWUVZaHhEM1FBaUZZRnNUUFdBNGc3T0VVclpmZ0RtYlYtMXJPSEVEaV9jZnR0bWFKVHZCSHVkd0swcTdISUlCTER0dzhrTGhBTG92TlBUTGF2aDVQaXZHdXB0d2ViUnI0ZUVrWFE5aXQ?oc=5",
-     "date": 1798650244000
-    },
-    {
-     "title": "Calciomercato Napoli, De Rossi: \"Ho voluto fortemente Lucca al Genoa. Sue qualità messe in dubbio solo sui social\"",
-     "source": "NapoliToday",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbS1nbEJpSE1TU3RkYmNGb3ktcWkta0tRSGJPMXdORGU0bm5OV292S3hCQlNGbEdnRTdhZENYc1k4UzZ3a29OZ1ZndjhJa3BNMjhJcU1hQkRJREsxRjdLYU4xZWliaVUtdHZCbFpvSGJWYjhtZWk2aEZqT0YxWnJaYWNyZGI?oc=5",
-     "date": 1798650000000
-    },
-    {
-     "title": "Mercato Roma, da Chiesa a Garnacho e il colpo \"alla Malen\"",
-     "source": "Calciomercato",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU0hWTENibVVYdGJ3My1fMWpWWmJvLU5KRWlKVWJWUmlHZ25nZjc0ZXAzakFUV1lUbkF4YUxlQUVScmtQUVZRNUFSTFFLMUM0alYycFNsQ3FjN2I0a0RtRVhrQklXalJrMGZzYkhIQ0g3SEtkbzgta2JXMmg5b0JDelRYZ3k2N2lRc2xVeXU4TGZOdzdJaEhfQ2VibWpWVEdIN1NZSGxaNTc5ZTVQb0VSeXVBSQ?oc=5",
-     "date": 1798649612000
-    },
-    {
-     "title": "Calciomercato Milan, Cassano: «Spenderei 80 milioni per Nico Paz, può arrivare al Pallone d'Oro»",
-     "source": "Il Messaggero",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTi04WW5tU2pjWG92SGJuRjZtb2RDaEcwQXh0cUZ6Ry1iRWdoaGZYcGY2QzFmbEQzUTNVbklkS3pJOC1rWlVrU2hrOFItVXVROUt2dFF1LWJzV0x5ZkRhTlVhRXhwdmFOUFh0RFVjaFhqYlphc0lyakVuR0RKUWhZOG1KMTAzN2xzZ2pFdTFIZjNReFVXOEh1aFJhaDdWazlkZ0paMjlSWTBBUlc1cEh3d9IBrgFBVV95cUxQem9VSkM1ZDc3LXkyNUZ5b29RLXJjTXFlZ2hXdUFzOHlMUy1IZXE1dGZMM2FyTGdWamRDYUh1M1B6WTB0ckloLWdZVmdqWndnUDVqcUd4MU42U0RiYjROUlNUNU4zTDY3NGdHY296V1RwVm5FVVJpbmhyREphMm53SWt0dE13WmxYNDFZOU96ZnRWWm1aaXhzQ1VTaERBQzctdHBWWUNObzI5Zm0zdXc?oc=5",
-     "date": 1798649106000
-    },
-    {
-     "title": "Serie A, la Lazio vuole continuare a brillare anche nel 2027: su William Hill quote favorevoli contro la Fiorentina. Inter e Milan avanti con Sassuolo e Monza",
-     "source": "Agipronews",
-     "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNWGtnT0JMa0pneVkwLUlHNXlSa203VG9ONXpVRU04ZDd4bnRxX0RIMHo4SXVhTDhzUURfZVJLOEhHYlBMVTV2NzkzS3ZkZGFTbXhEamFhX0IzQ1BfQkJIVzdLRmFsSkUyUGJiUElEZGNTNTZmU2FtR25vb3BuLWY0V3EtR3FnYmZMdzdJV0VodnNnNUFnbVdRRUtkcm9IREd6a0JBQWFtaEZrVDZXcC1mOFFrSG16WG9wYTdfNmlTcm4ycVlSaUE1Y1BhbmtUVUgxeFF4LS0zWVhxZVNWdFQ1Rk9UbmtsU0RvbTR0SDRkYi1yaUdUeXRUYk56RXh4dHVOOHNnblpfdEM1bEdpVHI0R1I2aWZMeVRvWWQ0?oc=5",
-     "date": 1798649100000
-    },
-    {
-     "title": "Varela, Ausilio prepara lo sgambetto a Inter, Napoli e Juventus: il Tottenham all’assalto della rivelazione della serie A",
-     "source": "Virgilio",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQRmVVYldxZmxaU3FpR1NzTzhXMG96aWgtRVdOU1JrUlh3UnJkdFN4RzR0bWhtcjhNLW1PYUt1SXpKMUZkTG1jYzc1ZWlOQ1NQSXBLYkl0TFpnZGRySklXNi13dTM1OGZla2JHOGt6YzNPRkgtME1QdktoTzlRZy1FREliSzB4d01mSXVoNWpmNjIxbk81VDViTGpyWjVTSVRzaG1CNnhyUzMxZDQ2eXVxcXZfLUs4VjhLY2p1OUdmaWJyV3loTGF4VmM1dHBEQUp1UEJSSDRYQU1UVXpXUHRKdlpHbVhYS2RpMjBr0gHyAUFVX3lxTFA5ODhiZGxyQ0x1LU52cG5qVHNCS1lOZ2hadTl1WVIxUnFZME5VQ09aODE0R1hSY2E1NV93NWFuMUd0Rk9Bb3ktMGFnMjFMWE1wUk5oMzE4Y1c3YVJCdnQ3cl9BZzFvWnlUYjMzcjZXREVoNzdyMUJXMHNHM2huaXQyMXNfNmZOenFZWlJtVTJ3RzQ5cG04S0x1R0hOTXJubDk3QXBLNDY3ekZNVDNBaV9CQTBtUllHQWhLZUEtUXByTm1ONWlSdVBmeEg0NWVtdDFZaS05WUdOTURWRzhBa2VXd0QyQWNNeW1PdUlaMkhQN3ZR?oc=5",
-     "date": 1798648500000
-    },
-    {
-     "title": "Fiorentina: Vanoli, la Lazio è forte ma nel calcio tutto è possibile",
-     "source": "ANSA Sport",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/30/fiorentina-vanoli-la-lazio-e-forte-ma-nel-calcio-tutto-e-possibile_ed461db2-a7ca-40cc-a74e-e4567fd5e46d.html",
-     "date": 1798648480000
-    },
-    {
-     "title": "L'ex Lazio Felipe Anderson sul mercato: l'intreccio tra il Palmeiras e la Serie A",
-     "source": "Calciomercato",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcF9ocXozVEw0UU5Da3M0cjJwdThsNU1Tck1vZ1o5TVhDRVJidTUxYW1RbkloVkszU2RFWjhFanM5VzdZU0xycFpVQ1ZoR3BSdGRSekFaM0lfVGlxdURDXzVqb0RfaHMtLWZnbXpULTRqQ2h5T0JyXzFybjZkMmpYZjkxeThyX2QyMGV0U2M0RTNST21EQ252YXB4akJsaUl0NHpVak1uTktxdUYwZDcwb0UtVG1Fem1DRHdwRk95ZnJWQ21Rb09HNGpiWFRMdHlrYUxNYQ?oc=5",
-     "date": 1798647981000
-    },
-    {
-     "title": "Calciomercato Cremonese, Bakoune del Monza è la nuova pista per le fasce",
-     "source": "La Provincia di Cremona e Crema",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSzNvMmE0UlZuMFpkNi1PeXh6S1NOSjAySVZoRzgtcnpMYWVGclV1ZEp5VTU1Nkk1R192UnhsblFzV19oQlFub0VoNG5LSFh6ckhjcl9wTE5URS1RWHpkWTQyZDVxdzhjZE50SU1ZMFlYSlNQdHhGYjBlVURvT1p2S2FCNERubTVWdXZKZll3a3hJVUJmN1VoNF9xemp4NGlna0NYZ1dZQkd1TVJyS3BsUTNJTnRlMkoxVVhfMnNQdS12T28?oc=5",
-     "date": 1798647901000
-    },
-    {
      "title": "Diogenes morto in mare, per calcio del Brasile un' altra fine d'anno tragica",
      "source": "ANSA Sport",
      "link": "https://www.ansa.it/sito/notizie/sport/2026/12/30/brasile-morto-il-portiere-del-santos-diogenes-il-corpo-ritrovato-dopo-la-tragedia_e63ffdfd-80dd-44ff-88db-fd37c25663ea.html",
      "date": 1798647836000
-    },
-    {
-     "title": "Calciomercato in fermento, la Lazio e la protesta dei tifosi, Inter da record: le notizie sportive del giorno",
-     "source": "Il Messaggero",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT1BCZ3ZpQ01nUE1GczF6UjlnR1VxdmRHZ21UZHdZOW1aOG1IWXV1bzVYME5nc19DempFZW5MOTFFdVRza09rajZWaDBvaDAxTm1EbzBjUFFIYzluUWtWb2FyeUdDaVdDZzlxckhUcTAzZlFaVW9hT3JsdVd0ckt1dnhlakhHYkptZkJVVmxpcUpaV2FYLWFKdHRrYnEwZk8tWV82TUx30gGjAUFVX3lxTE5MVVFZc2t2R1llQXQ5OTJXeUU1TEdFbURMdnFMMG9yWExQUmFmVXBiWUtteTNWN3M2QV9meW1rTnhBQmdYaVhxdUpEZmVpa3dZRndaMjItY2R1Mklydk9FWUVXUkxmUXZYekEzSlBfUURwV0gzT05JVllYdVVweWR3Nmxmbk52QUhEVUFSVVA4QmNRaC1iN3lXNlZ4S2g0ZE90M3M?oc=5",
-     "date": 1798647739000
-    },
-    {
-     "title": "Chi è Nelson Ishiwatari del Sint-Truiden: lo vuole il Parma",
-     "source": "Calciomercato",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZG9mZkM0eVBkSnNvWEJfVUUwRVQyaWtiWGRNQWhXOWprWGM2LS1mdTlabnA0aWJ5NDRPWUZTQjMwU2VsNUNuTTMzQmlNaF9obmN6aTUyd1ZXTkVsZ0tndDJuOGRTOVMwQTliWllxTlowTHBDenU1ZXI0NkRKWEpzYzNyenotU2xpazAyV3pneUV2RFNPUElaUjUyZGt1S2xTelU4TU1PQ0NpT0JTN2EzZnVJZFhrWUk?oc=5",
-     "date": 1798647654000
     },
     {
      "title": ">>>ANSA/Diogenes morto in mare, per calcio del Brasile un' altra fine d'anno tragica",
@@ -288,34 +169,10 @@
      "date": 1798647270000
     },
     {
-     "title": "Napoli pronto al blitz Mastantuono: Manna aspetta il via libera che risulterebbe dalla fumata nera tra Fiorentina e Real Madrid",
-     "source": "Calciomercato",
-     "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOVGdGb0g1dVZsbF9XX2ZiRDRRZ2pFb1RCNEF2ZnhWMGxUQnFYOW5adkdRcTFRR3BnSENzbjRXWVZsX3JLOWdxMmNuR3pQa2VWU1kwb3Naa3A3TmF3TG14MnV1UEl3a3JET3d2ZFBkWFFGRHgyMk1zejR3YWVHMDdsQ2toZWl5c1FXWlBxc0wtcjNjbHAyQWl4YklDU0I5V0EyU3lRSmsxRi1aZ1NXS3lUbzJZeVg1a3J3RE5zZGpiUjdtTUtTUVZqVF9aMTdzMEhVMncwWmR5amdWdGlZNjhHczUzYmdKeDZUR25XWXlhc1dLMS1aOW4tYVk5U21tckVyOGl4NnFwZFo3NlY2MkxsLTV3?oc=5",
-     "date": 1798647142000
-    },
-    {
-     "title": "Calciomercato Milan-Diallo si può / Colpo di scena Maxi Araujio / Ganiou-Palma-Tiago Gabriel? Ok il prezzo non è giusto / Rumor rossoneri",
-     "source": "Il Giornale d'Italia",
-     "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOcDdxUjFTQXJsTlVtc2F4VDlEc0R3UmhrTGJLUlBVeVNjeVFYWjZEQllWN0FFTkRidndaVGw3djk2amZocEZOUWNiaXA5aUQwQ1NCM0JHWmthaHgxZ29MSU5SUzJuMDdYTzV3Y1dhbkM3bHQ2WmxkNGV4dmZQTW5nMFpGQ1N5b1JXcHMxNnJkdzl3M3M4NEx1SDNzZVpRbVZtT3FCdmZjOUstUEtrUDZHWE9wRW1IakJSNXhJbnItQzdCcTllb0p3V3JMWUNfaWZILVVmUVl3QnJQcWltaUdBRnBfSzdvWkY1NUtrTXFnRmUwaEozbkZIb2NLTFdCU3pDQTNHdWNzSEgtS1VNRXNpcHlRTUQ?oc=5",
-     "date": 1798646855000
-    },
-    {
-     "title": "Ricomincia la Serie A Enilive: al via la 17ª giornata",
-     "source": "Lega Serie A",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORndhdDBvWG1NS0lSZEIxcjFOVlhIeWtDM0xmdXlmV1ItaHlRWU52ZWQyUS1WUEFwWlFJUzZOS0t4S29mcGJ1NERlaTFWSHZFTjlpWGZVa2d2YzdOQ0FvWEc1WWhiRzJ4VzJrZzUzcWd1RWRQMW1UNEtnRzRUY2NtNFotaVcweW5zS3cyNUpldWx1TVFDUVE?oc=5",
-     "date": 1798645704000
-    },
-    {
      "title": "Serie A: tutti a caccia della Lazio, tre turni di fila inaugurano 2027",
      "source": "ANSA Sport",
      "link": "https://www.ansa.it/sito/notizie/sport/2026/12/30/serie-a-tutti-a-caccia-della-lazio-tre-turni-di-fila-inaugurano-2027_73fc018e-183f-4d2c-b810-c5fe41de2c4a.html",
      "date": 1798645623000
-    },
-    {
-     "title": "Serie A Enilive | Fiorentina-Lazio, la designazione arbitrale e i precedenti",
-     "source": "S.S. Lazio",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTS1lTGh2SnRvQ0JwLTBMZGF5MWlNVmF3bFBGZmhBeW93Mm5MOEUyakU2SnduU0JrZTh3MUVtczBhX0Q0SFl3bXd4UXF0N2RVX0RRLTFEM3BTbFlaNmxBbTFvbEpFRTZmNEpmXzNPNTI5ODIzQ3FFdUZXdU1kM2NNSG84eEZvVlRvV2tBbHIzUzdESE9QS014bnFsY3hPeFNpeHlLdDFmTnpadFVuQ3FpSDVCN3pOTHB1aHgxYm5GRDk?oc=5",
-     "date": 1798645303000
     },
     {
      "title": "Serie A: Cagliari-Genoa in campo il 2 gennaio alle 12.30 DIRETTA",
@@ -324,52 +181,16 @@
      "date": 1798645035000
     },
     {
-     "title": "Serie A: tutti a caccia della Lazio, tre turni di fila inaugurano 2027",
-     "source": "ANSA",
-     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPYUlPUkVRZTA0UDRPOVQ3a2FJNlc4czA3dTNUT0JYZTVWS09HM3dUUk9tdTJRaUpiRG5sTWY4cmQ2RzcxYVRobjNLdU5Kcy1CVGtJX3hoU2RqMXlCb3cwY1NxZzcycTNSNUttNWJ2QnlTQ3UtR3MtMzlrandBTjdtOEQ2MXNwTVBFd0pROFJJblBTTzBwUlBuYlVTZmNzVkU0c1RRZGowZXNvYjF0YVh2VVRtcFFDdHd1NUc2YzRtemdQSElEejNiOGtnVnRJWUlFNnFBVDM3akhaTnNnbDdKZUU5MFNOX2Rnak9kYXQzMnRSZ9IB9wFBVV95cUxOakhRUEE5SWxvSXh3MkNEd3ctZ1JHYUZhUjJ2RThvNDNpOHdhSkpkM2tWbkFQSkNFTFhsVGJELWhMVmFmZ0hBVEdPMWVTcE05WVVzNTdVRkt5cm9IT2hJNHdiem5RUTFGVWlyamdmTHVtSkpPdmdtSFZabEd6STBpYUs5U2tTNVVWbDN5TDZuY1UwbVJqSFZqSzN6RnZFdmxqaF9Ic0FuNW1uZC1GZExDMjh1ZVJ0VU11cnRsSVp0Qk5uZ2tYWmRwM21zalhIUUhRLUpNREktVlg1LWFfVlZVQ2N3VWZwcXRmRzgtb2NXZ1hrZjltUDdv?oc=5",
-     "date": 1798645020000
-    },
-    {
-     "title": "Malen, un 2026 da re della Serie A",
-     "source": "Siamo la Roma",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzSXZHM3E1cGhnQnFCSzBObjdrT3hBT2o1LW0zT1ZEVHZXZWQ5UFZTbDc0WWRXLTc3YTJ0dGNtUHlpLU41cXdNeENodWtyYTZhVC1XcElUUU5hTkFuaVVwVWZud1N0eGt6eHRrWE55SmFwanl2YVMtWEk2MjU?oc=5",
-     "date": 1798645020000
-    },
-    {
      "title": "Serie A: Roma-Frosinone in campo il 2 gennaio alle 18 DIRETTA",
      "source": "ANSA Sport",
      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/30/serie-a-roma-frosinone-in-campo-il-2-gennaio-alle-18-diretta_f9a54f7c-f968-43b7-8d95-95ab92638d52.html",
      "date": 1798644880000
     },
     {
-     "title": "Calciomercato LIVE, tutte le notizie dal 28 dicembre al 3 gennaio",
-     "source": "Calciomercato",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeEJKbmo3eGhpRU02QlpTZURNemxWaWhkMzZDcmhkZ1VvMFJOejFjRGtuVUFveEd5UmszMzRZX1pRelBUMVotVF9JMDhhcG42RjEtdTVIOFhWcUMwQkFfaVNpYWgwWV9Cc1pfY1VWUS1zcld4Z0RSdWx4SGlBejY4bEdvcEVWVTJUcW13c2toaGZvY2pVazNPS0VOS1RPQzFWV3NvTHVaOE05dFFqV3drbEYtaVJfX1N6SjNuNS03UQ?oc=5",
-     "date": 1798644421000
-    },
-    {
-     "title": "SportMediaset: Sabatini e le parole chiave della Serie A Video",
-     "source": "Mediaset Infinity",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPU0dhQjQtNDRJYkhROEVxMG80SDl4TzdBU1MwcG1rQTdNdGRKeHNFUlVDdUZNNkhCUkRfOXVRV25ZNWE2V3N6SnRxalVvVmQxSk1TRVJzNjZYZWwyVklrWTgzcFRXZHlDQno4LW5EWmVZRTlZWm9oVkcxaTNhdzRBRF9PanlkNzJtZS0xczJiLXQ4SWVWOVY0eHBlLXJtSlh0Z3kwUmctdTd2RUprOGJxRHR4VUdBQQ?oc=5",
-     "date": 1798644244000
-    },
-    {
-     "title": "Da Diogenes a Emiliano Sala e Diogo Jota: 8 tragedie che hanno sconvolto il mondo del calcio",
-     "source": "DAZN",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZkhiVHdmT3RSTm5NZ1lNUnROdlh6LWgxcHdVYWZLS1ltd2ZOb2RvX2plemNxQzJCakVtSXJLTVZsR21TdXhKTDR4X3pvdFBONDRaS3FjWEEzQmVjWUo4RVE2VDZrbHBod1ZaS1VqZnhRMUJXVEZOZzZZYmhZYmZRM3h3azJ3SFhDMTYxcGVLcHpyb180Y1B2TXNaY2wwTXRtUk9Kb1NfVnFFNFZidHNxOEFQbGw?oc=5",
-     "date": 1798643342000
-    },
-    {
-     "title": "Serie A a trazione offensiva: l'Inter (a quota 1,25) comanda su Roma e Lazio per il titolo di miglior attacco, il Como vede il bis per la miglior difesa",
-     "source": "Agipronews",
-     "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOUXlGOFc5Nl9TMlVQd2xNbE5YTGx0YU9xejFVTU9Td1p4b3paT2RvQU1KQTFTQ1dMa1U3bmttelN6d1hieEtTM2hmM2NyUFY4S1lCUktMWExYNTRwdXBKdTdTVER3RU9lSGZsX1ZJeDY5UnZsME4wSmRCdWhiYXloV2toc1lFUTdpVlpZWUNBT2lyWWFjRGs1Ni00d1pjS1Uycjk4ckZWc2lHQWc2dDlqMzlTa0UwNlhMNU5ibFJJY19tc2hkaFFvNzhMbmlGbzFrd3kyRXluMUFTa1IwTGhQYll5NW02ZFVhbG1Bc0ZRWlh6VnJ6WUZ0bnBjMjkxeEd2SEdueEJsODlWUTdpUFVj?oc=5",
-     "date": 1798643100000
-    },
-    {
-     "title": "Calciomercato: l’ex Reggina Luca Ferraro punta alla promozione e cambia squadra",
-     "source": "CityNow",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xdGhZNDdrRTcycTFHb2xFZUhRWFIyNEhkTHlMbllqdm5NY2Z2U2d4Yk1TNjZKNFBaRnlNVEhBc3huWXFOb3JpMnNuUDZhMWQ4cTNxZEJiUXNOamlxdjVhTUZGM2R4cThpQXBRRjEyQzZrWktF?oc=5",
-     "date": 1798642830000
+     "title": "Calcio: Curva Lazio, 'niente Olimpico neanche contro l'Inter'",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/30/calcio-curva-lazio-niente-olimpico-neanche-contro-linter_6b935d0a-462b-4155-af32-9be118e1df47.html",
+     "date": 1798635816000
     }
    ]
   },
@@ -385,6 +206,12 @@
     "ANSA Sport"
    ],
    "items": [
+    {
+     "title": "Un prestito per trovare spazio: Konaté e Diallo pronti a ‘farsi le ossa’, ma dove?",
+     "source": "ParmaLive",
+     "link": "https://www.parmalive.com/ultim-ora/prestito-trovare-spazio-konate-diallo-pronti-farsi-ossa-dove-258373",
+     "date": 1798658460000
+    },
     {
      "title": "L'avventura di Touré al Parma è già al capolinea: il maliano è la grande delusione del mercato del Parma",
      "source": "ParmaLive",
@@ -512,12 +339,6 @@
      "date": 1798630500000
     },
     {
-     "title": "Napoli, problemi ancora per Di Lorenzo: il capitano azzurro non ha ancora smaltito i fastidi al polpaccio, Parma a rischio",
-     "source": "ParmaLive",
-     "link": "https://www.parmalive.com/avversario/napoli-problemi-lorenzo-capitano-azzurro-smaltito-fastidi-polpaccio-parma-rischio-calcio-serie-a-258350",
-     "date": 1798628820000
-    },
-    {
      "title": "Bologna alla caccia del \"nuovo Castro\": sondaggio per Romero del Parma",
      "source": "ParmaLive Mercato",
      "link": "https://www.parmalive.com/mercato/bologna-caccia-nuovo-castro-sondaggio-romero-parma-calcio-serie-a-calciomercato-mercato-258352",
@@ -541,10 +362,11 @@
    "name": "Rap Italia",
    "ok": [
     "Google News",
-    "Hano",
     "Rolling Stone Italia"
    ],
-   "failed": [],
+   "failed": [
+    "Hano"
+   ],
    "items": [
     {
      "title": "I migliori dischi di rap italiano del 2026",
@@ -569,12 +391,6 @@
      "source": "OndaRock",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQTjlHOGxFcHFSLXB5bmR5MkpkdDRpQzZ1NnlXdGJBSWdEY0I2dHZhVmd3OTBFYmJPSXk1clJPZXhGZ051MUo1bFhYZEZGWXFHOWJDcXVtbVZFZUQwWUlTOTcyN2EtWDhHOVFlT18xU0E?oc=5",
      "date": 1798192553000
-    },
-    {
-     "title": "Nesli presenta il nuovo singolo “Dicembre” e annuncia il tour per il 2027",
-     "source": "Hano",
-     "link": "https://www.hano.it/nesli-presenta-il-nuovo-singolo-dicembre-e-annuncia-il-tour-per-il-2027/",
-     "date": 1798121471000
     }
    ]
   },
@@ -583,13 +399,19 @@
    "ok": [
     "Google News",
     "BCE",
-    "ANSA Economia"
-   ],
-   "failed": [
-    "Banca d'Italia",
+    "ANSA Economia",
     "Il Sole 24 Ore Finanza"
    ],
+   "failed": [
+    "Banca d'Italia"
+   ],
    "items": [
+    {
+     "title": "Quasi tutti i membri della Fed ritengono necessari ulteriori rialzi dei tassi",
+     "source": "ANSA Economia",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/30/quasi-tutti-i-membri-della-fed-ritengono-necessari-ulteriori-rialzi-dei_0eec98a3-425d-4cf7-bccc-6f57b1f7bd0a.html",
+     "date": 1798657979000
+    },
     {
      "title": "Lo spread tra Btp e Bund chiude sopra i 107 punti",
      "source": "ANSA Economia",
@@ -607,6 +429,12 @@
      "source": "ANSA Economia",
      "link": "https://www.ansa.it/sito/notizie/economia/2026/12/30/lo-spread-tra-btp-e-bund-in-avvio-e-stabile-a-107-punti-base_3b030bbc-d142-4b17-9df9-eb392dd6bfda.html",
      "date": 1798616603000
+    },
+    {
+     "title": "Borse, Milano (+0,2%) difende il rally. Minute Fed: quasi tutti i banchieri per altri rialzi dei tassi",
+     "source": "Il Sole 24 Ore Finanza",
+     "link": "https://www.ilsole24ore.com/art/borse-asiatiche-incerte-fine-anno-yen-rialzo-attesi-verbali-fed-AJZX5Z0C",
+     "date": 1798613580000
     },
     {
      "title": "Banche italiane alla prova cripto nel 2027. Tra domanda dei risparmiatori e debutto di BANCOMAT Coin",
@@ -655,14 +483,20 @@
   "citta": {
    "name": "Parma & Industria",
    "ok": [
+    "Google News",
     "ParmaToday",
     "ParmaLive"
    ],
    "failed": [
-    "Google News",
     "ANSA Emilia-Romagna"
    ],
    "items": [
+    {
+     "title": "Un prestito per trovare spazio: Konaté e Diallo pronti a ‘farsi le ossa’, ma dove?",
+     "source": "ParmaLive",
+     "link": "https://www.parmalive.com/ultim-ora/prestito-trovare-spazio-konate-diallo-pronti-farsi-ossa-dove-258373",
+     "date": 1798658460000
+    },
     {
      "title": "L'avventura di Touré al Parma è già al capolinea: il maliano è la grande delusione del mercato del Parma",
      "source": "ParmaLive",
@@ -874,12 +708,6 @@
      "date": 1798630500000
     },
     {
-     "title": "Napoli, problemi ancora per Di Lorenzo: il capitano azzurro non ha ancora smaltito i fastidi al polpaccio, Parma a rischio",
-     "source": "ParmaLive",
-     "link": "https://www.parmalive.com/avversario/napoli-problemi-lorenzo-capitano-azzurro-smaltito-fastidi-polpaccio-parma-rischio-calcio-serie-a-258350",
-     "date": 1798628820000
-    },
-    {
      "title": "Parma: spacca il finestrino di un’auto con le forbici in zona San Leonardo: la dash cam lo incastra, denunciato un 22enne",
      "source": "ParmaToday",
      "link": "https://www.parmatoday.it/cronaca/parma-spacca-il-finestrino-di-un-auto-con-le-forbici-in-zona-san-leonardo-la-dash-cam-lo-incastra-denunciato-un-22enne.html",
@@ -932,6 +760,18 @@
      "source": "ParmaToday",
      "link": "https://www.parmatoday.it/politica/Osio-Lavagetto-pista-pattinaggio-Oltretorrente.html",
      "date": 1798614789000
+    },
+    {
+     "title": "Microcar si schianta contro un muro, 16enne in prognosi riservata a Parma",
+     "source": "Gazzetta di Parma",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNckhYUHlBRVRBTjR5S2RxNUtMSUdOclRDbzlsVE43UVdxaGl0SDFZSnllcnpYbnNydm9vOVVzMk1xV3NEcUNOVTFmUGVSQTAwc1ZMVWZsSUUxOTlfSmkzSmtSTGZZdXBMaEkwc1RIZWctVVkweFZub3ZMTWl3a1NWbWZLM19oVjcyLTF1Q2hrLTNJc1BlY0RDUXpmMnM1cnFMbXFoOF90UGZlc05mc05uOVJOY2M0SlNHdkNYMGltcTVMWVhad2IzNExyQVA2NlE2dWJiMW8ycw?oc=5",
+     "date": 1798469520000
+    },
+    {
+     "title": "Parma, donna in stato di choc davanti a ospedale soccorsa da passante",
+     "source": "Sky TG24",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aaTczMGFYaC15ckRPc0h4XzR0dUlzRk5wRnlzNkRWcXlfeEh2eDZhVEtVT0ltLUlicDVIR2JUNjc4bnR3Y3VnNHpOQWtNRzlUMjU0UmFlbEdIdnZvSUNVLTYyTmxwcnZ2b0R0RElYWnRoZw?oc=5",
+     "date": 1798214404000
     }
    ]
   },
@@ -947,6 +787,30 @@
    ],
    "failed": [],
    "items": [
+    {
+     "title": "Intelligenza artificiale: il mondo, la chiesa e noi",
+     "source": "Parrocchia di Santena",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSnZHWUVFS3FwMVZRYWlfZnQwRllyNmhzdEtIZ21Ha2Q4dVJzNGttM2QxMnAycXFXQzhUM0NEWDRaczJXb0dpbXFQZDV3UGRuNEdvdXVQQzRZaTI1cEcxVnhTQkxTTDdZMk50NzFmQkNMeTBsUklrMnM1NFlxUVhjMjRmQlQ4NHNWbDFF?oc=5",
+     "date": 1798658452000
+    },
+    {
+     "title": "Gigafactory dell'intelligenza artificiale, l'Italia resta in gara: dopo il ritiro di Tim e Poste spunta Domyn",
+     "source": "Corriere della Sera",
+     "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNTUR0alhyWk9sa3ZOM2ZGakdOVUE0ZXJfLUFqVjUwa3hqaWxlMVVZYkp2eldQUnoxbFFVMHdkaUFTdnY3MW9vdWltdm9pQWlaQTg5OGhfYzdIZ2psQ1BvcnRjX05tdk5sUTFnYjc4N2lvQ2N3Z0tvdzY0eGlaQ1hIZkhHclUzZW9QOVlXZ01vcjk5bEl5QWlHSEVJZFM5ampjMWhwb3VrNWdCZXJuZEFBN0VZWmtxTEFqSTM0d2VEUTU4OHRUcDRLeTZKdndYb3NtZWxOaVlsMWNkRXlwYTlyNExDc2pUMGxtcFBqX2ZhU21obXRNY016MnhDWm1uMlptZm9rMXdpUzBLR09WWmRMdVd2UHd0aHltUXlHaUdBX3YxcHdJakx5cjZ3Vk9BS1nSAbQCQVVfeXFMTjl4V1ktNm0wRWtrRGZOaHBpZkRNTWQ0THl0c3pMcVEwX3N1SkpfSm42RG1EdmRBM3ZyMGtPRlloTVgxVi1YdVh2cjJMOHlrcExjemRKWWpkWENjQy1EMVJvVTMxVHlTZDYwNzNkNWtjOGNPaDBWU0VUczZrbWo2bnFGVzB6YUU1ZzJFTWF4R2JIbFpGX09vNHgzMFc5R3RjUWpCQk9qeXFkdXR1QVBWemNFSi1PZ3g3SHhEanczMHdRU3dCMEZXN09RdkY1RXA4N3BFQl9XQUt2MTBQNjRSSG9xV2RGazBaSXdzdk9SaEQyYTg3Z1V4ZmNpSEwyOWV3NDk1aF9IRFdIZG9TbFZaUzRza3htckFydTU5dmluVS1kMFFFa3I5aDFSQmd0MndnV3VmTk8?oc=5",
+     "date": 1798658340000
+    },
+    {
+     "title": "Luca Guadagnino: «Ecco perché dobbiamo avere paura dell’intelligenza artificiale»",
+     "source": "la Repubblica",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOFZabjhpRkpNcUtPV2tEWkVZT0x5UzJmRXh5dlNYcWhNNFlQajZvNFl2R2NWaGhoODVycjR0bTJFbGROUFRZUkF5M0Y1WjBsbWRmR2ZTdXFBRFNIYmNmUWl2akNsbzZ4ZEo4eGVwXzZiTlZrZ29iTEdya0Z4Y0RCVG14RkNBZ1BMM2I3UDdLOW1Jdy1xVXhpTlBtdVBOR0w4bkUxRU1NWmNKdGl0WDE5MUpTYWR0N3NlQ0VTUFRLUlBVQ0h3NGFrMUh0d2ZodVk?oc=5",
+     "date": 1798657486000
+    },
+    {
+     "title": "La bolla dell'intelligenza artificiale in Cina è già scoppiata",
+     "source": "ItalyPost",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ2stOGZXN1g5REd6WEpkU2oxYmxzTTJhc1F6anluSlVaS0dmLWNmRUVIMVZIU0lLbVA3UFZ3R0Z4TmdSZmE1ZldZdTRhNUtOd3N4dHRIc3Z4dGtxUVk3NWtaT3F5cmprdnJzQ21YOXc3Y1hyemZ3R19fWll4V2IwdWZaa1ZaZFhVZHpLN29BMl9HamFtNlg4d0ctZmtpMlh6NFJ5YkFiS2RBdVF1?oc=5",
+     "date": 1798656769000
+    },
     {
      "title": "Anthropic rimuove da Claude il test di prevenzione delle frodi",
      "source": "MarketScreener Italia",
@@ -970,12 +834,6 @@
      "source": "Genova24",
      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZmNIcERVcEZpa2o2eUYwNTZlU0pPZXp1N2VEWVBSMmJXdy1DdUdfRFNKWGNMVEVVN09WdmFaZ055X3RwQ1A3ZlRZenJiemwzZjhsWWR2aGJZTmdDQ3dPbUcwemlUS0VQUnM5cUxHT0RQbnUweU1hOXppTUtyVFkzelhvZjdKSU1KRFdCZ0g5S3ltQm9kd3dkbjdBRTZJMmVmQzl4akJBNXFiMl9aWk15Vk1BM09JYlF3LUsyYUNEcG1tUDFOdFBTZDhnaDIxODJTZUNqNVZ5Tmo?oc=5",
      "date": 1798656000000
-    },
-    {
-     "title": "Cosa ci riserva il 2027? Elezioni, guerre, intelligenza artificiale e altre incognite",
-     "source": "OglioPoNews",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVXU0QnFNMFRXSXdQYTF5MXl5cG5qVWg4ckIyN1JEbWs2VkNmTUdyamstdmd4ajJJaFRFMWROYks0QzljTHZEeHBWZ0lzNUFTR1FELXBXWXlnLVowMTBpclNKYzJSbER5UEdTSWxZY0dfTEk1X2hjVFJQeng5YWRwbWVBS1dCdGpkVFZzMVcwY0ZkZnJWX1doX3Uyb0tzVkE5MUxTbFRpNjdCRHZKSkYxNkpuWDVBdEUwYXZENGxn?oc=5",
-     "date": 1798655730000
     },
     {
      "title": "Anthropic ha sventato tentativi di hacking nello stesso periodo della violazione ai danni di Google, secondo una fonte",
@@ -1056,7 +914,7 @@
      "date": 1798647412000
     },
     {
-     "title": "Le azioni di SpaceX calano dopo le accuse sull’uso dell’IA di Anthropic",
+     "title": "Musk nega che Anthropic abbia bloccato SpaceX e Tesla",
      "source": "Investing.com",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPclRFM2JiSndlaEhLZTFMQVN1c0E3bG5ibi1yOFlFRFBnWXZoNmJ4TWJ2N0luN0w1Z3dJSVB6LUxVRVBPeWJUQ0lzMHhVVkwtQnl2dHI1QW1SaU1LOG03U1h0dk9XTDVPX1RkSzZGaWw5azkxZFdrbFN3TXdsVXVkdExzQ3I2Z29hcnFQdlJ0UmtSVUxGTlJCejhsZnF5SnJUVFNWeUFfaXRaQlVaX0xNTGxIdm9qNFU3S2dRWk1LV2JYQkE?oc=5",
      "date": 1798645980000
@@ -1066,12 +924,6 @@
      "source": "Social Media Soccer",
      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaE5HdnZ1UWROX01mdG9qWWVMY1dkT09EV015WXZ6UmlHU3VKcWtnTDRKQ2dFZDZfZ3pUVmZhdUFzNHlHWWRnbG1Vc1E0SDFzNXRSNHFQU19aem11SzB2V2VvcmkwZndQXzlReUZmeTJKYTFjZVU4M3paQXhIcU4xU1hVSWhobDFWX0h6Tm1DTVRoSm5aZTVTTFpXbWZuRHZOdjJWbWVQTm1EX1Y4a0paYjhlaTZzeXZMZm0yRV8yUTdzTERSN3pZSldBQjNXbjdNeHBaRw?oc=5",
      "date": 1798645761000
-    },
-    {
-     "title": "Luca Guadagnino: «Ecco perché dobbiamo avere paura dell’intelligenza artificiale»",
-     "source": "la Repubblica",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOFZabjhpRkpNcUtPV2tEWkVZT0x5UzJmRXh5dlNYcWhNNFlQajZvNFl2R2NWaGhoODVycjR0bTJFbGROUFRZUkF5M0Y1WjBsbWRmR2ZTdXFBRFNIYmNmUWl2akNsbzZ4ZEo4eGVwXzZiTlZrZ29iTEdya0Z4Y0RCVG14RkNBZ1BMM2I3UDdLOW1Jdy1xVXhpTlBtdVBOR0w4bkUxRU1NWmNKdGl0WDE5MUpTYWR0N3NlQ0VTUFRLUlBVQ0h3NGFrMUh0d2ZodVk?oc=5",
-     "date": 1798644708000
     },
     {
      "title": "Il capo dell’AI di Microsoft chiede di vietare gli agenti di intelligenza artificiale autosufficienti in grado di gestire aziende",
@@ -1294,18 +1146,6 @@
      "source": "Il Sole 24 ORE",
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOTRFWjFmTEU2TjdEY3pIQXFvNmxsb0JXUUJTYzZ1eFM5V1FKb2lENHlyWVkwNzZUZnNsMlZnaDFEU0R2WHhWMHRRUkJ5Z1NSTVFKMGk2X1cycGdLUmtzMFJjVVppRGRoZTF2eVd2NTVoZXpxeW13cU1IM0Q4a2RrWjJCLWxaMnExN0NIajdjemlwTHV4VnBiSnJmMEhvbGxUM2J1dWNKMnI2cTVPQVJESFlveWxkS3l2MzNoTm9PNHZER2ZZZ09N?oc=5",
      "date": 1798623321000
-    },
-    {
-     "title": "AI4OCEAN 2027: l’intelligenza artificiale per l’osservazione degli oceani, dalla superficie ai fondali",
-     "source": "Economia del Mare",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSTMyR1RjeFNQMHhzUGVDdnVVUFZwWFJNTDZKU0RmWUFVb3BFZ1Nra1JoYTRzNGMzZm0xYnp1NDc0NVVkdzVFM1g5NGlTUUlmeWhYSGxZTHhrX0c3LXVHT0pTOHJBcW5VNGgtRDZmMWdva2w2S1J2YnJQcmRTc1QwV2F6d1llajFFNjJuaHpSZC1UTHp4TWFRU1ZGRGdHa0RTRzZhSmdWeTlzcXRHTE9CZy1wbHZQS1U1QXZKNTEyNUhqYkFJMGV2LU1xdw?oc=5",
-     "date": 1798622930000
-    },
-    {
-     "title": "Allwyn, Adrian Vella alla guida delle strategie di prodotto, dati e intelligenza artificiale",
-     "source": "JAMMA",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMnBWeGR4V2t0cWtUS3AtRzBTM1ZwTEJYRl9CY3VMRHA4alZsQ2s4S2N5VkdJOXg3c0FVUW1NUDhHd2hyZlZQMzMyZVdNQ0lFNjJhSVp3RU94b1pfeHJ2MlloRWF2cEdORVd1d2RDd3hEUkU1X1VJRXllY1l3cWMxV01lVVZveGFSVV9hbEdvT2tid3pSQUZlTU5XQ2RtMnRud2h4WjhyOW9Qd1g0R0h3MWdycmNNVWQwYkk5T0dGeVUycFVk?oc=5",
-     "date": 1798622598000
     }
    ]
   }
