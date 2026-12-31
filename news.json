@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:30:58.836Z",
+ "updated": "2026-12-31T01:01:04.692Z",
  "categories": {
   "calcio": {
    "name": "Calcio generale",
@@ -11,6 +11,12 @@
    ],
    "failed": [],
    "items": [
+    {
+     "title": "Il prossimo avversario della Juventus è passato più vicino di Conte alla panchina di Spalletti. Perché Palladino può essere il futuro della Signora e perché no",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/editoriale/prossimo-avversario-juventus-conte-bruciare-spalletti-palladino-bologna-2308436",
+     "date": 1798677000000
+    },
     {
      "title": "L’ARTILLO DE L’ARMADILLO / CALCIOMERCATO, LA LECTIO MAGISTRALIS DE PETTINÀ",
      "source": "Stadio Tardini",
@@ -150,12 +156,6 @@
      "date": 1798671600000
     },
     {
-     "title": "Morte Diogenes, il messaggio di cordoglio del Milan al Santos: \"Condividiamo il vostro dolore\"",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/altre-notizie/morte-diogenes-messaggio-cordoglio-milan-santos-condividiamo-dolore-2308517",
-     "date": 1798671555000
-    },
-    {
      "title": "Calciomercato, news e trattative di oggi 30 dicembre",
      "source": "Calciomercato",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZW5LYXg4YlprQkZ4WlhIYlhIVHZCZ1pLa0lMa292UjM5TjNyZnNLSFBkX2d2ZncyX2FTbmJ1MGZoNExodnM5SXNWNkYyNTc2d2ZXX2d3eE45dElqcWw4eUhUc21oeFFuYTY2M3VPczYxOXB1SG5qMHIwMXpSOTRfeHNoN3NTckNGUW5yX09qczJnYjlUaVJWYWVpVW00Yy1KX2JBYkRnYWduNkpnbXc?oc=5",
@@ -220,6 +220,12 @@
      "source": "ANSA Sport",
      "link": "https://www.ansa.it/sito/notizie/sport/2026/12/30/brasile-morto-il-portiere-del-santos-diogenes-il-corpo-ritrovato-dopo-la-tragedia_e63ffdfd-80dd-44ff-88db-fd37c25663ea.html",
      "date": 1798662240000
+    },
+    {
+     "title": "Calciomercato Atalanta, Percassi guarda all’Under 23: perché Idele conta anche per gennaio",
+     "source": "DiariodelWeb.it",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcjItTVlSVkRycklQdkVORm93dXlHVXBZZFZUTVdBSW9TMFZ6NEIwdTVObk5pUkxDdE9SVG04Q0ZiUDNRaWZWUnlIeU5zN0t3MUE4cExRdlFLM0tpckEyS0FGNVpna3Ntc1BNMnNyTEprWjNJQ3hFZU9nY2hBV0hvbTdBU2JtQVNyMTR5N1l5Y3JrLUIzM2RsM1RFNzlMX3VBVHlKRncyTTd2UQ?oc=5",
+     "date": 1798662228000
     },
     {
      "title": "Calciomercato Bologna, David Romero: il Parma ha investito fino al 2031",
@@ -364,12 +370,6 @@
      "source": "DAZN",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdUVzZXVBTmVabjc0TjFTNE5ZT2UzdmJqQ2ZfcVVCRXd0cWxXTEJ5TXpFT0R3X3RUNjQyMk5Lemg0OEkwdTZnZjgtdUpYWUVZaHhEM1FBaUZZRnNUUFdBNGc3T0VVclpmZ0RtYlYtMXJPSEVEaV9jZnR0bWFKVHZCSHVkd0swcTdISUlCTER0dzhrTGhBTG92TlBUTGF2aDVQaXZHdXB0d2ViUnI0ZUVrWFE5aXQ?oc=5",
      "date": 1798650244000
-    },
-    {
-     "title": "Lazio, Holseter-Karlsen del PSV Eindhoven per oggi e Deket del Borac Banja Luka per domani: le ultime di mercato",
-     "source": "Calciomercato",
-     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQTXY0SXJCZmZxeUZvVzliRjBLQlFWTXhDYjc2eFMzY2FWQU5XaTg2WVM1a0s4aHVhNVptWW5SazlkWU04ZmRUZWI1elQtR2JENEd1T3lwXzFCbVB6TVplcW5neGg3V25taHM5eUNWNTZBQllmWjlST0JvRGxLeUI0OEtZUUplcFk0Q1NoSVNWcTA5SEVXeTVvd2d4N0JHSHdWZDliZXRtc0FSNzctS2FUbGZWQllUR1ppQVZKYU8yeDc0ZWZyYWxtRjBjdVo5WjF5a0ltRzFySF9PUFRJR2p2M281Y1FaSVp4a2x0OE90NFNIeDNScTZrMFFTRE0?oc=5",
-     "date": 1798650010000
     }
    ]
   },
@@ -659,12 +659,12 @@
   "banche": {
    "name": "Banche & CA",
    "ok": [
+    "Google News",
     "BCE",
     "ANSA Economia",
     "Il Sole 24 Ore Finanza"
    ],
    "failed": [
-    "Google News",
     "Banca d'Italia"
    ],
    "items": [
@@ -699,6 +699,36 @@
      "date": 1798613580000
     },
     {
+     "title": "Banche italiane alla prova cripto nel 2027. Tra domanda dei risparmiatori e debutto di BANCOMAT Coin",
+     "source": "FinanzaOnline",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZi0waFlvSC1VaGpFOF9NdF9HNTBIZmZqTE4ydzl3eWoxRmNtWlRKa3Z5cTBtQlR3d3pKRDdvS29DamJTRkJfdUZraUtFbmVSMXpST3h3ejFuRGptdVhXWHVuTGxjWlJWZWxkODEzMi1LNFc2cFZKQlRzRWlrMXdOczZtSkJuZTU0RHlMbWJ0aEVOTVI5ajVTM3pTZHF1X3pkR1Q1LWhhSE84Sm8xOEdEb0J1YlZROHJBbmNuaFRMcHNRazNpd2h4a056SlVYcWlqZEFB?oc=5",
+     "date": 1798558860000
+    },
+    {
+     "title": "Contratti futures Credit Agricole SA - Dividend Futures",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdzQyQi1QQV9WQVJqLW0tMmZBSGk1anplU2wxUlpIb2g1RkpGbEZFZGx1R1hKNGZ0RE1Sd0RJZ0hvVmlwV2dySFJKOV9SVUlpQWlDaDU4dmxNU2lpeEFLWEFaVXhvLU9NdmhVUUt5LWdiWHFSTWlFVmxzU0RyZjJEWHNkWV8?oc=5",
+     "date": 1798520929000
+    },
+    {
+     "title": "Fitch: banche italiane, la concentrazione al 50%",
+     "source": "Advisor Online",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObjNjdmtBOUVFZ0g3OE1OZTdsaHhiQkx3S3dsTmJxU2tTYWlXMnVQYlhuLTdkaUR6cS1YZl96bXFnbnBPcUt6eVVZV2QtVG93VkQwOHBlOXQ5WTQtVG1IaXNQX2pBQmpySHRjRndlb0p3ZXQ4S29CcG5fYkpnQjY0Rm5WbWJOSWRSTHlvVkd2Nmp5dW9SemU1QlVPNTR5Yy12X3ZXNDNyNG9FdkVWRW1uT1R0WXRQcDdfWlJrTFRxNVR0ZjY3RVVmdXFvcUVoNHp0RWw4ZDUzXzdaaHdOUE5pYmtoZHY?oc=5",
+     "date": 1798440685000
+    },
+    {
+     "title": "La metamorfosi delle banche italiane: dalle tre Bin a colossi Ue. Come sta cambiando il sistema del credito e i numeri dei primi 6 istituti",
+     "source": "Milano Finanza",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMExidWpzY25PbFlUbkxGeG9ZdEhtdlVtYnd6LThHb3F5REZDbVUxRGFzNmVzZTJoTUw5SmRuTWYwWlBtOFJUR0xMU0Y4aTB1NmQwRUc0NkllV0RDNWJQekgzUzhnMkRpcm8yRWVxWWFZcmkzeVhBajZTVzZockhuU05aU2w0djFFeGVjcnFZdHJFaVhYNDVkSE5vY3FFTnFfTEt6ZXZKOWZLU1RsM0o4aVBDXzZsaFBiYUFUaXRGbHlQYUd6VjJFZmFQUm5kT29vQlRGYU5qXzl4cVFkc2VDaWt2M2RiS2gyR3FF?oc=5",
+     "date": 1798282800000
+    },
+    {
+     "title": "Banche italiane, le previsioni 2027 su utili, dividendi e azioni. Cosa aspettarsi a Piazza Affari?",
+     "source": "Money.it",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbUtOZEgyRUhYYUtvWlVkWTkyTmlaM0NLTkRDcVVwVThRQnVoWFhLZGVBWWFEczBtMWFHNkpZVmR3a2p6TU43d3l0cjZ2NXJFZ0dPTzA3SkdzRWhzYzdOc01JazhXVU82YlBPWU9NZ2ZBU3dzSmY2VUhIdnh1ZHgtZFNHZmJZcXNkOXJv?oc=5",
+     "date": 1798266480000
+    },
+    {
      "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
      "source": "BCE",
      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
@@ -709,11 +739,11 @@
   "citta": {
    "name": "Parma & Industria",
    "ok": [
+    "Google News",
     "ParmaToday",
     "ParmaLive"
    ],
    "failed": [
-    "Google News",
     "ANSA Emilia-Romagna"
    ],
    "items": [
@@ -830,6 +860,12 @@
      "source": "ParmaLive",
      "link": "https://www.parmalive.com/news/boys-espresso-dissenso-parole-seguiranno-fatti-torneremo-258369",
      "date": 1798646940000
+    },
+    {
+     "title": "Capodanno, cosa fare a Parma e provincia: gli appuntamenti",
+     "source": "Gazzetta di Parma",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV0Z1MmM4LVk2Nkh1NHh6MUJFWmlQX2tnS2taN2E3QnZKa05SOVJiVGNERTFIRGZfN2t5TEdvWmpJcEV0SXZKLTZPeHpjMGVIYXRYTUtVWjc0NldUSVRSX3NHaHhLQjZqalMtZTNVTF96eWRabHlUOWp2a2xEaWdEUGNZMHhfVzVmTm92VnhjMTNabFNzYXB0aEZiYXdGUmYyVnYwbmk0eWdtc0xBYVpNaTRkU3ZkMHZZQ3Ew?oc=5",
+     "date": 1798646400000
     },
     {
      "title": "Le ultime da Collecchio: Britschgi torna ad allenarsi in gruppo. A parte gli altri infortunati",
@@ -986,6 +1022,18 @@
      "source": "ParmaToday",
      "link": "https://www.parmatoday.it/politica/Osio-Lavagetto-pista-pattinaggio-Oltretorrente.html",
      "date": 1798614789000
+    },
+    {
+     "title": "Microcar si schianta contro un muro, 16enne in prognosi riservata a Parma",
+     "source": "Gazzetta di Parma",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNckhYUHlBRVRBTjR5S2RxNUtMSUdOclRDbzlsVE43UVdxaGl0SDFZSnllcnpYbnNydm9vOVVzMk1xV3NEcUNOVTFmUGVSQTAwc1ZMVWZsSUUxOTlfSmkzSmtSTGZZdXBMaEkwc1RIZWctVVkweFZub3ZMTWl3a1NWbWZLM19oVjcyLTF1Q2hrLTNJc1BlY0RDUXpmMnM1cnFMbXFoOF90UGZlc05mc05uOVJOY2M0SlNHdkNYMGltcTVMWVhad2IzNExyQVA2NlE2dWJiMW8ycw?oc=5",
+     "date": 1798469520000
+    },
+    {
+     "title": "Parma, donna in stato di choc davanti a ospedale soccorsa da passante",
+     "source": "Sky TG24",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aaTczMGFYaC15ckRPc0h4XzR0dUlzRk5wRnlzNkRWcXlfeEh2eDZhVEtVT0ltLUlicDVIR2JUNjc4bnR3Y3VnNHpOQWtNRzlUMjU0UmFlbEdIdnZvSUNVLTYyTmxwcnZ2b0R0RElYWnRoZw?oc=5",
+     "date": 1798214404000
     }
    ]
   },
@@ -995,37 +1043,13 @@
     "Anthropic (mirror)",
     "Claude News (mirror)",
     "OpenAI",
-    "Google DeepMind",
-    "Hacker News"
+    "Google DeepMind"
    ],
    "failed": [
-    "Google News"
+    "Google News",
+    "Hacker News"
    ],
    "items": [
-    {
-     "title": "Show HN: Can AI spot mistakes that a normal Human can?",
-     "source": "Hacker News",
-     "link": "https://github.com/arsh-infinity/pythagorean-circle",
-     "date": 1798649911000
-    },
-    {
-     "title": "Show HN: Self-hosted archive for all your AI chats, instantly searchable",
-     "source": "Hacker News",
-     "link": "https://github.com/ameesme/fiche",
-     "date": 1798573998000
-    },
-    {
-     "title": "Show HN: We built this TUI to avoid Claude Code lock-in (or codex agy Grok etc.)",
-     "source": "Hacker News",
-     "link": "https://noricli.dev",
-     "date": 1798496781000
-    },
-    {
-     "title": "Google says it's adding guardrails to prevent Gemini from weakening cryptography",
-     "source": "Hacker News",
-     "link": "https://news.ycombinator.com/item?id=51083576",
-     "date": 1798444923000
-    },
     {
      "title": "Dedicated cryptanalysis safeguards for Gemini",
      "source": "Google DeepMind",
