@@ -1,22 +1,75 @@
 {
- "updated": "2027-01-01T20:01:04.322Z",
+ "updated": "2027-01-01T20:14:42.074Z",
  "categories": {
   "calcio": {
    "name": "Calcio generale",
    "ok": [
+    "Google News",
     "TuttoMercatoWeb",
     "ANSA Sport",
     "Gazzetta dello Sport"
    ],
-   "failed": [
-    "Google News"
-   ],
+   "failed": [],
    "items": [
+    {
+     "title": "Vicenza, tre giocatori in uscita a gennaio: Costa, Vescovi e Leverbe verso l'addio",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-b/vicenza-giocatore-uscita-gennaio-costa-vescovi-leverbe-addio-2308819",
+     "date": 1798834126000
+    },
+    {
+     "title": "Basket, derby lombardo tra Olimpia Milano e Varese in Serie A. Sfida d’alta classifica tra Virtus Bologna e Napoli",
+     "source": "OA Sport",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYUtnbmhyUXRObTRiV3dPWFFUZ21wNEpKZkRTMzZxMFhBQ2xvRWpVZnprZWlpYkx5clpZRXZyVUYzMTBIMGpjcnAxVHpJYTVleUU2XzJaNU9oMjlFNlc4UjEzYTVKRjRFYk5XRDJheVFiQnNOeWVFWXV2V2RVOUdUbHkzT2xmZjRTaG5SQlJHQVFIT0ZNbmxXSUFMcWdKNWFZMTJrWk9CVVFXbVlQLUhTQW9KSnNyS2pXc0E0OEVhb1Naem1GQUxoQlV4Mmd0Yjl5QkpsNGd6WXFFdlnSAeABQVVfeXFMUEsyLXBjbWpia2pId1F6YW5RTnlvWk95cGJfemFYajNnR3p6eFlCQ3R2R2RqUEtTWlpKOFV1TE5rSnRGelFUR2Rfd2tEQ0R3bVZ5VXNuVHBDWGVrQjBKUGhrc3o3bzlHQWtRQXJkUHZlWFAzazdMZURqeEhHREZYSXFkampVUkJPSGtoR1RSRkVaNTlaYmFBU2gwbng0XzVKZ1ROZjEtNVVUWkJkMk8yWnVIMFBEWDllaUk0Q2ZxazVySlZVN1o4MUZZRlBPd3FiTjkxblY5UTN1U1ZBMGp3enY?oc=5",
+     "date": 1798833654000
+    },
+    {
+     "title": "Torino, il 2027 si apre col botto: il derby con la Juve tra i “casi” Vlasic e Gineitis",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/torino-2027-apre-botto-derby-juve-casi-vlasic-gineitis-2308825",
+     "date": 1798833600000
+    },
     {
      "title": "Barcellona, situazione finanziaria che condiziona. Ma i campioni arrivano comunque",
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/serie-a/barcellona-situazione-finanziaria-condiziona-campioni-arrivano-2308801",
      "date": 1798833142000
+    },
+    {
+     "title": "Calciomercato Inter, Kabak e il contratto con l’Hoffenheim: perché gennaio non è scontato",
+     "source": "DiariodelWeb.it",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUnRXb0RJbzFrNkJEbUxfcE8tLUw3RG8xLUZSRy1UZkRMbXBsX3o2WklYQVNLeUFsV3FxNlBFLU9KTGpyOG5CdWpaRXFIMnhfTlQ5OE5fVEtjVGlrOVY2Y2hubWxzeHEzbGhVVlhBRGpFNFNQTnJNM3FuMXA0V1RMTjBHa0owUTVpMktnOVdmRWFKYlpQQlpIYVo5OTJIQS1WWU5ZNE03VDRfUQ?oc=5",
+     "date": 1798832884000
+    },
+    {
+     "title": "Calciomercato Milan, l’infortunio di Endrick cambia il calendario dei rinforzi",
+     "source": "DiariodelWeb.it",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNFZ5MXo3YjNNZzFybzRrM3Frd2FxRS1mRUYtZWJqRml0Y1ZCRWJNb2g1VnNYbnVtYXRONFVPTHlaanpPcTJDNlBDeEh5S2ZReHFWaHpnaGNWSWlmMldQWjZmTlpESi12VGZsNFByWmQxOWJ0VjZjTWdWMU5MVHEzMXNGR09yWElBVTFZYzA1TGQtZEx3SjVVNWtDWnN0cG1JQll2QzlsdGhnaU5WX19Z?oc=5",
+     "date": 1798832884000
+    },
+    {
+     "title": "Calciomercato Monza, João Fonseca e il nuovo sguardo al Benfica: il contratto arriva al 2030",
+     "source": "DiariodelWeb.it",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQb0tvQ1FzMmM5clhSS2oxb0hpdk1xVHBleU1SRHFEdzlZUVhPdUNOZWt2Rk9DNDFLb0lYekZMd2ZCQW9NNVBfX004bmZKOEk0WnprUXJDdWcwM2VrTTYwUmNwa1dwU0JIUnJQNGc2aTJQczlkcjBJcVBjSG02TkJ1M21YZEJkRlVuX1pPM1NoLTBuZ3BhMDkzd0ZWSURLYXV3OVd5b2xaRVJwdElIUHM1QmRhbDZDUE9Pb1hGV00tbDNJaFo5M0pxVk40aUVCWW0xMy1HMTRva04tZw?oc=5",
+     "date": 1798832884000
+    },
+    {
+     "title": "Calciomercato Roma, Malen verso l’adeguamento: un’intesa verbale non è ancora un nuovo contratto",
+     "source": "DiariodelWeb.it",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOFJZY3JoaExONGpVZlpfcFdTcDRuUFZ6UlVMNks2R2tNTGVzRnpXMjIzUWxqcE1HZ2hGd2U2bjdBazNvNmtXMG1za21iNXFoLXZ1empaR0NZMURRTXpmQWFMdFRzT3RMbXpGVzFxOXQyT3Zyam9tLUFXdURkUXZQQk1UallKLTBrZFZYWTZ0QWJrcnFmNWczamlHZXpaaGxyRnZ5ejln?oc=5",
+     "date": 1798832884000
+    },
+    {
+     "title": "Calciomercato Lazio, il Borac conferma i contatti per Deket: il nodo è l’età",
+     "source": "DiariodelWeb.it",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPakJFX0RNazNWb2kxQ2Y1TUdJVG9qMk5pUUljVE9VamVhU0R1a0paeG9wTTBqNFpqcDZHZllUa2kwcWowaWV3WThMNjY4dlNtSk54ZGhHNDY1OHFONmpETmRvSzYtNWlDY1JNUWVQbUNhVUMwdzZPMGdMaHYta3l0MkJvZDdvdG5pQUV0M1pPS2dmUThqcHNWWWRHOVc?oc=5",
+     "date": 1798832884000
+    },
+    {
+     "title": "Monza-Milan: dove vederla in TV e streaming, orario e canali",
+     "source": "Calciomercato",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQW5OdnZpNGh3VGRLMFI0cmJscXF4dDdfeEZfaUROaDNUVWJfUWFZRFZQT3dnMzZ5ek85YktPWkNwMm43MFpUTUhBa3RFRGFWQWlNMDRNQndta29VZ3dpSUxPRHZxTkQwSmZxdEI3cndRVDhoWnJJMGM3RGptWHVnQ0tiX2p0MXQwYV9zWnJ5TVF4Ykd0cERDcHVtMFZpSjJ6alNodVJEZi0?oc=5",
+     "date": 1798832700000
     },
     {
      "title": "Pronostico Monza-Milan, nei precedenti non è mai finita in parità",
@@ -25,10 +78,22 @@
      "date": 1798832700000
     },
     {
+     "title": "Chi serve alle big sul mercato? E in che ruolo? Dalla Juve fino a Roma, Inter e Milan: tutti i nomi",
+     "source": "La Gazzetta dello Sport",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaGxVOEZsMUZvZGg5RXktbzRFU1BuMWd3ekhRaWtENUt4RzNUbmUwZklPd3VqRXQ5TjFPY3lFLW5QcVRDa0J6WE01WFB2X2hVWmNfcWJCdkVjemVlZldSekZqYjJpLVdWZGt3RUFwNlE4amlsSFo5RG54XzlFMW1NM1lGYVlSMzJna2pWRzRzX2FHa1QzY3o4M2lIZ0tiLUZWR3NQVUt3ci1vY2syeVNxZzAwaVR6bzFvWmh2STBUOU1fV0h4MzhfTmdEbFpLQdIBuwFBVV95cUxNT2EwakRzZGtLa09EdkJza1ZqY1ZCeGdqR09qcHE4RTFINXlkWXZNUTFESGV0U0xvTWU3R3dTTFpjUnAzbDhYcC1jTC1yUzE2dWVNckdLOWJRc19zOVNyc0NDdUJQU19JaDlTYWZCVGdmOEM2eGp6VEExQUZLd0NLZ1lyWkZmQnlYeHM4WTgzQy1VMFY0ZV9jTXJqdVE4SHBGZ3hQUjh6WFpsaGcwQ19heWx0RkNUUmFmVVBR?oc=5",
+     "date": 1798832568000
+    },
+    {
      "title": "Monza, i convocati per il Milan: c'è Colpani nonostante il Parma. Fuori Folorunsho e Ciurria",
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/serie-a/monza-convocati-milan-colpani-parma-folorunsho-ciurria-2308861",
      "date": 1798832321000
+    },
+    {
+     "title": "Mazraoui rifiuta la Turchia: Preferisce il Milan",
+     "source": "Calciomercato",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWDZrMkJnNmkzWXZuMGVMNi16SmhHNlhpdmNHdDZseVRIc1FXYVdxZ1FoV1R0VXhjVWtSLVltcThwOG1kTEdmWkppLWdJTGRLQlFZX1VoZUl4aXh6NWotV1ltUTRLYW5qajNXY2xCN0xtSzNXYkFjcFJDemdRNjNiZmp3V0NrXzFMMFVWZWo5QXhEajcta2pQaDgzZ2ZiN1FmSWZlZA?oc=5",
+     "date": 1798831841000
     },
     {
      "title": "André al Napoli, l'agente rivela: \"A marzo avevamo quasi chiuso col Milan. Deluso? Tutt'altro\"",
@@ -61,6 +126,18 @@
      "date": 1798830533000
     },
     {
+     "title": "Calciomercato Juventus, Pisilli: il nodo è il contratto con la Roma",
+     "source": "DiariodelWeb.it",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb0M3REM2ZWVrZ1VNNHlRZkxWX1piakd4LU1HV3IzUlBiS28xbEIwaDJjZUVTOGtzU3JHb3pxczNodnFwNHQxS1gyZU9jV29SbEpzTHlrZHVGa2IxS2gyZDIxN21KXzRxRkg1SWVDdkw0LWVrZ21tZWlfSVlmVFY5cmpaSVNBS1k4UnBDU3NZRDVBY2JOTlpGWGRsYVNDYmlsSkFHOWZJWHVLaFE?oc=5",
+     "date": 1798830384000
+    },
+    {
+     "title": "Inter-Le Normand, Lukaku e Stankovic, le 5 trattative che vi siete persi oggi (01/01)",
+     "source": "Eurosport.it",
+     "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQVmlWeDFqUUhFeENXekhuRFZ0ZVdRSFFIMy1lQkx1eDAzTmI3amZlc2RCUm8tSGZVOHFYMW9HNXhqUDg0R0JXMWg0eV9Mb1RtWFAxMnRUaTgxQUdqMmMxNFpkXy03ZDZLX283b19YYllvOGQ4ZFVPZUlPZnJsM3NyVEFLa3B0b3I0NlpDTElIQkZPNFo3TFI5bUdJMTVaeGJ3SEFWMzU5Ynk4TTdvQ0o0bDF0dDFRcERKVmhFT3NpcWYyZXB2NEx0ai1udTU3ckR2eXpJN1FDdDl0VUJMTC1sSlQweGRJV2ZhcGRMbkQ4bVhsMVhvYkltaUJFTE8wN3NXbUxfR0s1MDhTMnpiUzlRSkNTMlFVTGJMZXNWUE5RM2U2WkVONnNuekFuU0ZZbUdvOXlwYnNhT3VOaElZaW1yREt1cFM1b1k?oc=5",
+     "date": 1798830270000
+    },
+    {
      "title": "Svolta epocale: due big italiane programmano già l'estate coi colpi (e le uscite) di gennaio. Una sta andando clamorosamente all-in, una vorrebbe (ma non puo!), e un'altra è in balia del momento",
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/editoriale/svolta-epocale-big-italiane-programmano-estate-colpi-e-uscite-gennaio-andando-clamorosamente-all-in-2308219",
@@ -85,10 +162,46 @@
      "date": 1798829561000
     },
     {
+     "title": "VIDEO. Al Nassr-Al Hilal, Inzaghi torna e vince il big match contro Ronaldo",
+     "source": "Sky Sport",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVkhIWjNabXFWZWlXQm5QelRpUW5iZWxTUXFYNzRuTWxXdlBTOW8yQmd1UkQ5bS1WQjJPdmFQWEtWRUtTcHJZa3B0OTktQ1A2YUc1NEFCbzNOSlBqZERDU1lMZkdyWGdwcGpfQkcyYUwta2IyWFBTRUxCNFF1c05xYzBoNHExYkh0RTM5UnR3UHppbmg5SURfNGtteWVtZzg?oc=5",
+     "date": 1798829514000
+    },
+    {
+     "title": "Milan, trattativa avviata per Diallo del Manchester United",
+     "source": "Sky Sport",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa3dGd1BSemVIa0VyNlZ6NTU3Z3I4R2FkdU1sdnkteE5ESEdQQmVXS0xCLWdia3ZEZm5uOVBHdE40Q3cwREx0QWVfMW5yUzNxSFU4UFN5TFdzc08yZUpNN2I0bUQtU3o3SlhEOWkzRzZQbU8zU3k3SjNVY004dk43RnhTeTg1ZC1rYWRTNlJLQVJrSEJ6LWt6bVZWQ3NWT1dYdUpmWkFoUlc3T0tZQmc?oc=5",
+     "date": 1798829241000
+    },
+    {
      "title": "Il bianconero 2026 del Napoli: da Conte a Allegri, come la Juventus anni prima",
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/serie-a/bianconero-2026-napoli-conte-allegri-juventus-2308648",
      "date": 1798829100000
+    },
+    {
+     "title": "Sabato riparte serie A: Lazio capolista in trasferta a Firenze",
+     "source": "Il Sole 24 ORE",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWHR4OXhaRTAtcW5TMU5VV1RXZkJJM1VoNm4xbFNrRm9PS0w1TFp5cVY4RC1fR1lmdS1RRWQxUDExLVQwTUJQdXNIN0VfMFI3ZEVlY3k3ZWdkU0F4Q0JMQ2V0NEN3Mzh2LVlaYV9GTWRpa1Q3dWs1b0RDblVaWE0xMkxkdm1ENGtER1FuMFFSVEZLNGUzOWw5QVVpZlQ1NFozZlFZdHQ5bVR2VDlLS21FNDZ3?oc=5",
+     "date": 1798829064000
+    },
+    {
+     "title": "Parma, l'arrivo in città di Mattia Zanotti",
+     "source": "Sky Sport",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORUthM3R0VHNCVlViX1JBZDZBYXVMUEU2QzctWW5OMlNiM01ocml4cWVKMFNDYXZONGQ4V1YtRVdvYzlldnpKQkl0ZVdwbjJGeUUzYnJ2M3J5T1g3b1ZOcVA4bG9lSWhiRW1rZGU1QWZZS3lHcU4zRkpZTDhhM0ZkMkxGUE5XZ3ZzWnQ3Z0N3TQ?oc=5",
+     "date": 1798829037000
+    },
+    {
+     "title": "Calciomercato Calabria, l’esterno offensivo Mattia Sardo al Crotone",
+     "source": "Giornale di Calabria",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdV9sdkEwREg1SkZiWEU4SEpoemptR2Jqei1XRk9FRTc5UFVDSTBBVXdHel8tU0Z3enBFOGtIMzIwZDh6RmgyZENlbGxEZ2RWQjcwdUR5azZSNTVTem1KTTBaTERIVkR4THJNZnVqc1FBNEF2Vkc1SkRueEo4REZQa3VSNnJhNDd5dFJlYWZ1ZjI5SVpyOGRMNWp6X3dtR0tvYlE?oc=5",
+     "date": 1798828781000
+    },
+    {
+     "title": "Calciomercato Calabria, il Cosenza prende il portiere Greco dal Giugliano. Iliev torna al Cagliari",
+     "source": "Giornale di Calabria",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUzU2TjVjOHVPV0J0aXpWaTdBNWVXMVRWTzdSaEdKelMtRXcxRWZJYVRhQzdDQXcwSzdWMXA5ZTJOeHFzelVzbkVfYnM3VVZHRDJnMGdERmxaaWRzSFJBQUx5a18yZjFsREd0bGVLeDk2Q21qV2k1b1kxWTBfajZnM2ZkeFdYMXZFRVl2ZEEtMTN0ajFDLXcwQjlfVGJ5eUR4TERkdG9DNFVVVldaTGtsejRzV1RvcVZYLXNTYW01NlBNV0VyRUF1MU5sOA?oc=5",
+     "date": 1798828777000
     },
     {
      "title": "Da Jayden Adams ad Arthur Sales: il Mamelodi Sundowns ha perso due giocatori in meno di sei mesi",
@@ -101,6 +214,12 @@
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/serie-a/svelato-mistero-robinio-vaz-parigi-comunicato-roma-vuole-tornare-hull-2308856",
      "date": 1798828226000
+    },
+    {
+     "title": "Milan, primi contatti ufficiali per Diallo: trattativa avviata col Manchester United",
+     "source": "Calciomercato",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRF9OTnRZTTNpQ1otc0xtTk9CUXE3QlY2eFVqQ3hQbEM1QS1kRnFSSjd0a2J3VXBZOTNqX3dEUlF4UTc4QVRGZWNsY0szQ3RnUTFqZWNKcEhEM0VjOU1UTkhWTXZ6S3VFSGNiQU5zNjNTQUxfdmkzb0F1T3VJRmdiUkFhbGg1eWtfTGpmMG8ya0pCN3FtTVlLWGYxZVp3U3A4azVYa2kyT3FBdXBjUW92dHVSYVNKS3owSjBzQTFxd0JnMGVpVDIySmxJUS0yZmJKZVBUWFJVRQ?oc=5",
+     "date": 1798828070000
     },
     {
      "title": "Venezia, la lettera di Juan Jesus: \"Professionalmente sono ripartito, personalmente sono rinato\"",
@@ -127,16 +246,82 @@
      "date": 1798827300000
     },
     {
-     "title": "La maledizione del Mamelodi Sundowns: la morte di Arthur Sales riapre il dramma di Jayden Adams",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/altre-notizie/maledizione-mamelodi-sundowns-morte-arthur-sales-riapre-dramma-jayden-adams-2308855",
-     "date": 1798827053000
+     "title": "Calciomercato Napoli: Ajax su Lang, quanto offre il Psv per De Bruyne",
+     "source": "Sky Sport",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOTVLS29kc09TWk1OcVM1QnJYZEJEM0RSYmpiMFNENVRqTW5saDlvOXA5bkR4elpHN2lRaXp3d0ZVel9TeFFNOXlFLWhZUjFPZ0I0UmJPN3VscUNWRUpHTnhZeldTZ19NZm9LN0dQWGFsTzZYTkRVS0xUcDlyM1RZTzhpWjI0UTVGWWhfTjdIRHcyaXcy?oc=5",
+     "date": 1798826744000
     },
     {
-     "title": "Milan, Amorim fa autocritica: \"A volte mi dimentico di proteggere Ramos. Lo farò riposare di più\"",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/milan-amorim-autocritica-a-dimentico-proteggere-ramos-riposare-piu-2308822",
-     "date": 1798826930000
+     "title": "La Roma stringe per Garnacho: contatti costanti con Chelsea e agenti",
+     "source": "Calciomercato",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQ0RzcmF5VzdYLVNkSkxiVDA5YWhHeFNPTVBiMHF0V1daWXRTLVVmeG9Gb1FZWkc3VW1KeFVtV1hXU1MxVkk4RTVUQ25lUDlWNHNiV192dDl5aVdfNlpBZTFpU0p2QkdTd2xFSWRQcEZSUEJRZ2pBNV9DZGo5Tnl3S2FYRllEM3BfYWhIN2doLUhaVXUwVkUtM0oyLU8zZmJhQm9HR0pBSkJnQTVLa0d2aDNaeWZFaml0cFFxVzNQR0lWSW8?oc=5",
+     "date": 1798825934000
+    },
+    {
+     "title": "Cosa può fare il Napoli a gennaio? Le differenze tra Lista A e Lista B in UEFA",
+     "source": "DAZN",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQ2h1RkZnTlFLQkY3MFk0dHdnc1VqRW9RM1Nmem5WTFdwWkRlUm1vMW55NjRmdVFmanNFTXdDV1pyWVpZMk15REZhci12bGhRTjB2YTZmMTh0UjNuZXVseFN2ZVZINURabXRHcl9oeEgySVhpYmxIdzhZSzRxb2VFSU5uUW02SEkwLTVXbWxvSUdzU0hvZGc0TXB4TWlEUGl6TDBGbGlJdUVVdGhET2dYNWtkVmJKY1pNaFY2NEc3cFIxbE1DUXNQeUpESkhyQXpuMlVIYjhkVk5nMnM?oc=5",
+     "date": 1798825839000
+    },
+    {
+     "title": "Serie A, la classifica dell'età media: Napoli ultimo, \"retrocede\" anche l'Inter. Monza e Parma prime",
+     "source": "La Gazzetta dello Sport",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTHZsOUVJczM2RWg4RFFLV1N4SUFBMF9zV0V6cUpMekN6NTM0ZzNrejVkcEpydzhKcHVNUDhJZWdSUDR6QklaWFlsVnFHUTAyNFNZcExDaDZuXzFUMWZZc1VEX09GYko2MDg4aTdlWFVQZ2JiS3J1ZERhN3IzVkIxT2Fqc0lBMFV5ZU1ISkJGTUxRLUVPOXBNMk1WOTZWeENUX2x6N3NkTkNZMG1UNjFKa1prNlI5YV9iN2hpcEh30gHDAUFVX3lxTE10TllKZGdmVmZhU05ZN3poX0lTbEMxcjlFNGZDdmRMLTI2Y29fbVRrVzhkVi1DaXltMTNMLWJjbWl5dDBZWmpFRmZjRjlVZEdmU1V1NUl4Q2lUdTRNMldoNGlVVU45WHNhZmQyRElMSU9Mb0dWRkNpVmttWDQ2VS1DY2hsRUJTNUR4UHdyYXVwTTNjdGRYZmZ2cDFJc1o0UDZGWTBwMWw3VEhNRW1yaE1OVlV6eFlrazFGS1BtU1d3RWRubw?oc=5",
+     "date": 1798824707000
+    },
+    {
+     "title": "Fantacalcio, consigliati e sconsigliati: 4 dritte per ogni partita in programma",
+     "source": "Sky Sport",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcmlxd3M4ekFZaVktZXlyMXg0dDFueGYtSEpESlYyLUduYklBTlFmWkVMMUtfNkxoUGlaOE9jQ1gxUEVtMmNEaUxhbktZWGcxdTFqb00xREw2WTBzbUZjV0VXVjc0QVRvZkJURlQ0cFdyU0l0bVBIMUx0Tk1VbGN1ZWZadHcyLThBZlYtMQ?oc=5",
+     "date": 1798823094000
+    },
+    {
+     "title": "Ostacolo viola per la Lazio, Varela minaccia il Milan: la Serie A comincia il suo 2027",
+     "source": "Italpress",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYm1nbHRGcnRpSnh1ZE1jTUYyZzNaUHdkRUNiLUZvZzNjeGU3QTFnczZKMXFYYnBVZEdGSnJua0xhU1QwTXdZMTdFa2R6dk1MU0ZrYjg3REUyWEN3LTlYR2lnRWpadXVaaU93ZFZpNkdzcUdvdnN6Y0xSeUxuSnBuOVFKNnhTanFPN2t0QnNDWEZTdVFoR1dFOGRzcG95Rjd3XzYtcXhWOWJXQ1ZUZ3dzUA?oc=5",
+     "date": 1798823078000
+    },
+    {
+     "title": "Roma-Frosinone: dove vederla in TV e streaming, orario e formazioni",
+     "source": "Calciomercato",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeVJ2UUpESThobFhXQk9rT2pxSW9YRmFmeVhBLXp0MnpJR3F0S0hxcENaMG1SeGV5ejc3QVBEbXZWU19FUnd6V3VnQTJzUkk4VTJDeUtWUVh5eXJYQjhib3lYV2hRWENXOGhXRWY3X2RWWEJselo5NDlFeVp1TEg2MDlXMlRLN2VfQ01PUkt0UXNqWm5VZ0I0Mkp1X3daaWhpV1k3YnpPeGRaY0Z3?oc=5",
+     "date": 1798822800000
+    },
+    {
+     "title": "Calciomercato Parma, Longari: Colpani in definizione, può diventare gialloblu già la prossima settimana. Stasera arrivano Zanotti e Zwarts",
+     "source": "Sportitalia",
+     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQMzhEOUZ1bXBSSUhnWlg5bmw0UkZrVy1lZW1CeDZianhSTk92ME10STVuZzBzTGFZa3kza2NXcHBPTmRQTjhhbzZpeEpQRnJCQmZQYzdZY09GTF9NTVlOYS12c24yV3kxYnUxVGRHOHRzaHNUZmg3U2VKVG8zc2ZycUlkQnR3b0dJZDJQUzM5YjFaRzN0V3VZakpFX3pXQnNNVGROODg2TFVHLXVvZWFfU0RrOWQzdjlqazlhdWsxQnhuMkF2Y2FId3lNZlNoMmRvYlNORklFc3FDVUtiYjBJWVo3U0xWVENUOW16eTNKZVZtcGk4ejc2OTFaM2F3aHFzcFhN?oc=5",
+     "date": 1798822075000
+    },
+    {
+     "title": "Serie A. Giocatore della Roma ... scomparso nel nulla",
+     "source": "Tuttocampo",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRy1nVnZrcUctRFk5dl9mZXFLVlZ5WTg3TTY1bGYtbEhHM25CcUxSVXJmLXdHMll4OHVJWi15YkdzcGNlZDhPNTYwZHFiZ2pzLXc2MXQtLW0xRUFCN0RhdWRXWXRJRzNTLWVldWtoUi05SHRnN3REMmlDcHFyTVhocVpFNjRZOGFSWGpuYnEzWEZfY1Zhd25iQ3F30gGeAUFVX3lxTE1ybkRTV25QMXFLTDRHRTlYUkZGR0lUVWJzclhOYnJuQ3JVX3RTV2xHa09OcHQ3eDNyUGlrZk0zS2dJZEQ2NW9pMWwwTHN3a0FQaDlHX3A5Qkg5eGpXZjJBbEhaUmFrWExDVFdNY25DR0xnS2otdUZkNTUwZGttQ243VlU4YUZkcWRHaUdQR253NFdteWtMYW9vdWl0UTdn?oc=5",
+     "date": 1798821780000
+    },
+    {
+     "title": "Cagliari-Genoa: il Grifone apre il 2027 della Serie A. La decisione di De Rossi su Lucca",
+     "source": "GenovaToday",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUkFqODZ3dzF1dWVFaFBxeGJmc0cyWV91Y2VxN0pnWElqMWFyWHMzd3BnY3l3bTFKd2s4cWxJTFhXaXpXTF9oMnpDOTJkN0k1Y1lRS0ljUXVDb3BaVHlVeXBYcUprT3BKd1R0RmJpNVdfT1BkWExwZnNRU1lYQzZxSTBaNHF4Ulk?oc=5",
+     "date": 1798821764000
+    },
+    {
+     "title": "Calciomercato Milan post Endrick? \"Offerto Scamacca\" - Diallo s'impenna - Tresoldi, Varela, Sylla, Kabak e... Rumor rossoneri",
+     "source": "Il Giornale d'Italia",
+     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYmptRDhORVRmZW5rM0NXT2JoeC1KNEYyZENRckl3d2E1amRvcDlHMlEwV3JzdlNPWHdoVDUzV09vckRkWXlyb1lrUEkyUlpvb1FDNXNvcDhQRFdMUGE3RU4wSzJESjZnR1NtaFFnUGZBRVhtTE0xajIzZXQzQ1hqc0RoM3loR2l2dmtrdW5TTk5tdVJkcThxMG9RQUZ6M05vRGhfSnhoX2ktcV9RVmp0X282UUdYN1dMQVJUZ2c1SXRRVXNZOEhZdjlsNlk5blA3QUZROUlVX2Q0OHlDSTREV1Brdno3cUt1dUEtc3BhSFhlX08tS3FFbjJCelg?oc=5",
+     "date": 1798821600000
+    },
+    {
+     "title": "Fantacampionato, i giocatori consigliati partita per partita nella 17ª giornata",
+     "source": "La Gazzetta dello Sport",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZmhYdDM5bHVKQW00YzVBQVVHTXRqa2xfazJZTUxaUXEzUFZKdHl6V0tpMHQ0TmY0RjJ1TmlRMXIwWmJ5MEFPUGU1M19nQzdMemhxOGwxM1FieHBkVWdvR1dCV0p4Zm90ck9BSUNScUhSdzE0RkFjZ0dfWTlzQmt2ZmNySGJZd0JuRXFGVmJ0NkZSTmpmYThYNEF3MlhWckFCeFZTNXBWVE00TXhuZGx5eWlvNlQwbnVhcGRFTTJTOFFHMC1TVE95NGhRd0FDbWZqR0c1NnVWemJHa2t6NjFydkp3Y0ZjLUp00gHaAUFVX3lxTE9fVTJwTEloT2xLdG4xUG1SQWRyelg3RTV0SUw4bWZDNlJlRnhlaTFQWUZwV0ppbUJTY0M2TnRKWVBJZnBqeFFrTThQbGNJREFnbVg3ekFNY01jMnk0aTZoNmdISkVfYlFBV1hJel9aT2Juc3RvQ1FHaTVzbzg5TDlqLUdGVWNEdUM2MlNpdTV6Zk53Y2lKaHZIOHIwb0FDUll4WTVRQ3lfMDFYb2VwdlhtN2REVlRLWl9wNzFib0txTmNQQlEtTDZqRTlacS05dzBsRlNNVzltVi13?oc=5",
+     "date": 1798821594000
+    },
+    {
+     "title": "Calciomercato Lazio 2026/2027: acquisti, cessioni e trattative della sessione invernale",
+     "source": "RomaToday",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORUFmMkE2c2toMHVXUTVBeE1MeTh4MU5xWjZkbXhYdFFWM2JVTGNralFjNUlwbnU2MGVKX3JrZkYxYjNBVm5SaW9jY3Iwdzl0bWEtUHVPeFBZUW5QUDVwdnhUSnFscnNGekljenhtOHltMXoyaTk4dGNKc2Vxc3AwTkdOUWY2WlRmQTdvU210S2V0TnpsUDZwdnhtcjBrSl8yTWtNMjg4dzlHd04xR1g0VA?oc=5",
+     "date": 1798821579000
     },
     {
      "title": "Calcio: Zanetti, \"mancanza continuità è stato brutto fantasma\"",
@@ -145,34 +330,46 @@
      "date": 1798821077000
     },
     {
+     "title": "Serie A. Juventus, allarme Yildiz: non c'è soltanto il PSG",
+     "source": "Tuttocampo",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbU10dDk2eU52elRYRTBWSk1UZFJRYkVtOXctREhPQ3BaNDdud293T3lmdG8zamdpNlZMUTNxUEl5VkdmMFBfN18yTnBEN1dnVVFVTVlCMzhGbnI2M0dScENVUi1YeEFqTEw4c1Y4X0thZkR6a2gxZWJVX040MUhGdWpYdlA0d3VOcjBOQjhoLU02cEhqZTlKeFFRSm5QWVJ0SFUw0gGnAUFVX3lxTE0zMHVPVV83R2h6SmhiSmRXMEk4SkZiem1Ja25NVzFMdF9PU3NWRVpFMG5sNC1CcVVVZXNYWUJEX3hfcFlfZjNBNV8xN2dfTk4tdUU3ZjhOc0MwYnlQSUp3VWd5akVJSGJxRnl2VUVJVHBralRnRHpDM3F1RGlzbXpsTjNpSVJmbzd1XzQ4MzBYZ1ZzREpjaHZwdnZmRHQzOTF0T3pfLTJz?oc=5",
+     "date": 1798820940000
+    },
+    {
      "title": "Calcio: l'obiettivo di Amorim, 'nel 2027 dobbiamo vincere un trofeo'",
      "source": "ANSA Sport",
      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/01/amorim-il-milan-deve-vincere-un-titolo-nel-2027_6664ef66-db6f-4e84-b485-145d63d64862.html",
      "date": 1798820698000
     },
     {
-     "title": "Calcio: Maresca tra Donnarumma e Rulli, 'tutti e due in lizza, devo ancora decidere'",
-     "source": "ANSA Sport",
-     "link": "https://www.ansa.it/sito/notizie/sport/2027/01/01/calcio-maresca-tra-donnarumma-e-rulli-tutti-e-due-in-lizza-devo-ancora_7a613dc2-1490-467a-b269-587eea488a13.html",
-     "date": 1798817357000
+     "title": "Donnarumma e l'Inter, Maresca: \"Nessuno ha chiesto la cessione, ma...\"",
+     "source": "Eurosport.it",
+     "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxONTJpcEd5TlpwbkhBczdnaUFySTRJY3BNZk9mYXRraUlRc0l3TTJQSmhOYWk0WDY0RkZaRmFKS1YydWJ2a21iV2RaazVwcG1aSnJHRFdWWDExQWYweWNTYmx5dkhNMDFQQS1rOF9nc2o5SnV6YjlPZ241YXROZjNjMHNpaFFtUS1QVDY4QkxyVGRhbW9MOXRycUFOLWs4bVZ4MWMxdFdjbnVVS25XRzNGWFdubjFZOC1CSTNxVEtrVGRCRTJHRllMSjRsbjN5SEotZVo3NFg5WlNpVUY4dURVVTdQSzdhakVUcWNweW9Cc3JvYkpGUE51Mm5vY3BvRW1ra0s3YkN2bGlCMGV3NWI1OW5XVDlfckJjdVpScHdvRE5HWlo2?oc=5",
+     "date": 1798820642000
     },
     {
-     "title": "Mistero Robinio Vaz, l'allenatore dell'Hull \"non so dove sia\"",
-     "source": "ANSA Sport",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/01/mistero-robinio-vaz-lallenatore-dellhull-non-so-dove-sia_378ba6cd-e6ab-4e42-8936-b2dcbcc764a4.html",
-     "date": 1798816145000
+     "title": "Zanotti torna in Italia: affare fatto Lugano-Parma, le cifre. Incassa anche l'Inter",
+     "source": "Calciomercato",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcTNJR1Vza2pvTHVubGtBeFZ5UFZ5MmFfN2R3TE1jUzllcm5Pc2ExM1R6dVBrQjVpTFpadXdva1JZVzJmeXM0TGJvdWhkNjNKb01UMHREQXVsRDVtRGJnQVp0YWEtbWZFbHM3WnBOejdrQURCVmFpUnFvMk5iLXd5YUhLLTBTYUg0a1U0NDg1N3Rzal9KWDVobDRXUEtGX09DelZfOGtZalNDNlV3bmlPNDBRcjZBTEYxQUowVjRHSHBad2ZZMnlCMksxS3lLbUpqTUdRTQ?oc=5",
+     "date": 1798820486000
     },
     {
-     "title": "Calcio: Lazio; Gattuso, 'follia parlare di scudetto ma con noi sarà dura per chiunque'",
-     "source": "ANSA Sport",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/01/calcio-lazio-gattuso-follia-parlare-di-scudetto-ma-con-noi-sara-dura_97fbef86-522f-40bf-82a9-afa77e4a5667.html",
-     "date": 1798808340000
+     "title": "Serie A. Verso Como-Lecce: le probabili formazioni",
+     "source": "Tuttocampo",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZ0I3M2g0VFI4dEpwQ3BMXzR3NjRIaV9NeVNvRldYSlc2T2Izb0l6bk9sN21PbHhLdXlDTnp5ZllPQlc3LWtoc29sMEpNbnRwQWY0VVE4bDlkUk5PZTFaY3ZwaXNXODFFei1iTmZHbTd6VWZFT2toRDZyMmNuTG5FWlRfNzZBLWpaR1YyaXZSZ2Z3MjVpdThZTUhB0gGeAUFVX3lxTE9UTkFIek1fYTktXzdaQTY0c3h1NnNLczUyRHVva0tJcTQ5eXZBMGpiTFlia2NaRGstNlhnQ01vTlowTGR1S1JQSzZSdlJnTlNEVG1mLXBGSVdDOUxNUjBxcDNuX0tKZk9BWmZQU2UxUTRYczN5M20xd1l0cmdfenB1TFhueUNUeVZIa2FJejlFaF9lcFhwU28tZGNuOXpR?oc=5",
+     "date": 1798820160000
     },
     {
-     "title": "Calcio: Gattuso, 'lo sciopero dei tifosi? Sono molto arrabbiato, meglio se sto zitto..'",
-     "source": "ANSA Sport",
-     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/01/calcio-gattuso-sciopero-tifosi-sono-molto-arrabbiato-meglio-se-sto-zitto.._f9e00fff-bc3b-49e1-bec2-28dc9e532729.html",
-     "date": 1798808205000
+     "title": "Calciomercato LIVE: tutte le trattative da Scamacca a Colpani",
+     "source": "Sportitalia",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTjh4enI5VTFielg1OHhycDNTUm9kSDQtSXUySG5nckswX0dQd2VNeVJVNVJBY2JlVFQ3Q0hFUERqUUxydmRVZE5mQUNfUFFnMUYxN0dDR0gwblJJZFpBOHBhNzlIZVVleElIeVBCamdnaUl3c1JEU0s1MkdkQVRlZ3d2eWRidm14cVR3c0g0WTlHNnNVeFR5S0t6U2xONThqRFE?oc=5",
+     "date": 1798819820000
+    },
+    {
+     "title": "Rassegna: calciomercato, il Napoli ufficializza un acquisto. Serie A, domani si torna in campo. Il programma completo - ART News",
+     "source": "ART News - Agenzia Stampa",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTjlfWkwtdU82bnZ6Tnl6ZnZHZGE5ZkxFUUpsT041ek9Zcm5ZS000cjZqTEc3U2tONmZlSXp1NV93OWswVVNfYVIwZEExZVhNVUN4SVJWaW9EM1lIT3N2VHp3RVE0RlhFYTNYdkZQNlBPeFpxbXdhQVZneTV1QUVrNlFsSVF6Xzhoa1lUci01UjM1Tms4V21lelNDZVVYS0dubVl1cy1iZFYzQU9SZEZGa3F5T0c4S3p0bmd0VWVQS201U0p4dEdXcFhHajlDb1hKOXQ4?oc=5",
+     "date": 1798819589000
     }
    ]
   },
@@ -188,6 +385,12 @@
     "ANSA Sport"
    ],
    "items": [
+    {
+     "title": "Slitta l'arrivo di Zwarts: l'attaccante sarà a Parma domani mattina",
+     "source": "ParmaLive",
+     "link": "https://www.parmalive.com/ultim-ora/slitta-arrivo-zwarts-attaccante-parma-domani-mattina-258439",
+     "date": 1798833720000
+    },
     {
      "title": "Verso Parma-Napoli: ballottaggio Britschgi-Cremaschi. Chi affiancherà Elphege?",
      "source": "ParmaLive",
@@ -227,7 +430,7 @@
     {
      "title": "Qualità garantita da Bojinov: l'ex attaccante ha assicurato Gilardino sulle qualità di Zwarts",
      "source": "ParmaLive",
-     "link": "https://www.parmalive.com/ultim-ora/qualita-garantita-bojinov-attaccante-assicurato-gilardino-qualita-zwarts-258435",
+     "link": "https://www.parmalive.com/news/qualita-garantita-bojinov-attaccante-assicurato-gilardino-qualita-zwarts-258435",
      "date": 1798829400000
     },
     {
@@ -263,7 +466,7 @@
     {
      "title": "UFFICIALE: Konaté è un nuovo calciatore del Vicenza. Si trasferisce in prestito fino a fine stagione",
      "source": "ParmaLive",
-     "link": "https://www.parmalive.com/ultim-ora/ufficiale-konate-calciatore-vicenza-trasferisce-prestito-stagione-258433",
+     "link": "https://www.parmalive.com/mercato/ufficiale-konate-calciatore-vicenza-trasferisce-prestito-stagione-258433",
      "date": 1798824253000
     },
     {
@@ -357,12 +560,6 @@
      "date": 1798813800000
     },
     {
-     "title": "Conosciamo meglio Joel Zwarts, il primo rinforzo del mercato invernale. Forte fisicamente e di testa, reggerà in Serie A?",
-     "source": "ParmaLive",
-     "link": "https://www.parmalive.com/focus/conosciamo-joel-zwarts-rinforzo-mercato-invernale-forte-fisicamente-testa-reggera-serie-a-258424",
-     "date": 1798812000000
-    },
-    {
      "title": "C'è l'accordo! Joel Zwarts sarà il nuovo attaccante del Parma Calcio. Operazione a titolo definitivo",
      "source": "ParmaLive Mercato",
      "link": "https://www.parmalive.com/mercato/accordo-joel-zwarts-attaccante-parma-calcio-258423",
@@ -439,12 +636,6 @@
      "source": "ParmaLive Mercato",
      "link": "https://www.parmalive.com/mercato/portogallo-sicuri-contatto-concreto-parma-sporting-vagiannidis-258399",
      "date": 1798673400000
-    },
-    {
-     "title": "Le ultime dal mercato: rottura totale con Touré. Il Parma segue Ishiwatari, talento giapponese",
-     "source": "ParmaLive Mercato",
-     "link": "https://www.parmalive.com/mercato/ultime-mercato-rottura-totale-toure-parma-calcio-segue-ishiwatari-talento-giapponese-258366",
-     "date": 1798653600000
     },
     {
      "title": "Live Parma - Napoli - Serie A: Punteggi & Highlights Calcio - 03/01/2027",
@@ -587,10 +778,22 @@
    ],
    "items": [
     {
+     "title": "Slitta l'arrivo di Zwarts: l'attaccante sarà a Parma domani mattina",
+     "source": "ParmaLive",
+     "link": "https://www.parmalive.com/ultim-ora/slitta-arrivo-zwarts-attaccante-parma-domani-mattina-258439",
+     "date": 1798833720000
+    },
+    {
      "title": "Verso Parma-Napoli: ballottaggio Britschgi-Cremaschi. Chi affiancherà Elphege?",
      "source": "ParmaLive",
      "link": "https://www.parmalive.com/ultim-ora/i-verso-i-parma-napoli-ballottaggio-britschgi-cremaschi-affianchera-elphege-258404",
      "date": 1798833360000
+    },
+    {
+     "title": "Premio Guido Picelli per ricerca storica 2026 a Luciano Canfora",
+     "source": "ParmaToday",
+     "link": "https://www.parmatoday.it/attualita/premio-guido-picelli-luciano-canfora.html",
+     "date": 1798832654000
     },
     {
      "title": "Le ultime da Collecchio: Almqvist non ci sarà col Napoli. Diego Carlos da valutare",
@@ -607,7 +810,7 @@
     {
      "title": "Qualità garantita da Bojinov: l'ex attaccante ha assicurato Gilardino sulle qualità di Zwarts",
      "source": "ParmaLive",
-     "link": "https://www.parmalive.com/ultim-ora/qualita-garantita-bojinov-attaccante-assicurato-gilardino-qualita-zwarts-258435",
+     "link": "https://www.parmalive.com/news/qualita-garantita-bojinov-attaccante-assicurato-gilardino-qualita-zwarts-258435",
      "date": 1798829400000
     },
     {
@@ -637,7 +840,7 @@
     {
      "title": "UFFICIALE: Konaté è un nuovo calciatore del Vicenza. Si trasferisce in prestito fino a fine stagione",
      "source": "ParmaLive",
-     "link": "https://www.parmalive.com/ultim-ora/ufficiale-konate-calciatore-vicenza-trasferisce-prestito-stagione-258433",
+     "link": "https://www.parmalive.com/mercato/ufficiale-konate-calciatore-vicenza-trasferisce-prestito-stagione-258433",
      "date": 1798824253000
     },
     {
@@ -731,12 +934,6 @@
      "date": 1798813800000
     },
     {
-     "title": "Conosciamo meglio Joel Zwarts, il primo rinforzo del mercato invernale. Forte fisicamente e di testa, reggerà in Serie A?",
-     "source": "ParmaLive",
-     "link": "https://www.parmalive.com/focus/conosciamo-joel-zwarts-rinforzo-mercato-invernale-forte-fisicamente-testa-reggera-serie-a-258424",
-     "date": 1798812000000
-    },
-    {
      "title": "Piene dei fiumi e frane, emessa una nuova allerta arancione in Appennino per oggi pomeriggio e domani",
      "source": "ParmaToday",
      "link": "https://www.parmatoday.it/attualita/piene-fiumi-allerta-arancione-1-2-gennaio-2027.html",
@@ -770,7 +967,7 @@
      "title": "Autostrade, da oggi anche a Parma il pedaggio costa di più -I dettagli",
      "source": "Gazzetta di Parma",
      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTTlFOVBwRzF2Y2FzbG52YzktMExaVnBYVGE4ZHpxY29iMWlHUlFERVM1RUJ0MF9UT2pNM25pOEFmYUFET2JyNkN4STd1d0xKTnEzSXpmRXp0RTI5VGlXYVhnNDJnRDZDbXhOT1VkM3RzR3JJV2doazljMVN0SmtnSVRqemViNUFkNFhXR1UzdldtdmRLblZ1bk9uMzF3WHYzOVVDUUx6TGN5TF9nQkZxWi1seVd1WmhvR3pOTmlhQlJ6R1k3U3FaVUtBYw?oc=5",
-     "date": 1798800180000
+     "date": 1798800255000
     },
     {
      "title": "Due furti nello stesso negozio in dieci giorni, bottino di oltre mille euro e fuga da una porta laterale: denunciati un 32enne e un 36enne",
@@ -863,12 +1060,6 @@
      "date": 1798727596000
     },
     {
-     "title": "Ponte a Casalmaggiore, Cavandoli: \"Approvato Odg della legge di Bilancio, priorità per il progetto esecutivo\"",
-     "source": "ParmaToday",
-     "link": "https://www.parmatoday.it/attualita/ponte-casalmaggiore-cavandoli-approvato-odg.html",
-     "date": 1798719428000
-    },
-    {
      "title": "Capodanno, cosa fare a Parma e provincia: gli appuntamenti",
      "source": "Gazzetta di Parma",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV0Z1MmM4LVk2Nkh1NHh6MUJFWmlQX2tnS2taN2E3QnZKa05SOVJiVGNERTFIRGZfN2t5TEdvWmpJcEV0SXZKLTZPeHpjMGVIYXRYTUtVWjc0NldUSVRSX3NHaHhLQjZqalMtZTNVTF96eWRabHlUOWp2a2xEaWdEUGNZMHhfVzVmTm92VnhjMTNabFNzYXB0aEZiYXdGUmYyVnYwbmk0eWdtc0xBYVpNaTRkU3ZkMHZZQ3Ew?oc=5",
@@ -891,21 +1082,320 @@
   "ai": {
    "name": "AI & Anthropic",
    "ok": [
+    "Google News",
     "Anthropic (mirror)",
     "Claude News (mirror)",
     "OpenAI",
     "Google DeepMind",
     "Hacker News"
    ],
-   "failed": [
-    "Google News"
-   ],
+   "failed": [],
    "items": [
+    {
+     "title": "Como, il vescovo: \"L'ingegno tecnico può preparare strumenti di morte. L'intelligenza artificiale sia a servizio della giustizia\"",
+     "source": "ComoZero",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTmlzUk5LV09aQ3ZHbDEyZW12MUh1WEY5UHYxQ3JXMjJUOWd2ai1DWDJXWHEtRzBvU21zUU0tRUkyVmdfNVFiVFZvTlg5WjFtVWQwWnU3cTE3enZCYlRGY1A0aTY5QTVmM3JGQ3EzNGZZcGlWN0FSWFBZMGJMN0xLcVJkWFFqQ3BSQ0ozYXozNFJycHhUb1FyX2lWRWljQnB1S3U2di13djJVWkhxNFNhSnRrdnUyVDlaa3VsOGNTWkFfaDNaUGpSVHZFVTZDaGhiV2NyS1NHMnlrRkdNMFJNanBJYnAwVDdH?oc=5",
+     "date": 1798831068000
+    },
+    {
+     "title": "Se hai Bitcoin, l’intelligenza artificiale cambia il mining: cosa succede alla rete",
+     "source": "SoldiOnline.it",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPM2FxWWRQZXQzaElFOG53ZkN4RjFNbS1reDNjbktpWjZkcHpnVEJBM2daY1ZfMUozM3ZFYXgzTTFXd2gta3hYN0ZfXzhpSjFpU3F0UzMyd3lMNjh5d1FTa2w4R252NTQ3YWJldU5GalJuZG1XbFNmZnR1X2p2MXlEclVIQXdiTE9jWGx1emN6X3RWb2tzbDFWYU5qcGRyMGx0T2dhbFlEMnlnNUZRUHJjNjRKNFNjZnVPZFpUdEJibllMa3FCRUxRSWt0MWFfQQ?oc=5",
+     "date": 1798830000000
+    },
+    {
+     "title": "La «spia» di Anthropic che doveva frenare la Cina ma ora inguaia Amodei",
+     "source": "il manifesto",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM0ZjMmZyWUlUQ2tjSmE5UHBnaGpNZTVkTEl6TFRaR2lwWm9PTkx0d1k4OGlUMy1PQ3FEdmRZZkwwaExSYUdxRFhoblZxc0VaV3ZNRFkwUU5ERndaZUtpYzRHNUF5TWpGeDZZa1BXQ0p6VG82TmRBMm5FaWZJZEtEVloxendFVWZIWDNhTVZsaVRNVXl1cFlz?oc=5",
+     "date": 1798826298000
+    },
+    {
+     "title": "La Cina introduce l’AI Act con 81 articoli per regolamentare l’intelligenza artificiale",
+     "source": "Techpost",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQd0dFT2lPekFTQkQ0NTI3MEtITFRkQzRaeVV2dGZFbGIzbnN6cTFzOTRhWjYwZExwN1h6TUNMNS1BRndSRk5SUHhfaGhHWEJRd2xwakd6SXc0T1hBNDBSRVNieWlmNG5wVWNrMURNSGM5dU1wN2ZRU3U1RERBU203VmxlRXp1cXNzZWtVdlhUU3hwV09SZmN0NTlSNm1ySjhDNDUxVDYtMzVqN0szUXhqZU9fRGV0QUFKWDB5cUlDVHc3WXhMSnhSZ21JN1duU01aamc?oc=5",
+     "date": 1798823940000
+    },
+    {
+     "title": "L’intelligenza artificiale e la privatizzazione della conoscenza",
+     "source": "La Voce di New York",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUG9EcUVYcElad3dkTlNXUEpwQnYyYjNxUEloWjhFRzRjcUE2R01NcEJrQkdOdXFBV2FUSE9mQVhsb29KZDRXQ1FuQXZsckFyZGZ0djJXdjcwRW9oaWZsZUpMOXNBTGhPNzJjejRHaHRmVTdSdVpnOHRjTDNIVU5iZkFPN0hiMnlyNmlzRjN3SXg0bDlYSWphMzJtdDg2cjBvd29yLTNXUWtaNW13?oc=5",
+     "date": 1798823859000
+    },
+    {
+     "title": "La paura di un’escalation nucleare e i rischi dell’intelligenza artificiale negli interventi alla Marcia per la Pace",
+     "source": "TriestePrima",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQamFzY2hkaEswal9tenc3Vzd3b3U0SS0zZlJkRExaSXNMaEljalNGUm92OVJ2Sk14dDZmX25ERldMRG1OTlBLOHcyOEJRMVh2NjRMMjRET1QzNUNhdDM4Nnk2dV9pQWFneFJadFBCVnM0M25hZkJwVlR4OEtaM2RVdHVYMmQ?oc=5",
+     "date": 1798822701000
+    },
     {
      "title": "Show HN: mi1gba – run Monkey Island 1 on a gba",
      "source": "Hacker News",
      "link": "https://github.com/iamjackg/mi1gba",
      "date": 1798822577000
+    },
+    {
+     "title": "Fontana, dal Papa monito a un uso responsabile dell'intelligenza artificiale",
+     "source": "ANSA",
+     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQendWcjhNempOM0lVTzVLZ3hRN290RjVtQjZTMDBHbDNKSXZ4ZWxpb1dRS0MtcjFENjFUU0xyVGs2MXY2S0hIRFFRZ3VqbEU4Y0VjTVE4T3AwYjI4MzZiMVFvZFNaZW52cjE5UURJb2E5ZjA2R181WnhZRXYtbHBmOUlYV1BmZXpMRVF1aFFtY1BRT25mUlctYmRyMjNLSy1TdS00Z21FOTB4Ty1kLU5UVjg5Uy1TUS1GdnRweEY4NHJFU3BGQWtuaDJpRTl0d09JOU9BaUtfc1JXSmhsQnZ5SkxZRHl3SlZubDVOMjhxcmNsVWJWNWZkbnJxalk?oc=5",
+     "date": 1798819260000
+    },
+    {
+     "title": "Tempo UTC e intelligenza artificiale: orologi e sincronizzazione",
+     "source": "Ingenio",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUEhYYzFXbXRFX2cyaFo2REpFTm4tbUVLRHVacVRSclcxQTdob2ZYXzBtbGUwenVzUkY5dVN4VGJMZ1F1SDItaWRaYmtVaTAxUUJESHk5eVhJXzlUczg5NHo5T1dwMzAtRWljcG5fMllLODZqbngwNDVmUWp5MlE1bWlmejQtU3dH?oc=5",
+     "date": 1798818360000
+    },
+    {
+     "title": "Tassi, bond e intelligenza artificiale, cosa aspettarsi nel 2027",
+     "source": "Startmag",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSkZVeTJrejdkUGdtZlZnclJISVNGTEdGQWNLSU4tUVBVMDQ1YllodnJVRzZqT0xrcjg3M2ppcV9odVVyekdHQkE0YkpRM0lDbV9FMjdnNFNJZW5fbVl1aGFjUEg4LVBYY2Ytckx6OWpMNHVuX3hXNHFTY3d4cE9FVjk1ZzFfVjVraXNYelZHYkFjVC0yMTJaVkVvejE?oc=5",
+     "date": 1798816343000
+    },
+    {
+     "title": "Intelligenza Artificiale, operativo l’Ufficio regionale: ora la sfida è su servizi, formazione e organizzazione del lavoro",
+     "source": "ZOOMSud",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZGwwN2F5TWFBTkZXY2Z4S2pubnNpUF9WUFFFUTBtQy1WOUtnaFhqZ2lwdm1tTHIzUnZNTThUX05IbC1SalJPNVA4dklBaDloWnJsRzZEOElDeFVTc0pwcXlWRTZWczNpbGZpQ2tB?oc=5",
+     "date": 1798815625000
+    },
+    {
+     "title": "Dai chip ai robot, al Consumer Electronic show si misura il prezzo dell’intelligenza artificiale",
+     "source": "Il Sole 24 ORE",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSlhSeXRva2c3cS1aUUgzdFk2M3VhVXZGRFQ0MUs4aHdKT1d5dTBUOE0tM05XeWJ2dzdSejl3RWhrTEVhMUVWcEF4czVBZl90MWpyU29NYTgxaXZUZmZxaUI3eWRtOThIQmVyZGNLbDlMT29SWG82aVg3MUEzd256bDVFN3RrbDduUjBOTjhpc3c0ZDV6Q3R1UzNWd0lvdDJxTGk4cFpLdmNzbWp1aXdLSmtYQUFhSlhuRk0waTZaM2tyb1dsc2c?oc=5",
+     "date": 1798814716000
+    },
+    {
+     "title": "Anthropic interrompe i test di fingerprinting dei dispositivi su Claude",
+     "source": "remio",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORC1FQllKZGtpWlR6SzFVSXg1QzhQUi0takpFZE9wUXRCN1BCZHcxcEZVcmM4WTAyc01adzBUeEJGVU9zQkFNUzhkRDdkVXgwSUZ2RHQtdWdvOVMwa0NySUZOZFdyOEdhWXBsZEQyZVRyNnhKdFZVNTN5aXJTYktkM1pqUQ?oc=5",
+     "date": 1798812894000
+    },
+    {
+     "title": "Mattarella, Mauriello elogia solidarietà e regole per l’intelligenza artificiale",
+     "source": "IlFaroOnline",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQc0I4WVZrM1BJT01QNW9ObGNnVEwwY1RnMTZKUzJja055YkwtSGUxNGVXM215OFhwQnJQVnM4X1lCTGtOcjY4XzVJTTV6R0F2M3lyR1A2OUtmQmliVE5qaHVoSWt4TTNMd3ZPUzZYYW1XUjVBVm9Dby1vY3FGUHRPTjUzbGVDZlBtRnJjUHNXa001VHJjTnpCcUt6TVllMWJJZ3daY0hFR0tLQmM1a3FnWTMxaFRUQTlnV1dPOFltZ0RmV0k?oc=5",
+     "date": 1798812120000
+    },
+    {
+     "title": "Così l'intelligenza artificiale semplifica l'analisi di leggi ed emendamenti",
+     "source": "Avvenire",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTlllUXgyX1hPamxfUlZBT3FDNjVzeTVzdlNzSlpWUlF4TnppZHZHS2dLMkZnTWZPNFZ4aUNtN2EyZWhGWGZrN3ZPR2JCUHl3LU1wVG9YS2lIV3hSc0xkd1hwdDhZZ3NjbjZfVmNDZm9XZi10b0xkNC13d3puODNYRTA3WERIMjVEQ1owcmpjei1vY2w5c2ptYkJld3FzTjI2SGtnR1Q3TkNHWTY5bjRzZlc4Z0NpMUpsblhFZWpB?oc=5",
+     "date": 1798812000000
+    },
+    {
+     "title": "Cesena, statuina del presepe sulla collaborazione tra talento umano e intelligenza artificiale",
+     "source": "Corriere Romagna",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOTBWNjVDYTA5TEhzZHlPS1BadkpvQUhOMDRVZ0pBM2MtZ19LNUhNQzlzZGNrUzlNYWdjSkxETkZ0c1VwUndVV3FrNjBneXIwVkVTUldCa3NIQnRRUmhiYTZSX2RPVDE2RlN3Tnp5bzNHaldNdXU3ZFU4Y2lFdUdWMmM0dVptMFotRXNTV2QzLXFqZ0JSMFVScVRiMUpLa0tBRTU3NFBoMUJ5YzBRU3R0T2hmc2ZNNjU4TkZjNEQ4ZFNjQlVaLU5VM0twWjFlbm4yR1U5Zk1IT0I?oc=5",
+     "date": 1798809840000
+    },
+    {
+     "title": "Intelligenza artificiale nel 2027: dal lavoro ai robot umanoidi, sette previsioni",
+     "source": "Euronews.com",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZEdZVmM5X0g3UDRrRWFWWXRTdkdtSlRSdDBUWHJPT0oyT1I0aTR6SXgwX2lLZFZmeUd3Z0FERW9GZUhtbXVNWi1ib3BlSkZpcFg3ejZIbXhEdWtGTjRfUFphdTFxamNvbndfNko5cDhQRm1FZzhXZGQ2R0J0cWlPeWxCeWx0eHJOdzg0VVRObmdLMlBZeUplYzhGckpfeTJPSHk5WExVc0QweXRtWDY0UWtjMjM?oc=5",
+     "date": 1798809128000
+    },
+    {
+     "title": "Tgcom24: Da Crans-Montana all'Intelligenza artificiale, il discorso di Mattarella unisce la politica Video",
+     "source": "Mediaset Infinity",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOeFdlejl3Z05tcTRJS2dxV3JCVGlKOHBaVGQ1QUlNOGxObTJrTUQwa3l4dXFCQlJ2M0pIM1dRM2lOZjZ0OG5FYjNuRUl4aFphWGNvV1NuMWpscUxKbm44WE9SRmRuZGZMSWFQLThCbkM5TUthMlpUNkJ1Q3dXU3Q5a1c4a3R1d0Z1d1lCTDJsQXhtQTNTbzRpOEhDTXlNOGg3THNMbTFBRlZoSjctTU9qMVRLWHI3cWI2NW9VVkhOWDhTRF94d0hURDhvSjRuY1hkelJ0dnhFbUFFaG1wUVFtUjJpU3I4ZFZOei1obFJ3?oc=5",
+     "date": 1798808684000
+    },
+    {
+     "title": "L’Intelligenza Artificiale in azienda nel 2027, la guida e le best practices in un libro",
+     "source": "Money.it",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rcDFnZF8ycWp2UnpFWDhwQ0Ffa3NTZk5XdVVpdFZUX3h4MVpnN2xwVHoweUs0UkVkbjEzWEozdFl6dFhRQzVQR2dmdVk1XzF4UFFsOVBTRnNxdjJJT0E?oc=5",
+     "date": 1798808459000
+    },
+    {
+     "title": "Grugniti e strilli, l'intelligenza artificiale ascolta i maiali",
+     "source": "Mondosanità",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS3VfcFNxZWw4LTNWcl83QW94d2RwZTR5VmlYUjVPaWdoV3FhdDNhMkpvTlMxUkY0ai1IdWEtblFyZUFRTjAtQ0ZDUGN3WlFucWJudXVNVUZib1JIbmJ5XzEwRU5lQXJ5SjlNTUNuQ0hUNG80dHo0cE96Qk1TSnVZTXRDcU81S2l3TG1UQ1pJS1ZMYi10YmxYbnJicERIcl9LWE1KR1V0UEowNE5tckozT3p4Yw?oc=5",
+     "date": 1798808400000
+    },
+    {
+     "title": "Intelligenza artificiale e pensiero critico dei ragazzi. Lo psichiatra: “Libri, natura, dialogo, ecco gli antidoti”",
+     "source": "Quotidiano Nazionale",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVHIyT3NsMWJsU01hQUpRem0xcE15YV81S3JjaUdrQjhjNDdsZS03NWJWaThIaVJWV19RUG0tWVpjM21HRV9oZFVPV2FtZzhUVmZGWjM3QnVuS2MxSGRpOFRCa0NVb1l5T1VTUUVHN0Fnb0VKSmlsaVdLYUFxaUs3VDVxRHlOT0xKcTFXaHYycUZTLVU5QkRtTzdaOUItWnpJZHdWZW9pbUlOUmJEbGRUdzhubGYzS3M1OV9N?oc=5",
+     "date": 1798804276000
+    },
+    {
+     "title": "L'intelligenza artificiale ha iniziato anche a elaborare teorie originali?",
+     "source": "Corriere della Sera",
+     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPUDJJRXRQMmhHREpleXJUcnZQZmtCTHJ6bW9MOGJzbTBpSXA5RmpBS1Y1VzlrcmxZYWx4NmZpZHY5MWVSNHc4elF2LUdad3lJYUoyenZ1ODktVWRjcVR1RE01UlFncXlnbzJwaUJTcHVyUTJESE1iZTVYNTNPYmFYb0pGWVJPZTNISXdUZ3JxTFNST1A4RE9MMkdvWHlTRGM2MUY5VnpXVTB6MHVLQTJBcUFVenpZLVp4MXB1M1huYkZwU1EtQ3hlVE1jbGwxWVFkOHhESm8xYmV0OHJnWnh0czgyenBPRW1wUjhvRklxUk5YNURDbV9jM9IB_gFBVV95cUxOZU1OUW15T3dNeTVJaDJHRm5xSndOX2F2UXNPXzlBU2Nja3RYR3hzTWtKbHA0OG5aZVdkaXZ2OThnVktNMTdTaUNFdmU0a2pHRVE5bnlBUFZpOGVrRjIyNVdndk9jdEVqeTFzSEJIX2tkd19DSXY5S19jcXFETndfSm82ak41TE1heGVBTV9BX1Uyd25DZk5vYjlSZHNGb2dTQmhqWTYzZDRHUWF3RWhlSFM4LWF4SEo3ZVFCQnVVZ0tPeTl0N0JKNjh2SXFfX0czTDdSUkRiWWliVU00Q25qRzdGMVFndlA2SlhiUDNIR3Q3QVRBbE1kUER3dGc3Zw?oc=5",
+     "date": 1798802233000
+    },
+    {
+     "title": "Intelligenza artificiale, Mattarella \"Lecito porsi degli interrogativi e manifestare inquietudine\"",
+     "source": "Italpress",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT2tqTGNfS0pYei1qMlFNbzRQVkFMajZFZDc1aXVwWlZGNE5UQTQxV3RDM05TaklVMGc5V3BRVHFNdkVqZEo4YWxxSHB2YVA5cS1DTEFQbjlnX2I1eUoxZllZa0QtcUF6dTdsR3NfSU50WUUwNmhMV2FjSWVNMUlfOFVLN0VfYWgyem9PTXRBbUNZTmQ4RGRPZno3dVJmN3JCUGJRdkc3RUxoMTNSNUFONW52aEI?oc=5",
+     "date": 1798801941000
+    },
+    {
+     "title": "La legge di New York sulla sicurezza dell'intelligenza artificiale entra in vigore: gli sviluppatori dovranno segnalare gli incidenti critici entro 72 ore",
+     "source": "MarketScreener Italia",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUGZhZWx6bUVra0h5V2JjaDNmV1lwdUFUMEFpTEtmVndaOVBuYjI1Qm00dENMelh3eFoycWNYMnBjdVdFNk5QVTNjU21IWXVIcUZEQWZFY01vSXlNdm1BT3pBMjJ2MGZ6Y0JzX0NNeHFiTTRtR2NqRl9zd1lsQUUtbjFkaVhwSTlVT0VvcWxGSWJpMUctOFo4a0pNMFo1Ym4wRi10VHZhNmFfS3Bmemg4Wl9lX19vVHQ3bjFmM3E4a09BRmt4Um9qbnFwNjUxMGxwQ1R3QUFMX2lIS0ptdVJBZ3FpQlJVbzh0Nmc?oc=5",
+     "date": 1798801298000
+    },
+    {
+     "title": "Entra in vigore la legge di New York sulla sicurezza dell’intelligenza artificiale, che impone agli sviluppatori di segnalare gli incidenti critici entro 72 ore",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1a2p2b1B1UlZzc0lGNGt3cG9MNWdxenQxU0lscVZMNVEteGhLd0dOSngxTTJ1aVQzY21lUml1UzJxcE5BY3FzME5PNTUzdjJhQ3pjUVh0ckI4QU5kUFB4NUhZeThLU3FBMFBrTnVIWWJjV1JOcGQw?oc=5",
+     "date": 1798801226000
+    },
+    {
+     "title": "MiniCPM-o 5.5, quando l’intelligenza artificiale ascolta mentre lavora",
+     "source": "DiariodelWeb.it",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNXzBoQmZRQ0RRbklDRFlFQlNWTjhCdkhwN3lCVk9xb0RfN0J2aTRoN29EVENoSTVDNnpaNGlyc2cxLUZNWWdFM0MtQjc1UW1PN19LYzdneHlrQjRBUW8wclBJU0xVT0dkaTZaX3pCZTg0N3NPdE1uOEdQQTc5NjZJSVhIajFQSVpHZTBSeGtpLWlYWWdOQWh6TVhKRVBCZndWZy0xQWJTT2xDQUp0bTZkVmlybHlYVlFGdUYyQXp5LUJKdw?oc=5",
+     "date": 1798800159000
+    },
+    {
+     "title": "Mattarella avverte sui rischi dell'intelligenza artificiale",
+     "source": "Pasquale Pillitteri",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYXJnSFNXa0JZQVR4MkV3SFUwVFlkeXE3QmFDbEk4bE0wanVtN0pWSy1qVDVSekhiTk5IYlNBRFczNEQyMVdBV3lJNGdCX3ZtdVM4YnMtTnJPd0w4WEF6bkFKRzRlNVF6UmxCR0p5OTNvZ2FuZ2o0VmVVYkcxMVRVLWpRb1hwb2RFbjJLZmlydDlNNEJBT1R2QWI3cw?oc=5",
+     "date": 1798799591000
+    },
+    {
+     "title": "Anthropic chiede scusa per i titoli delle chat di Claude inviati a Sift dal 2024",
+     "source": "Pasquale Pillitteri",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWUNpbmNpN2N2UUZBUHpuNGo2QXRzbm13bk5XQUdjeDFhSEdFSllRb0JOOXdKSlBzRDdfc2x4ekVJUmFwOEFtTFN6TmFXUVVvdFdwbVd0eUgzNS1VQ0wzdWxTSFFBZHBmQVFLTUd1TTV4R1dDUlMxYmZPYkdtVXUzcENn?oc=5",
+     "date": 1798798688000
+    },
+    {
+     "title": "Mattarella scrive a papa Leone XIV: «La spersonalizzazione dell'intelligenza artificiale sembra incentivare il ricorso alla guerra»",
+     "source": "Corriere Roma",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZVI3WjFvSGRRaVF1VkN3NDBQNEZyellZS2Z5YmtYZkRzS3R2LUpEeTRRWU5tVnYyc2hrdU9hcGlfelZ1eXh5Tjd0Y3BPcFE0T1Y2SDVOOGRLaktuNHVDRDFFR3B1RnhzcEg4NkNWQWpvS2VmeGJRZG93d3YxMi1jSjN2b2tzQWFYTkY4bk9ET2FSZHVRYW0tejZ2LTF2RnhlZGVVMTZ3UEd0UG5KZUxpWk9DUnUzUGdhazdaNnQ0Q05QMzB4dUFadll0b0dXYUtyQUlWbXN0Tng1SlNuS0pRX3pBNG95SFhWeVo40gHwAUFVX3lxTFBQZEk5RTVEZTN2SFN3bVUzbDNWdTh6WFAyem5vekV2YTN5UWZ0WlVySUlSZkVlWkNNMEpNeUx6bXZzai1oamdMcElTOEdCNGhKTktrVzZfMy1yNjlRbFJqYjFVeThKR1IwNFAxaWdfemREemU2SHBvUm11bHZYZDFjNlNuWTNPdjZiX2R0ejZwa1k3a1hSM1pBMndFUDRyN2pfTFphT1VJZEpEWFFkOWxLYWR3VXhzbmJ1dHVzeVVKalJua3d2cVhfQ3FFWk5WLVJzS0dSb3kzT19BTFNweHpJX05FYU5wZGZMQUItWVVsMA?oc=5",
+     "date": 1798797308000
+    },
+    {
+     "title": "Anthropic ha inviato per due anni e mezzo i titoli delle chat di Claude a una società esterna. Come controllare su Mac e Windows",
+     "source": "DDay.it",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSTRVS194NjA1N09nV3BKb3VPZTg1THF1Z1R1ZGVMN2hWQUxOOE9PU3hyTHpoYS1qZFdEbGZ2WnFQYU5MXzFzXy12U3NnU1U2NE5WazRJUTJEdlMwSEF4Y016Z281Y2R6Qk94NFBVVGZPRkc5NEFHSjVqYW9aX2FHZTI0MVNJNEY4bmpWZ2VLVFlmcElJV1BiSHJ3SzVmUGVnVkY3UTItM1VWU0doS002UXR0M3QxMnNYaWlQZWtpbnVTVEItS2pKcXIzQXR5OVFyVFc4LWRabXJRckxsOEpqaVQxNUhFNTJGbXBEelI0MkZjam5GcEE?oc=5",
+     "date": 1798796640000
+    },
+    {
+     "title": "Anthropic supera Microsoft e OpenAI come partner IA per i responsabili tech",
+     "source": "upday News",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd2RCREkyM25yU05zc2tPMHdLbnR1VUhNZkR3Y0ExNmMtQzk0VnJ3ZzdvUDZ5dk9iMGdJTnB4UzlWWjJJaWJ6WWMyZ0Nqd3VGcU9id1h0QVV3WDN2Nll1YWh0T2FHODV0RFhZQlFfeEUtVWNOYUtfU1JxNjdVak5DaEQwLU1waDRQUjJsOU9HTVJUX2NnS19HZTZ1NGFaUlhOSVJrUVNGN3UycTNX?oc=5",
+     "date": 1798795177000
+    },
+    {
+     "title": "La scuola dal 2026 al 2027: 18 riforme e cambiamenti tra nuove Indicazioni nazionali, reclutamento, stipendi, inclusione e intelligenza artificiale",
+     "source": "Orizzonte Scuola Notizie",
+     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNUzFaaWQ4cElOc1hRZkRIWXpfSWNwcFRDSF9sTDNFSmpubkhCdlNPMmtxcGp2bzljRzlzRkhIcGJjakxjbDVmN2xtX1RuaG43RXM1dEdZRnpmazVnQXVBS01RMVQ4QWtqdjgwWDlOaXFaWVNKRGJqd1pBTHFyWnd2bG5vc0ZZMURvVmhZQXFfMWhmLUtLNDdnTnNpX0xkSFNXb3J6YzBEYWpTSURlbWN5Sm1oR3pRaGNVVFlMWnF1UVRtek83bUJRdk1zRHJlZVpaMWdMUTg5T2M3azdBRVpOT0VFQmhQcEt1OE5qa3NwdWFjUU02UGlOUlhMdUM1cG01RnV5R0VB?oc=5",
+     "date": 1798794826000
+    },
+    {
+     "title": "Apple, un 2027 di grandi novità e una sfida decisiva: l’intelligenza artificiale",
+     "source": "macitynet.it",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNLXFZbnE2MlhsVWxZWTJtNnJzcGptUXdhY2lzT21fR0k5bndMalNaTlBQaEJ5dFR2ekJrUkpLcEtMXy1HOWQ4NkJLaEI3cHZuY1Q2dXQ4bkdoUzVSUmNGU3NoclJEWndIdnhVTmI1aW1aY0ZNd3FkS1k4S3RxbzFiM3A2MkpvZnVrdi1nc1pQbkNfd21qMkdCZ0Qydkpab3M0LU1QdTh3?oc=5",
+     "date": 1798793133000
+    },
+    {
+     "title": "Da sconosciuto a scrittore pluripremiato in un anno: il sospetto dell'intelligenza artificiale dietro il suo successo",
+     "source": "Il Messaggero",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZFc2RFBIQmtJYkZad0RQemw3SGlTTWNfeHVadWNjUlBHeUotUHBGSktONVpoejFwRF9NNUx5TXJBYzltZm9aXzRNOHZkaUVOYmVHYkx5eU15UWk1eHZFeDlFUnpiUkstemgtaWJLR09zYXBTbnNiYnhkYll1VFZjd1NJcDFXcU52N0VsWnBBZC1aay10QUNreDJicGliOHg2TmxVWG5mX05LZnhC0gGnAUFVX3lxTE9TbV9vSFdLMjdGTDJDZklKN1B1S0JoZXl6SVBRRmx5QW9OdkJLa0xId0twYXd2TlZIUmE0bEtfdjd0LWZMQ3pJQmxFcnRhVjFRcERrSUdHVkFFZGtjY3E3elVxUU1RaUd4V08teG9PVjhyaUlZeWE0UHVKbWEwNWpPUkpTSzRRRXVLV3M0RVVQUVZsOWZQemZKTTA1ZDI1WmI3RVdLbHE4?oc=5",
+     "date": 1798791842000
+    },
+    {
+     "title": "Quando sarà l’intelligenza artificiale a pagare il conto",
+     "source": "Howl.Link",
+     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5pbUVhMVNESUg5S2N3WDloTTZvbmd0VjZQa0tYZ2llU3VvVHlQODRybVAyZnJaSmMtWWdz?oc=5",
+     "date": 1798790400000
+    },
+    {
+     "title": "La corsa all'intelligenza artificiale non può costarci la democrazia",
+     "source": "Corriere della Sera",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPcDAwd1doRy1VQXdnR1ZSSEloU0U3bU9raDl5S1VIUm1TbjUxVkVMNmpsZXc0aVVhNkpiU0RnVmtBb2kzcm5qV3B1TlVWRUZYa0lZR2ZBalc0V1lZQjJacS1vV0pub3NpNzhlZXVnQ21rN3pmdURHZ3lBSExnOWdfZTBSaFNRZ3hLZXpabFp1dl9FSTJndjRFbVVybHRpa0kyQ3RyNHdSekdMY2VyMEZHSW9MOWxDOFVuNUlsc3BnczRGY0RwZVJLTFB2RlIxY2FpVDZiV1FtaDhseG9wYmFtZmJXOHVBdzlFOEJCWk90a9IB9AFBVV95cUxPU29lTXlDUThvbEJuOG5PUDhPSENmZDhyMGIxZzZqOVNHbWFjYTRuZEg0bDFsMUdYRWQwSjdEQkhvcE5SM09tOFQ1VXJtRlh2MTZlaU94OWVpZzVnWDJta05rTkJTVHRmVDVPR1R4VzEzUjJJQkx0RXRvSF9sTGlRRDU0dFlBX3RKcG5LaEJQOVktQ0RDZEFRYmVPSVVLWTFQZFk0b29ORFJpTno5VjVPTlVMYXJQOURCcG4tYjV6Yk10bU5FcWZnS0haTDZ3RTVfZ0Z2MUdEb1BpUlNJVWJCbGRKeFVEOGlrUkNpQ1ZvV2E1cXo3?oc=5",
+     "date": 1798790280000
+    },
+    {
+     "title": "Chi salverà l’intelligenza artificiale dall’intelligenza artificiale?",
+     "source": "SienaPost",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSE9udXVoOXNXTXZPM0dGQm5xOVk0cmZ4ZjVWOVdzWkpwaGpFSmdHSEpKeEREeVN3cFhjaHZIUDR6TXM2X0ppQ05KUkh1b3hJc29mNVQ1M3o1THVpZzFhUFlCYzZZN0Q3dEFjTkp2cUNjSEJVQjN6SkQ1YTZWOWE5TkNoVnA2SlhCaExWM0Q1V01QNElTRFk2SF9yb0xScGwwRkE?oc=5",
+     "date": 1798787398000
+    },
+    {
+     "title": "I giovani, la pace , l'intelligenza artificiale: i 13 minuti del discorso di Mattarella ai raggi x",
+     "source": "Avvenire",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONFljeEo0dXoyWmIyX0dOSURycFdXdzA1Ym52RmpHRTdseXljZnF2bWhCVzM2T3U0Tlp4VGFlZXZZOHE2YnpQMVFfVVpWOXZoVDBpRHFYTkdGaEJBaFFNRkZnUzh4Yy1ydEI5eDdRWEJVc19YcFV5MFhFcTV0a08tSHluZlFRN3R1NU9ob0wyZ1Q0OTItSTFIbG9QWk5JZnQzZ25feUQ5LVBVRDBlLTB3aDNBQy1jaHA4VUFSbzEtdDJGV0tvd2QybUhHQU0yeUk?oc=5",
+     "date": 1798787220000
+    },
+    {
+     "title": "Intelligenza artificiale nel 2027: tra scienza, robot e nuove regole UE",
+     "source": "Euronews.com",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSWh5dm5VbVYtWHZTMG1lNlM2OV9iMVMySHo4eE8zM3FGNXVQVThSX1c4WkpZXzB5R1cwTGpVUkNwcXdsOTN3OFJyUnJENk9kUmVtMzRnYy1pNlFYSjFwS09LV19jTTA1azJoSmpNNFdFeGtSY3U3czM0c0hyZmlGYXZIdjR4Vk9hQmg1NkpoLXVpb2JfT1dLWnA4djZyczczOU1hQ1lKaw?oc=5",
+     "date": 1798783246000
+    },
+    {
+     "title": "Intelligenza artificiale e rischi per la pace mondiale",
+     "source": "Semprenews",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeExfWHFMM0dfeTVxbHRqeXpFckZoWVNEOThrRHRlcVdFNi1falZSbDNIcTNiUDM3NHQ0WmFSdnZHcmpra2l0TnJNTmtvRDVtSzFUTno4MzlxRGg0cjBJYldFaTUwLWo1VUliSHBqLVVadFNxNy1uZ1hfTnRnZUZhRWhlVm11NEVYOEZTQ1F1QkR1TlNm?oc=5",
+     "date": 1798783200000
+    },
+    {
+     "title": "L’intelligenza artificiale potrebbe svelare l’enigma più antico di Bitcoin nel 2027? Franklin Crypto dice di sì",
+     "source": "Yahoo Finanza",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTHBiaFRXNVlnb043TkJmY1dtcGpocDhmSUgxUGJwSWJwTEFMRjdQS1RDaHpsUHhVa0VRMU1kYmEzLVlyYjVpT2RHOEpDOXd3NlNUbUZiajFvM0Itc0h6eEp3dzAtRmRpY21lS2wzYWJQb2tMd25NRmpkUnVQc3M0T0VkSUg4WGY0V25ZUGloTmY3SG9XRzc1WnJFRQ?oc=5",
+     "date": 1798781745000
+    },
+    {
+     "title": "Anthropic vede sparire 144 miliardi di capitalizzazione dopo le polemiche sulla sicurezza di Claude",
+     "source": "Techpost",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdmZ6LTkwT0VnSjhTMzNseGNTLUlyMENOTmh2bHlWZmhZbWRUOV9qODBlVUVydzV6U2ZCX1N3S0hoUzhjZVgtNm9xMGEtUGh6RUpkaVc3bWdnSkxIWmxYaDBfaEhXZHFveGVFSlVXbUZYckhtYVBmbUdyQ0pZUlBkUlk5VTZla2xrbm02cTk5NURBb0lFVGYtOTA0dUJIVTdMLVNsclM4SzYxcXMxcjBEVGlCMWNiSVhzb3NmMGt6RWtTNnVQaWcxWDJYaHpPX1EydUZ3aTNqYVc1ZHc4bXJ5TmtGd2EweHprclRHcG4tdVFJZw?oc=5",
+     "date": 1798780740000
+    },
+    {
+     "title": "L’intelligenza artificiale potrebbe svelare l’enigma più antico di Bitcoin nel 2027? Franklin Crypto dice di sì",
+     "source": "BeInCrypto",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE53X1ljQWEyQi1yU0wyVlpGVzRaeDJ1ZlpHenFoWkdsYjhZZ0hlOFo1X2J5M3FrdHlvc1BoaUtwNVpDajljbUpKeGpzV0FFNE9zdkNFblJ4THcxYUYzd0hFd1MyN00xT3V2SnpjcGxrdjQ4Zw?oc=5",
+     "date": 1798778820000
+    },
+    {
+     "title": "Anthropic: Claude ha inviato dati degli utenti a terze parti \"involontariamente\"",
+     "source": "Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTnEweXIwbVA0VDZGczBtZnBTbXNpZDFwSkdsUlNIVzNyX0I4aDRhYUFucmRZWFF4cmc1Rm42dFlwM2pRbWc5QXZVRExSai0wcXpWTFlXWVhhN1pQRl9yOVZGOG9CUzA0VERENDRieU9PRVFBaExyN2dHUGw1aEt1ZWJ1dG5pVUlZby1ucWdOR0hHOG1POUMxSnRRZFNmNVZNVTlVSXRPWUh6cHU4YmxxY2dwRTd5c1BSTW1CN0tibzJqOVJpMGpERkhlZUlzZw?oc=5",
+     "date": 1798776660000
+    },
+    {
+     "title": "Dalla Tari agli asili, l’intelligenza artificiale spiega i servizi offerti dal Comune",
+     "source": "La Stampa",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZkQzN3NtRE5zR19BVkNsblk2NFZ6VWpzbVk1OW9QMWwzWmhlcXNiM01RdUVpRnR4NWFxN3d4Z04tb1NUUGFMN3FIYV9RWGxSOUtuemtnS2M5RmFxNVd5SDFVR191TXpNSk1hT0pHWnJka2xrdXpoNUJUVUZUM0NkTkVQcjV3X0RIYW94LTl6TG90SGJ0aU0xUVN2Q0s3ckRHSVg0aUVlUFE?oc=5",
+     "date": 1798776000000
+    },
+    {
+     "title": "Il CTO di Anthropic si scusa per le violazioni della privacy di Claude e avvia verifiche",
+     "source": "Unite.AI",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSWlhTW90eXNQM0FOZ0NsNW9pVFF2Y01NenRiOXV3bF9lVk5wRnlwbndzMklJeEdvdDhZOHRKbGhLSXRyRGIxV2FwUTZaZmdHSU1zMDExbFpPbm80dTdVakpUekVOTWw4dWZrdWs4M05LbWhFaW4tSk91dnBUNWpXTkV5RjlRbTN1UGRkeVhlTjlJSzg5NW9MSE1VYw?oc=5",
+     "date": 1798774747000
+    },
+    {
+     "title": "Anthropic rivela la condivisione involontaria di dati di Claude con Sift",
+     "source": "Unite.AI",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNDlRWWJRUmh5dVVLdWt2WmtDN1lpc1NVS0Q3S3cxYUxLN2Z0WG1NMjcxNTJoc0RBS0ZSLTVRNDFuRk51S0FSZ1NaVUtVdE5LOTZKTkpCb01nd2dzWjZoN3JRb2xZSS1famQ5VnBtck5ZNDZrNEIxUng3SWJoSjd5ZEtLQmVKVWx2YzZJOUpoTkg?oc=5",
+     "date": 1798773181000
+    },
+    {
+     "title": "Anthropic sottoporrà a verifica le pratiche relative ai dati e i rapporti con i fornitori dopo gli incidenti sulla privacy",
+     "source": "MarketScreener Italia",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONFpSQUlkVno1cmY0aThVWHFjRG0yQXJQMThpbGJHQk50b1RNaFRrRDdtRWNwenkybGxTZ3lUcDFFajhyQlRNczZ6M3NkYXBmSUZ5SHhncHVtbGZyd0VfRnN2UG81UjZjdFY4WjllbXdwUFRWb3J3RjBldXZEakU3QkNybUlhV3JRT2tqUUttUTJocFlJR3Ezdk5CRVdJdjltSDA4cVF2WHZ3bHVMWk5idmVSUzc1dGhWWmlpQ0FISHNSSmVna0F4VEdpYmREeFNIdFoyRFpPdnd2V1F0b0wtaWdYcUhYQjhNdVE?oc=5",
+     "date": 1798771517000
+    },
+    {
+     "title": "Anthropic pubblicherà un insieme di principi sul modo in cui l'azienda gestirà la privacy degli utenti, secondo la dirigente Patil",
+     "source": "MarketScreener Italia",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNWnFKcTQtWVAwV2gtcGRQYm9jYmxjWklKRHhHUWpCMkdiOTh0OUR1T1dGZUxfN1FLZjRtNjhOYllfRWdrWVJ1TnVsVG9oQ29KZjlfamNZZVdlQ0kyNDZWVjNhZ1VBMjRpazcxVXBIRzQ2REFUSUlkX0RIWEpqUE5hamMyMXo5dk9DcnZYMVlRVXdVLVhpYUNLS29ZemdWb2J3V0tPLXd2WjU0VGNJV2JsY0Y4eUd0UFZUd2tYT0k5d2hvdGpxTjRaMDFyN3RyMFBVZTRrdHpNVGJyU01qZENTbWpPa1pyWWtHamk0?oc=5",
+     "date": 1798771085000
+    },
+    {
+     "title": "Anthropic punta sulla sicurezza, anche a costo di rallentare lo sviluppo dei modelli",
+     "source": "remio",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWkhLUkN4WTdaaldyTDExbHhMelpZVWF6RlpyOTBNVjRBeTZkaDEwUlpNMDB0dEZ2ejhFV1dtWEFyb2F4ZzVXaFZFRUVPV2k0Z19TMHNHNjZUcFR0Mk9lZGZoZXZqNmZ4R3BmUmtJX2FQbC1fcF9rVERBeGhSZDh6b3VRZUxycXk5S1E?oc=5",
+     "date": 1798766984000
+    },
+    {
+     "title": "Secondo la Fed, aumentano i rischi per l’economia USA tra intelligenza artificiale e inflazione",
+     "source": "LaMiaFinanza",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaFdSQTg3M2hpNjlxSm9NcVpyQWpidmNBc1BYWHl0MlZnNEE2Wjd2TmhXcGNaczBWZUx4blR6X0swR3kxWXo1OENzRU52ajJOa3JWWG1lLXl1bFZaQWV2dlF1ejU1SjhET3g4YTJ4U0EyQWQ3UXE0ZEFKSHpoNXZXb1VYbTJwOWdOUXNtR3hwSUtZVDJsLUVDQzNmXzFzVkdmX2FqWmF0dU5WQjdIenR5VlJlWjFYdngyOWhObTZyZVNDblRFN0hyLWl3?oc=5",
+     "date": 1798759255000
     },
     {
      "title": "Opus refusing to store any jokes about Dario or Anthropic",
@@ -914,34 +1404,52 @@
      "date": 1798753736000
     },
     {
-     "title": "Show HN: Can AI spot mistakes that a normal Human can?",
-     "source": "Hacker News",
-     "link": "https://github.com/arsh-infinity/pythagorean-circle",
-     "date": 1798649911000
+     "title": "Intelligenza artificiale, Mattarella: \"Allarmanti scenari distruzione, chi la produce forse capisce errori\"",
+     "source": "Il Sole 24 ORE",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTnd4QVdxdUl4T3ZQNVI5ZjF6bkgwd01rdjRMV3N0Z25kX3dxQldRd090cGVIYlRtbUFxbjVYTDlfY0g5c1g4ZWIxaUlPQjhfN2wyUjFYbUZLM0ZCUEFYZkJjM2xjTjlZMVFyM0YtaEJmbl9QZzFfcTM4ckZpazhxcjFuTVhad0ZvMzc2MC12QjljOTY5SW42NkxJZ0lVbkJ4NFNNR3ZrRG9idWlOYURkbGJYYUJQOUl6Q0tmWDVJaGMxMFg4MUdHTEd5Q3RIeUxaelRKRDRmSm1jSkpWdWM2Z2ZvaE0xR2tVcHc?oc=5",
+     "date": 1798751900000
     },
     {
-     "title": "Show HN: Self-hosted archive for all your AI chats, instantly searchable",
-     "source": "Hacker News",
-     "link": "https://github.com/ameesme/fiche",
-     "date": 1798573998000
+     "title": "Messaggio di fine anno 2026: Mattarella sull’intelligenza artificiale, “doveroso parlare di umanità, lo ha ricordato Leone XIV” - SIR",
+     "source": "SIR - Servizio Informazione Religiosa",
+     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOWVRWdXc4RnE1MzR0QndFRXF1Mkp2SHFLZGdrNGhuUmVjbEljRDFfTHAwU1ZLY25XSnpjbkEyYVhtZklJVEdoQkNNc2wzRDV4enV4N0ZEQVF3WnpoMmNUQkc3UldLeE5UbHdxUFo5UW1kY20xeWRGNzRrWUV4TGdObE5RT1p6d2RaTjNqUENEcU5ZeTBHamNVaWV0d1FoT2ExWGxSNkZKSE5JV2hyUk5hT2Jycm1xTGZkVkZsc05pdHFWWTdPTHNocU9WcmhXQnJlRk1YczJObVhTZU1rbW9rMnBybTFTcjRjak1TS2xaWlo2OFpJcDRiSkVmdw?oc=5",
+     "date": 1798747200000
     },
     {
-     "title": "Show HN: We built this TUI to avoid Claude Code lock-in (or codex agy Grok etc.)",
-     "source": "Hacker News",
-     "link": "https://noricli.dev",
-     "date": 1798496781000
+     "title": "Il titolo di Anthropic perde 144 miliardi di dollari a causa dello scandalo sulla privacy di Claude",
+     "source": "Yahoo Finanza",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUkxiV28tUWIySEJIMTY0eGk2N3gxYUF0OHMycFdUWGxlS2M5VmJzekdVVXdjTUNEN1NHRlNqMnl5emRFM1Q0eDFpRUh1RXl0R0hjVEhsWTlVUm5oYlVGelItMkdTbUJRLXhwQ0FDRVVGdUE0NHBRTklhTUplX08yN1djemRUSDg?oc=5",
+     "date": 1798746151000
     },
     {
-     "title": "Google says it's adding guardrails to prevent Gemini from weakening cryptography",
-     "source": "Hacker News",
-     "link": "https://news.ycombinator.com/item?id=51083576",
-     "date": 1798444923000
+     "title": "Il titolo di Anthropic perde 144 miliardi di dollari a causa dello scandalo sulla privacy di Claude",
+     "source": "BeInCrypto",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jY2otX19VRmxNZjl4VVYzNW9Pc0xpRF9nX004b2pzVHphOHJ3N0pCa3F0OTc4aFdaNHlIWVBfWU9OYTdtaW0zRkJIOE5mTXZrMy1VRjE5QlRzVkRiYnp6X3hRbklfYkotM2R5US1mYXozUXFfWFdfV3hn?oc=5",
+     "date": 1798746120000
     },
     {
-     "title": "Dedicated cryptanalysis safeguards for Gemini",
-     "source": "Google DeepMind",
-     "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-     "date": 1798383031000
+     "title": "Anthropic fa bene a rallentare lo sviluppo di Claude?",
+     "source": "Tom's Hardware",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbDdEc0NybXM3RjRGX3R3SUZMcUpVeTBrandIZ2lqVjVnWlJxa21hSXBEWFl6VFNlMmVlSUJxQno3OVJFeTlPZlBYYlE4aWJwR2NKbTJLWXd3UjhOWmM2R1hxcm8xeElHckV5M2daWDZmR1VEZmlva3NGcXpWX1RRdXBIRUxuYkNmTUZmbEtKRDhuTHhFZk1TVmtvQnIwQQ?oc=5",
+     "date": 1798740000000
+    },
+    {
+     "title": "L’intelligenza artificiale ha già iniziato a svelare i segreti crittografici di Internet",
+     "source": "Le Grand Continent",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaU4zREx0Z1JoTEF3TmZ4djNmOU8xVVNkdFRhYkozYzZhdTBjTUhNaGxCZUE1UWthSjItNk9MUWxIT21jbGRhQXB3TGtBU1kxQllmeHdqTmNLUURpNTM2RkYxTEdyLWVZeTdKVl9uOHJBb3RDRmtZUG1yQWRkOUptOEZja2FDOGhSMzlJSGFmUndhYWNnVWJTN1FGVUo2NGFzblBRa3QxNUwtcm5zcG56SDlKME9HZ0FfekV1UV9qRU5xUEdObERKQXlR?oc=5",
+     "date": 1798737318000
+    },
+    {
+     "title": "Nvidia prepara una nuova sfida a OpenAI e Anthropic nel 2027: perché il CEO di Futurum punta su Nemotron",
+     "source": "Yahoo Finanza",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdWh4UzdvbW9XbUFQOE1xRVdvbjBvcXMtYzJuekduNTVvRU5XbXR0c085OFpQdldFNjh6T3hWcVJncHp3dzVHQ00ybUVaQ09Nc0FCbW42VGhENDdLTnlZdENQOWUzYk9jaVJ5YlluOGJhVFN5bzc5bEhNT0w5aTdzRVFveUNsdWMxaXc?oc=5",
+     "date": 1798736288000
+    },
+    {
+     "title": "Perché le azioni Anthropic crollano giovedì?",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKY0RxY3RvZWdQTHJIZEEwN0pMRnNHb1htRUhMZXMyblVQYTNDYUpEd0ZLclhWZGI0WmZnekVRWDVuYUhQSWJxajVQbDVfR3J3Vl9hbjE5cFhoX2tUTmp0VHlpaVZXUQ?oc=5",
+     "date": 1798730388000
     }
    ]
   }
