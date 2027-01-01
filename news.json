@@ -1,21 +1,40 @@
 {
- "updated": "2027-01-01T14:30:53.337Z",
+ "updated": "2027-01-01T15:01:05.261Z",
  "categories": {
   "calcio": {
    "name": "Calcio generale",
    "ok": [
-    "Google News",
     "TuttoMercatoWeb",
     "ANSA Sport",
     "Gazzetta dello Sport"
    ],
-   "failed": [],
+   "failed": [
+    "Google News"
+   ],
    "items": [
     {
-     "title": "Calciomercato LIVE: tutte le trattative da Rrahmani a Garnacho",
-     "source": "Sportitalia",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTjh4enI5VTFielg1OHhycDNTUm9kSDQtSXUySG5nckswX0dQd2VNeVJVNVJBY2JlVFQ3Q0hFUERqUUxydmRVZE5mQUNfUFFnMUYxN0dDR0gwblJJZFpBOHBhNzlIZVVleElIeVBCamdnaUl3c1JEU0s1MkdkQVRlZ3d2eWRidm14cVR3c0g0WTlHNnNVeFR5S0t6U2xONThqRFE?oc=5",
-     "date": 1798813434000
+     "title": "Milan, confermata l'assenza di Rabiot contro il Monza. Estupinan torna tra i convocati",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/milan-confermata-assenza-rabiot-monza-estupinan-torna-convocati-2308809",
+     "date": 1798815214000
+    },
+    {
+     "title": "Un poker da Scudetto: pro e contro delle quattro in vetta alla Serie A",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/poker-scudetto-pro-vetta-serie-2308699",
+     "date": 1798814700000
+    },
+    {
+     "title": "Colpo a sorpresa del Parma per l'attacco: dal CSKA Sofia ecco l'olandese Zwarts",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/colpo-sorpresa-parma-attacco-cska-sofia-olandese-zwarts-2308807",
+     "date": 1798814308000
+    },
+    {
+     "title": "Juventus, Cristiano Ronaldo è stato un problema economico. Ma anche gli altri...",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/juventus-cristiano-ronaldo-problema-economico-altri-2308772",
+     "date": 1798813820000
     },
     {
      "title": "Inter, il 2027 si apre con otto partite in un mese. Tra campo e mercato ecco le sfide prima del gong",
@@ -46,12 +65,6 @@
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/altre-notizie/morto-steve-stacey-afroamericano-giocare-professionista-regno-unito-2308799",
      "date": 1798812344000
-    },
-    {
-     "title": "Gattuso: \"Prima o poi arriverà una sconfitta ma sti ca…\"",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU2syZWZzRnptNjI5UUZYWjBYZGhRLXV4ZHgtNFowclJHQ2QtTlpRamN4RWtEM2pGdk9acWpSRkJpMGl1TTZnSTRDTDIxM3ZTLU8xMldzMnA5b3l3R2d5MmV5S3pPdDJUZ1gwQ09rMTYtRXdybjd6dHdqT2wyY3BWZWt0cUlJOUwtX2xXSmdSU0prY0dqUWc?oc=5",
-     "date": 1798812273000
     },
     {
      "title": "Pro Vercelli, colpo per il reparto arretrato: ecco il classe 2005 Paloschi",
@@ -90,12 +103,6 @@
      "date": 1798811348000
     },
     {
-     "title": "Gattuso: \"Il mio mercato è che rimangano tutti. Giocatori pensano a scudetto? Follia\"",
-     "source": "Eurosport.it",
-     "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOTThmYmh2and3eEpKNVFfOEJKZXpKWUtWUENDd0JjTEtVVFk5ZVVXU3ZSUDlvbWxhVmR2WXZZNEtpMHl5ZVlOX3laak9JWkRtMnZuaG9uYTNTOXNPMkFEZ082VEdoSnpjS3NTM3k0bXlPZ2U3c1d5aGNFOHNJWUhPUTRrcHFYSXZZd2JyS21VNXhKdzd3LVdxaU1zYkFwMXIwSGhPZTlRM0laLWlEcVA3X1ZXcDB0VkZSa1VLNU9yS1FFZ20yRVJnbGlxTnV0ZUlGazUyam1ZZjlJU0QybVFTb3prbDZudDJjTzZ1SUYteDQycFA3X25sZ20tN3dsZy1yNTRHRHhydVdkdVd1ajJacDlBQmVxMkxuQ2JiUmxITWRJdDdVRC1sT3hSTEZ6RnFXTGI4?oc=5",
-     "date": 1798811331000
-    },
-    {
      "title": "Calcio: Amorim, 'Il Milan deve vincere un titolo nel 2027'",
      "source": "ANSA Sport",
      "link": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/01/amorim-il-milan-deve-vincere-un-titolo-nel-2027_6664ef66-db6f-4e84-b485-145d63d64862.html",
@@ -108,28 +115,10 @@
      "date": 1798811113000
     },
     {
-     "title": "Il Milan vuole Kouadio: quanto costa, l’incastro con la Fiorentina e il Monza",
-     "source": "Calciomercato",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTHkyc0N3WHVtTTlyU2c4R1VnT21hZG82eGgydWtTVGoyYWRZNERQOWU2ZUNfTGN0N2FpRGRUcWNCVlBwTTU0bGVna1RkSDRNSjcyd2JqUm5TUHcyOS1fV3huRHBiVlYxeTJMODhfOTY2c2h0a0k1R2g5dS1uYXpkbDM5eExBcThMdVBaV05neGJoUU9COGliTU1vdkVOb0FUODJjZVA3Z2dmOXV3UmlpOWxYWjI4NUl5bTlaQXNBZy1sZnR4Z2ZOYzZBRzRCZw?oc=5",
-     "date": 1798810805000
-    },
-    {
      "title": "La Serie A prova a innovarsi e il merito è di un tecnico spagnolo. Lo dicono i colleghi",
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/serie-a/cambiamento-calcio-italiano-merito-tecnico-spagnolo-dicono-colleghi-2308600",
      "date": 1798810680000
-    },
-    {
-     "title": "Monza-Milan, dove vederla in tv e streaming: canale, orario, formazioni",
-     "source": "Calciomercato",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVU5FYy0yblc3aGRHeGNNVHQ0dk5Pb1hmbXh3eG9KYk0tZ2k4SnN6b3JhYXE3VjZ0SmtKYUlNaU13VS1vd0ZCZ3QwRkVaV2hvQ0wtTEtINWRxdUFKSWE3X1lteUlKNVo3Q0xTLTNQRUp0anRoaHlxbDVKNlZuWjk4cjlOYlpncFl4dFZDajA5WGVyNUY5MFJyd1FTYkozWVgxU0FUNGRuZ0RQWTZJSDJxYTA1WWZwejNURkk0azNqczZTdjQ?oc=5",
-     "date": 1798810498000
-    },
-    {
-     "title": "Serie A, la storia della maglia numero 10: i 10 campioni che l'hanno resa speciale",
-     "source": "DAZN",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZGVEakxwSHlvNFhhUmdNTTZSZVdhSmZITnNFM1RJb2RfeUtVVjF6Q1NudGxlYndKRHBMY3dsVVJxSkhrZ2Y4TmdjX3QyMkZpcXRYNkVJUEpTVG9ReUpkYjdIQlIxb3FLekRxN3dyOHhPekZUNkhlUFhuSlQwZ0l3T00xNnRmNFhqMDVBVWFsMFN4UjNoLVNkX1FYOVd3TkVLZEtNcF9rYWpJZ3hwd3JmV056QjFsd1otRUVnLWRmeFZxSnpHWTVYMDdjWWNWaTRYazJqdE1YY2tJUVlx?oc=5",
-     "date": 1798810450000
     },
     {
      "title": "Sassuolo, gennaio è già decisivo. Prima l’Inter, poi quattro sfide salvezza in 17 giorni",
@@ -138,22 +127,10 @@
      "date": 1798810229000
     },
     {
-     "title": "Roma-Frosinone, dove vederla in tv e streaming: canale, orario, formazioni",
-     "source": "Calciomercato",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVFlRRGtoTUQwLW5RTGEzZ1VnbTlEdHNuMHdHdmxfY05FdS1Rd0QteUFucEhLS3hxUGhFWXdMVGhrOVBRcF9EcU5oQUV1Y21vazlFOENrVE5mV292UHpOX2xFNU9EOEIzdFFYSFZ6bHozanZWS01FeDlzRUp1WTc0WEFMSHk5QjNjaUIzYUg0MUVVcnpyd2U4TUdySXdpaGQtaG9uRzBFX3NSSTk4dDRacGlMcXNtR0phMzRHSDl1dzN3V0NodzdR?oc=5",
-     "date": 1798810205000
-    },
-    {
      "title": "Pisa, il curioso ultimo giorno del 2026 di Stankovic: dalla Turchia lo davano al Corum, ma sarà nerazzurro",
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/serie-b/pisa-curioso-2026-stankovic-turchia-davano-corum-nerazzurro-2308792",
      "date": 1798809789000
-    },
-    {
-     "title": "Fiorentina-Lazio, dove vederla in tv e streaming: canale, orario, formazioni",
-     "source": "Calciomercato",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZnhhR1VOdDNrZUZmN2d3eG1VX2laMnRlVkw4d1lrZ3FiQ1B2MFJxNmZJRHpQcjdJQ1FRdGdsaEt1VTNESlh4X2FzTVhIbWNzVFBJM2ZPZFpCZy1Yd25aOG1YWE9mb3NZaTlxSnZpZ0dmU0JyRUd4b01OYVM2QWZhdWNnUG1YS21HQU1FQlVpX1ctaXZTSHFWTWlXaF9rR0x1OVczWkxFM25pU2Y3VS1HVHdoM1VCLVJkV0R0M0JuVFJ1dVZhcVQ3WlpB?oc=5",
-     "date": 1798809596000
     },
     {
      "title": "Venezia, Nicola: \"Produciamo tanto, ma dobbiamo trasformare le occasioni in gol\"",
@@ -162,40 +139,10 @@
      "date": 1798809309000
     },
     {
-     "title": "Torino-Venezia, dove vederla in tv e streaming: canale, orario, formazioni",
-     "source": "Calciomercato",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZXBnaU1jWFIzamNuaFU3XzBOQTlTenYtdkFST3NOeGVtaUhlc0dwR2t4anc0a1lpWTE5R3pJN3dDQXp0cjRyRmlEYU45OHpDUFI2TkU4YkRLUS1vLVVWbTVyV1V6NlJrelRSYTVZNjNuOTlqQkFDRHg3X1M3XzFBN2tuak9hNUtSOEtyNGVqU19RSlFIcVVMT3RmQzVVb2M2eWk4MWFMS1R2UTJSa3VrSENlN2dTZFNYRVlrNWdmWUFvTVBUYTJJ?oc=5",
-     "date": 1798809103000
-    },
-    {
      "title": "Lazio, Gattuso carico in conferenza: \"Follia parlare di scudetto. Prima o poi perderemo? Sti cazzi\"",
      "source": "TuttoMercatoWeb",
      "link": "https://www.tuttomercatoweb.com/serie-a/lazio-gattuso-carico-conferenza-follia-parlare-scudetto-perderemo-sti-cazzi-2308788",
      "date": 1798808898000
-    },
-    {
-     "title": "Cagliari-Genoa, dove vederla in tv e streaming: canale, orario, formazioni",
-     "source": "Calciomercato",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYmxzM1R2ZTFaWFBtWGJHV2I4M181R3R1MnNuanl5RTQzSUdULWtfRHFKczY1SEtoVzc5RWpQOEJqSWh0WjZiLW9SbDV1TVRUeFpDZ01FY2cyWWFHUXJNOWRxdDBnOWxyYlNjU05FcnN4UHI4VExSeXUtNXlRenZ3UktOcEVfcWNYVmxIUG9lVEVvWUtnQ0N1QUpvZVpYUE5BOW1NV1IxdFAxY1Y3NnZvczdOOEpEQTdoRUQ3Y3ZzVjRRVkh5a3Zv?oc=5",
-     "date": 1798808748000
-    },
-    {
-     "title": "Serie A Enilive | Fiorentina-Lazio, la conferenza stampa di mister Gattuso",
-     "source": "S.S. Lazio",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ3VWbzZVQ3YwYUlVNU9UeTM1ZG95T0g2aFdKM2ZJU1RuT1hNSlR1c3pibGR4UVJaWkNMcUZwWkx1dUl6Q3hIOU1uNnZ1d0V5RkRxckRDRDJhWjhOXzVOamZaTjY3VndfY2ZtdGZ3V1ozeFlOVmlfX3JrY0JCal92TkREZTJDXy1oNG1HZzJvTWFXc0k5aFhLYTVYSWJNYVB4V0h4dnNPNU5jSFpyanVfS1VlT0lvX1I3VTdNdXVB?oc=5",
-     "date": 1798808602000
-    },
-    {
-     "title": "Il grigio 2026 della Juventus: la Champions League è scappata dalle mani",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/grigio-2026-juventus-champions-league-scappata-mani-2308611",
-     "date": 1798808407000
-    },
-    {
-     "title": "Serie A. Verso Parma-Napoli: le probabili formazioni",
-     "source": "Tuttocampo",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX1dBSTN1bDJSbGczanhOYUprNHgxeVF0MVlHSXpLSXJYRHdhQWMyZFpwMWZ2dnBGS2JDNkU4akd2dk00dE1hTHV3M280OU1XdkRCekJGSlo0clFVdUgtMS1tbUpuUnFxRXVhcGxfakw4YlY5eFF6ckNVdFFfbkM0bXpkcDVUbXgxTy1rSDVPS182Z2xkdUVaSEoyc3fSAaABQVVfeXFMTklLS09Gd0xkVjJheGI3VnNSZ0g2Vk56c1hCWVU5aDJqRkRMdVY0WFo4eTQxMGdxcThVOVgyUUNwYWRVdUlmNFB5VHphYVBLcU9iUmkwREJOUjVsQXFiZHJhTzdEa2d1WERmaVpWLVlZS1pwQXJFaHNQb1Y2cTltZExpS1lsRVg3VUNacHdJS21KbVFncEVwYU9mX0RhaENyWg?oc=5",
-     "date": 1798808400000
     },
     {
      "title": "Calcio: Lazio; Gattuso, 'follia parlare di scudetto ma con noi sarà dura per chiunque'",
@@ -210,166 +157,40 @@
      "date": 1798808205000
     },
     {
-     "title": "SportMediaset: Torna la Serie A! Ecco da dove si riparte Video",
-     "source": "Mediaset Infinity",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNemlldnVCaDBjOXA5eTdIQUVnMWprcElGTDk4MUNwNk5xUmZfWG1rRF9iM2w1emZyUlZWVEJIdFlRdkQ5WUxYMUJhb0dvSXl1bjM4V2d4Rl8wQnlWTGIwV2hGOGRvQjdQT253b05jbm5UeE0wNkpWZVRnZ1lWLWE0TmVhQXVCZVVwTVRER2oyTExOajBBQlFyVlBCQy1TSC1LeE05cEk3c0RtdW93V0Zwck9ialg?oc=5",
-     "date": 1798808150000
+     "title": "Calcio: il Real perde Coutois per tre settimane, infortunio alla caviglia",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/calcio-il-real-perde-coutois-per-tre-settimane-infortunio-alla-caviglia_f91409c5-d783-455f-8940-d54945ef5d5d.html",
+     "date": 1798734326000
     },
     {
-     "title": "Carnevali vuole rifare l'ItalJuve: ecco chi c'è nei pensieri dell'ad bianconero",
-     "source": "La Gazzetta dello Sport",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYmxhSFdSYjJoaXZaRlBZMFFuT056aWxoRHBUZVZoMUJjMkJJc1FmOXFaT29hbzBxS3o1THJYYlFBYVUxRjVsdUtiZlRucFBqeDBaWnk0V3NDS0RXZG05MWJoR2h3S1Ryajhub1Rvdm1KZlpsUlZrZ3p4MTVlUjVTbmZsRXFkZ1lfZkUxNUtFTFIwWHZGNGRFWDNvWTRLendHb09PZTB6dW9URlFzd1M3S25nUGNPUlgyX0xrcmt30gHDAUFVX3lxTE1IdDZ0eTRwWFI4NWVCNzdteG1TTnFQeFZfT3BFTTl5S0YxQ3VIRDVCcWRIQy1PUHlhbkk2SVcxWThDalktSEVITU9IVm9lc3RXNU5DNHc5SVo3bkY2Wm5MR2lTVFdwWjlQRHFZWTJWdzY3MGdEeUhXRHVZYjNLUWpTOEZDYzkzQy1Sa0MtRGV6TEFTem9aNE1mQktHUkNmazlacnl3UXBMSkpmUFM4VkwwRGdTUVZEaENFMUl2TlphWmRLbw?oc=5",
-     "date": 1798808148000
+     "title": "Calcio: Lecce, Berisha e Pierotti migliorano per la partita a Como",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/calcio-lecce-berisha-e-pierotti-migliorano-per-la-partita-a-como_367aeed7-b135-4d16-a07d-c5ba6e8ac404.html",
+     "date": 1798734009000
     },
     {
-     "title": "Raimondi: \"Milan, il sostituto di Endrick è un ex Serie A\"",
-     "source": "Sportmediaset",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOamJTT0w2QTlKQmQ5LWFPbUJvbzh3bUpLdzZ3TDUwY1JXMmFscVlybzM0NEVTRTVHZ1V1NGpTS2FwMW9wcTI1TjJMOWIzMnZ5REYtakhnMEptaTlLMmt2UU1OUEUxbzE4bEx0OEFSb0FObGpMZzhBV3dCZEpraThUNGM3M19aTlZzdDlLUkNyX0Vpb1pib2ZtWlVhQ1FsbGlIRzFYNEZLMko3dnpLQU9SMTc2NDV4MDdIaDVBRzh0QWNvZUFUb2hPanpla9IBdkFVX3lxTE0xNVZnWWFRSFlaWlREREk4NldlVERRUl9fV1RHU0M3aEIyVjBFMEFJZUh6UjJ6X2ZEMmt0eUJFUHZ1NlN0dUtSQ3BaT0Fnc2xtb2c0SDdvXzNrcmdfVTlGd3MzNU96Y202VTJ0eDJ0aWU0ZTVSa1E?oc=5",
-     "date": 1798808049000
+     "title": "Calcio: Frosinone, Oyono si ferma per infortunio",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/calcio-frosinone-oyono-si-ferma-per-infortunio_f0678e8f-4115-4964-a268-b9a47e11031c.html",
+     "date": 1798733884000
     },
     {
-     "title": "Richarlison al Trabzonspor, ci siamo: l'attaccante è in viaggio per la Turchia",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/calcio-estero/richarlison-trabzonspor-siamo-attaccante-viaggio-turchia-2308782",
-     "date": 1798808025000
+     "title": "Calcio: il Napoli ufficializza l'acquisto di André",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/calcio-il-napoli-ufficializza-lacquisto-di-andre_79afe1ea-f0bf-43f7-a6b1-5ad77acc9001.html",
+     "date": 1798729947000
     },
     {
-     "title": "Dal mercato alla sfida alla Fiorentina: le parole di Gattuso",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMzFnRFhBMmJ1eXh4bTBPdjhOQkNmMFR5NmxITDQ5XzZidEpWSElSYXJFbXNqYlhqejFXelNKNm9JcVc4MWV5eXQwTUY4TncxSVlaWWJqa0dXbUVxXzF1b1hFN09VUjRUc2JoalpEV0dTY2JwRmFYVkk0THFyeFg0bzYxOVowMUZLY1lyTXpjYzF3eDJka0xZYWxxV0E4VW5KQ2pz?oc=5",
-     "date": 1798807748000
+     "title": "Calcio: Cagliari in emergenza con il Genoa tra infortuni e mercato",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/calcio-cagliari-in-emergenza-con-il-genoa-tra-infortuni-e-mercato_91ace35e-dea0-408f-95d5-35080002d0ac.html",
+     "date": 1798728765000
     },
     {
-     "title": "Allegri è definitivamente il passato? Il dibattito è quasi chiuso. A meno che Max...",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/allegri-definitivamente-passato-dibattito-chiuso-max-2308594",
-     "date": 1798807500000
-    },
-    {
-     "title": "Calciomercato Lazio, Gattuso spiazza tutti: «Il mio mercato? Che rimangano tutti». E svela il retroscena sulla Fiorentina",
-     "source": "Il Messaggero",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdkdqZVdtZGpINEdnWWUzcElnOEFhaXJleTdaSmFMdkhXakhwdkNONnZYUC1ZemhlQ052NF9sTTVJM1B2R3J3Ymt1SVRyc3paMjViOXVzQjNzYVIzNGFCWklxX3FXRUlOUktWYW05cTc0S0RRcjBsaTNMc3VwRHY1NnVRaEFSdm44SXM2THRoN0pIRkJVSEhRNGxVT002ZEhOX3Jxek8xMUxDanNISXR6eGZteHM2ZmNIZWfSAbcBQVVfeXFMT1hYdzNBeVpzYkJ1S1gwc01lV1JLek5qdzlaWUhzTk5fbVowbzE5d0xuWlhrZUdKY1Q3U1B3SVUxenRFeUxnaWVpNjJoYjBsVndfWnZQQ1RvQ0IxYjN1WnZMVEpGOVY1T2xZM0xVMnNMUHZLajlDVFVTYmlBcmM2NDkzU1F1RW9hMEJPLVFfam1DVnc1Z0ROcmw0TGFrT19wd3ZXNHBaRk0wakwyb0otSlN2ZGlUd09N?oc=5",
-     "date": 1798807116000
-    },
-    {
-     "title": "Donnarumma e l'ipotesi Inter, Maresca: \"So che al City ci sono giocatori non felici al 100%\"",
-     "source": "TuttoMercatoWeb",
-     "link": "https://www.tuttomercatoweb.com/serie-a/donnarumma-ipotesi-inter-maresca-so-city-giocatori-felici-100-2308781",
-     "date": 1798807067000
-    },
-    {
-     "title": "Milan, col Monza ancora senza Rabiot: chi al suo posto?",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUDlHS3I3a29Qa0NqcmNtc0pmaEZrTHpLS2tEcmlldHJRNEg5RHBiSlN5TmhkbnoyUTRKVVlmRXVQSDJJMTJfTl9RdzdvQng1Z0VHc3FhU0JwME1ZYmlFWnlWYS1Hc1dBLXNCb2FNTjFibEVUbTg3ZXhNM09lc2pnR3hEb0RWLTFldEk0NUtITEtiZw?oc=5",
-     "date": 1798806705000
-    },
-    {
-     "title": "Calciomercato Serie B, i 5 giovani italiani più ambiti a gennaio: da Mezzotero a Vavassori",
-     "source": "Virgilio",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPakxuejllek1TYVRSMXJHV0pkekticTFVM2ViY3JCNmJ3SDdMQ3M5QzJGYjc5dzNaY3JuNmZ5MmlEV0h1dXptRHNlQnJwZ3RfdVBfWDVyY0QwUXhULTBSTUFETmdLZWp3a0R3LVZaT3hoaThzZ0w2ZDRwZzhtaldZVWtCX3FTQ1VXUVlrSDhVNndLNkJUYk5JNk9OQ3VTU2trbzlBVmlSZDF1UnhXRGxSTnUtRHZBbThmVkp5N0ZVdkdZMzjSAcoBQVVfeXFMTnhua09vbmpnWE5jVXRuaXliak5LcnhXb2JCYlRPUWE3dk5SeUdxYjlkV1lDWG5pcnZ1ZHJwWXFXWE1sQnU0S3FsRkRoWnBKWlhEVGFrTnFPbC1YWHYtVFp2clQ2OVhDdzVVOXI5all5VWVfOGN3Y1QxQ3B2bS14VjlCVElVYnp6Mk1rS08tR2pNRGFaSGFaWFlkcjVTcmhWcGpkSDNvanVKbmRUamhnX0dlU3hacl84eFpGWURNUXhsNEoya0luREZXZw?oc=5",
-     "date": 1798806120000
-    },
-    {
-     "title": "Serie A. Verso Bologna-Juventus: le probabili formazioni",
-     "source": "Tuttocampo",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSDVlek1kaVlrTzZTaXlsakFjb1hoblhFVl9DYVdSWC05TndUVHhGT0IwWUtqREgyNWtRbldDTkVKcExDbno4ZXBwd0VnczI3YUN2SFhXbGRvSnJ6dWhOTnRlWHZmOHFTRUtRaFVDazJ6WTc1VHBacXdieUtwNEY0OEFVOE1lR0xjMnNqUDgtMHlMZXI1WXAzYnl1OEstX1RjM2fSAaYBQVVfeXFMTlE1UmUwUXdyNEpZaE9MQkIxY3RKdFRXaHJGMjZPazBBTDVoZ3BrcGdVdGhTRF9LcDJ2SnlxTnNJRmJfVUdWMTFXLXlyUTlsZmZhQk5SS0ROT0dsclFyY2NWTjczd0w2LTNpaWk4a2RoU2k4Rm9hZ1dyMF9iZTZVRUtfeFJnSHlGRkZEVnZEVUhtWTNwN2tsejJoZ0VZY0xBYWxwSDRFZw?oc=5",
-     "date": 1798804800000
-    },
-    {
-     "title": "Milan, addio Endrick: come cambia il mercato? Il piano B dei rossoneri",
-     "source": "Eurosport.it",
-     "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQbGkwYlNaSy03b2ZpZkRXak1zNjF0REhTRnQzYTliZFpGVHhrVmdjMncwWnBoNzh4b3JrVEtxOHBYeVJrOEhPX0Y5LXlYWmhucnlOb1h1aFVadldheEJWbEZSRG40ZENKS2psWFNUblNPWkxVRkFtYnJFSnpaa0YzeWpmVkVPaXpqNDZGNmVsWlJyeFgyd09iVlhyWXkzZHNKYWNreDduak02dTU2Q0w3Q2d2WmFQWEJfSGhNMXhOZlpYNml4NmJsbUQtMHprMWc5VmxOQWJMRy1WOS11bFZWdF9pbk85bTlmNDNzWTl5ZS1qOUt3Qk92c3RJOEFvbVNqek5jcThtTWFtM3VzUVd2bHR2Y19jTEpoYnNFZkVvc09pLWFPLTVaZ3pNN0d1UFoyQklOVzg4emRKRUIteTBV?oc=5",
-     "date": 1798804170000
-    },
-    {
-     "title": "Calciomercato, sfuma Endrick al Milan: stop tra i 3 e i 5 mesi per infortunio",
-     "source": "Il Sole 24 ORE",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWk5QUjY2OWtodURBU0F5VENJR2tNUXJZbGMxM3Btbi0td3BNVGx2TnNKZmZnNzZ0emhUc0FveGptbFVXN2F6ZFpJOXBBSGs4VmNwNXRGNDVDUE5RTUlVaTJ2YzJ1ZEhucjg2LVlfeDFseFp6QWh1ZUZoamNibjJYRjhnd2wyZFh3bl9oelNaUkVGSjQwZy1VUVhCcW9LYnB5cDJObmVWTHd4aVY1aklZNGFKQXkwLUg0b2F3Wm1Kc1hsWWM5b1VrRg?oc=5",
-     "date": 1798803916000
-    },
-    {
-     "title": "Calcio Serie A. Sassuolo, mezza B su Pierini: l’elenco delle pretendenti",
-     "source": "Gazzetta di Modena",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTkEtTUh4RTZHanp5cG51LXo3ZURCZjhlTi1kTlN3dWoweWh2bVVFR3Y2QnY2SzhRN185MjEwTm9SUTlmY0luYWZXSG50ZlhFemNsTXlhQ3VSckxxTTB2M181NVVfWVl3WWNpMGw1T2FaQVNtNWlhUHh2ZWxHLXk5UzZCLTZlUVRQNXc4V0RwV2pfNXF3ajNqX0JMVWllUEJ4cUJGLWJHOElqT0gxdm9pV0lHUDQ0empES3l3WQ?oc=5",
-     "date": 1798803600000
-    },
-    {
-     "title": "Calciomercato. La Calcio Lecco saluta Marco Litti e Enrico Di Gesù",
-     "source": "Lecco Notizie",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVHJYMFNQb3h1dW5HVTJka1lpZjFYYnFvNURqSk9pWm51ak5NcUw1NUdTQ01zM21xY2U4SGZVMUwtTWFrb2hTcWR2bmJER2dUVFhmUFRsSTlVZDdTM1Jmc3JjUWZVTXdXRkNmbE1uNVBHWklMbmVvcDJ2UGJRXzNDeVhyT2VDczBvdVBiSy1Kd3NURlFwcjdhY2E2N0Rqd1pMSngzcFBHOVUyM3RZcWc?oc=5",
-     "date": 1798803445000
-    },
-    {
-     "title": "Bologna punta Gineitis. Club turchi su Orsolini e Cambiaghi",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTkRkV0MtSzVpTHQ0Qm1ieko3d0dQS3J0cFlhNi0yVE11QXFWNjFLWFd4WFFBN19kbUU4WHZOSXJVM3RtTDJyUmpZQ082Y2dDX0VlS05DYXlHVUFVQzZMMXlHR2FGMDRWbzlKVk0tcVhXSnVwb2I2SjhUWU14WEhFWkhIQWp1MHdQTTlGSFI3ZTlRYmRzeUNIU2dPdTZtZkpyZzNIWG5FVQ?oc=5",
-     "date": 1798803323000
-    },
-    {
-     "title": "Calciomercato, sfuma Endrick al Milan: stop tra i 3 e i 5 mesi per infortunio · Video",
-     "source": "Quotidiano Nazionale",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd3FDemNqeE5aUzc4QWpmZ2RITGo1akJNb05jVzJ5ajFURC0tV3dNVVhiRDROQTFBS19Sc1ZXUU82T2ZXb2VnaGpuU2NIVjgyVVBzdTJsOEItTlozaHpKYUFMem5oaXBiYTk2Z0lRVmc5RWtXeTdINHR3enVCNVVkYklRSmNGSmgxS1U0dThPclRkOEs1dzE2Z2lVemZoU3B2eUtOTmJMRWVhTFFpUmdKTGtZZ0RFQUFtUUpXM1duS0I?oc=5",
-     "date": 1798803213000
-    },
-    {
-     "title": "Pronostico Monza-Milan risultato previsione IA 17ª giornata Serie A",
-     "source": "La Gazzetta dello Sport",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTWY0LWFfS29YUVgzRHljanEyY3FPeGc4TVdtM05zamtVTGNaYXB4Rl9adXFjc0NXMG5qa0FfZXg2MDFScXNUeHdiTmVXV3RaV19RZWQ5RV91cC1xeEtRWGVVTVVrWDdlNmc5LUdXWm50SElzWmpZSG41MjNfVjE1aHBPR2IzdVRLSDAtR1Vwb0VTR0xJVnJvWC1fcS0tVGFETkVHSWhGQ1FMZG5vUUxObjRyWUpQZnU1WHVwWncxNlJENml1RHZHWGNn?oc=5",
-     "date": 1798803116000
-    },
-    {
-     "title": "Milan, dopo l'infortunio di Endrick spunta una nuova pista: è Diallo dello United",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb0FmOEZZU0JRbGtKd3JDUm5fdnRqQXk1dFg4WUs5OVJHM3RFcEtmYTdTdkJZNngwN0RPb3dsUTJ6NElEMC1QaVlrWFdhMG1EUnM4akJrWmh0WTJwTkdzMEJuRTA2ZXhBa3FWZ1FROGRnZ0VtSU52SkZJMFlVYmVZcExyNE1jMTI0dVRqYUhB?oc=5",
-     "date": 1798802863000
-    },
-    {
-     "title": "VIDEO. Yildiz-Psg, come stanno le cose",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS1J4UUlrdy1YMXJSOEItVGRNNzJaa3BndkZqOTZHWlFMR0EyWGNsLTFUZnROVDN4dkUzZ2pkQVJqdklDclc4NXBUd05nQ1hwTy1wUU1TSmtHVGRJRmtHeWpjVEp5dF9hNDVmM0kzeGR6V1pXN3BmVXM3ZVJqcE5lbzdjM0dzTGNZS20zRmJYb1ZRWnlXZGNJcjh3?oc=5",
-     "date": 1798802802000
-    },
-    {
-     "title": "Milan, dopo il ko di Endrick obiettivo Diallo",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdEVtMHZwNzVhMldGSXZ4eHRIcy11a0pfTWVhTkV4LTBXcmVZZnowTUNpTWcxRHM2NXZmYnlBdU1HRG1LcnMzTFpKUHExZlllRkdFWmt1WnIxc3RNQno4TW9sQmdBLXY3Z0hlLVhraTJZaUI5S0lXQndqVzNwYWJPRHpId0xNYVNaSVR3Wmp3RlV2d3Eyd1E?oc=5",
-     "date": 1798802637000
-    },
-    {
-     "title": "VIDEO. Napoli su Giovanni Baroni, talento del Talleres",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZXhWTE5DeFVKN0otbUhTN1pwdjVLVUlFUVB0Y0doSE5kUFo4RGhYYnVLMHU3VW13X3J5NXNDaWh4UG1BN1FtdTlzRXNKaS04WGs4MV8wWUctSDVNcFg4ckExZFZlZXE4aExfc0prMFdWY0pRQXp6LTVhcTdLNFdSamNjM29LalN6a2gwZEpIWmtrbFVlTWVn?oc=5",
-     "date": 1798802592000
-    },
-    {
-     "title": "Calciomercato: la Reggina pronta a chiudere per un giovane portiere",
-     "source": "CityNow",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hRzdUN25vZDF3UjQ4SHJpUU1lT2NubWxPT2pjdGdLZ3BGU196Sk9LS0U1Y1ZnSlEyVlJGeUVESUxWLXFSdEQ1UXdmdl9IUEhteWI2alZKX1lVVFRoSmI1aTcwVGNMYlNlQkU1SHVfUQ?oc=5",
-     "date": 1798802529000
-    },
-    {
-     "title": "VIDEO. Lazio, le news di formazione verso la Fiorentina",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTmNqWTJ5UmhfSVRtT3RqeC1QQU5aTTh2SlR1U204YUI4ZHQtUmRmcEliTVBkZkQ1aGgtUjQxTndDZk4zMUJXc05CbXpTV1RibWFYT053eFZXYmlvelY0OEl1V0dTSHBkTjJOeVR6amNONlFEVGNSTHMtOWpfQl9CeVpsZXdWX3c5ZlVmUHlLTlZNU0w4aXdzMw?oc=5",
-     "date": 1798802525000
-    },
-    {
-     "title": "VIDEO. Roma, Hermoso e Mancini out col Frosinone",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeWdMZ3BiQzFKSTdzanc0QWhscjRvdlplNnZ3VjVQZEF5SzhfYUNBMTRPTTJ6RTZQZnJrbFIxQ1lzRVNsM2JlQ25RLXlpLUNpT2tKZF9FLXNFUjhYaFJ0UTY3OWJNcm1wTGNmbzF6QnRrY244WExpVUtqZGRSLXQ2cUlfVUlzYjhRVnZWWnRkRWNVeVdFVHRySllDamc?oc=5",
-     "date": 1798802433000
-    },
-    {
-     "title": "Fiorentina contestata, letame davanti al Viola Park: \"Buon appetito conigli\"",
-     "source": "Eurosport.it",
-     "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPNm5hTXJ2TjZ3WWVGYnEtQmNLQmhyMXd5ejZZbTNvUGdWT01sNmRYYWZrcmVJajVVdFZwOWlQakRKcFNkWGktakM3SjRUcU0tdXlGeEEwdk5jZGFDZnJvNzM3WFU0S1g0NnV2MFlsdVI0T0dqREU3emtFMjZsZGJiR0NGdmVjYTBiSWtudnZyVkxRbDJMek1YWVE5SjlVTDBHNkVuVF90ekpYaXpTTFhLbmIyb2dsRzNnd1JNbjJwU2FDeEFqcVZBX1hXTjhxd2pjdmhCaWo5ZFZqcy1VNWVyNEc3SEdjR3YweF9WVVYwRXR0Sk1XVnZDTWQ2SjlUWlNxblVPVFBuVFFGMkZudDA0YXg5NUJ3N25SMl9vNVozQXpzR08zSDZVVkw5dWgwdUxvZEkwREFFeVRjQWM?oc=5",
-     "date": 1798802344000
-    },
-    {
-     "title": "Roma lavora ai rinnovi: in agenda un adeguamento per Malen",
-     "source": "Sky Sport",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOXdzdFFtbDNVYkRkN1JiU1ZTQWZOQ2p5NVZzelY3ZmhNXy1ET3ZMTUFEUUxHOXRNNlhBYkxka194cExLQThPLUQwT3J3TzFFbzZBN09KUWdpbmJzMUh6OGVHd2xNVm5GcUhuLVVfd25TWE1WcG83b2NkNGZpVTh1dTBZVnItSlRKS19fcXBwWFZ2TlN4blZqYzhibDBDdw?oc=5",
-     "date": 1798802169000
+     "title": "Calcio: Udinese-Napoli vietata ai residenti nella provincia partenopea",
+     "source": "ANSA Sport",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/calcio-udinese-napoli-vietata-ai-residenti-nella-provincia-partenopea_74af49a1-4816-4b11-80c0-caec5dbb9fa7.html",
+     "date": 1798728139000
     }
    ]
   },
@@ -378,13 +199,31 @@
    "ok": [
     "Google News",
     "ParmaLive",
-    "ParmaLive Mercato"
+    "ParmaLive Mercato",
+    "TuttoMercatoWeb"
    ],
    "failed": [
-    "TuttoMercatoWeb",
     "ANSA Sport"
    ],
    "items": [
+    {
+     "title": "Colpo a sorpresa del Parma per l'attacco: dal CSKA Sofia ecco l'olandese Zwarts",
+     "source": "TuttoMercatoWeb",
+     "link": "https://www.tuttomercatoweb.com/serie-a/colpo-sorpresa-parma-attacco-cska-sofia-olandese-zwarts-2308807",
+     "date": 1798814308000
+    },
+    {
+     "title": "TRIBUNA.COM * SERIE A: «FLASH| PARMA, COLPO IN ATTACCO PER GILARDINO: IL NUOVO BOMBER ARRIVA DALLA BULGARIA",
+     "source": "www.agenziagiornalisticaopinione.it",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNmJqT2llanZUQzFKWVVGRlV4QWl0VXdBRERpYzVINjd2aWdpaDhkUGdVOXpPV1hZWGpsNWpkX1NLMDQ4SExSRW5RaVBOeXVBWVNRb3V0MHNTX0gtSTBZa1gxYzdzLUJJdmpEOHc0elRhaWxsQU1sWTFpeFRRRWllb0NaSzlZUmt2bl9iRWl3NDRtMXNzTFlFZGVDSXYwblZseDNGTGdpbkExRXpObFJxaDg1YzlaaXh5aE9LbENUM2lWZHp4NzhHbEVaRnM0a3pnTXctU1BNQkJ6elN6VVE2ZEQ0U3pMWTlpeGlBMw?oc=5",
+     "date": 1798814131000
+    },
+    {
+     "title": "Primavera, domani si torna in campo a Cesena. Appuntamento alle ore 15.00",
+     "source": "ParmaLive",
+     "link": "https://www.parmalive.com/settore-giovanile/primavera-domani-torna-campo-cesena-appuntamento-15-00-258356",
+     "date": 1798813800000
+    },
     {
      "title": "Conosciamo meglio Joel Zwarts, il primo rinforzo del mercato invernale. Forte fisicamente e di testa, reggerà in Serie A?",
      "source": "ParmaLive",
@@ -524,12 +363,6 @@
      "date": 1798747440000
     },
     {
-     "title": "“As Bechéma”, i grandi addii del 2026: Circati, Pellegrino e Suzuki, salutati in una settimana d'agosto",
-     "source": "ParmaLive",
-     "link": "https://www.parmalive.com/focus/parma-as-bechema-grandi-addii-2026-circati-pellegrino-suzuki-salutati-settimana-agosto-258324",
-     "date": 1798744980000
-    },
-    {
      "title": "Le ultime dal mercato: niente Parma per Lucca, Dovbyk e Vitinha. Anche il Pisa pensa a Shpendi",
      "source": "ParmaLive Mercato",
      "link": "https://www.parmalive.com/mercato/ultime-mercato-parma-lucca-dovbyk-vitinha-pisa-pensa-shpendi-258415",
@@ -612,11 +445,12 @@
   "rap": {
    "name": "Rap Italia",
    "ok": [
-    "Google News",
     "Hano",
     "Rolling Stone Italia"
    ],
-   "failed": [],
+   "failed": [
+    "Google News"
+   ],
    "items": [
     {
      "title": "Lana Del Rey ha annunciato gli album gemelli ‘Stove’ e ‘You’ve Got a Friend’",
@@ -629,12 +463,6 @@
      "source": "Hano",
      "link": "https://www.hano.it/rap-e-stand-up-comedy-quando-i-rapper-fanno-davvero-ridere/",
      "date": 1798657487000
-    },
-    {
-     "title": "I migliori dischi di rap italiano del 2026",
-     "source": "Rockit",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zN1F5S1lnTWFrU2c5SXZEajdjYUZ3UTFzQ29qZnEtYjN6RlBNSktEY2NWdldhQS1pQ2JxVGpVRS05RmFXRGcycHhzNllydjdIc2ZFWlVuWWR4QVhEbXF0NDA0RS1SaWxZaVZDaTFjb3Itdw?oc=5",
-     "date": 1798542000000
     }
    ]
   },
@@ -741,6 +569,12 @@
     "ANSA Emilia-Romagna"
    ],
    "items": [
+    {
+     "title": "Primavera, domani si torna in campo a Cesena. Appuntamento alle ore 15.00",
+     "source": "ParmaLive",
+     "link": "https://www.parmalive.com/settore-giovanile/primavera-domani-torna-campo-cesena-appuntamento-15-00-258356",
+     "date": 1798813800000
+    },
     {
      "title": "Conosciamo meglio Joel Zwarts, il primo rinforzo del mercato invernale. Forte fisicamente e di testa, reggerà in Serie A?",
      "source": "ParmaLive",
@@ -940,12 +774,6 @@
      "date": 1798747440000
     },
     {
-     "title": "“As Bechéma”, i grandi addii del 2026: Circati, Pellegrino e Suzuki, salutati in una settimana d'agosto",
-     "source": "ParmaLive",
-     "link": "https://www.parmalive.com/focus/parma-as-bechema-grandi-addii-2026-circati-pellegrino-suzuki-salutati-settimana-agosto-258324",
-     "date": 1798744980000
-    },
-    {
      "title": "Incendio in un'abitazione in via Isola, coinvolta una persona",
      "source": "ParmaToday",
      "link": "https://www.parmatoday.it/cronaca/incendio-in-un-abitazione-in-via-isola-coinvolta-una-persona.html",
@@ -1062,6 +890,12 @@
    "failed": [],
    "items": [
     {
+     "title": "Dai chip ai robot, al Consumer Electronic show si misura il prezzo dell’intelligenza artificiale",
+     "source": "Il Sole 24 ORE",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSlhSeXRva2c3cS1aUUgzdFk2M3VhVXZGRFQ0MUs4aHdKT1d5dTBUOE0tM05XeWJ2dzdSejl3RWhrTEVhMUVWcEF4czVBZl90MWpyU29NYTgxaXZUZmZxaUI3eWRtOThIQmVyZGNLbDlMT29SWG82aVg3MUEzd256bDVFN3RrbDduUjBOTjhpc3c0ZDV6Q3R1UzNWd0lvdDJxTGk4cFpLdmNzbWp1aXdLSmtYQUFhSlhuRk0waTZaM2tyb1dsc2c?oc=5",
+     "date": 1798814586000
+    },
+    {
      "title": "Anthropic interrompe i test di fingerprinting dei dispositivi su Claude",
      "source": "remio",
      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORC1FQllKZGtpWlR6SzFVSXg1QzhQUi0takpFZE9wUXRCN1BCZHcxcEZVcmM4WTAyc01adzBUeEJGVU9zQkFNUzhkRDdkVXgwSUZ2RHQtdWdvOVMwa0NySUZOZFdyOEdhWXBsZEQyZVRyNnhKdFZVNTN5aXJTYktkM1pqUQ?oc=5",
@@ -1114,6 +948,12 @@
      "source": "Corriere della Sera",
      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPUDJJRXRQMmhHREpleXJUcnZQZmtCTHJ6bW9MOGJzbTBpSXA5RmpBS1Y1VzlrcmxZYWx4NmZpZHY5MWVSNHc4elF2LUdad3lJYUoyenZ1ODktVWRjcVR1RE01UlFncXlnbzJwaUJTcHVyUTJESE1iZTVYNTNPYmFYb0pGWVJPZTNISXdUZ3JxTFNST1A4RE9MMkdvWHlTRGM2MUY5VnpXVTB6MHVLQTJBcUFVenpZLVp4MXB1M1huYkZwU1EtQ3hlVE1jbGwxWVFkOHhESm8xYmV0OHJnWnh0czgyenBPRW1wUjhvRklxUk5YNURDbV9jM9IB_gFBVV95cUxOZU1OUW15T3dNeTVJaDJHRm5xSndOX2F2UXNPXzlBU2Nja3RYR3hzTWtKbHA0OG5aZVdkaXZ2OThnVktNMTdTaUNFdmU0a2pHRVE5bnlBUFZpOGVrRjIyNVdndk9jdEVqeTFzSEJIX2tkd19DSXY5S19jcXFETndfSm82ak41TE1heGVBTV9BX1Uyd25DZk5vYjlSZHNGb2dTQmhqWTYzZDRHUWF3RWhlSFM4LWF4SEo3ZVFCQnVVZ0tPeTl0N0JKNjh2SXFfX0czTDdSUkRiWWliVU00Q25qRzdGMVFndlA2SlhiUDNIR3Q3QVRBbE1kUER3dGc3Zw?oc=5",
      "date": 1798802233000
+    },
+    {
+     "title": "La legge di New York sulla sicurezza dell'intelligenza artificiale entra in vigore: gli sviluppatori dovranno segnalare gli incidenti critici entro 72 ore",
+     "source": "MarketScreener Italia",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUGZhZWx6bUVra0h5V2JjaDNmV1lwdUFUMEFpTEtmVndaOVBuYjI1Qm00dENMelh3eFoycWNYMnBjdVdFNk5QVTNjU21IWXVIcUZEQWZFY01vSXlNdm1BT3pBMjJ2MGZ6Y0JzX0NNeHFiTTRtR2NqRl9zd1lsQUUtbjFkaVhwSTlVT0VvcWxGSWJpMUctOFo4a0pNMFo1Ym4wRi10VHZhNmFfS3Bmemg4Wl9lX19vVHQ3bjFmM3E4a09BRmt4Um9qbnFwNjUxMGxwQ1R3QUFMX2lIS0ptdVJBZ3FpQlJVbzh0Nmc?oc=5",
+     "date": 1798801298000
     },
     {
      "title": "Entra in vigore la legge di New York sulla sicurezza dell’intelligenza artificiale, che impone agli sviluppatori di segnalare gli incidenti critici entro 72 ore",
@@ -1170,7 +1010,7 @@
      "date": 1798794826000
     },
     {
-     "title": "– Apple, un 2027 di grandi novità e una sfida decisiva: l’intelligenza artificiale",
+     "title": "Apple, un 2027 di grandi novità e una sfida decisiva: l’intelligenza artificiale",
      "source": "macitynet.it",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNLXFZbnE2MlhsVWxZWTJtNnJzcGptUXdhY2lzT21fR0k5bndMalNaTlBQaEJ5dFR2ekJrUkpLcEtMXy1HOWQ4NkJLaEI3cHZuY1Q2dXQ4bkdoUzVSUmNGU3NoclJEWndIdnhVTmI1aW1aY0ZNd3FkS1k4S3RxbzFiM3A2MkpvZnVrdi1nc1pQbkNfd21qMkdCZ0Qydkpab3M0LU1QdTh3?oc=5",
      "date": 1798793133000
@@ -1236,12 +1076,6 @@
      "date": 1798783200000
     },
     {
-     "title": "Mattarella e gli auguri che avrebbe potuto scrivere l’intelligenza artificiale",
-     "source": "GazzettaSarda.com",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcjJQdURUWXZmLWJzM1c5RU9nNFVSSzFmR3NycXFMZldRdUpCQ1FSVV82OTc3eVV4T09rc3J5YU16Tk9LNmhtWDVuTzBDWEM3OHA3MGIzTll1N1I2TWo4RGtFRDZFMXRQNjhsOUROcTBpb21KcG9TUUszenpUemxiak02RjFkbnlxY0JzVjFjQTU4SDNNSVBKYzIzWVgtRmxBZmxvV3B1SGhxdzZObFQ2eXVrZXJ4eEk5UDRmeGxzQkY5dkYxZXluWA?oc=5",
-     "date": 1798783200000
-    },
-    {
      "title": "L’intelligenza artificiale potrebbe svelare l’enigma più antico di Bitcoin nel 2027? Franklin Crypto dice di sì",
      "source": "Yahoo Finanza",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTHBiaFRXNVlnb043TkJmY1dtcGpocDhmSUgxUGJwSWJwTEFMRjdQS1RDaHpsUHhVa0VRMU1kYmEzLVlyYjVpT2RHOEpDOXd3NlNUbUZiajFvM0Itc0h6eEp3dzAtRmRpY21lS2wzYWJQb2tMd25NRmpkUnVQc3M0T0VkSUg4WGY0V25ZUGloTmY3SG9XRzc1WnJFRQ?oc=5",
@@ -1284,10 +1118,16 @@
      "date": 1798773181000
     },
     {
-     "title": "Anthropic sottoporrà a revisione le pratiche relative ai dati e i rapporti con i fornitori dopo gli incidenti legati alla privacy",
+     "title": "Anthropic sottoporrà a verifica le pratiche relative ai dati e i rapporti con i fornitori dopo gli incidenti sulla privacy",
      "source": "MarketScreener Italia",
      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONFpSQUlkVno1cmY0aThVWHFjRG0yQXJQMThpbGJHQk50b1RNaFRrRDdtRWNwenkybGxTZ3lUcDFFajhyQlRNczZ6M3NkYXBmSUZ5SHhncHVtbGZyd0VfRnN2UG81UjZjdFY4WjllbXdwUFRWb3J3RjBldXZEakU3QkNybUlhV3JRT2tqUUttUTJocFlJR3Ezdk5CRVdJdjltSDA4cVF2WHZ3bHVMWk5idmVSUzc1dGhWWmlpQ0FISHNSSmVna0F4VEdpYmREeFNIdFoyRFpPdnd2V1F0b0wtaWdYcUhYQjhNdVE?oc=5",
      "date": 1798771517000
+    },
+    {
+     "title": "Anthropic pubblicherà un insieme di principi sul modo in cui l'azienda gestirà la privacy degli utenti, secondo la dirigente Patil",
+     "source": "MarketScreener Italia",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNWnFKcTQtWVAwV2gtcGRQYm9jYmxjWklKRHhHUWpCMkdiOTh0OUR1T1dGZUxfN1FLZjRtNjhOYllfRWdrWVJ1TnVsVG9oQ29KZjlfamNZZVdlQ0kyNDZWVjNhZ1VBMjRpazcxVXBIRzQ2REFUSUlkX0RIWEpqUE5hamMyMXo5dk9DcnZYMVlRVXdVLVhpYUNLS29ZemdWb2J3V0tPLXd2WjU0VGNJV2JsY0Y4eUd0UFZUd2tYT0k5d2hvdGpxTjRaMDFyN3RyMFBVZTRrdHpNVGJyU01qZENTbWpPa1pyWWtHamk0?oc=5",
+     "date": 1798771085000
     },
     {
      "title": "Anthropic punta sulla sicurezza, anche a costo di rallentare lo sviluppo dei modelli",
@@ -1386,12 +1226,6 @@
      "date": 1798741364000
     },
     {
-     "title": "Anthropic nel mirino degli hacker: sventati attacchi simili a quello contro Google Gemini",
-     "source": "HDblog.it",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNFVERkQ0ZHRrMEh2UXVqa0N4ZWt1dE44RzJwR205ZGRLZXlnellMNTlOalBxZzdKdzZWSFpqNDNzNTNMTGZJdDVuQW9kWVpvdVUyeFUzYWRUVGdNcDcwcE50QWJTNHJZdnlZeTdQUklKX2REcVlvRlRuRlU0QTdqZUpTOEEyOVN2OW56eDVUc01SUWdOaTIwSjln?oc=5",
-     "date": 1798740600000
-    },
-    {
      "title": "Anthropic fa bene a rallentare lo sviluppo di Claude?",
      "source": "Tom's Hardware",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbDdEc0NybXM3RjRGX3R3SUZMcUpVeTBrandIZ2lqVjVnWlJxa21hSXBEWFl6VFNlMmVlSUJxQno3OVJFeTlPZlBYYlE4aWJwR2NKbTJLWXd3UjhOWmM2R1hxcm8xeElHckV5M2daWDZmR1VEZmlva3NGcXpWX1RRdXBIRUxuYkNmTUZmbEtKRDhuTHhFZk1TVmtvQnIwQQ?oc=5",
@@ -1414,12 +1248,6 @@
      "source": "Yahoo Finanza",
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdWh4UzdvbW9XbUFQOE1xRVdvbjBvcXMtYzJuekduNTVvRU5XbXR0c085OFpQdldFNjh6T3hWcVJncHp3dzVHQ00ybUVaQ09Nc0FCbW42VGhENDdLTnlZdENQOWUzYk9jaVJ5YlluOGJhVFN5bzc5bEhNT0w5aTdzRVFveUNsdWMxaXc?oc=5",
      "date": 1798736288000
-    },
-    {
-     "title": "Titoli legati alle criptovalute, Microsoft, Anthropic",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Zc3NkVWtEcm1ubVc5V1pPQUFZQmlqTGZscU1ESGZWUFVLdkgyRDB5N01Gc1czc3BjSEoxeS1rUXREaVZURllnSzYtS2JnTFlfelc4cXkwMXNEeVVUY2tDTW45WkFCWWkyUFpQWnVGRVJIazd5OEFr?oc=5",
-     "date": 1798732847000
     }
    ]
   }
