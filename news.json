@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T01:26:31.332Z",
+ "updated": "2027-01-02T01:30:54.090Z",
  "categories": {
   "calcio": {
    "name": "Calcio generale",
@@ -237,7 +237,7 @@
      "title": "Si salvò in Serie A nonostante il -11 e diventò cittadino onorario: ora sfida il club che lo lanciò",
      "source": "Sprint e Sport",
      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObEFaRnBvUkdXWUV0UWNNNV9CRWFyc2FhSnk3dFJwYTYxMDdvNDZnU1NpWjBpUXhmVXdKalBXbkUybm5Fc3hFcnd5R19Kb1NNdWYwWXNvcmt5dEtSOG8zNF9sMzRJTUdhaGEyZ0FfSWt1YUxxU3ppYk1zYm1oTnNZUGNvZ3c1M2gtck9pUERRMzR3Q19teGtId1RMdlp3RFVQQ09jcW8zSmJXR3VSMUpWQXNLWTV0Ny10clFfOGlNZFBJM3k1cEVCSkRnMklEZXZsOGRZQUs5N2lxbEZaMjg1SDVzRktLRVhvSWlkbHBidDg?oc=5",
-     "date": 1798837200000
+     "date": 1798837203000
     },
     {
      "title": "Monza-Milan, dove vederla in tv e streaming: canale, orario, formazioni",
@@ -548,12 +548,6 @@
      "date": 1798821997000
     },
     {
-     "title": "Parma, agosto 2026: mercato incompleto e due sconfitte in Serie A",
-     "source": "懂球帝",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1QazMzUllTVWZoRl9UWEp3a3pEV3JfZnh4VXJrZjQzbkJnYlJOclRkS2tqMWQ5dk1fdkJ4VVJ6TURyT0hVVDY5eXJSMVNFbWM?oc=5",
-     "date": 1798821300000
-    },
-    {
      "title": "#Rewind2026",
      "source": "Agosto: mercato incompleto, in Serie A due sconfitte nelle prime due",
      "link": "https://www.parmalive.com/focus/rewind2026-agosto-mercato-incompleto-serie-sconfitte-prime-258342",
@@ -594,6 +588,12 @@
      "source": "ParmaLive Mercato",
      "link": "https://www.parmalive.com/mercato/ultime-mercato-parma-lucca-dovbyk-vitinha-pisa-pensa-shpendi-258415",
      "date": 1798740000000
+    },
+    {
+     "title": "Lazio - Parma: 2-2 | Serie A - Risultati | Corriere della Sera",
+     "source": "Corriere della Sera",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZTBUU0xFNHRkall5UzM2dlJsU2dSRlNUWklnbnd3cUFOaERnaVh5Q2VkTVJwelNXME5QbUNKRmVxLXJWeWlaRmpGSjRGTEpLSEFveFNIbG13ejVYOVJWcl91aW5fTXlvUkpweDlEQmdablIybzhxNFlFc0lZLTNIcm5NWmRPNDVn?oc=5",
+     "date": 1798733335000
     },
     {
      "title": "Mihaila può tornare in Italia: l’ex Parma è seguito da Genoa e Sampdoria",
@@ -661,17 +661,22 @@
    "name": "Rap Italia",
    "ok": [
     "Google News",
+    "Hano",
     "Rolling Stone Italia"
    ],
-   "failed": [
-    "Hano"
-   ],
+   "failed": [],
    "items": [
     {
      "title": "Lana Del Rey ha annunciato gli album gemelli ‘Stove’ e ‘You’ve Got a Friend’",
      "source": "Rolling Stone Italia",
      "link": "https://www.rollingstone.it/musica/news-musica/lana-del-rey-ha-annunciato-gli-album-gemelli-stove-e-youve-got-a-friend/1048777/",
      "date": 1798796928000
+    },
+    {
+     "title": "Rap e Stand up comedy: quando i rapper fanno (davvero) ridere",
+     "source": "Hano",
+     "link": "https://www.hano.it/rap-e-stand-up-comedy-quando-i-rapper-fanno-davvero-ridere/",
+     "date": 1798657487000
     },
     {
      "title": "I migliori dischi di rap italiano del 2026",
@@ -1087,10 +1092,11 @@
     "Anthropic (mirror)",
     "Claude News (mirror)",
     "OpenAI",
-    "Google DeepMind",
+    "Google DeepMind"
+   ],
+   "failed": [
     "Hacker News"
    ],
-   "failed": [],
    "items": [
     {
      "title": "L’intelligenza artificiale come salto evolutivo, la libertà di osare il nuovo nel 2027",
@@ -1117,12 +1123,6 @@
      "date": 1798844187000
     },
     {
-     "title": "Claude fraud modules use prompt injection to deter agents from doing writeups",
-     "source": "Hacker News",
-     "link": "https://news.ycombinator.com/item?id=51153304",
-     "date": 1798843663000
-    },
-    {
      "title": "OmniALE, perché un’intelligenza artificiale che capisce i video non sa sempre consegnare un lavoro finito",
      "source": "DiariodelWeb.it",
      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMy1ZYU84U1paRUhiZHc4V0lqZDlxdU5lSVVMbVhYWWM2NFpiNlNfVnh2cDRMTng3YXNha1NPbnBMNy1CUG1sNFl5TEdjZ1BLMy1na2MtMzBGUVNSNkF1WVctZlRleVIyMDhmSDd5WWs5NmloMTZhb3FGMGhjRmJBNGprWE1Pa2FCS2R1eVVqNE1lOGRnVWRfb0ppSTdjaFVSb1ctNGlmTHdrUzN1by1hYi1EaTZwdGhUYXVKMENDR1o?oc=5",
@@ -1145,12 +1145,6 @@
      "source": "Notizie - Piazza Rossetti",
      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPN2ZUVEI1bVpLamxoMlNONXgwdTltU0g0bDY5WDBQN3VLblJ3eGZDY0JBYU85ZDN1UXdoRnFtRWJCbnNrbmR3dHJwdUZ0c1BfSWdTUGtGX3NJTEFXemRkZHVZc1lqdDUxVjlKU3pjSWZKVkJTQ3FXZ3pNZG1MUmNONjdoLUJVNktMYURlSXE5cVpjT25rVjNCNjVpNDljYnFmSjF3YmpTNDhlRG8zQlZCQU9ab2xnTjk1ZVJDcFEzanhqcGJYR2pZOUlUSlllaUZVTENuQ1pRTnFnUQ?oc=5",
      "date": 1798839431000
-    },
-    {
-     "title": "Show HN: Margin, a Telegram Assistant",
-     "source": "Hacker News",
-     "link": "https://hellomargin.app",
-     "date": 1798836780000
     },
     {
      "title": "Tassi, bond e intelligenza artificiale, cosa aspettarsi nel 2027",
@@ -1193,12 +1187,6 @@
      "source": "TriestePrima",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQamFzY2hkaEswal9tenc3Vzd3b3U0SS0zZlJkRExaSXNMaEljalNGUm92OVJ2Sk14dDZmX25ERldMRG1OTlBLOHcyOEJRMVh2NjRMMjRET1QzNUNhdDM4Nnk2dV9pQWFneFJadFBCVnM0M25hZkJwVlR4OEtaM2RVdHVYMmQ?oc=5",
      "date": 1798822701000
-    },
-    {
-     "title": "Show HN: mi1gba – Run Monkey Island 1 on a GBA",
-     "source": "Hacker News",
-     "link": "https://github.com/iamjackg/mi1gba",
-     "date": 1798822577000
     },
     {
      "title": "Fontana, dal Papa monito a un uso responsabile dell'intelligenza artificiale",
@@ -1399,12 +1387,6 @@
      "date": 1798773181000
     },
     {
-     "title": "Opus refusing to store any jokes about Dario or Anthropic",
-     "source": "Hacker News",
-     "link": "https://www.reddit.com/r/ClaudeAI/comments/1yyc8s6/opus_refusing_to_store_any_jokes_about_dario_or/",
-     "date": 1798753736000
-    },
-    {
      "title": "Intelligenza artificiale, Mattarella: \"Allarmanti scenari distruzione, chi la produce forse capisce errori\"",
      "source": "Il Sole 24 ORE",
      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTnd4QVdxdUl4T3ZQNVI5ZjF6bkgwd01rdjRMV3N0Z25kX3dxQldRd090cGVIYlRtbUFxbjVYTDlfY0g5c1g4ZWIxaUlPQjhfN2wyUjFYbUZLM0ZCUEFYZkJjM2xjTjlZMVFyM0YtaEJmbl9QZzFfcTM4ckZpazhxcjFuTVhad0ZvMzc2MC12QjljOTY5SW42NkxJZ0lVbkJ4NFNNR3ZrRG9idWlOYURkbGJYYUJQOUl6Q0tmWDVJaGMxMFg4MUdHTEd5Q3RIeUxaelRKRDRmSm1jSkpWdWM2Z2ZvaE0xR2tVcHc?oc=5",
@@ -1451,6 +1433,30 @@
      "source": "Yahoo Finanza",
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdWh4UzdvbW9XbUFQOE1xRVdvbjBvcXMtYzJuekduNTVvRU5XbXR0c085OFpQdldFNjh6T3hWcVJncHp3dzVHQ00ybUVaQ09Nc0FCbW42VGhENDdLTnlZdENQOWUzYk9jaVJ5YlluOGJhVFN5bzc5bEhNT0w5aTdzRVFveUNsdWMxaXc?oc=5",
      "date": 1798736288000
+    },
+    {
+     "title": "Attacco hacker ad Anthropic respinto, Amodei promette più sicurezza",
+     "source": "Pasquale Pillitteri",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGOVV5TjJ0cnV6SFhPM3lVa0I1ZHJ0cW5FQS0yWFhfaWFEUVFsRjFNVmd0MFIzVHZaQWNEMjZZSkxEdHloTEhyOThHeUhtTjZRSFBPcFJQTFU4bEVWcVAtRkl0eHJPOUtMdHhnNnlGWlVXYjViWHB3NXJDNFlfZEk?oc=5",
+     "date": 1798731167000
+    },
+    {
+     "title": "Amodei (Anthropic): \"Sventato un attacco hacker\". Allarme anche per Cucinelli e Roma Mobilità",
+     "source": "Il Fatto Quotidiano",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMXhkc0lEN3ZRWG1kOWdJaEc2N0lBOGNqVTc4c1lLeFBJajJGVXE5OXc5bkZiazBxVjllWTV6aDUzZnpqNnI3bmxyemlLUDBvMS1aOFpyTjRwMzhqeWlmYjRqZ1hDR01lSUE1OExFY19LblFCWTNLWVZnaDZraGVtNVdGN2FBeUZtQWtjWXVFZ0tYTjBVS1R4UlFxdE9KUVUtWEYxTg?oc=5",
+     "date": 1798713376000
+    },
+    {
+     "title": "Anthropic aggiorna il codice dell'IA per istruirlo a non uccidere la razza umana: \"Non sappiamo bene cosa sia Claude\"",
+     "source": "Libero",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd0FPaTJ1MHVpVFNEM3hKR1J5aTlXQ2N5WmY2MklQX1p6V0ExUTdCY0NldXVyZ21Ybkh2NVc2SE4xcnByRXlsVXR6ZG55dWU0R2VIXzVPQ1d1QjVGeU81VHVnaWY2a19jaC1mVkVHRHhUVTlkLWdQNHdRb0xndE5HLWFyVHpXTnhjY3pOa0hyZkRoUUctdkNDa1plcTdseWZI0gGmAUFVX3lxTE1tNmZsTVd3TExLVV8wNDlROU1KXzE1YTJtbmtXT1J4S2djYm0wb3NMSWQ2RmgycWJrUFhmT0plQ2xSTmZSc3Y0SE5xMDFnU1BfTzZ3cTR1djBvckF1ZUpOM0tIRzJrUG9oOGxYQzc2ZjM2ZUpSV3RneWh2X0VRUU5teTNNTXgyR0VoN1NDT1V6QnBoRmhIRWFVSEVtUThPV09Ub25KLXc?oc=5",
+     "date": 1798713000000
+    },
+    {
+     "title": "Buon anno, ma a che prezzo? Quanto costano gli auguri fatti con l'Intelligenza artificiale",
+     "source": "RaiNews",
+     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOZTQyUVFqZV9paVlUajc2Qm5mYWZYdFFVR2pBdjdFbWgxOTlPcXg1RG96cjQwWW41bDVVUTBQN1QzNXVhU01xX3NYUXFOMXBRa3JBcUs4UXhjalFfdFNuSjZUSHh5WnVYcEYtNHJoTUhNaFd0NUs0U0dhbmtqcGEwaE1TS0tJTzRGcWI0WUdGbGQxMV8xTVI1YXBxb0RyUUNxRFo1OF93c2VFbnJrMUg1bWZRSmgxLV9RYkdnU0xSN0dvVUZpeERUVzhOa1ZHenA3ZWRYbUo3d1dsbmU3bEpVc1VxVExoSmdFdGhEc00tQlpDLUwtVHljenFud3psWFZNMFHSAYcCQVVfeXFMTzJXbEF1ak43SUliaW5tRVVFeHY1WmVKYlRSR0FvMmxnaThweWhMR09wVWQ0LU1tZ2NwWmhBUkJRVlVnZjJCT0JnU3h5X3Q0clJoTDNtWVk1R1hkb1FRWGFja1hfUWNSNGN6Rk44aV9BbTBpMTRCaXRwSzc5dmwxdFV6WjJnZ1pJRWhMLUItUHZYODAwZnoyOUJ3VUo0SzdOb2RpYlJBcU9CSUppUURiaUpYaFBtSTFET3NSN1NRTUdFWkNvZnBTcEJlMl8tRndSSlByQXZNV3ZtSFFhM1VjZmZTV2NCMS1hUkxlNTBvQ0phbmJ1dGhYTmRZbUdUYmc5T3dzNklpZzQ?oc=5",
+     "date": 1798712400000
     }
    ]
   }
